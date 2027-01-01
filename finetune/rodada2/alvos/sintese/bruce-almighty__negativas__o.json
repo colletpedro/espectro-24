@@ -1,0 +1,131 @@
+{
+ "id": "bruce-almighty__negativas__o",
+ "slug": "bruce-almighty",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1fb54dc62924a8847cd86a83033844cd995641816143e3a90479a819936ad411",
+ "entrada_sha256": "066fd653473b7f0d7be3987bd2bf90ec048f0d57c531413d9ac48d9d3fc185e2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista insuportável e misógino",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Reviews descrevem o protagonista como um sujeito detestável, egoísta e cruel com a namorada, afirmando que ele não merecia o relacionamento nem o cargo que almejava.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o protagonista como um sujeito detestável, egoísta e cruel com a namorada, afirmando que ele não merecia o relacionamento nem o cargo que almejava.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem religiosa forçada e moralista",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Este grupo critica a carga religiosa do filme, vista como uma lição moral simplória que só agrada a um público cristão e soa condescendente para os demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente e piadas sem graça",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o humor não funciona, com piadas infantis e momentos constrangedores que mais irritam do que divertem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e história sem sentido",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Pessoas apontam que o roteiro é preguiçoso e incoerente, com decisões do personagem que não fazem lógica nem mesmo dentro da premissa fantástica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas apontam que o roteiro é preguiçoso e incoerente, com decisões do personagem que não fazem lógica nem mesmo dentro da premissa fantástica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "O grupo destaca desconforto com a forma como a personagem feminina é retratada e com a ideia de manipular sua vontade, algo considerado antiquado e problemático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação exagerada de Jim Carrey",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Reviews mencionam que o estilo histriônico do ator principal cansa e provoca irritação em vez de riso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o estilo histriônico do ator principal cansa e provoca irritação em vez de riso.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na antipatia pelo protagonista, na mensagem religiosa percebida como forçada e na fragilidade do roteiro e do humor. Este recorte destaca ainda incômodo com a forma como as personagens femininas e a manipulação de vontade são tratadas.",
+  "n_validas": 28,
+  "n_analisadas": 28,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "1fb54dc62924a8847cd86a83033844cd995641816143e3a90479a819936ad411",
+   "texto": "{\"bucket\":\",negativas\",\":,\":\",\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4150,
+    "completion_tokens": 13
+   },
+   "ts": "2027-01-01T09:17:34+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "1fb54dc62924a8847cd86a83033844cd995641816143e3a90479a819936ad411",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Protagonista insuportável e misógino\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Várias reviews descrevem o protagonista como um sujeito detestável, egoísta e cruel com a namorada, afirmando que ele não merecia o relacionamento nem o cargo que almejava.\"},{\"tema\":\"Mensagem religiosa forçada e moralista\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Este grupo critica a carga religiosa do filme, vista como uma lição moral simplória que só agrada a um público cristão e soa condescendente para os demais.\"},{\"tema\":\"Humor deficiente e piadas sem graça\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o humor não funciona, com piadas infantis e momentos constrangedores que mais irritam do que divertem.\"},{\"tema\":\"Roteiro fraco e história sem sentido\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Várias pessoas apontam que o roteiro é preguiçoso e incoerente, com decisões do personagem que não fazem lógica nem mesmo dentro da premissa fantástica.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"O grupo destaca desconforto com a forma como a personagem feminina é retratada e com a ideia de manipular sua vontade, algo considerado antiquado e problemático.\"},{\"tema\":\"Atuação exagerada de Jim Carrey\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o estilo histriônico do ator principal cansa e provoca irritação em vez de riso.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na antipatia pelo protagonista, na mensagem religiosa percebida como forçada e na fragilidade do roteiro e do humor. Este recorte destaca ainda incômodo com a forma como as personagens femininas e a manipulação de vontade são tratadas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4150,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:17:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

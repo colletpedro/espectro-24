@@ -1,0 +1,116 @@
+{
+ "id": "jaws__medianas__o",
+ "slug": "jaws",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "123eaee9934a9097cdb215fa09b1c6aa08d5a109b51c4838383c2e49ab29090a",
+ "entrada_sha256": "07b533093b7b2edd712ed504ff497ad1a1c7f1b12ea03e74a43e1b6b85571f71",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:18+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam tédio ao longo da projeção, com pausas e sono, e consideram que a parte final se alonga demais e poderia ser encurtada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam tédio ao longo da projeção, com pausas e sono, e consideram que a parte final se alonga demais e poderia ser encurtada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e fama do clássico",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que ouviram tanto sobre o prestígio do filme que a experiência acabou sendo decepcionante frente à reputação de obra consagrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos e realização técnica para a época",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reconhecem o mérito técnico e o trabalho com o animal em uma era anterior aos efeitos digitais, ainda que isso não baste para sustentar o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Suspense e trilha sonora eficazes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam a tensão construída pela música e pelo que não se mostra, mesmo quando o conjunto não os conquista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e lógica pouco convincentes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Questionam decisões e comportamentos dos personagens, considerando-os ilógicos ou difíceis de levar a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à visão sobre os tubarões",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Lamentam que o animal seja retratado como vilão vingativo, defendendo que se trata de um predador agindo por instinto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews medianas reconhece o valor histórico e alguns recursos de suspense do filme, mas reclama bastante do ritmo arrastado e da dificuldade de se envolver com a história. Em comum, aparece a sensação de que a obra é mais importante como marco do que envolvente na experiência atual.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "123eaee9934a9097cdb215fa09b1c6aa08d5a109b51c4838383c2e49ab29090a",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam tédio ao longo da projeção, com pausas e sono, e consideram que a parte final se alonga demais e poderia ser encurtada.\"},{\"tema\":\"Expectativa frustrada e fama do clássico\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que ouviram tanto sobre o prestígio do filme que a experiência acabou sendo decepcionante frente à reputação de obra consagrada.\"},{\"tema\":\"Efeitos e realização técnica para a época\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reconhecem o mérito técnico e o trabalho com o animal em uma era anterior aos efeitos digitais, ainda que isso não baste para sustentar o interesse.\"},{\"tema\":\"Suspense e trilha sonora eficazes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam a tensão construída pela música e pelo que não se mostra, mesmo quando o conjunto não os conquista.\"},{\"tema\":\"Personagens e lógica pouco convincentes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Questionam decisões e comportamentos dos personagens, considerando-os ilógicos ou difíceis de levar a sério.\"},{\"tema\":\"Crítica à visão sobre os tubarões\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Lamentam que o animal seja retratado como vilão vingativo, defendendo que se trata de um predador agindo por instinto.\"}],\"observacao_geral\":\"Este grupo de reviews medianas reconhece o valor histórico e alguns recursos de suspense do filme, mas reclama bastante do ritmo arrastado e da dificuldade de se envolver com a história. Em comum, aparece a sensação de que a obra é mais importante como marco do que envolvente na experiência atual.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7110,
+    "completion_tokens": 544
+   },
+   "ts": "2027-01-01T09:21:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

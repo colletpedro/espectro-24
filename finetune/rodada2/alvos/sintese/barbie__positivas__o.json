@@ -1,0 +1,131 @@
+{
+ "id": "barbie__positivas__o",
+ "slug": "barbie",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9b6530df0b3d73bc2cc335e3cd7e981ff0d3f4a5f75d8734f9b95691925f073d",
+ "entrada_sha256": "a317b32ac8989025f90956d51cbe739605b81b4281b361b51cc97241b6887f0a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem feminista e crítica social",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a forma como o filme expõe as expectativas impossíveis impostas às mulheres e provoca reflexão sobre o patriarcado, ainda que reviews considerem a abordagem simplificada ou aquém do potencial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a forma como o filme expõe as expectativas impossíveis impostas às mulheres e provoca reflexão sobre o patriarcado, ainda que algumas considerem a abordagem simplificada ou aquém do potencial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desempenho de Margot Robbie e Ryan Gosling é bastante celebrado, com destaque para a versatilidade cômica do ator e a adequação da protagonista ao papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e entretenimento",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o filme como engraçado e divertido, com piadas certeiras e momentos que arrancam risadas, mesmo quando apontam falhas no roteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual, figurino e direção de arte",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo enaltece a identidade visual, os cenários coloridos, o figurino e as transições criativas, tratando o espetáculo estético como um dos grandes trunfos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e reflexões existenciais",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam terem se emocionado e chorado, destacando como o filme aborda propósito, identidade e o amadurecimento de forma sensível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relatam terem se emocionado e chorado, destacando como o filme aborda propósito, identidade e o amadurecimento de forma sensível.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom corporativo e limitações do discurso",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que a produção às vezes soa como propaganda da marca e que a crítica feminista poderia ser mais ousada, embora reconheçam os méritos do conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que a produção às vezes soa como propaganda da marca e que a crítica feminista poderia ser mais ousada, embora reconheçam os méritos do conjunto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a mensagem feminista, o humor e o visual vibrante, com forte carga emocional; parte deste grupo, ainda assim, aponta limitações no tom corporativo e na profundidade da crítica social.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9b6530df0b3d73bc2cc335e3cd7e981ff0d3f4a5f75d8734f9b95691925f073d",
+   "texto": "{\"bucket\":\",positivas\",\",temas\":[{\"tema\":\",Mensagem feminista e crítica social\",\",mencoes_aproximadas\":\",24\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",A review destaca que o filme coloca em pauta as contradições e expectativas impossíveis impostas às mulheres, servindo como uma introdução acessível ao debate sobre igualdade e papéis de gênero.\"},{\"tema\":\",Humor e entretenimento\",\",mencoes_aproximadas\":\",18\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",Uma review comenta que a produção é divertida do começo ao fim, com piadas certeiras e um clima leve que torna a sessão agradável.\"},{\"tema\":\",Visual, figurino e cenografia\",\",mencoes_aproximadas\":\",14\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",Uma review elogia a identidade visual, os cenários coloridos e os figurinos, que criam um mundo coerente e chamativo.\"},{\"tema\":\",Atuações e elenco\",\",mencoes_aproximadas\":\",14\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",Uma review ressalta a química do elenco e a versatilidade dos intérpretes principais, com destaque para a atuação de Ryan Gosling.\"},{\"tema\":\",Emoção e impacto pessoal\",\",mencoes_aproximadas\":\",12\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",Uma review relata que o filme emociona e faz refletir sobre a própria experiência de ser mulher, provocando lágrimas em certos momentos.\"},{\"tema\":\",Ressalvas sobre a abordagem\",\",mencoes_aproximadas\":\",10\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",Uma review considera que a crítica feminista poderia ser mais profunda e que o tom comercial e publicitário enfraquece parte do discurso.\"}],\",observacao_geral\":\",As reviews positivas destacam a combinação de humor, visual marcante e uma mensagem sobre expectativas de gênero que emociona e provoca reflexão; parte deste grupo, ainda assim, aponta ressalvas quanto à profundidade e ao caráter comercial da abordagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6606,
+    "completion_tokens": 585
+   },
+   "ts": "2027-01-01T09:17:18+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9b6530df0b3d73bc2cc335e3cd7e981ff0d3f4a5f75d8734f9b95691925f073d",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Mensagem feminista e crítica social\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a forma como o filme expõe as expectativas impossíveis impostas às mulheres e provoca reflexão sobre o patriarcado, ainda que algumas considerem a abordagem simplificada ou aquém do potencial.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho de Margot Robbie e Ryan Gosling é bastante celebrado, com destaque para a versatilidade cômica do ator e a adequação da protagonista ao papel.\"},{\"tema\":\"Humor e entretenimento\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o filme como engraçado e divertido, com piadas certeiras e momentos que arrancam risadas, mesmo quando apontam falhas no roteiro.\"},{\"tema\":\"Visual, figurino e direção de arte\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enaltece a identidade visual, os cenários coloridos, o figurino e as transições criativas, tratando o espetáculo estético como um dos grandes trunfos.\"},{\"tema\":\"Carga emocional e reflexões existenciais\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews relatam terem se emocionado e chorado, destacando como o filme aborda propósito, identidade e o amadurecimento de forma sensível.\"},{\"tema\":\"Tom corporativo e limitações do discurso\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que a produção às vezes soa como propaganda da marca e que a crítica feminista poderia ser mais ousada, embora reconheçam os méritos do conjunto.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a mensagem feminista, o humor e o visual vibrante, com forte carga emocional; parte deste grupo, ainda assim, aponta limitações no tom corporativo e na profundidade da crítica social.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6606,
+    "completion_tokens": 582
+   },
+   "ts": "2027-01-01T09:17:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

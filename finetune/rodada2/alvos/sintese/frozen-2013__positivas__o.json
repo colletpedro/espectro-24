@@ -1,0 +1,49 @@
+{
+ "id": "frozen-2013__positivas__o",
+ "slug": "frozen-2013",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "eb4771241fa6988228aa723b8aebb78a638e949d3a1c4163b66d1754dd2dd1e6",
+ "entrada_sha256": "4022514300122f88fb8c776bc283ac137f68d396fe97e8fba5a0d8751e5e428b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:49+00:00",
+ "estado": "sem_alvo",
+ "erros_anteriores": [],
+ "motivo": "resposta_quebrada",
+ "detalhe": "resposta quebrada duas vezes: menos de 6 temas",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "eb4771241fa6988228aa723b8aebb78a638e949d3a1c4163b66d1754dd2dd1e6",
+   "texto": "{\"bucket\":\":\",\"temas\":[],\"observacao_geral\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3473,
+    "completion_tokens": 19
+   },
+   "ts": "2027-01-01T09:19:51+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "eb4771241fa6988228aa723b8aebb78a638e949d3a1c4163b66d1754dd2dd1e6",
+   "texto": "{\"bucket\":\": \"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3473,
+    "completion_tokens": 7
+   },
+   "ts": "2027-01-01T09:19:53+00:00",
+   "recusada": "menos de 6 temas"
+  }
+ ],
+ "n_chamadas": 2
+}

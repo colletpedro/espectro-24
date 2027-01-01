@@ -1,0 +1,131 @@
+{
+ "id": "pearl-2022__negativas__o",
+ "slug": "pearl-2022",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "27a1c98c900f535e4583b08a8c426ab0d073325f081f5fc54c98ec04d280bbf8",
+ "entrada_sha256": "7e53078063c646402c893b58876cce8518becddfa812f692b7096c736e0fa5f9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagem principal irritante ou pouco desenvolvida",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews descrevem a protagonista como uma figura chiliquenta e difícil de tolerar, com uma personalidade construída de forma rasa que acaba afastando o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem a protagonista como uma figura chiliquenta e difícil de tolerar, com uma personalidade construída de forma rasa que acaba afastando o espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O comentário é de que o filme se arrasta sem prender a atenção, a ponto de espectadores pausarem a exibição para consultar quanto tempo ainda restava.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comentário recorrente é de que o filme se arrasta sem prender a atenção, a ponto de alguns espectadores pausarem a exibição para consultar quanto tempo ainda restava.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio isolado à atuação de Mia Goth",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Mesmo entre quem critica o conjunto, a performance central é apontada como o único elemento realmente forte, ainda que em certos casos considerada exagerada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de sustos e de elementos de terror",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Espectadores reclamam que o longa promete horror no material de divulgação, mas entrega poucos momentos de tensão ou sustos, soando mais como drama do que como terror.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns reclamam que o longa promete horror no material de divulgação, mas entrega poucos momentos de tensão ou sustos, soando mais como drama do que como terror.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Estética bonita mal aproveitada",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A fotografia e a direção de arte são reconhecidas como caprichadas, porém essa superfície cuidada não compensa a insatisfação com o desenvolvimento da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso em relação ao vasto material de origem",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Espectadores sentem que os personagens secundários ficam reduzidos a esboços e que a trama avança rápido demais, sem explorar o potencial de uma narrativa de origens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem sinta que os personagens secundários ficam reduzidos a esboços e que a trama avança rápido demais, sem explorar o potencial de uma narrativa de origens.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra-se na dificuldade de simpatizar com a protagonista, no ritmo arrastado e na decepção com o pouco terror entregue, ainda que boa parte reconheça a qualidade da atuação central e do visual do filme.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "27a1c98c900f535e4583b08a8c426ab0d073325f081f5fc54c98ec04d280bbf8",
+   "texto": "{\"bucket\":\">= negativas\",\"temas\":[{\"tema\":\"Personagem principal irritante ou pouco desenvolvida\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Várias reviews descrevem a protagonista como uma figura chiliquenta e difícil de tolerar, com uma personalidade construída de forma rasa que acaba afastando o espectador.\"},{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O comentário recorrente é de que o filme se arrasta sem prender a atenção, a ponto de alguns espectadores pausarem a exibição para consultar quanto tempo ainda restava.\"},{\"tema\":\"Elogio isolado à atuação de Mia Goth\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Mesmo entre quem critica o conjunto, a performance central é apontada como o único elemento realmente forte, ainda que em certos casos considerada exagerada.\"},{\"tema\":\"Falta de sustos e de elementos de terror\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Alguns reclamam que o longa promete horror no material de divulgação, mas entrega poucos momentos de tensão ou sustos, soando mais como drama do que como terror.\"},{\"tema\":\"Estética bonita mal aproveitada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A fotografia e a direção de arte são reconhecidas como caprichadas, porém essa superfície cuidada não compensa a insatisfação com o desenvolvimento da história.\"},{\"tema\":\"Roteiro raso em relação ao vasto material de origem\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Há quem sinta que os personagens secundários ficam reduzidos a esboços e que a trama avança rápido demais, sem explorar o potencial de uma narrativa de origens.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra-se na dificuldade de simpatizar com a protagonista, no ritmo arrastado e na decepção com o pouco terror entregue, ainda que boa parte reconheça a qualidade da atuação central e do visual do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3715,
+    "completion_tokens": 581
+   },
+   "ts": "2027-01-01T09:23:06+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "27a1c98c900f535e4583b08a8c426ab0d073325f081f5fc54c98ec04d280bbf8",
+   "texto": "{\"bucket\":\">=2.0\",\"temas\":[{\"tema\":\"ritmo arrastado e tédio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"o filme é descrito como parado e entediante, com pausas no meio da exibição só para verificar quanto ainda faltava.\"},{\"tema\":\"protagonista irritante e antipática\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"a personagem central é vista como uma figura enjoada, autocentrada e difícil de tolerar.\"},{\"tema\":\"roteiro raso ou mal desenvolvido\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"a história é apontada como pobre, apressada e sem profundidade suficiente para sustentar a premissa.\"},{\"tema\":\"atuação de Mia Goth\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"a performance da atriz é o ponto elogiado, embora parte do grupo a considere exagerada demais.\"},{\"tema\":\"estética bonita, execução frustrante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"o visual é reconhecido como caprichado, mas a forma como o filme conduz a ideia incomoda.\"},{\"tema\":\"expectativa de terror não correspondida\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"o grupo esperava mais sustos e clima de horror do que o trailer sugeria, e saiu decepcionado.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem a obra como arrastada e pouco envolvente, com críticas à construção da protagonista e ao desenvolvimento do roteiro, ainda que reconheçam méritos na atuação e no visual.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3842,
+    "completion_tokens": 481
+   },
+   "ts": "2027-01-01T09:23:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

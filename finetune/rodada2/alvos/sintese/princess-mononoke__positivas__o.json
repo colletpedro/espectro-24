@@ -1,0 +1,116 @@
+{
+ "id": "princess-mononoke__positivas__o",
+ "slug": "princess-mononoke",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f7896c7fcfef274d967e39e4adba08ef2f68ab97fd6b5e222545a20c0ea53894",
+ "entrada_sha256": "42331e5cef8f61f515664d90cdb5c1521fa939e90012970f7d232ed5273ec1ea",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:31+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Relação entre humanidade e natureza",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam como o filme trata o conflito entre progresso humano e preservação da floresta de forma complexa, sem reduzir a uma disputa simplista entre bem e mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Complexidade moral e ausência de vilões absolutos",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca que a antagonista tem motivos compreensíveis e que ambos os lados do conflito possuem razões legítimas, o que torna a narrativa mais madura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade da animação e direção de arte",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews enaltecem os cenários deslumbrantes, as cores e o design das criaturas, considerando a animação um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas de ódio, vingança e ciclo de violência",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo observa que o filme discute como o ódio corrompe vítimas e perpetua conflitos, sendo essa uma das mensagens centrais da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a protagonista feroz e independente, o protagonista como ponte entre mundos e a riqueza das personagens femininas da comunidade de ferro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e experiência no cinema",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo menciona a força da trilha sonora e a emoção de assistir ao filme na tela grande, que intensifica o impacto visual e sonoro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a complexidade temática do filme, a beleza visual e a forma não maniqueísta de tratar o conflito entre humanos e natureza. Este grupo considera a obra uma das melhores do estúdio, ainda que alguns apontem ritmo prolongado ou dificuldade inicial de imersão.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "f7896c7fcfef274d967e39e4adba08ef2f68ab97fd6b5e222545a20c0ea53894",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Relação entre humanidade e natureza\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam como o filme trata o conflito entre progresso humano e preservação da floresta de forma complexa, sem reduzir a uma disputa simplista entre bem e mal.\"},{\"tema\":\"Complexidade moral e ausência de vilões absolutos\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca que a antagonista tem motivos compreensíveis e que ambos os lados do conflito possuem razões legítimas, o que torna a narrativa mais madura.\"},{\"tema\":\"Qualidade da animação e direção de arte\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews enaltecem os cenários deslumbrantes, as cores e o design das criaturas, considerando a animação um dos grandes trunfos do filme.\"},{\"tema\":\"Temas de ódio, vingança e ciclo de violência\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo observa que o filme discute como o ódio corrompe vítimas e perpetua conflitos, sendo essa uma das mensagens centrais da obra.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a protagonista feroz e independente, o protagonista como ponte entre mundos e a riqueza das personagens femininas da comunidade de ferro.\"},{\"tema\":\"Trilha sonora e experiência no cinema\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo menciona a força da trilha sonora e a emoção de assistir ao filme na tela grande, que intensifica o impacto visual e sonoro.\"}],\"observacao_geral\":\"As reviews positivas destacam a complexidade temática do filme, a beleza visual e a forma não maniqueísta de tratar o conflito entre humanos e natureza. Este grupo considera a obra uma das melhores do estúdio, ainda que alguns apontem ritmo prolongado ou dificuldade inicial de imersão.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9180,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:23:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

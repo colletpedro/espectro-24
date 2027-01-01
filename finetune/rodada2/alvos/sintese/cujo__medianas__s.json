@@ -1,0 +1,116 @@
+{
+ "id": "cujo__medianas__s",
+ "slug": "cujo",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "ce6a852e83cb7cd941e0f59e69fece04117535db5c835871b26f5ef5af66bf26",
+ "entrada_sha256": "83905002fe3584f1c77e131e12f3711184160af23c773160ace40fbb3b5c6530",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:05+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme demora a engatar, com um longo trecho inicial de drama doméstico antes que a ameaça canina ganhe espaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme demora a engatar, com um longo trecho inicial de drama doméstico antes que a ameaça canina ganhe espaço.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Drama familiar e subtramas consideradas irrelevantes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que a trama doméstica, incluindo o adultério, não interessa e desvia o foco do que o título promete.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que a trama doméstica, incluindo o adultério, não interessa e desvia o foco do que o título promete.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à atuação de Dee Wallace",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a protagonista, destacando sua capacidade de transmitir medo e desespero sem exageros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a protagonista, destacando sua capacidade de transmitir medo e desespero sem exageros.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com o livro",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Leitores da obra original sentem que a adaptação suaviza ou omite elementos do livro, ficando aquém em tensão e ousadia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Penalidade sentida pelo cachorro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews sentem pena do animal, visto mais como vítima da doença do que como vilão, e lamentam sua situação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews sentem pena do animal, visto mais como vítima da doença do que como vilão, e lamentam sua situação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trabalho com o cão e efeitos práticos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo reconhece o esforço de treinar e filmar os cães, elogiando o resultado assustador obtido com meios práticos da época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme dividido entre um drama familiar arrastado e um terror eficaz, mas tardio. Este grupo elogia a atuação principal e o trabalho com os cães, porém critica o ritmo e a sensação de que a adaptação fica devendo em relação ao livro.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "ce6a852e83cb7cd941e0f59e69fece04117535db5c835871b26f5ef5af66bf26",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme demora a engatar, com um longo trecho inicial de drama doméstico antes que a ameaça canina ganhe espaço.\"},{\"tema\":\"Drama familiar e subtramas consideradas irrelevantes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que a trama doméstica, incluindo o adultério, não interessa e desvia o foco do que o título promete.\"},{\"tema\":\"Elogio à atuação de Dee Wallace\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a protagonista, destacando sua capacidade de transmitir medo e desespero sem exageros.\"},{\"tema\":\"Comparação desfavorável com o livro\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Leitores da obra original sentem que a adaptação suaviza ou omite elementos do livro, ficando aquém em tensão e ousadia.\"},{\"tema\":\"Penalidade sentida pelo cachorro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews sentem pena do animal, visto mais como vítima da doença do que como vilão, e lamentam sua situação.\"},{\"tema\":\"Trabalho com o cão e efeitos práticos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reconhece o esforço de treinar e filmar os cães, elogiando o resultado assustador obtido com meios práticos da época.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme dividido entre um drama familiar arrastado e um terror eficaz, mas tardio. Este grupo elogia a atuação principal e o trabalho com os cães, porém critica o ritmo e a sensação de que a adaptação fica devendo em relação ao livro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7224,
+    "completion_tokens": 554
+   },
+   "ts": "2027-01-01T09:28:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

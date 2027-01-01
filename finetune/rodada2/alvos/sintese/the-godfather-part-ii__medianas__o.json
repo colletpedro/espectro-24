@@ -1,0 +1,131 @@
+{
+ "id": "the-godfather-part-ii__medianas__o",
+ "slug": "the-godfather-part-ii",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "451506cdd847ebfbf6d2a2207fe840b85068ebf3379dd64d43eec067675f518e",
+ "entrada_sha256": "5dc0385fd6d0690d42ca9b3eb85208d6968260dd350ce770b4ba20a2132aeab7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:12+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo demais e arrastado, relatando que precisaram assistir em partes ou pausar, e que a extensão não se justifica pela quantidade de acontecimentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme longo demais e arrastado, relatando que precisaram assistir em partes ou pausar, e que a extensão não se justifica pela quantidade de acontecimentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura em duas linhas temporais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo debate a alternância entre a linha do passado e a linha do presente, com parte das reviews achando o paralelo interessante e outra parte preferindo que o filme se concentrasse em apenas uma das histórias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem ter gostado mais do primeiro filme, considerando este menos envolvente ou menos marcante que o anterior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem ter gostado mais do primeiro filme, considerando este menos envolvente ou menos marcante que o anterior.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Al Pacino e arco de Michael",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a atuação de Al Pacino e a construção da decadência moral do protagonista, embora reviews sintam que esse arco torna o personagem mais difícil de acompanhar emocionalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews elogiam a atuação de Al Pacino e a construção da decadência moral do protagonista, embora algumas sintam que esse arco torna o personagem mais difícil de acompanhar emocionalmente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, trilha e direção elogiadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a qualidade técnica do filme, destacando a fotografia, a trilha sonora e a direção mesmo quando a experiência geral não agradou.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam tédio ou ausência de envolvimento, dizendo que o filme não despertou emoção apesar do reconhecimento de sua qualidade formal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews medianas relata tédio ou ausência de envolvimento, dizendo que o filme não despertou emoção apesar do reconhecimento de sua qualidade formal.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento técnico do filme — atuações, fotografia e direção — acompanhado de ressalvas sobre duração, ritmo e envolvimento emocional. Este grupo tende a comparar a obra de forma desfavorável ao primeiro filme, valorizando mais a linha do passado do que a do presente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "451506cdd847ebfbf6d2a2207fe840b85068ebf3379dd64d43eec067675f518e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais e arrastado, relatando que precisaram assistir em partes ou pausar, e que a extensão não se justifica pela quantidade de acontecimentos.\"},{\"tema\":\"Estrutura em duas linhas temporais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo debate a alternância entre a linha do passado e a linha do presente, com parte das reviews achando o paralelo interessante e outra parte preferindo que o filme se concentrasse em apenas uma das histórias.\"},{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem ter gostado mais do primeiro filme, considerando este menos envolvente ou menos marcante que o anterior.\"},{\"tema\":\"Atuação de Al Pacino e arco de Michael\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a atuação de Al Pacino e a construção da decadência moral do protagonista, embora algumas sintam que esse arco torna o personagem mais difícil de acompanhar emocionalmente.\"},{\"tema\":\"Fotografia, trilha e direção elogiadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a qualidade técnica do filme, destacando a fotografia, a trilha sonora e a direção mesmo quando a experiência geral não agradou.\"},{\"tema\":\"Falta de conexão emocional\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews medianas relata tédio ou ausência de envolvimento, dizendo que o filme não despertou emoção apesar do reconhecimento de sua qualidade formal.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento técnico do filme — atuações, fotografia e direção — acompanhado de ressalvas sobre duração, ritmo e envolvimento emocional. Este grupo tende a comparar a obra de forma desfavorável ao primeiro filme, valorizando mais a linha do passado do que a do presente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6873,
+    "completion_tokens": 612
+   },
+   "ts": "2027-01-01T09:25:17+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "451506cdd847ebfbf6d2a2207fe840b85068ebf3379dd64d43eec067675f518e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o filme excessivamente longo e vagaroso, com trechos que poderiam ser encurtados, e relata ter precisado de pausas para assistir até o fim.\"},{\"tema\":\"Preferência pelo primeiro filme\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas dizem preferir o filme anterior, considerado mais envolvente e com mais impacto, enquanto este é visto como inferior apesar da fama.\"},{\"tema\":\"Estrutura de duas linhas temporais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A alternância entre passado e presente divide opiniões: parte do grupo aprecia o paralelo entre as duas trajetórias, outra parte acha a montagem dispersa e desejava um filme dedicado só a uma delas.\"},{\"tema\":\" Atuação de Al Pacino e elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a atuação principal e o restante do elenco, reconhecendo a qualidade interpretativa mesmo quando não se sente envolvido pela história.\"},{\"tema\":\"Frieza emocional e falta de envolvimento\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Estas reviews relatam não ter criado vínculo com os personagens, descrevendo o filme como frio, monótono ou sem energia, apesar do acabamento técnico.\"},{\"tema\":\"Fotografia e trilha sonora\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reconhece a beleza das imagens, o cuidado da composição e a força da música, tratando esses aspectos como pontos altos mesmo quando a experiência geral não agradou.\"}],\"observacao_geral\":\"As reviews medianas destacam a competência técnica e as atuações, mas apontam de forma recorrente a duração excessiva, o ritmo lento e a dificuldade de se envolver com a história, frequentemente comparando o filme de forma desfavorável ao primeiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7000,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:25:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

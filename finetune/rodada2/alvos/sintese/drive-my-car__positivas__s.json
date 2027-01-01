@@ -1,0 +1,116 @@
+{
+ "id": "drive-my-car__positivas__s",
+ "slug": "drive-my-car",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "d06da5ac75cd67567b1afa2a94c8f2e9cbb6e0a864297744151940bfac5f7076",
+ "entrada_sha256": "59bb7252f48714fc19d3e1f646fe2d1d4f133ae5960d9b8bde5ff8cb38b04ecc",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Luto e elaboração da perda",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como uma meditação sobre o luto, a culpa e a dificuldade de seguir em frente, sem oferecer resoluções fáceis e tratando a dor como algo que se carrega adiante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem o filme como uma meditação sobre o luto, a culpa e a dificuldade de seguir em frente, sem oferecer resoluções fáceis e tratando a dor como algo que se carrega adiante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e longa duração",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam a duração de três horas e o andamento vagaroso, ora elogiando a paciência e a imersão que o ritmo proporciona, ora admitindo que ele exige disposição e pode cansar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews comentam a duração de três horas e o andamento vagaroso, ora elogiando a paciência e a imersão que o ritmo proporciona, ora admitindo que ele exige disposição e pode cansar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enaltece a beleza visual do filme, com destaque para as paisagens, a fotografia e a composição cuidadosa das imagens, incluindo as cenas dentro do carro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam as interpretações contidas e os diálogos densos, que sustentam a intensidade emocional mesmo em cenas de conversa tranquila.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "A conexão entre os dois protagonistas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam a relação de confiança que se forma entre motorista e passageiro, vista como um processo de companhia e escuta mútua sem que um precise consertar o outro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam a relação de confiança que se forma entre motorista e passageiro, vista como um processo de companhia e escuta mútua sem que um precise consertar o outro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "A peça de teatro como fio condutor",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo comenta o papel do teatro dentro da narrativa, com os ensaios e a montagem multilíngue funcionando como espelho das emoções e das feridas dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte tratam o filme como uma obra intensa e contemplativa sobre luto, conexão humana e aceitação, valorizando sobretudo a sensibilidade da direção, a fotografia e as atuações. Mesmo quando apontam o ritmo lento e a longa duração como desafios, este grupo descreve a experiência como profundamente marcante e recompensadora.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d06da5ac75cd67567b1afa2a94c8f2e9cbb6e0a864297744151940bfac5f7076",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Luto e elaboração da perda\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem o filme como uma meditação sobre o luto, a culpa e a dificuldade de seguir em frente, sem oferecer resoluções fáceis e tratando a dor como algo que se carrega adiante.\"},{\"tema\":\"Ritmo lento e longa duração\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews comentam a duração de três horas e o andamento vagaroso, ora elogiando a paciência e a imersão que o ritmo proporciona, ora admitindo que ele exige disposição e pode cansar.\"},{\"tema\":\"Fotografia e estética\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enaltece a beleza visual do filme, com destaque para as paisagens, a fotografia e a composição cuidadosa das imagens, incluindo as cenas dentro do carro.\"},{\"tema\":\"Atuações e diálogos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam as interpretações contidas e os diálogos densos, que sustentam a intensidade emocional mesmo em cenas de conversa tranquila.\"},{\"tema\":\"A conexão entre os dois protagonistas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam a relação de confiança que se forma entre motorista e passageiro, vista como um processo de companhia e escuta mútua sem que um precise consertar o outro.\"},{\"tema\":\"A peça de teatro como fio condutor\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo comenta o papel do teatro dentro da narrativa, com os ensaios e a montagem multilíngue funcionando como espelho das emoções e das feridas dos personagens.\"}],\"observacao_geral\":\"As reviews positivas deste recorte tratam o filme como uma obra intensa e contemplativa sobre luto, conexão humana e aceitação, valorizando sobretudo a sensibilidade da direção, a fotografia e as atuações. Mesmo quando apontam o ritmo lento e a longa duração como desafios, este grupo descreve a experiência como profundamente marcante e recompensadora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10682,
+    "completion_tokens": 633
+   },
+   "ts": "2027-01-01T09:28:33+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

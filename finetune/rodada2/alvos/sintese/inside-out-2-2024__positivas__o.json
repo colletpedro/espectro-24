@@ -1,0 +1,131 @@
+{
+ "id": "inside-out-2-2024__positivas__o",
+ "slug": "inside-out-2-2024",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "fcfa0f181dc7ade9c9b3070b7a359657438476a4411b6b9e0acff13858b5cf4d",
+ "entrada_sha256": "e1d570a5c2c1c76cc53589d10da5b4573cc6a46fa9bfde8a62dda5834f1e3772",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:51+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ansiedade como tema central",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews elogiam a forma como o filme retrata a ansiedade e o peso que ela ganha na vida da protagonista, com pessoas dizendo que se identificaram fortemente com essa representação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a forma como o filme retrata a ansiedade e o peso que ela ganha na vida da protagonista, com algumas pessoas dizendo que se identificaram fortemente com essa representação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crescimento e amadurecimento da protagonista",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O grupo valoriza acompanhar a protagonista entrando na adolescência e o modo como as emoções se tornam mais complexas nessa fase, com destaque para temas como aceitação e comparação com os outros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews consideram esta continuação inferior à primeira, embora muitas ainda a qualifiquem como boa ou divertida dentro do que se propõe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das reviews considera esta continuação inferior à primeira, embora muitas ainda a qualifiquem como boa ou divertida dentro do que se propõe.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Impacto emocional",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Pessoas relatam ter se emocionado ou chorado durante a sessão, mencionando que o filme conseguiu tocar em pontos sensíveis de forma sincera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas relatam ter se emocionado ou chorado durante a sessão, mencionando que o filme conseguiu tocar em pontos sensíveis de forma sincera.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e novas emoções",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews comentam as novas emoções introduzidas e o trabalho de voz da atriz que interpreta a ansiedade, com opiniões divididas sobre o quanto esses novos elementos foram bem aproveitados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Identificação pessoal dos espectadores",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Pessoas dizem ter se reconhecido nas situações vividas pela protagonista, descrevendo o filme como capaz de traduzir de forma acessível o que acontece dentro da cabeça de alguém nessa idade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem ter se reconhecido nas situações vividas pela protagonista, descrevendo o filme como capaz de traduzir de forma acessível o que acontece dentro da cabeça de alguém nessa idade.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca principalmente a representação da ansiedade e da fase de amadurecimento da protagonista, além do impacto emocional que o filme provoca. Mesmo quando apontam limitações em relação ao primeiro filme, essas reviews reconhecem méritos na abordagem e na identificação que a obra desperta.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "fcfa0f181dc7ade9c9b3070b7a359657438476a4411b6b9e0acff13858b5cf4d",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Ansiedade como tema central\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Várias reviews elogiam a forma como o filme retrata a ansiedade e o peso que ela ganha na vida da protagonista, com algumas pessoas dizendo que se identificaram fortemente com essa representação.\"},{\"tema\":\"Crescimento e amadurecimento da protagonista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O grupo valoriza acompanhar a protagonista entrando na adolescência e o modo como as emoções se tornam mais complexas nessa fase, com destaque para temas como aceitação e comparação com os outros.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Boa parte das reviews considera esta continuação inferior à primeira, embora muitas ainda a qualifiquem como boa ou divertida dentro do que se propõe.\"},{\"tema\":\"Impacto emocional\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Algumas pessoas relatam ter se emocionado ou chorado durante a sessão, mencionando que o filme conseguiu tocar em pontos sensíveis de forma sincera.\"},{\"tema\":\"Personagens e novas emoções\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews comentam as novas emoções introduzidas e o trabalho de voz da atriz que interpreta a ansiedade, com opiniões divididas sobre o quanto esses novos elementos foram bem aproveitados.\"},{\"tema\":\"Identificação pessoal dos espectadores\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Várias pessoas dizem ter se reconhecido nas situações vividas pela protagonista, descrevendo o filme como capaz de traduzir de forma acessível o que acontece dentro da cabeça de alguém nessa idade.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca principalmente a representação da ansiedade e da fase de amadurecimento da protagonista, além do impacto emocional que o filme provoca. Mesmo quando apontam limitações em relação ao primeiro filme, essas reviews reconhecem méritos na abordagem e na identificação que a obra desperta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3663,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:20:55+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "fcfa0f181dc7ade9c9b3070b7a359657438476a4411b6b9e0acff13858b5cf4d",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Representação da ansiedade\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o filme retrata a ansiedade e o funcionamento da mente adolescente, com espectadores dizendo que se sentiram identificados com o que é mostrado na tela.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews comentam que a continuação é inferior ao original em termos de impacto, mas ainda assim é vista como competente no que se propõe a fazer.\"},{\"tema\":\"Crescimento e amadurecimento de Riley\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews destacam a evolução da protagonista para a adolescência e como as novas emoções surgem conforme ela amadurece.\"},{\"tema\":\"Emoção e identificação pessoal\",\"mencoes_aproximadas\":7,\"n_reviews_parafraseadas\":7,\"exemplo_parafraseado\":\"As reviews relatam que o filme emocionou e fez chorar, com espectadores encontrando paralelos entre o que é retratado e suas próprias experiências.\"},{\"tema\":\"Elenco de voz e novos personagens\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews elogiam a atuação de voz da ansiedade e a criação das novas emoções, considerando-as interessantes e memoráveis.\"},{\"tema\":\"Ritmo e abordagem visual\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews mencionam que a animação é bonita, mas não inovadora, e que o ritmo acelerado agrada a parte do público.\"}],\"observacao_geral\":\"As reviews positivas destacam a representação da ansiedade como o ponto mais forte do filme, com espectadores se identificando com o que é mostrado. Este grupo também aponta que a continuação fica abaixo do original, mas ainda assim emociona e diverte.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3790,
+    "completion_tokens": 536
+   },
+   "ts": "2027-01-01T09:20:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

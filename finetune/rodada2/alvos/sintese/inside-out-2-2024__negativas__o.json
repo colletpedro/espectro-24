@@ -1,0 +1,131 @@
+{
+ "id": "inside-out-2-2024__negativas__o",
+ "slug": "inside-out-2-2024",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "359bc10bd1e06b1f1c2f5e7a26a6a4c4542c6ebf72924ef25e1aec19da122dd4",
+ "entrada_sha256": "f196f3d00b4f6d425f61395e50ac5aef618cbe36b654e71a803f406139aec4df",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:47+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens irritantes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews reclamam que os personagens, especialmente as emoções novas, são difíceis de tolerar e tornam a experiência desagradável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que os personagens, especialmente as emoções novas, são difíceis de tolerar e tornam a experiência desagradável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Repetitivo em relação ao primeiro filme",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que a continuação recicla a estrutura do original sem trazer novidades suficientes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que a continuação recicla a estrutura do original sem trazer novidades suficientes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História vazia e mal construída",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews apontam um roteiro fraco, com pouco desenvolvimento e enredo previsível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam um roteiro fraco, com pouco desenvolvimento e enredo previsível.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de estímulo e cansaço",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Espectadores descrevem o filme como sobrecarregado e cansativo, com poucos momentos de respiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem descreva o filme como sobrecarregado e cansativo, com poucos momentos de respiro.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Tom didático e modismo",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Críticas questionam a tentativa de seguir tendências e de passar mensagens de forma pouco natural.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas críticas questionam a tentativa de seguir tendências e de passar mensagens de forma pouco natural.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de identificação com os temas",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Pessoas dizem não se reconhecer na abordagem das emoções e da adolescência retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas dizem não se reconhecer na abordagem das emoções e da adolescência retratada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo incômodo com os personagens, sensação de repetição em relação ao primeiro filme e um roteiro considerado fraco; são opiniões de quem assistiu com expectativas frustradas, não um retrato da recepção geral.",
+  "n_validas": 16,
+  "n_analisadas": 16,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "359bc10bd1e06b1f1c2f5e7a26a6a4c4542c6ebf72924ef25e1aec19da122dd4",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens irritantes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Várias reviews reclamam que os personagens, especialmente as emoções novas, são difíceis de tolerar e tornam a experiência desagradável.\"},{\"tema\":\"Repetitivo em relação ao primeiro filme\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Parte do grupo considera que a continuação recicla a estrutura do original sem trazer novidades suficientes.\"},{\"tema\":\"História vazia e mal construída\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Algumas reviews apontam um roteiro fraco, com pouco desenvolvimento e enredo previsível.\"},{\"tema\":\"Excesso de estímulo e cansaço\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Há quem descreva o filme como sobrecarregado e cansativo, com poucos momentos de respiro.\"},{\"tema\":\"Tom didático e modismo\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Certas críticas questionam a tentativa de seguir tendências e de passar mensagens de forma pouco natural.\"},{\"tema\":\"Falta de identificação com os temas\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Algumas pessoas dizem não se reconhecer na abordagem das emoções e da adolescência retratada.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo incômodo com os personagens, sensação de repetição em relação ao primeiro filme e um roteiro considerado fraco; são opiniões de quem assistiu com expectativas frustradas, não um retrato da recepção geral.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2178,
+    "completion_tokens": 487
+   },
+   "ts": "2027-01-01T09:20:50+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "359bc10bd1e06b1f1c2f5e7a26a6a4c4542c6ebf72924ef25e1aec19da122dd4",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens irritantes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"As reviews negativas reclamam que as emoções novas e a protagonista adolescente soam irritantes e sem carisma, com destaque para a ansiedade tratada como figura insuportável.\"},{\"tema\":\"Repetição em relação ao primeiro filme\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Este grupo aponta que a continuação recicla a estrutura do primeiro filme, soando como a mesma história com menos individualidade e sem novidade real.\"},{\"tema\":\"Roteiro vazio e mal construído\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"As reviews negativas consideram a história oca, com enredo mal estruturado e personagens novos que não ganham personalidade.\"},{\"tema\":\"Representação da adolescência e da ansiedade\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A crítica recai sobre a forma como o filme retrata a adolescência e a ansiedade, vista como exagerada ou incompatível com a experiência real.\"},{\"tema\":\"Excesso de estímulo e ritmo cansativo\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Esse grupo descreve a experiência como sobrecarregada, com momentos intensos que cansam mais do que emocionam.\"},{\"tema\":\"Efeito emocional e apelo infantil\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Parte das reviews negativas estranha o tom emotivo apesar de ser um filme infantil, e questiona se ele cumpre o que se propõe para esse público.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o incômodo com os personagens, a sensação de repetição em relação ao primeiro filme e um roteiro visto como vazio. A representação da adolescência e da ansiedade também aparece como ponto de rejeição, junto a críticas ao ritmo sobrecarregado e ao tom emocional pouco convincente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2305,
+    "completion_tokens": 562
+   },
+   "ts": "2027-01-01T09:20:54+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

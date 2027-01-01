@@ -1,0 +1,116 @@
+{
+ "id": "la-haine__positivas__o",
+ "slug": "la-haine",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ef161700d454676a4670f2ce064d25a76e4d9e1a3f310f6173aa02f058054ce1",
+ "entrada_sha256": "56e8cccbc9203b2baf29fe202478bc8fee6f0311f460a06382b72414f9593cb1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia em preto e branco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a escolha do preto e branco como acerto estético, destacando enquadramentos marcantes e uma fotografia que reforça a atmosfera realista e densa do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a escolha do preto e branco como acerto estético, destacando enquadramentos marcantes e uma fotografia que reforça a atmosfera realista e densa do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato cru da desigualdade e do racismo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza como a obra expõe segregação, racismo institucional e a violência policial sem romantizar a pobreza, tratando esses problemas como questões estruturais e duradouras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a naturalidade dos diálogos e a construção dos três protagonistas, vistos como personalidades distintas e reais, com visões de mundo que se complementam e se chocam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e expectativa constante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem uma sensação de apreensão contínua, como se o pior estivesse sempre por vir, mantendo o espectador preso à tela mesmo nos momentos mais calmos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem uma sensação de apreensão contínua, como se o pior estivesse sempre por vir, mantendo o espectador preso à tela mesmo nos momentos mais calmos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ciclo de ódio e crítica social",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é lido como uma reflexão sobre como o ódio se perpetua, questionando se ele nasce no indivíduo ou no ambiente e mostrando a dificuldade de romper esse ciclo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem realista e não moralista",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o fato de o filme não tentar eleger um lado certo nem romantizar seus personagens, apresentando cada um com suas razões e ambiguidades.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews elogiam o fato de o filme não tentar eleger um lado certo nem romantizar seus personagens, apresentando cada um com suas razões e ambiguidades.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte destacam sobretudo a força estética da fotografia em preto e branco, a construção realista dos personagens e a tensão constante que percorre a obra. Este grupo enxerga no filme uma crítica social contundente sobre desigualdade, racismo e o ciclo do ódio, valorizando a abordagem crua e não moralista.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "ef161700d454676a4670f2ce064d25a76e4d9e1a3f310f6173aa02f058054ce1",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia em preto e branco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a escolha do preto e branco como acerto estético, destacando enquadramentos marcantes e uma fotografia que reforça a atmosfera realista e densa do filme.\"},{\"tema\":\"Retrato cru da desigualdade e do racismo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza como a obra expõe segregação, racismo institucional e a violência policial sem romantizar a pobreza, tratando esses problemas como questões estruturais e duradouras.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a naturalidade dos diálogos e a construção dos três protagonistas, vistos como personalidades distintas e reais, com visões de mundo que se complementam e se chocam.\"},{\"tema\":\"Tensão e expectativa constante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem uma sensação de apreensão contínua, como se o pior estivesse sempre por vir, mantendo o espectador preso à tela mesmo nos momentos mais calmos.\"},{\"tema\":\"Ciclo de ódio e crítica social\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é lido como uma reflexão sobre como o ódio se perpetua, questionando se ele nasce no indivíduo ou no ambiente e mostrando a dificuldade de romper esse ciclo.\"},{\"tema\":\"Abordagem realista e não moralista\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews elogiam o fato de o filme não tentar eleger um lado certo nem romantizar seus personagens, apresentando cada um com suas razões e ambiguidades.\"}],\"observacao_geral\":\"As reviews positivas deste recorte destacam sobretudo a força estética da fotografia em preto e branco, a construção realista dos personagens e a tensão constante que percorre a obra. Este grupo enxerga no filme uma crítica social contundente sobre desigualdade, racismo e o ciclo do ódio, valorizando a abordagem crua e não moralista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6445,
+    "completion_tokens": 626
+   },
+   "ts": "2027-01-01T09:21:54+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

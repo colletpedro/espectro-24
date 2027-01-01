@@ -1,0 +1,131 @@
+{
+ "id": "catch-me-if-you-can-2002__medianas__o",
+ "slug": "catch-me-if-you-can-2002",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "237cc13f2a4bbaa497f22923513ea1b26e00a82502abe8c6c72962ba35622e70",
+ "entrada_sha256": "01d6062e65486fc869be5f6de2c2adf6f15dc42357cb5928a1e1be57e1f8cdad",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro repetitivo e ritmo arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história se repete depois de um certo ponto e que a duração longa faz o interesse cair, com trechos que parecem apenas preencher espaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história se repete depois de um certo ponto e que a duração longa faz o interesse cair, com trechos que parecem apenas preencher espaço.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de verossimilhança na premissa",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona se os fatos retratados realmente aconteceram assim, achando conveniente demais o modo como o protagonista escapa das situações e como as personagens femininas adultas são facilmente enganadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação pai e filho e carga emocional",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas valorizam a dinâmica entre pai e filho, considerando-a tocante e o aspecto mais marcante do filme, embora outras achem que esse vínculo poderia ser mais bem explorado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas valorizam a dinâmica entre pai e filho, considerando-a tocante e o aspecto mais marcante do filme, embora outras achem que esse vínculo poderia ser mais bem explorado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é elogiado por seu carisma e competência, com destaque para Leonardo DiCaprio, ainda que a atuação de Tom Hanks e seu sotaque gerem reservas em parte do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Incoerências na escrita das personagens femininas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a forma como as mulheres são retratadas, vistas como superficiais ou facilmente manipuláveis, o que incomoda sobretudo por envolver um protagonista muito jovem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a forma como as mulheres são retratadas, vistas como superficiais ou facilmente manipuláveis, o que incomoda sobretudo por envolver um protagonista muito jovem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento do protagonista como herói",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há desconforto com a idealização do personagem central, que tem ações moralmente questionáveis mas é apresentado de forma simpática, dificultando que o público se sinta à vontade para torcer por ele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam um entretenimento competente, sustentado pelo carisma do elenco e pela direção, mas criticam a duração prolongada, a repetição do roteiro e a falta de verossimilhança da história supostamente real. Este grupo também demonstra desconforto com a idealização do protagonista e com o tratamento dado às personagens femininas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "237cc13f2a4bbaa497f22923513ea1b26e00a82502abe8c6c72962ba35622e70",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Roteiro repetitivo e ritmo arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a história se repete depois de um certo ponto e que a duração longa faz o interesse cair, com trechos que parecem apenas preencher espaço.\"},{\"tema\":\"Falta de verossimilhança na premissa\",\"mencoes_aproximadas\":10,\"n_review\":40,\"exemplo_parafraseado\":\"Este grupo questiona se os fatos retratados realmente aconteceram assim, achando conveniente demais o modo como o protagonista escapa das situações e como as personagens femininas adultas são facilmente enganadas.\"},{\"tema\":\"Relação pai e filho e carga emocional\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas valorizam a dinâmica entre pai e filho, considerando-a tocante e o aspecto mais marcante do filme, embora outras achem que esse vínculo poderia ser mais bem explorado.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é elogiado por seu carisma e competência, com destaque para Leonardo DiCaprio, ainda que a atuação de Tom Hanks e seu sotaque gerem reservas em parte do grupo.\"},{\"tema\":\"Incoerências na escrita das personagens femininas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam a forma como as mulheres são retratadas, vistas como superficiais ou facilmente manipuláveis, o que incomoda sobretudo por envolver um protagonista muito jovem.\"},{\"tema\":\"Tratamento do protagonista como herói\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há desconforto com a idealização do personagem central, que tem ações moralmente questionáveis mas é apresentado de forma simpática, dificultando que o público se sinta à vontade para torcer por ele.\"}],\"observacao_geral\":\"As reviews medianas destacam um entretenimento competente, sustentado pelo carisma do elenco e pela direção, mas criticam a duração prolongada, a repetição do roteiro e a falta de verossimilhança da história supostamente real. Este grupo também demonstra desconforto com a idealização do protagonista e com o tratamento dado às personagens femininas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6220,
+    "completion_tokens": 644
+   },
+   "ts": "2027-01-01T09:17:54+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "237cc13f2a4bbaa497f22923513ea1b26e00a82502abe8c6c72962ba35622e70",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"distância entre a história real e a fantasia\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"há quem diga que a premissa de ser inspirado em fatos reais é enganosa, já que o filme parece inventar ou exagerar quase tudo; para essas pessoas, saber depois que a história era contestada muda a forma de ver a obra, e o roteiro não preenche essa lacuna.\"},{\"tema\":\"ritmo irregular e duração longa\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o filme é acusado de se arrastar, de manter um ritmo único e de ficar cansativo; há quem diga que perdeu o interesse em vários momentos e que a trama se repete depois de um tempo.\"},{\"tema\":\"moralidade e glorificação do protagonista\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"há quem diga que o longa tenta transformar o protagonista em herói mesmo com ações no mínimo questionáveis, e que a empatia por ele incomoda; algumas reviews apontam também o tratamento dado às mulheres na trama como problemático.\"},{\"tema\":\"química e atuações do elenco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"destacam a atuação de DiCaprio e a química entre os dois protagonistas como o que sustenta o interesse, embora haja quem ache a performance de Hanks irregular; parte das reviews elogia o restante do elenco, enquanto outra parte critica escolhas de elenco.\"},{\"tema\":\"diversão leve e entretenimento descomplicado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o longa é descrito como uma diversão agradável, fácil de assistir, que cumpre o papel de passar o tempo mesmo sem exigir muito; várias reviews o tratam como um passatempo simpático, adequado para ver no avião ou com a família.\"},{\"tema\":\"direção e técnica de Spielberg\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"elogiam a direção fluida, a fotografia e a edição como marcas de ofício do diretor, mesmo entre quem não coloca o filme entre os favoritos dele; há quem diga que a execução é competente e sem esforço aparente.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma diversão competente, mas apontam limitações no roteiro, no ritmo e na forma como a história real é romanceada. Este grupo destaca a química do elenco e o ofício da direção, ao mesmo tempo que questiona a moralidade do protagonista e critica o tratamento das mulheres na trama.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6347,
+    "completion_tokens": 719
+   },
+   "ts": "2027-01-01T09:18:00+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

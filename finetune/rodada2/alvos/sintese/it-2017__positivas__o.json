@@ -1,0 +1,116 @@
+{
+ "id": "it-2017__positivas__o",
+ "slug": "it-2017",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2ccc0284541706f4b94926897a75b5f77002a8845b15b37b021a73635e327e1e",
+ "entrada_sha256": "9e81b536e17eaf58cae509ff38da7d90fa154977ecee466d303b5b6d9f77afc5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Química e carisma do elenco jovem",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews elogiam a atuação das crianças e a interação natural entre o grupo, que torna os personagens queridos e a amizade entre eles o ponto alto do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a atuação das crianças e a interação natural entre o grupo, que torna os personagens queridos e a amizade entre eles o ponto alto do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Equilíbrio entre terror e comédia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Este grupo valoriza a mistura de sustos com humor, achando que as cenas engraçadas não atrapalham a tensão e que os dois tons funcionam bem juntos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera e ambientação nostálgica",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "As reviews destacam a ambientação do filme, com uma atmosfera nostálgica que agrada e faz o espectador querer rever a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pennywise e a atuação de Bill Skarsgård",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "A interpretação do palhaço é bastante elogiada, sendo descrita como icônica, perturbadora e à altura da versão anterior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Adaptação e comparação com a obra original",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews comentam a adaptação da obra de Stephen King, considerando o remake acertado e comparando-o favoravelmente com a versão anterior.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews comentam a adaptação da obra de Stephen King, considerando o remake acertado e comparando-o favoravelmente com a versão anterior.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amizade e jornada de amadurecimento",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Há menções ao tema do crescimento e à força da amizade entre os personagens, vista como algo que torna o filme mais marcante do que apenas o susto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o carisma do elenco jovem, o equilíbrio entre humor e terror e a forte nostalgia da ambientação. Este grupo também elogia o trabalho de Bill Skarsgård e a eficácia do remake em relação à obra original.",
+  "n_validas": 21,
+  "n_analisadas": 21,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "2ccc0284541706f4b94926897a75b5f77002a8845b15b37b021a73635e327e1e",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Química e carisma do elenco jovem\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Diversas reviews elogiam a atuação das crianças e a interação natural entre o grupo, que torna os personagens queridos e a amizade entre eles o ponto alto do filme.\"},{\"tema\":\"Equilíbrio entre terror e comédia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Este grupo valoriza a mistura de sustos com humor, achando que as cenas engraçadas não atrapalham a tensão e que os dois tons funcionam bem juntos.\"},{\"tema\":\"Atmosfera e ambientação nostálgica\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"As reviews destacam a ambientação do filme, com uma atmosfera nostálgica que agrada e faz o espectador querer rever a obra.\"},{\"tema\":\"Pennywise e a atuação de Bill Skarsgård\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"A interpretação do palhaço é bastante elogiada, sendo descrita como icônica, perturbadora e à altura da versão anterior.\"},{\"tema\":\"Adaptação e comparação com a obra original\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Algumas reviews comentam a adaptação da obra de Stephen King, considerando o remake acertado e comparando-o favoravelmente com a versão anterior.\"},{\"tema\":\"Amizade e jornada de amadurecimento\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Há menções ao tema do crescimento e à força da amizade entre os personagens, vista como algo que torna o filme mais marcante do que apenas o susto.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma do elenco jovem, o equilíbrio entre humor e terror e a forte nostalgia da ambientação. Este grupo também elogia o trabalho de Bill Skarsgård e a eficácia do remake em relação à obra original.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3304,
+    "completion_tokens": 562
+   },
+   "ts": "2027-01-01T09:21:18+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

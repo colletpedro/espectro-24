@@ -1,0 +1,131 @@
+{
+ "id": "cinema-paradiso__positivas__o",
+ "slug": "cinema-paradiso",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e4685ca2dc964392523148621454c703c519aa1e5123ae088763aff037fbec27",
+ "entrada_sha256": "35d46a418f6a2271192543e37dbd56144de31ae79f170717a075448b3d7fd3f6",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:16+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "amizade entre Totò e Alfredo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A relação entre o menino e o projecionista é descrita como o coração do filme, com uma dinâmica afetuosa que lembra pai e filho e que emociona pela sinceridade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "declaração de amor ao cinema",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews tratam a obra como uma carta de amor ao cinema, celebrando tanto as películas quanto o próprio ato de ir à sala e a experiência coletiva de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "nostalgia e memória",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como uma reflexão sobre o tempo, as lembranças da infância e a saudade de lugares e pessoas que ficaram para trás.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora de Ennio Morricone",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é elogiada como marcante e perfeitamente ajustada à atmosfera, sendo apontada como um dos pontos mais especiais da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "cena final e arco emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é qualificado como emocionante e capaz de amarrar a história de forma bonita, deixando uma impressão duradoura em quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações e atores",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas, com destaque para o desempenho da criança e para a química entre os dois protagonistas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o vínculo entre Totò e Alfredo, a declaração de amor ao cinema e a nostalgia como os pontos mais fortes, além de exaltarem a trilha sonora e o desfecho emocionante. Este grupo também registra ressalvas pontuais sobre o ritmo e a duração, mas prevalece a percepção de uma obra tocante e memorável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e4685ca2dc964392523148621454c703c519aa1e5123ae088763aff037fbec27",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"amor ao cinema e carta de amor à sétima arte\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como uma declaração de amor ao cinema, destacando como o filme celebra não só as películas, mas o próprio ato de ir à sala e a memória que esse ritual carrega.\"},{\"tema\":\"nostalgia e memória\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo ressalta a forte carga nostálgica, falando em como o filme evoca lembranças da infância e faz o espectador sentir saudade de lugares e pessoas que talvez nem tenha vivido.\"},{\"tema\":\"relação entre Totò e Alfredo\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A amizade entre o menino e o projecionista é apontada como um dos pontos mais tocantes, sendo descrita como uma ligação paternal e sincera que sustenta boa parte da emoção do filme.\"},{\"tema\":\"trilha sonora de Ennio Morricone\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam de forma recorrente a música, considerada envolvente e fundamental para o clima emocional da obra, com elogios especiais à composição de Morricone.\"},{\"tema\":\"atuações e ator mirim\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho do elenco é bastante destacado, sobretudo a atuação natural e carismática da criança no papel principal, que aparece em várias críticas positivas.\"},{\"tema\":\"duração e ritmo do segundo ato\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre elogios, há críticas que apontam o alongamento do segundo ato e certo arraste no trecho em que o protagonista cresce, com algumas delas preferindo recortes ou versões distintas.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como uma celebração emotiva do cinema, com forte apelo nostálgico, elogios à trilha sonora e à relação entre os protagonistas. Este grupo também registra ressalvas pontuais sobre o ritmo e a duração, sem que isso abale o tom geral de afeição pela obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8432,
+    "completion_tokens": 633
+   },
+   "ts": "2027-01-01T09:18:21+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "e4685ca2dc964392523148621454c703c519aa1e5123ae088763aff037fbec27",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"amizade entre Totò e Alfredo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A relação entre o menino e o projecionista é descrita como o coração do filme, com uma dinâmica afetuosa que lembra pai e filho e que emociona pela sinceridade.\"},{\"tema\":\"declaração de amor ao cinema\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews tratam a obra como uma carta de amor ao cinema, celebrando tanto as películas quanto o próprio ato de ir à sala e a experiência coletiva de assistir.\"},{\"tema\":\"nostalgia e memória\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como uma reflexão sobre o tempo, as lembranças da infância e a saudade de lugares e pessoas que ficaram para trás.\"},{\"tema\":\"trilha sonora de Ennio Morricone\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é elogiada como marcante e perfeitamente ajustada à atmosfera, sendo apontada como um dos pontos mais especiais da experiência.\"},{\"tema\":\"cena final e arco emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é qualificado como emocionante e capaz de amarrar a história de forma bonita, deixando uma impressão duradoura em quem assiste.\"},{\"tema\":\"atuações e atores\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são elogiadas, com destaque para o desempenho da criança e para a química entre os dois protagonistas.\"}],\"observacao_geral\":\"As reviews positivas destacam o vínculo entre Totò e Alfredo, a declaração de amor ao cinema e a nostalgia como os pontos mais fortes, além de exaltarem a trilha sonora e o desfecho emocionante. Este grupo também registra ressalvas pontuais sobre o ritmo e a duração, mas prevalece a percepção de uma obra tocante e memorável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8559,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:18:25+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "pride-prejudice__medianas__o",
+ "slug": "pride-prejudice",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b8460faedcbfe7c4e5e413effea4846e95c892d494430f823fbe7cd25d4ea4e2",
+ "entrada_sha256": "77a373d7f6879e6b367e3ffdf358a26cff9c18b42d2f4cc321dc0694936814d6",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:21+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo apressado e pouco aprofundamento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a adaptação corrida demais para caber toda a história, deixando de lado o desenvolvimento dos personagens e certos contextos importantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram a adaptação corrida demais para caber toda a história, deixando de lado o desenvolvimento dos personagens e alguns contextos importantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e construção do romance central",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona a transição entre a aversão inicial e o afeto do casal protagonista, achando que falta tempo de convivência para o romance parecer convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras adaptações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews comparam o filme a versões seriadas, apontando que elas dedicam mais espaço aos personagens secundários e aos detalhes da obra original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das reviews compara o filme a versões seriadas, apontando que elas dedicam mais espaço aos personagens secundários e aos detalhes da obra original.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera elogiadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo quando a recepção é morna, este grupo reconhece imagens bonitas, boa trilha e um retrato cuidadoso do período histórico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Escolhas de direção e montagem",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a montagem fragmentada e os zooms frequentes, que soariam artificiais e dificultariam a imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a montagem fragmentada e os zooms frequentes, que soariam artificiais e dificultariam a imersão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos questionados",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram o elenco pouco convincente ou os diálogos por vezes desajeitados, com desempenhos vistos como teatrais demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere o elenco pouco convincente ou os diálogos por vezes desajeitados, com desempenhos vistos como teatrais demais.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre admiração pela estética e frustração com o romance apressado e pouco aprofundado. Este grupo destaca principalmente a comparação desfavorável com outras adaptações e a falta de construção do casal central.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b8460faedcbfe7c4e5e413effea4846e95c892d494430f823fbe7cd25d4ea4e2",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Ritmo apressado e pouco aprofundamento\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a adaptação corrida demais para caber toda a história, deixando de lado o desenvolvimento dos personagens e alguns contextos importantes.\"},{\"tema\":\"Química e construção do romance central\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona a transição entre a aversão inicial e o afeto do casal protagonista, achando que falta tempo de convivência para o romance parecer convincente.\"},{\"tema\":\"Comparação com outras adaptações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das reviews compara o filme a versões seriadas, apontando que elas dedicam mais espaço aos personagens secundários e aos detalhes da obra original.\"},{\"tema\":\"Fotografia e atmosfera elogiadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo quando a recepção é morna, este grupo reconhece imagens bonitas, boa trilha e um retrato cuidadoso do período histórico.\"},{\"tema\":\"Escolhas de direção e montagem\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam a montagem fragmentada e os zooms frequentes, que soariam artificiais e dificultariam a imersão.\"},{\"tema\":\"Atuações e diálogos questionados\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere o elenco pouco convincente ou os diálogos por vezes desajeitados, com desempenhos vistos como teatrais demais.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração pela estética e frustração com o romance apressado e pouco aprofundado. Este grupo destaca principalmente a comparação desfavorável com outras adaptações e a falta de construção do casal central.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5695,
+    "completion_tokens": 544
+   },
+   "ts": "2027-01-01T09:23:25+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

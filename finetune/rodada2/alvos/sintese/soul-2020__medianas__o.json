@@ -1,0 +1,116 @@
+{
+ "id": "soul-2020__medianas__o",
+ "slug": "soul-2020",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9f3a56b1a79b97bbb1f6aba5202ebdfe0d4233a550108e7bb88d3e1f5df9c3d0",
+ "entrada_sha256": "d2862ae4ccdd754887a8a5912d993df4520630e92c802dd8647bf449de3c0326",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem existencial pouco clara",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o filme tenta dizer coisas profundas sobre propósito e vida, mas a mensagem fica confusa ou se perde em contradições.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento do roteiro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas mencionam um roteiro irregular, com trechos arrastados e uma trama que demora a engrenar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal egocêntrico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o protagonista é difícil de torcer, por ser egoísta e centrado em si mesmo durante quase toda a projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o protagonista é difícil de torcer, por ser egoísta e centrado em si mesmo durante quase toda a projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Público-alvo indefinido",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que o filme oscila entre piadas infantis e reflexões densas, sem saber bem para qual faixa de idade foi feito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha musical",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo exaltam a animação bonita e a trilha ligada ao jazz, mesmo quando o conjunto não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo exalta a animação bonita e a trilha ligada ao jazz, mesmo quando o conjunto não convence.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras animações da Pixar",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam a obra a outros títulos do estúdio e concluem que ela não atinge o mesmo nível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews comparam a obra a outros títulos do estúdio e concluem que ela não atinge o mesmo nível.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma animação visualmente bonita e uma mensagem sobre propósito de vida que soa importante, mas consideram a execução irregular. Este grupo aponta tom confuso, protagonista pouco simpático e um roteiro que daria mais se fosse mais focado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "9f3a56b1a79b97bbb1f6aba5202ebdfe0d4233a550108e7bb88d3e1f5df9c3d0",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Personagem principal egocêntrico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o protagonista é difícil de torcer, por ser egoísta e centrado em si mesmo durante quase toda a projeção.\"},{\"tema\":\"Mensagem existencial pouco clara\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que o filme tenta dizer coisas profundas sobre propósito e vida, mas a mensagem fica confusa ou se perde em contradições.\"},{\"tema\":\"Ritmo e desenvolvimento do roteiro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas mencionam um roteiro irregular, com trechos arrastados e uma trama que demora a engrenar.\"},{\"tema\":\"Público-alvo indefinido\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que o filme oscila entre piadas infantis e reflexões densas, sem saber bem para qual faixa de idade foi feito.\"},{\"tema\":\"Fotografia e trilha musical\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo exalta a animação bonita e a trilha ligada ao jazz, mesmo quando o conjunto não convence.\"},{\"tema\":\"Comparação com outras animações da Pixar\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews comparam a obra a outros títulos do estúdio e concluem que ela não atinge o mesmo nível.\"}],\"observacao_geral\":\"As reviews medianas destacam uma animação visualmente bonita e uma mensagem sobre propósito de vida que soa importante, mas consideram a execução irregular. Este grupo aponta tom confuso, protagonista pouco simpático e um roteiro que daria mais se fosse mais focado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5907,
+    "completion_tokens": 516
+   },
+   "ts": "2027-01-01T09:24:14+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

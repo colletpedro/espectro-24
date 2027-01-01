@@ -1,0 +1,131 @@
+{
+ "id": "ratatouille__negativas__o",
+ "slug": "ratatouille",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b292899c394ff43b636868d766cf7e08e9428db0384a624dd6d0376edd148c59",
+ "entrada_sha256": "74191f2c18e6cd7d087d76022e596210600d25c2b463af9706478a2d9e804ceb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Preconceito com ratos / repulsa",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 15,
+    "exemplo_parafraseado": "A presença de ratos na cozinha desperta nojo em parte do público, que considera o conceito repulsivo e difícil de engolir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Premissa absurda e inverossímil",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 15,
+    "exemplo_parafraseado": "O grupo questiona a lógica de um rato controlar um homem puxando seus cabelos e cozinhar em um restaurante, achando a ideia bizarra e irreal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio / ritmo arrastado",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 15,
+    "exemplo_parafraseado": "As reviews negativas descrevem o filme como entediante, com poucos momentos engraçados e uma condução que não prende a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Superestimado / não é obra-prima",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 15,
+    "exemplo_parafraseado": "Os espectadores deste recorte não entendem por que o filme é tratado como clássico da Pixar e o consideram superestimado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narração excessivamente dramática",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 15,
+    "exemplo_parafraseado": "A narração do protagonista é vista como dramática demais e desagradável de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Associação com aulas de francês / reexibição forçada",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 15,
+    "exemplo_parafraseado": "Espectadores do grupo associam o filme a exibições repetidas em aulas de francês, o que tornou a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo associa o filme a exibições repetidas em aulas de francês, o que tornou a experiência cansativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam repulsa pela premissa centrada em ratos e pela ideia de um roedor cozinhando, além de considerarem a história bizarra, entediante ou superestimada. Este grupo específico demonstra pouco apreço pelo conceito e pela forma como o filme o conduz.",
+  "n_validas": 15,
+  "n_analisadas": 15,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b292899c394ff43b636868d766cf7e08e9428db0384a624dd6d0376edd148c59",
+   "texto": "{\"bucket\":true,\"temas\":[{\"tema\":\"premissa absurda de rato cozinhando\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Várias reviews estranham a ideia central de um rato comandando uma cozinha e controlando um homem adulto, tratando o conceito como bizarro e difícil de aceitar.\"},{\"tema\":\"repulsa e nojo dos ratos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"O desconforto visceral com ratos domina parte das críticas, que associam o animal a sujeira e a cenas que consideram nojentas, chegando a dizer que a repulsa supera o lado fofo da história.\"},{\"tema\":\"tédio e ritmo arrastado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Algumas reviews descrevem a obra como entediante e sem graça, afirmando que apenas poucos momentos divertidos se salvam e que o conjunto não sustenta o interesse.\"},{\"tema\":\"excesso de elogios e expectativa frustrada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Este grupo questiona o status de clássico da Pixar e considera o filme superestimado, sem entender por que é tão celebrado por tanta gente.\"},{\"tema\":\"anedotas pessoais e humor sobre a premissa\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Parte das críticas usa piadas e relatos pessoais, como o hábito de rever o filme em aulas de francês ou observações cômicas sobre pelos caindo na comida, para expressar desgosto.\"},{\"tema\":\"dificuldade de suspender a descrença\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Mesmo reconhecendo que é animação, algumas pessoas dizem não conseguir entrar na lógica do filme por achá-lo irreal ou repulsivo demais para se envolver.\"}],\"observacao_geral\":\"As reviews negativas deste grupo rejeitam sobretudo a premissa de um rato cozinhando, que consideram bizarra ou nojenta, e relatam tédio e desinteresse ao longo da projeção. Este recorte também contesta o status de clássico do filme e recorre a humor e lembranças pessoais para justificar o desgosto.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2836,
+    "completion_tokens": 628
+   },
+   "ts": "2027-01-01T09:23:54+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "b292899c394ff43b636868d766cf7e08e9428db0384a624dd6d0376edd148c59",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Preconceito com ratos / repulsa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"A presença de ratos na cozinha desperta nojo em parte do público, que considera o conceito repulsivo e difícil de engolir.\"},{\"tema\":\"Premissa absurda e inverossímil\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"O grupo questiona a lógica de um rato controlar um homem puxando seus cabelos e cozinhar em um restaurante, achando a ideia bizarra e irreal.\"},{\"tema\":\"Tédio / ritmo arrastado\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"As reviews negativas descrevem o filme como entediante, com poucos momentos engraçados e uma condução que não prende a atenção.\"},{\"tema\":\"Superestimado / não é obra-prima\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Os espectadores deste recorte não entendem por que o filme é tratado como clássico da Pixar e o consideram superestimado.\"},{\"tema\":\"Narração excessivamente dramática\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"A narração do protagonista é vista como dramática demais e desagradável de acompanhar.\"},{\"tema\":\"Associação com aulas de francês / reexibição forçada\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":15,\"exemplo_parafraseado\":\"Parte do grupo associa o filme a exibições repetidas em aulas de francês, o que tornou a experiência cansativa.\"}],\"observacao_geral\":\"As reviews negativas destacam repulsa pela premissa centrada em ratos e pela ideia de um roedor cozinhando, além de considerarem a história bizarra, entediante ou superestimada. Este grupo específico demonstra pouco apreço pelo conceito e pela forma como o filme o conduz.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2963,
+    "completion_tokens": 544
+   },
+   "ts": "2027-01-01T09:23:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "the-turin-horse__negativas__n",
+ "slug": "the-turin-horse",
+ "bucket": "negativas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "c4df3e4b281565dc67d779b040e960e256a1163093b286895ca22bf784954598",
+ "entrada_sha256": "244881405fdfcc9d0371b02776ae961b081229760368dfc65b31318fc8dd640e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:59+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta por mais de duas horas com ações repetitivas e quase nenhum diálogo, tornando a experiência um teste de paciência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews reclamam que o filme se arrasta por mais de duas horas com ações repetitivas e quase nenhum diálogo, tornando a experiência um teste de paciência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e sonolência",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam ter cochilado ou abandonado a sessão, descrevendo o filme como uma das coisas mais entediantes que já assistiram.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas relatam ter cochilado ou abandonado a sessão, descrevendo o filme como uma das coisas mais entediantes que já assistiram.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de pretensão e vazio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o filme se leva a sério demais e usa um estilo rebuscado para transmitir uma ideia que poderia ser comunicada de forma muito mais simples.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e som como pontos positivos isolados",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas negativas, reviews admitem que a imagem em preto e branco e a trilha sonora são bem realizadas, ainda que isso não baste para sustentar o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo nas críticas negativas, muitas reviews admitem que a imagem em preto e branco e a trilha sonora são bem realizadas, ainda que isso não baste para sustentar o interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro sem enredo ou desenvolvimento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam ausência de trama, de contexto e de aprofundamento dos personagens, com cenas que não levam a lugar nenhum e nenhum retorno narrativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e falta de propósito",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que a mesma mensagem caberia em um curta-metragem e que o tempo de projeção não se justifica, soando como um exercício de resistência sem recompensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitos consideram que a mesma mensagem caberia em um curta-metragem e que o tempo de projeção não se justifica, soando como um exercício de resistência sem recompensa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem uma experiência de tédio profundo, ritmo arrastado e repetição que consideram gratuita, reconhecendo o cuidado visual e sonoro, mas sem se conectarem com o resultado. Este recorte destaca, sobretudo, a frustração com a duração e com a ausência de enredo ou emoção que julgam necessários.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "c4df3e4b281565dc67d779b040e960e256a1163093b286895ca22bf784954598",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews reclamam que o filme se arrasta por mais de duas horas com ações repetitivas e quase nenhum diálogo, tornando a experiência um teste de paciência.\"},{\"tema\":\"Tédio e sonolência\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam ter cochilado ou abandonado a sessão, descrevendo o filme como uma das coisas mais entediantes que já assistiram.\"},{\"tema\":\"Sensação de pretensão e vazio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que o filme se leva a sério demais e usa um estilo rebuscado para transmitir uma ideia que poderia ser comunicada de forma muito mais simples.\"},{\"tema\":\"Fotografia e som como pontos positivos isolados\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas negativas, muitas reviews admitem que a imagem em preto e branco e a trilha sonora são bem realizadas, ainda que isso não baste para sustentar o interesse.\"},{\"tema\":\"Roteiro sem enredo ou desenvolvimento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam ausência de trama, de contexto e de aprofundamento dos personagens, com cenas que não levam a lugar nenhum e nenhum retorno narrativo.\"},{\"tema\":\"Duração excessiva e falta de propósito\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitos consideram que a mesma mensagem caberia em um curta-metragem e que o tempo de projeção não se justifica, soando como um exercício de resistência sem recompensa.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem uma experiência de tédio profundo, ritmo arrastado e repetição que consideram gratuita, reconhecendo o cuidado visual e sonoro, mas sem se conectarem com o resultado. Este recorte destaca, sobretudo, a frustração com a duração e com a ausência de enredo ou emoção que julgam necessários.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6625,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:30:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

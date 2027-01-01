@@ -1,0 +1,131 @@
+{
+ "id": "drive-my-car__positivas__o",
+ "slug": "drive-my-car",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9156ce12c61c229d37bc74d187a7a31dc317dfc1fb802a89fa0d1273840cde67",
+ "entrada_sha256": "b3179aa71fe309936a48bfedb916be3c660fbee173e8edd70bbd33bbf44c1681",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:08+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Luto e elaboração da perda",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a obra como uma meditação sobre o luto, a culpa e a dificuldade de seguir em frente, tratando a dor da perda como algo que não se resolve, apenas se aprende a carregar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e longa duração",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam que o filme é longo e vagaroso, mas que, para este grupo, essa calma não o torna enfadonho; a duração é percebida como parte da experiência, ainda que haja quem note que poderia ser mais enxuto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "O carro como espaço de intimidade e metáfora",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O Saab vermelho é descrito como refúgio e metáfora do mundo interior do protagonista, um lugar onde a confiança entre duas pessoas feridas se constrói em conversas e silêncios.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e encenação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogia-se a composição dos planos, o uso dos espaços e os enquadramentos amplos para expressar o estado emocional dos personagens, com destaque para as paisagens e a coloração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "A peça de Tchekhov como espelho do enredo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A montagem de Tio Vânia é vista como fio condutor que dialoga com os conflitos internos dos personagens, borrando a fronteira entre atuação e confronto consigo mesmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam o elenco e a escrita dos diálogos, valorizando como as conversas e o não dito carregam tanto peso quanto o que é dito em voz alta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma experiência contemplativa e emocionalmente densa, valorizando o ritmo pausado, a fotografia e a forma como o luto e a intimidade são trabalhados. Este grupo ressalta ainda a força das atuações e da peça de Tchekhov como espelho dos conflitos dos personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9156ce12c61c229d37bc74d187a7a31dc317dfc1fb802a89fa0d1273840cde67",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Luto, culpa e aceitação\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como uma meditação sobre a perda e o peso da culpa, na qual os personagens precisam aprender a conviver com o que não pode ser mudado e a seguir em frente.\"},{\"tema\":\"Ritmo lento e longa duração\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo comenta com frequência a extensão e a cadência vagarosa do filme, com parte das pessoas achando que as três horas passam sem esforço e outra parte considerando que poderia ser mais enxuto.\"},{\"tema\":\"Fotografia e composição visual\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam os enquadramentos amplos, a simetria e o uso dos espaços e das paisagens para traduzir o estado emocional dos personagens.\"},{\"tema\":\"O carro como espaço de intimidade\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O automóvel vermelho é lido como refúgio e metáfora do mundo interior do protagonista, um lugar onde a solidão se transforma em partilha e onde as conversas mais profundas acontecem.\"},{\"tema\":\"Relação entre o diretor e a motorista\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam a construção gradual do vínculo entre os dois protagonistas, feito de silêncios e confidências, sem que um precise salvar o outro.\"},{\"tema\":\"A peça de Tchekhov e o fazer teatral\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem da peça dentro do filme é apontada como espelho dos conflitos dos personagens, com os ensaios multilíngues e a encenação servindo de linguagem para sentimentos não ditos.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a dimensão contemplativa do filme, o tratamento sensível do luto e das relações humanas e a força visual da encenação, ainda que parte deste grupo considere a duração e o ritmo lento um ponto a menos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8680,
+    "completion_tokens": 610
+   },
+   "ts": "2027-01-01T09:19:14+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "9156ce12c61c229d37bc74d187a7a31dc317dfc1fb802a89fa0d1273840cde67",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Luto e elaboração da perda\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como uma meditação sobre o luto, a culpa e a dificuldade de seguir em frente, tratando a dor da perda como algo que não se resolve, apenas se aprende a carregar.\"},{\"tema\":\"Ritmo lento e longa duração\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam que o filme é longo e vagaroso, mas que, para este grupo, essa calma não o torna enfadonho; a duração é percebida como parte da experiência, ainda que haja quem note que poderia ser mais enxuto.\"},{\"tema\":\"O carro como espaço de intimidade e metáfora\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O Saab vermelho é descrito como refúgio e metáfora do mundo interior do protagonista, um lugar onde a confiança entre duas pessoas feridas se constrói em conversas e silêncios.\"},{\"tema\":\"Fotografia e encenação\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogia-se a composição dos planos, o uso dos espaços e os enquadramentos amplos para expressar o estado emocional dos personagens, com destaque para as paisagens e a coloração.\"},{\"tema\":\"A peça de Tchekhov como espelho do enredo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem de Tio Vânia é vista como fio condutor que dialoga com os conflitos internos dos personagens, borrando a fronteira entre atuação e confronto consigo mesmo.\"},{\"tema\":\"Atuações e diálogos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam o elenco e a escrita dos diálogos, valorizando como as conversas e o não dito carregam tanto peso quanto o que é dito em voz alta.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como uma experiência contemplativa e emocionalmente densa, valorizando o ritmo pausado, a fotografia e a forma como o luto e a intimidade são trabalhados. Este grupo ressalta ainda a força das atuações e da peça de Tchekhov como espelho dos conflitos dos personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8807,
+    "completion_tokens": 650
+   },
+   "ts": "2027-01-01T09:19:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

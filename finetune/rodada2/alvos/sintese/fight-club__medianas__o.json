@@ -1,0 +1,131 @@
+{
+ "id": "fight-club__medianas__o",
+ "slug": "fight-club",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "64257808009f87891cc4dcad4325813e622be221831390893fd6773a4c95c9c9",
+ "entrada_sha256": "8b3989718e3ab4ce36d25c936368811c187a72931f85842e06b9e3c09d03c4a2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Superestimação e expectativas frustradas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme superestimado e relatam que a reputação de obra-prima criou expectativas altas demais, deixando a experiência aquém do esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme superestimado e relatam que a reputação de obra-prima criou expectativas altas demais, deixando a experiência aquém do esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e engajamento irregular",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve dificuldade de concentração e trechos arrastados, com a sensação de que certas partes custam a prender a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo descreve dificuldade de concentração e trechos arrastados, com a sensação de que algumas partes custam a prender a atenção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à execução técnica e às atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das ressalvas, as reviews medianas reconhecem a direção competente, a fotografia marcante e o trabalho forte do elenco como pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aparência de estilo sobre narrativa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Uma parte do grupo sente que o exercício estético e o excesso de discurso falam mais alto que a coerência da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Crítica à representação de masculinidade e violência",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas incomodam-se com a glorificação da violência e com uma visão de masculinidade que soa problemática ou simplória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas incomodam-se com a glorificação da violência e com uma visão de masculinidade que soa problemática ou simplória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeito da reviravolta e da revisão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo discute como a revelação central funciona bem na primeira vez, mas perde solidez quando já se conhece o mecanismo, e reage de forma dividida ao desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente, mas superestimado em relação às expectativas, com ritmo irregular e uma inclinação ao estilo sobre a narrativa. Este grupo destaca ainda desconforto com a violência e com a visão de masculinidade, além de uma relação ambivalente com a reviravolta central.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "64257808009f87891cc4dcad4325813e622be221831390893fd6773a4c95c9c9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Superestimação e expectativas frustradas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme superestimado e relatam que a reputação de obra-prima criou expectativas altas demais, deixando a experiência aquém do esperado.\"},{\"tema\":\"Ritmo e engajamento irregular\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve dificuldade de concentração e trechos arrastados, com a sensação de que algumas partes custam a prender a atenção.\"},{\"tema\":\"Elogio à execução técnica e às atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar das ressalvas, as reviews medianas reconhecem a direção competente, a fotografia marcante e o trabalho forte do elenco como pontos altos.\"},{\"tema\":\"Aparência de estilo sobre narrativa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma parte do grupo sente que o exercício estético e o excesso de discurso falam mais alto que a coerência da história.\"},{\"tema\":\"Crítica à representação de masculinidade e violência\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas incomodam-se com a glorificação da violência e com uma visão de masculinidade que soa problemática ou simplória.\"},{\"tema\":\"Efeito da reviravolta e da revisão\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo discute como a revelação central funciona bem na primeira vez, mas perde solidez quando já se conhece o mecanismo, e reage de forma dividida ao desfecho.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente, mas superestimado em relação às expectativas, com ritmo irregular e uma inclinação ao estilo sobre a narrativa. Este grupo destaca ainda desconforto com a violência e com a visão de masculinidade, além de uma relação ambivalente com a reviravolta central.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6091,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:19:43+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "64257808009f87891cc4dcad4325813e622be221831390893fd6773a4c95c9c9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Expectativa frustrada e superestimação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo comentam que a obra é superestimada e que a fama não corresponde ao que encontraram, deixando a sensação de que esperavam algo mais impactante.\"},{\"tema\":\"Ritmo e engajamento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos indicam dificuldade em manter o interesse, com trechos arrastados ou pouco envolventes e uma sensação de lentidão em boa parte da projeção.\"},{\"tema\":\"A dualidade entre primeira metade e segunda\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews descrevem a obra como dividida em duas partes de qualidades desiguais, em que um começo mais forte é contraposto a um desenvolvimento posterior que decepciona ou desacelera.\"},{\"tema\":\"A alegoria da masculinidade e sua recepção\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários discutem a crítica à masculinidade e ao comportamento agressivo, apontando que a sátira pode ser mal interpretada ou que o retrato incomoda mais do que agrada.\"},{\"tema\":\"Ressalvas ao roteiro e às reviravoltas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews apontam que o roteiro se torna confuso ou previsível em certos pontos, com reviravoltas que nem sempre convencem e uma sensação de coerência frágil ao revisitar a história.\"},{\"tema\":\"Crítica ao consumo e à violência\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews reconhecem o comentário sobre consumismo, alienação e violência, mas consideram a abordagem simplista, gratuita ou pouco sutil.\"}],\"observacao_geral\":\"As reviews medianas apontam uma experiência dividida: reconhecem a estética, as atuações e as ideias do filme, mas descrevem expectativas frustradas, ritmo irregular e ressalvas ao roteiro e à sua mensagem. Este grupo destaca que a obra não corresponde plenamente à fama que a cerca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6218,
+    "completion_tokens": 606
+   },
+   "ts": "2027-01-01T09:19:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

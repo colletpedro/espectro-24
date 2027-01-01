@@ -1,0 +1,131 @@
+{
+ "id": "uncut-gems__positivas__o",
+ "slug": "uncut-gems",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "aca2d454fc8d6170f5d3c66c19d7bc787891f0dabc1daaef8cf6043233bbb058",
+ "entrada_sha256": "6d867f4a8ec6a28d3c0add9624503ad397eb48e38d8aeedd30c1b757c226af92",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tensão e ansiedade constantes",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o filme como uma experiência sufocante e acelerada, que mantém o espectador em estado de alerta do início ao fim, sem pausas para respirar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Adam Sandler",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a performance dramática do protagonista, vista como uma virada surpreendente em relação aos papéis cômicos habituais, com espectadores lamentando a ausência de reconhecimento em premiações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo elogia a performance dramática do protagonista, vista como uma virada surpreendente em relação aos papéis cômicos habituais, com muitos lamentando a ausência de reconhecimento em premiações.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo dos irmãos Safdie",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam o ritmo frenético, a montagem nervosa e a sensação de claustrofobia construída pela direção, além da capacidade de extrair atuações intensas do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem autodestrutivo e decisões ruins",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam como o protagonista toma escolhas catastróficas repetidamente, e ainda assim conseguem torcer por ele, o que gera uma relação ambivalente com o personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam como o protagonista toma escolhas catastróficas repetidamente, e ainda assim conseguem torcer por ele, o que gera uma relação ambivalente com o personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e trilha sonora imersivos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenho de som e a música são elogiados por criar uma atmosfera sobrecarregada e envolvente, com diálogos sobrepostos que reforçam a sensação de caos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho impactante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O final é descrito como abrupto e surpreendente, deixando espectadores atordoados, embora considerado coerente com a proposta do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O final é descrito como abrupto e surpreendente, deixando muitos espectadores atordoados, embora considerado coerente com a proposta do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem o filme como uma experiência intensa e angustiante, impulsionada pela atuação de Adam Sandler e pelo estilo nervoso da direção. Este grupo valoriza justamente a sensação de desconforto e a construção de tensão constante, ainda que alguns apontem ressalvas pontuais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "aca2d454fc8d6170f5d3c66c19d7bc787891f0dabc1daaef8cf6043233bbb058",
+   "texto": "{\"bucket\":\". \"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6191,
+    "completion_tokens": 7
+   },
+   "ts": "2027-01-01T09:27:00+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "aca2d454fc8d6170f5d3c66c19d7bc787891f0dabc1daaef8cf6043233bbb058",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Tensão e ansiedade constantes\",\"mencoes_aproximadas\":26,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o filme como uma experiência sufocante e acelerada, que mantém o espectador em estado de alerta do início ao fim, sem pausas para respirar.\"},{\"tema\":\"Atuação de Adam Sandler\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a performance dramática do protagonista, vista como uma virada surpreendente em relação aos papéis cômicos habituais, com muitos lamentando a ausência de reconhecimento em premiações.\"},{\"tema\":\"Direção e estilo dos irmãos Safdie\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam o ritmo frenético, a montagem nervosa e a sensação de claustrofobia construída pela direção, além da capacidade de extrair atuações intensas do elenco.\"},{\"tema\":\"Personagem autodestrutivo e decisões ruins\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews comentam como o protagonista toma escolhas catastróficas repetidamente, e ainda assim conseguem torcer por ele, o que gera uma relação ambivalente com o personagem.\"},{\"tema\":\"Som e trilha sonora imersivos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenho de som e a música são elogiados por criar uma atmosfera sobrecarregada e envolvente, com diálogos sobrepostos que reforçam a sensação de caos.\"},{\"tema\":\"Desfecho impactante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O final é descrito como abrupto e surpreendente, deixando muitos espectadores atordoados, embora considerado coerente com a proposta do filme.\"}],\"observacao_geral\":\"As reviews positivas descrevem o filme como uma experiência intensa e angustiante, impulsionada pela atuação de Adam Sandler e pelo estilo nervoso da direção. Este grupo valoriza justamente a sensação de desconforto e a construção de tensão constante, ainda que alguns apontem ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6191,
+    "completion_tokens": 603
+   },
+   "ts": "2027-01-01T09:27:05+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

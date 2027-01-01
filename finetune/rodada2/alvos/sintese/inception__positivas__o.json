@@ -1,0 +1,116 @@
+{
+ "id": "inception__positivas__o",
+ "slug": "inception",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b48a41b6cc1fde00e4a41a18b55e430524d4c9144e213b04e9ae8ef4ca61070d",
+ "entrada_sha256": "3224f25a3c38ca1d05dff80e46064ada805c0ca6eb3c8ae362625a93a46d0a1a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Conceito de sonhos e exploração da mente",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a ousadia da ideia central de adentrar sonhos e manipular a percepção da realidade, considerando a premissa original e instigante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a ousadia da ideia central de adentrar sonhos e manipular a percepção da realidade, considerando a premissa original e instigante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Complexidade do roteiro e convite à reflexão",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas destacam que o filme exige atenção e recompensa quem pensa, deixando questionamentos sobre realidade e memória que permanecem após a sessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas destacam que o filme exige atenção e recompensa quem pensa, deixando questionamentos sobre realidade e memória que permanecem após a sessão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e construção de camadas de Christopher Nolan",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de Nolan é exaltado pela habilidade de estruturar níveis de sonho que funcionam ao mesmo tempo e por transformar uma premissa complexa em um mundo com regras próprias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam o desempenho do elenco, com destaque para a carga emocional do protagonista e a química entre os membros da equipe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final ambíguo e sua interpretação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho em aberto é bastante comentado, dividindo opiniões entre quem o considera marcante e quem gostaria de uma resolução mais clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais, ação e trilha sonora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A produção é descrita como visualmente espetacular, com sequências de ação empolgantes, uso de efeitos práticos e uma trilha que reforça a grandiosidade e a tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo a originalidade do conceito, a ambição da direção de Nolan e o quanto o filme provoca reflexão, além de elogiar elenco e produção. Mesmo com algumas ressalvas pontuais, o tom geral é de entusiasmo e admiração pela experiência proposta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "b48a41b6cc1fde00e4a41a18b55e430524d4c9144e213b04e9ae8ef4ca61070d",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Conceito de sonhos e exploração da mente\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a ousadia da ideia central de adentrar sonhos e manipular a percepção da realidade, considerando a premissa original e instigante.\"},{\"tema\":\"Complexidade do roteiro e convite à reflexão\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas destacam que o filme exige atenção e recompensa quem pensa, deixando questionamentos sobre realidade e memória que permanecem após a sessão.\"},{\"tema\":\"Direção e construção de camadas de Christopher Nolan\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de Nolan é exaltado pela habilidade de estruturar níveis de sonho que funcionam ao mesmo tempo e por transformar uma premissa complexa em um mundo com regras próprias.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam o desempenho do elenco, com destaque para a carga emocional do protagonista e a química entre os membros da equipe.\"},{\"tema\":\"Final ambíguo e sua interpretação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho em aberto é bastante comentado, dividindo opiniões entre quem o considera marcante e quem gostaria de uma resolução mais clara.\"},{\"tema\":\"Efeitos visuais, ação e trilha sonora\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A produção é descrita como visualmente espetacular, com sequências de ação empolgantes, uso de efeitos práticos e uma trilha que reforça a grandiosidade e a tensão.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo a originalidade do conceito, a ambição da direção de Nolan e o quanto o filme provoca reflexão, além de elogiar elenco e produção. Mesmo com algumas ressalvas pontuais, o tom geral é de entusiasmo e admiração pela experiência proposta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6427,
+    "completion_tokens": 596
+   },
+   "ts": "2027-01-01T09:20:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

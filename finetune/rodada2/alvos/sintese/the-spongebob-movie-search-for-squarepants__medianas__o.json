@@ -1,0 +1,131 @@
+{
+ "id": "the-spongebob-movie-search-for-squarepants__medianas__o",
+ "slug": "the-spongebob-movie-search-for-squarepants",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "aa8387cfc7d7883ddc53904086fc7474f8685bc0ac73e56c7224821f47ebcbbc",
+ "entrada_sha256": "95c36cfe4fefdbe2e53de6475f3b88e59ec81421c5981bc16c5aa71bf279415a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:55+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e piadas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram as piadas eficazes em certos momentos, mas excessivamente infantis ou apelativas em outros, com humor de pastelão e piadas escatológicas que cansam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram as piadas eficazes em alguns momentos, mas excessivamente infantis ou apelativas em outros, com humor de pastelão e piadas escatológicas que cansam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação 3D versus estilo 2D",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo lamenta a adoção da animação 3D, sentindo que o estilo 2D original seria mais charmoso e adequado, mesmo quando reconhece qualidades visuais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo frequentemente lamenta a adoção da animação 3D, sentindo que o estilo 2D original seria mais charmoso e adequado, mesmo quando reconhece qualidades visuais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e reaproveitado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que a história repete estruturas de filmes anteriores da franquia, soa como um episódio de TV esticado e carece de surpresas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e comparação com filmes antigos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo comparam a obra aos primeiros filmes da série, afirmando preferir os antigos e sentindo que a franquia perdeu parte de sua essência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews deste grupo comparam a obra aos primeiros filmes da série, afirmando preferir os antigos e sentindo que a franquia perdeu parte de sua essência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e excesso de estímulos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o ritmo acelerado e a quantidade constante de estímulos, que tornam a experiência cansativa ou difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas criticam o ritmo acelerado e a quantidade constante de estímulos, que tornam a experiência cansativa ou difícil de acompanhar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Mark Hamill",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A participação de Mark Hamill como o Holandês Voador é mencionada de forma positiva, com seu entusiasmo e presença em live action sendo destacados por parte deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam uma experiência mista: reconhecem humor e charme nostálgico, mas criticam a animação 3D, o roteiro previsível e o excesso de estímulos. Este grupo específico tende a comparar a obra desfavoravelmente aos filmes mais antigos da franquia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "aa8387cfc7d7883ddc53904086fc7474f8685bc0ac73e56c7224821f47ebcbbc",
+   "texto": "{\"bucket\":\". medianas\",\"temas\":[{\"tema\":\"Humor e piadas\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram as piadas eficazes em alguns momentos, mas excessivamente infantis ou apelativas em outros, com humor de pastelão e piadas escatológicas que cansam.\"},{\"tema\":\"Animação 3D versus estilo 2D\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo frequentemente lamenta a adoção da animação 3D, sentindo que o estilo 2D original seria mais charmoso e adequado, mesmo quando reconhece qualidades visuais.\"},{\"tema\":\"Roteiro previsível e reaproveitado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que a história repete estruturas de filmes anteriores da franquia, soa como um episódio de TV esticado e carece de surpresas.\"},{\"tema\":\"Nostalgia e comparação com filmes antigos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews deste grupo comparam a obra aos primeiros filmes da série, afirmando preferir os antigos e sentindo que a franquia perdeu parte de sua essência.\"},{\"tema\":\"Ritmo e excesso de estímulos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas criticam o ritmo acelerado e a quantidade constante de estímulos, que tornam a experiência cansativa ou difícil de acompanhar.\"},{\"tema\":\"Atuação de Mark Hamill\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A participação de Mark Hamill como o Holandês Voador é mencionada de forma positiva, com seu entusiasmo e presença em live action sendo destacados por parte deste grupo.\"}],\"observacao_geral\":\"As reviews medianas apontam uma experiência mista: reconhecem humor e charme nostálgico, mas criticam a animação 3D, o roteiro previsível e o excesso de estímulos. Este grupo específico tende a comparar a obra desfavoravelmente aos filmes mais antigos da franquia.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5900,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:26:00+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "aa8387cfc7d7883ddc53904086fc7474f8685bc0ac73e56c7224821f47ebcbbc",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Humor e piadas\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas comentam que o filme arranca risadas em vários momentos, com piadas que funcionam bem para crianças e algumas que agradam adultos, embora outras soem infantis demais ou repetitivas.\"},{\"tema\":\"Animação 3D e estilo visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que a animação em 3D chama atenção e tem momentos criativos, mas vários prefeririam o traço 2D clássico da série, que consideram mais charmoso e adequado.\"},{\"tema\":\"Comparação com filmes anteriores\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que o roteiro reaproveita ideias dos longas anteriores e não supera os primeiros filmes, sendo visto como uma variação de terreno já conhecido.\"},{\"tema\":\"Ritmo e excesso de estímulos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo relata que o filme é acelerado e repleto de estímulos constantes, com momentos que cansam e um terceiro ato que decepciona.\"},{\"tema\":\"Atuações e participações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam o trabalho de Mark Hamill como o Holandês Voador e citam com simpatia as participações em live action, ainda que algumas soem estranhas.\"},{\"tema\":\"Nostalgia e tom infantil\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo menciona o carinho pela série e pelo humor absurdo das primeiras temporadas, mas sente que o filme pende demais para o público infantil e perde parte da essência original.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência divertida e nostálgica, mas irregular: este grupo reconhece boas piadas e momentos visuais criativos, ao mesmo tempo que critica o roteiro previsível, o ritmo acelerado e a preferência pelo estilo 2D clássico.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6027,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:26:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

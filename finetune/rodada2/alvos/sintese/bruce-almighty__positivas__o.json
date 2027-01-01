@@ -1,0 +1,116 @@
+{
+ "id": "bruce-almighty__positivas__o",
+ "slug": "bruce-almighty",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d8112ca7a6616e44e5a37923b778f306b5d2a1bf3d06fbea53f2870cc7cfa35c",
+ "entrada_sha256": "0972d62393a1dc9308fa95c77f6052d64ff634d7df0a8e79de53193353a21301",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews elogiam a energia cômica e a expressividade física de Jim Carrey, considerada o grande motor do humor do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e reflexão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews apontam que, por trás da comédia, há uma reflexão sobre gratidão, responsabilidade e valorização do que já se tem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que, por trás da comédia, há uma reflexão sobre gratidão, responsabilidade e valorização do que já se tem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom leve e divertido",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma comédia despretensiosa e engraçada, boa para assistir sem maiores expectativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Morgan Freeman",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Morgan Freeman é citado como escolha acertada para o papel, com presença calma e carismática que contrasta com o protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa e fantasia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A ideia de um homem comum que recebe poderes divinos é vista como absurda no melhor sentido e rende situações cômicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho e arco do protagonista",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews mencionam que o encerramento recorre a um tom mais moralizante ou previsível, enquanto outras valorizam a jornada de amadurecimento do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o encerramento recorre a um tom mais moralizante ou previsível, enquanto outras valorizam a jornada de amadurecimento do personagem.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente o humor proporcionado por Jim Carrey e a mensagem edificante embutida na comédia. Este grupo também elogia o tom leve e a presença de Morgan Freeman, ainda que parte das críticas aponte um desfecho mais convencional.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d8112ca7a6616e44e5a37923b778f306b5d2a1bf3d06fbea53f2870cc7cfa35c",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"As reviews elogiam a energia cômica e a expressividade física de Jim Carrey, considerada o grande motor do humor do filme.\"},{\"tema\":\"Mensagem e reflexão\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Várias reviews apontam que, por trás da comédia, há uma reflexão sobre gratidão, responsabilidade e valorização do que já se tem.\"},{\"tema\":\"Tom leve e divertido\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma comédia despretensiosa e engraçada, boa para assistir sem maiores expectativas.\"},{\"tema\":\"Atuação de Morgan Freeman\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Morgan Freeman é citado como escolha acertada para o papel, com presença calma e carismática que contrasta com o protagonista.\"},{\"tema\":\"Premissa e fantasia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A ideia de um homem comum que recebe poderes divinos é vista como absurda no melhor sentido e rende situações cômicas.\"},{\"tema\":\"Desfecho e arco do protagonista\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o encerramento recorre a um tom mais moralizante ou previsível, enquanto outras valorizam a jornada de amadurecimento do personagem.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente o humor proporcionado por Jim Carrey e a mensagem edificante embutida na comédia. Este grupo também elogia o tom leve e a presença de Morgan Freeman, ainda que parte das críticas aponte um desfecho mais convencional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3460,
+    "completion_tokens": 520
+   },
+   "ts": "2027-01-01T09:17:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

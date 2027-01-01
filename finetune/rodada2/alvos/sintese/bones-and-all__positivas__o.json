@@ -1,0 +1,116 @@
+{
+ "id": "bones-and-all__positivas__o",
+ "slug": "bones-and-all",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1fe74b09eec0543f36e7003cd519fdfd8dbe193b9f288c88a78076d6dba388ee",
+ "entrada_sha256": "0f493ec914367571b02c4472282248719cafbd7cd795eae955d3d3a1b7177486",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Canibalismo como metáfora do amor e da aceitação",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews leem o canibalismo como símbolo de um amor que consome e de encontrar alguém que aceite por inteiro as partes difíceis de outra pessoa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews leem o canibalismo como símbolo de um amor que consome e de encontrar alguém que aceite por inteiro as partes difíceis de outra pessoa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia especialmente a protagonista, vista como o centro do filme, além de destacar a intensidade do ator que interpreta o personagem mais ameaçador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Solidão e pertencimento",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas falam de personagens à margem que procuram alguém com quem não precisem esconder o que são, associando isso a um sentimento de não caber no mundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários destacam a beleza visual do longa, a música marcante e uma atmosfera melancólica e nostálgica de road movie.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de romance e terror",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza o equilíbrio entre o lado afetuoso do romance e o desconforto do horror, descrevendo o resultado como belo e perturbador ao mesmo tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho impactante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam um arco final emocionalmente devastador, que divide opiniões entre o incômodo e a força poética.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews mencionam um arco final emocionalmente devastador, que divide opiniões entre o incômodo e a força poética.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o canibalismo como metáfora do amor e da aceitação, elogiando as atuações, a fotografia e a mistura de romance com horror. Este grupo enxerga um filme bonito e melancólico, ainda que algumas ressalvas apareçam quanto ao ritmo e ao desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "1fe74b09eec0543f36e7003cd519fdfd8dbe193b9f288c88a78076d6dba388ee",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Canibalismo como metáfora do amor e da aceitação\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews leem o canibalismo como símbolo de um amor que consome e de encontrar alguém que aceite por inteiro as partes difíceis de outra pessoa.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia especialmente a protagonista, vista como o centro do filme, além de destacar a intensidade do ator que interpreta o personagem mais ameaçador.\"},{\"tema\":\"Solidão e pertencimento\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas falam de personagens à margem que procuram alguém com quem não precisem esconder o que são, associando isso a um sentimento de não caber no mundo.\"},{\"tema\":\"Fotografia e trilha sonora\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam a beleza visual do longa, a música marcante e uma atmosfera melancólica e nostálgica de road movie.\"},{\"tema\":\"Mistura de romance e terror\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza o equilíbrio entre o lado afetuoso do romance e o desconforto do horror, descrevendo o resultado como belo e perturbador ao mesmo tempo.\"},{\"tema\":\"Desfecho impactante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews mencionam um arco final emocionalmente devastador, que divide opiniões entre o incômodo e a força poética.\"}],\"observacao_geral\":\"As reviews positivas destacam o canibalismo como metáfora do amor e da aceitação, elogiando as atuações, a fotografia e a mistura de romance com horror. Este grupo enxerga um filme bonito e melancólico, ainda que algumas ressalvas apareçam quanto ao ritmo e ao desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7173,
+    "completion_tokens": 570
+   },
+   "ts": "2027-01-01T09:17:36+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

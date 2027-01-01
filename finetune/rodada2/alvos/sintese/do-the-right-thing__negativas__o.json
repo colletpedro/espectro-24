@@ -1,0 +1,146 @@
+{
+ "id": "do-the-right-thing__negativas__o",
+ "slug": "do-the-right-thing",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "bcf51de79d4716cabfe07765c95c9359f200692b16f7ea9e85bb011eb24b0f84",
+ "entrada_sha256": "45bd9e1dc61835dd5a25041863479840fac6d51e1e42df6e4c2260601b207cb5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e falta de história",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme demora a engatar, com longos trechos em que nada acontece, e que a trama só ganha impulso perto do encerramento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem confusa ou contraditória",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o filme não sabe bem o que quer dizer, e que as citações finais de duas figuras históricas soam desencontradas entre si.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência e destruição do comércio como alvo errado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas questionam por que a revolta se volta contra a pizzaria em vez de outras instâncias, tratando a destruição do negócio como desfecho injusto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens caricatos e irritantes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve os personagens como exagerados e unidimensionais, com gente gritando o tempo todo e agindo de forma difícil de levar a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de gritaria e tom cansativo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam uma experiência desgastante, com discussões constantes e um clima de raiva que cansa em vez de envolver.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Simpatia pelo dono da pizzaria",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga o proprietário da pizzaria como alguém que sustenta a comunidade e é tratado com hostilidade sem motivo, invertendo a simpatia que o filme esperaria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam um ritmo arrastado, personagens vistos como caricatos e uma mensagem que soa confusa ou contraditória. Este grupo também questiona a escolha do alvo da revolta e critica o tom de gritaria constante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "bcf51de79d4716cabfe07765c95c9359f200692b16f7ea9e85bb011eb24b0f84",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens caricaturais e gritaria excessiva\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que os personagens são exagerados ao ponto de virarem caricaturas, passando o filme inteiro aos berros e discutindo por coisas triviais, o que torna a experiência desgastante.\"},{\"tema\":\"Ritmo arrastado e falta de trama\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que quase nada acontece por longos trechos e que o roteiro parece disperso, com a história demorando a engrenar e boa parte da duração parecendo repetitiva e entediante.\"},{\"tema\":\"Mensagem confusa ou contraditória\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram que o filme não sabe bem o que quer dizer, alternando mensagens que soam incompatíveis e entregando a moral de forma óbvia demais ou mal resolvida.\"},{\"tema\":\"Simpatia pelo dono da pizzaria\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas defendem que o comerciante italiano é tratado injustamente, visto como vítima de uma hostilidade sem motivo, e questionam por que a revolta se volta contra o negócio dele.\"},{\"tema\":\"Crítica à representação racial\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo alega que a obra acaba retratando os moradores negros de forma negativa e estereotipada, soando racista ou contraproducente para o próprio tema que pretende discutir.\"},{\"tema\":\"Aspectos técnicos elogiados apesar das ressalvas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas duras, várias reviews reconhecem méritos na fotografia, no uso das cores e na trilha, ainda que isso não baste para sustentar o filme para elas.\"}],\"observacao_geral\":\"As reviews negativas destacam sobretudo o ritmo arrastado, a gritaria constante e personagens vistos como caricatos, além de uma mensagem percebida como confusa ou contraditória. Este grupo também questiona a simpatia que o filme reserva ao dono da pizzaria e a forma como a representação racial é construída, ainda que reconheça qualidade na fotografia e na trilha.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8367,
+    "completion_tokens": 654
+   },
+   "ts": "2027-01-01T09:18:57+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "bcf51de79d4716cabfe07765c95c9359f200692b16f7ea9e85bb011eb24b0f84",
+   "texto": "{\"bucket\":null,\"temas\":null,\"observacao_geral\":null}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8494,
+    "completion_tokens": 19
+   },
+   "ts": "2027-01-01T09:19:00+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "bcf51de79d4716cabfe07765c95c9359f200692b16f7ea9e85bb011eb24b0f84",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e falta de história\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme demora a engatar, com longos trechos em que nada acontece, e que a trama só ganha impulso perto do encerramento.\"},{\"tema\":\"Mensagem confusa ou contraditória\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que o filme não sabe bem o que quer dizer, e que as citações finais de duas figuras históricas soam desencontradas entre si.\"},{\"tema\":\"Violência e destruição do comércio como alvo errado\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas questionam por que a revolta se volta contra a pizzaria em vez de outras instâncias, tratando a destruição do negócio como desfecho injusto.\"},{\"tema\":\"Personagens caricatos e irritantes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve os personagens como exagerados e unidimensionais, com gente gritando o tempo todo e agindo de forma difícil de levar a sério.\"},{\"tema\":\"Excesso de gritaria e tom cansativo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam uma experiência desgastante, com discussões constantes e um clima de raiva que cansa em vez de envolver.\"},{\"tema\":\"Simpatia pelo dono da pizzaria\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga o proprietário da pizzaria como alguém que sustenta a comunidade e é tratado com hostilidade sem motivo, invertendo a simpatia que o filme esperaria.\"}],\"observacao_geral\":\"As reviews negativas destacam um ritmo arrastado, personagens vistos como caricatos e uma mensagem que soa confusa ou contraditória. Este grupo também questiona a escolha do alvo da revolta e critica o tom de gritaria constante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8494,
+    "completion_tokens": 572
+   },
+   "ts": "2027-01-01T09:19:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

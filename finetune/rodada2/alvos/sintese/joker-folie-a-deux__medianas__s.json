@@ -1,0 +1,131 @@
+{
+ "id": "joker-folie-a-deux__medianas__s",
+ "slug": "joker-folie-a-deux",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "60abfe2a5e5d0b6433d1bdf1db74e0de809ea6adad63330db2e918f5ececed40",
+ "entrada_sha256": "cd5ce48712181cfaacc0ffe4aecc856e8ea95f2c3209bc341dd63c2102fa1e68",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Formato musical inadequado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que a escolha de transformar a continuação em musical não funciona, com números que interrompem a narrativa e tornam o ritmo arrastado, ainda que a ideia tivesse potencial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e falta de direção",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como inconsistente, repetitivo e sem saber o que quer ser, deixando a sensação de que a história não avança nem entrega o que prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações elogiadas",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de Joaquin Phoenix e Lady Gaga são destacadas como um dos pontos fortes, com desempenhos considerados competentes e até impressionantes apesar do material.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sequência desnecessária",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona a necessidade da continuação, vista como um acréscimo que não desenvolve o personagem nem acrescenta algo novo ao que já havia sido construído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual elogiados",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia, a direção de arte e a estética do filme recebem elogios, sendo descritas como bonitas, atmosféricas e tecnicamente cuidadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho decepcionante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é qualificado como frustrante e pouco recompensador, deixando a impressão de que enfraquece o que havia sido construído antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para um filme que divide opiniões dentro do próprio grupo: a proposta musical e o roteiro são bastante criticados, enquanto atuações, fotografia e trilha sonora recebem elogios. Este grupo destaca ainda a sensação de continuação desnecessária e um desfecho que não convence.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "60abfe2a5e5d0b6433d1bdf1db74e0de809ea6adad63330db2e918f5ececed40",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Formato musical e números cantados\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a escolha do musical não funcionou bem na prática, com canções que interrompem o ritmo e não impulsionam a narrativa, embora alguns reconheçam que a ideia tinha potencial para representar a mente do protagonista.\"},{\"tema\":\"Roteiro fraco e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a falta de substância e de tensão real, com um enredo repetitivo, diálogos de tribunal cansativos e uma sensação de que a história gira em torno do mesmo ponto sem avançar.\"},{\"tema\":\"Sequência desnecessária e comparação com o primeiro filme\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas consideram a continuação dispensável e inferior ao original, sentindo que ela desfaz ou desaproveita o que havia sido construído antes.\"},{\"tema\":\"Atuações e química do elenco\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações de Joaquin Phoenix e Lady Gaga são elogiadas com frequência, com destaque para a química entre os dois, ainda que parte do grupo lamente o pouco aproveitamento da personagem de Gaga.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia, a iluminação e o estilo visual recebem elogios recorrentes, vistos como os pontos mais sólidos do filme mesmo por quem não gostou do conjunto.\"},{\"tema\":\"Desfecho e arco do protagonista\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo se diz decepcionada com o desfecho e com a forma como o arco do protagonista é conduzido, enquanto outras reviews medianas defendem que a conclusão tem coerência com a proposta.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme dividido entre qualidades técnicas e afetivas — atuações, fotografia e trilha — e frustrações com o formato musical, o roteiro e o ritmo. Este grupo não o trata como desastre absoluto, mas reforça com frequência a sensação de continuação desnecessária e inferior ao original.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7303,
+    "completion_tokens": 641
+   },
+   "ts": "2027-01-01T09:29:08+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "60abfe2a5e5d0b6433d1bdf1db74e0de809ea6adad63330db2e918f5ececed40",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Formato musical inadequado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que a escolha de transformar a continuação em musical não funciona, com números que interrompem a narrativa e tornam o ritmo arrastado, ainda que a ideia tivesse potencial.\"},{\"tema\":\"Roteiro fraco e falta de direção\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como inconsistente, repetitivo e sem saber o que quer ser, deixando a sensação de que a história não avança nem entrega o que prometia.\"},{\"tema\":\"Atuações elogiadas\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações de Joaquin Phoenix e Lady Gaga são destacadas como um dos pontos fortes, com desempenhos considerados competentes e até impressionantes apesar do material.\"},{\"tema\":\"Sequência desnecessária\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona a necessidade da continuação, vista como um acréscimo que não desenvolve o personagem nem acrescenta algo novo ao que já havia sido construído.\"},{\"tema\":\"Fotografia e visual elogiados\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia, a direção de arte e a estética do filme recebem elogios, sendo descritas como bonitas, atmosféricas e tecnicamente cuidadas.\"},{\"tema\":\"Desfecho decepcionante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é qualificado como frustrante e pouco recompensador, deixando a impressão de que enfraquece o que havia sido construído antes.\"}],\"observacao_geral\":\"As reviews medianas apontam para um filme que divide opiniões dentro do próprio grupo: a proposta musical e o roteiro são bastante criticados, enquanto atuações, fotografia e trilha sonora recebem elogios. Este grupo destaca ainda a sensação de continuação desnecessária e um desfecho que não convence.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7430,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:29:14+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

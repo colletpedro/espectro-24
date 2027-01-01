@@ -1,0 +1,131 @@
+{
+ "id": "satantango__medianas__o",
+ "slug": "satantango",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "74b2f9a13fd6c61c594ce3d729d59341431fc4649feadc2328d4a566d2b5e963",
+ "entrada_sha256": "c3f9d3bf7307f8430e206049ac577cf880c5c35e05a65576533edec05972da7d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A extensão de sete horas é apontada como desnecessária, com espectadores sentindo que as mesmas ideias caberiam em bem menos tempo e que o tempo investido não se justifica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e planos prolongados",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As cenas se arrastam em planos longos que testam a paciência, com momentos em que nada parece avançar e o espectador precisa se esforçar para manter a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética em preto e branco",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A imagem é elogiada pela beleza das composições e pela atmosfera sombria que o preto e branco constrói, sendo vista como um dos pontos mais fortes da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera densa e opressiva",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O clima de desolação e isolamento é descrito como envolvente, transportando o espectador para um universo melancólico mesmo quando o ritmo cansa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e narrativa dispersa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A história é vista como confusa e fragmentada, com tramas que parecem não levar a lugar algum e simbolismos que nem sempre se esclarecem para quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de pretensão",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme pretensioso, com uma autoindulgência que se sobrepõe ao conteúdo e uma aura de obra cult difícil de sustentar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme pretensioso, com uma autoindulgência que se sobrepõe ao conteúdo e uma aura de obra cult difícil de sustentar.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como uma experiência ambivalente: reconhecem mérito na fotografia e na atmosfera, mas apontam a duração excessiva, o ritmo arrastado e a narrativa confusa como obstáculos que tornam a sessão exaustiva. Este grupo específico vê a obra como admirável em partes, porém pouco recompensadora no conjunto.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "74b2f9a13fd6c61c594ce3d729d59341431fc4649feadc2328d4a566d2b5e963",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Duração excessiva\",\"mencoes_aproximadas\":31,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram as mais de sete horas de projeção um exagero que prejudica a experiência, sugerindo que a mesma história poderia ser contada em bem menos tempo sem perda.\"},{\"tema\":\"Ritmo lento e planos prolongados\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama da lentidão deliberada, dos planos fixos demorados e das cenas que se estendem muito além do necessário, chegando a provocar sono e dispersão.\"},{\"tema\":\"Fotografia em preto e branco\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a beleza das imagens monocromáticas e a composição cuidadosa dos enquadramentos, mesmo quando o restante da experiência não agrada.\"},{\"tema\":\"Tédio e cansaço na experiência\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam ter cochilado, pausado ou abandonado a sessão por tédio, descrevendo o visionamento como exaustivo e penoso de suportar até o fim.\"},{\"tema\":\"Pretenciosidade e simbolismo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo enxerga afetação na obra, criticando o excesso de simbolismo e de monólogos como recurso pretensioso que afasta em vez de envolver.\"},{\"tema\":\"Mistura de admiração e frustração\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas reconhecem qualidades inegáveis na realização, mas concluem que o resultado global não compensa o esforço exigido do espectador.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência dividida: reconhecem a força visual e o talento da direção, mas criticam duramente a duração, o ritmo arrastado e o que veem como pretenciosidade. Este grupo destaca sobretudo o cansaço e a dificuldade de sustentar a atenção ao longo da projeção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8647,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:24:02+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "74b2f9a13fd6c61c594ce3d729d59341431fc4649feadc2328d4a566d2b5e963",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva\",\"mencoes_aproximadas\":30,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensão de sete horas é apontada como desnecessária, com espectadores sentindo que as mesmas ideias caberiam em bem menos tempo e que o tempo investido não se justifica.\"},{\"tema\":\"Ritmo lento e planos prolongados\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As cenas se arrastam em planos longos que testam a paciência, com momentos em que nada parece avançar e o espectador precisa se esforçar para manter a atenção.\"},{\"tema\":\"Fotografia e estética em preto e branco\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A imagem é elogiada pela beleza das composições e pela atmosfera sombria que o preto e branco constrói, sendo vista como um dos pontos mais fortes da obra.\"},{\"tema\":\"Atmosfera densa e opressiva\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O clima de desolação e isolamento é descrito como envolvente, transportando o espectador para um universo melancólico mesmo quando o ritmo cansa.\"},{\"tema\":\"Roteiro confuso e narrativa dispersa\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A história é vista como confusa e fragmentada, com tramas que parecem não levar a lugar algum e simbolismos que nem sempre se esclarecem para quem assiste.\"},{\"tema\":\"Sensação de pretensão\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme pretensioso, com uma autoindulgência que se sobrepõe ao conteúdo e uma aura de obra cult difícil de sustentar.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma experiência ambivalente: reconhecem mérito na fotografia e na atmosfera, mas apontam a duração excessiva, o ritmo arrastado e a narrativa confusa como obstáculos que tornam a sessão exaustiva. Este grupo específico vê a obra como admirável em partes, porém pouco recompensadora no conjunto.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8774,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:24:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

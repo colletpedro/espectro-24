@@ -1,0 +1,146 @@
+{
+ "id": "kung-fu-panda__medianas__o",
+ "slug": "kung-fu-panda",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e86038143016176b6e0750f6b103c1647fd2b1a76dcc0e246b91eea0bc521c02",
+ "entrada_sha256": "097d03e1a09175c835c70e8da427495d1c9c88632269d7c92b5fdfc070fc2a00",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:36+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista escolhido sem mérito e a frustração com o esforço ignorado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews medianas questionam que o protagonista receba o posto de grande guerreiro sem treino, enquanto outros personagens treinaram a vida inteira, e veem nisso uma mensagem injusta ou difícil de engolir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas questionam que o protagonista receba o posto de grande guerreiro sem treino, enquanto outros personagens treinaram a vida inteira, e veem nisso uma mensagem injusta ou difícil de engolir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo irregular e desenvolvimento apressado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O grupo aponta que o meio do filme arrasta e que a evolução do protagonista acontece rápido demais, o que enfraquece a credibilidade da jornada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor desigual e tom travado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As reviews medianas consideram as piadas irregulares e acham que o filme hesita entre a comédia pastelão e um tom mais sério, sem equilibrar bem os dois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e cenas de ação elogiadas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Mesmo com ressalvas, este grupo reconhece a qualidade da animação e a fluidez das cenas de luta, citando a abertura em 2D como um ponto alto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão e personagens secundários pouco aproveitados",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Parte das reviews mediana lamenta que o antagonista tenha boa construção mas confronto frustrante, e que os outros alunos do templo sirvam mais como recurso de roteiro do que como personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Mensagem simples e edificante",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews medianas valorizam a moral sobre acreditar em si mesmo e respeitar o próprio corpo, embora a considerem superficial ou destinada a um público infantil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas valorizam a moral sobre acreditar em si mesmo e respeitar o próprio corpo, embora a considerem superficial ou destinada a um público infantil.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a animação bonita e a premissa divertida, mas criticam sobretudo a ideia de um protagonista sem mérito que supera personagens treinados e o humor irregular. Este grupo também aponta ritmo arrastado e personagens secundários subaproveitados, resultando em uma recepção morna dentro desta faixa.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "e86038143016176b6e0750f6b103c1647fd2b1a76dcc0e246b91eea0bc521c02",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Protagonista escolhido sem mérito e a frustração com o esforço ignorado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Várias reviews medianas questionam que o protagonista receba o posto de grande guerreiro sem treino, enquanto outros personagens treinaram a vida inteira, e veem nisso uma mensagem injusta ou difícil de engolir.\"},{\"tema\":\"Ritmo irregular e desenvolvimento apressado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O grupo aponta que o meio do filme arrasta e que a evolução do protagonista acontece rápido demais, o que enfraquece a credibilidade da jornada.\"},{\"tema\":\"Humor desigual e tom travado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As reviews medianas consideram as piadas irregulares e acham que o filme hesita entre a comédia pastelão e um tom mais sério, sem equilibrar bem os dois.\"},{\"tema\":\"Animação e cenas de ação elogiadas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Mesmo com ressalvas, este grupo reconhece a qualidade da animação e a fluidez das cenas de luta, citando a abertura em 2D como um ponto alto.\"},{\"tema\":\"Vilão e personagens secundários pouco aproveitados\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Parte das reviews mediana lamenta que o antagonista tenha boa construção mas confronto frustrante, e que os outros alunos do templo sirvam mais como recurso de roteiro do que como personagens.\"},{\"tema\":\"Mensagem simples e edificante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Algumas reviews medianas valorizam a moral sobre acreditar em si mesmo e respeitar o próprio corpo, embora a considerem superficial ou destinada a um público infantil.\"}],\"observacao_geral\":\"As reviews medianas destacam a animação bonita e a premissa divertida, mas criticam sobretudo a ideia de um protagonista sem mérito que supera personagens treinados e o humor irregular. Este grupo também aponta ritmo arrastado e personagens secundários subaproveitados, resultando em uma recepção morna dentro desta faixa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5183,
+    "completion_tokens": 628
+   },
+   "ts": "2027-01-01T09:21:41+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "e86038143016176b6e0750f6b103c1647fd2b1a76dcc0e246b91eea0bc521c02",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\":\",\"mencoes_aproximadas\":0,\"n_reviews_analisadas\":0,\"exemplo_parafraseado\":\":\"}],\"observacao_geral\":\":\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5310,
+    "completion_tokens": 54
+   },
+   "ts": "2027-01-01T09:21:44+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "e86038143016176b6e0750f6b103c1647fd2b1a76dcc0e246b91eea0bc521c02",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As reviews deste grupo apontam que o filme demora a engatar, com um meio arrastado e uma reta final que perde parte do fôlego, tornando a experiência irregular apesar dos bons momentos.\"},{\"tema\":\"Protagonista sem preparo e mensagem do escolhido\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Este grupo questiona a lógica de o protagonista alcançar feitos extraordinários sem o mesmo esforço dos demais, considerando a mensagem simplista ou frustrante para quem valoriza dedicação e treino.\"},{\"tema\":\"Animação e envelhecimento técnico\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A animação é elogiada pela qualidade e pelo design à frente do tempo, mas as reviews medianas notam que os cenários 3D e alguns modelos parecem vazios ou rígidos quando comparados ao padrão atual.\"},{\"tema\":\"Humor e tom\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As reviews deste grupo consideram o humor desigual, com piadas físicas e sobre o corpo do protagonista que se repetem e às vezes destoam do tom mais sério que o filme tenta construir.\"},{\"tema\":\"Vilão e personagens secundários\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O vilão é visto como bem escrito e carismático por parte deste grupo, enquanto os demais alunos aparecem pouco aproveitados, servindo mais como contraste do que como personagens com arco próprio.\"},{\"tema\":\"Elenco de voz e atuações\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As reviews medianas elogiam o trabalho de voz do protagonista e de parte do elenco adulto, embora considerem que nem todos os personagens recebem o mesmo cuidado ou destaque.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre virtudes técnicas e frustrações narrativas, elogiando a animação e o vilão enquanto questionam o ritmo, o humor e a lógica do protagonista escolhido sem preparo. Este grupo trata o filme como uma diversão razoável, mas raramente marcante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5310,
+    "completion_tokens": 624
+   },
+   "ts": "2027-01-01T09:21:49+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

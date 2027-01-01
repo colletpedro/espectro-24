@@ -1,0 +1,131 @@
+{
+ "id": "monsters-inc__medianas__o",
+ "slug": "monsters-inc",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9ed0ce6ab7b8cce1e8f83bb48a27153db276ac16a753c097a56ca1ddd943efbc",
+ "entrada_sha256": "ccc93cfa41b146f9342c14118705a0822f9eb1ce65e1b2cb36019acdf457c798",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:33+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro e desenvolvimento da história",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "As reviews deste grupo consideram a premissa criativa e o mundo bem construído, mas apontam que o roteiro é básico e previsível, com uma narrativa que se arrasta e não aprofunda as ideias que apresenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens e vínculo entre eles",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Este grupo menciona que os personagens principais não despertam grande apego e que a relação entre eles soa pouco desenvolvida, embora a figura da menina seja vista como especial e frágil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "As reviews medianas comentam que o ritmo é apressado em certos momentos e que a história parece diluída, tornando a experiência arrastada para espectadores do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas comentam que o ritmo é apressado em certos momentos e que a história parece diluída, tornando a experiência arrastada para parte do grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor e entretenimento",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Espectadores deste grupo relatam que as piadas nem sempre funcionam e que o filme diverte de forma moderada, sendo descrito como uma produção agradável e leve.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo relata que as piadas nem sempre funcionam e que o filme diverte de forma moderada, sendo descrito como uma produção agradável e leve.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "originalidade e comparação com outros filmes da Pixar",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Este grupo compara a obra a outros títulos do estúdio e a considera menos marcante, com uma premissa inventiva que não se converte em um resultado à altura dos filmes mais lembrados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "incoerências e lógica interna",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "As reviews medianas apontam inconsistências na lógica do universo apresentado e sugerem que o filme pede que o espectador não analise demais as regras que estabelece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a imaginação do universo e a qualidade da animação, mas destacam um roteiro simples e pouco envolvente. Este grupo descreve a obra como simpática e competente, porém aquém do que esperava de uma produção do estúdio.",
+  "n_validas": 18,
+  "n_analisadas": 18,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "9ed0ce6ab7b8cce1e8f83bb48a27153db276ac16a753c097a56ca1ddd943efbc",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"roteiro simples e previsível\",\":mencoes_aproximadas\":8,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a história básica e fácil de antecipar, com uma trama que se revela fina e pouco surpreendente diante do que o estúdio já entregou.\"},{\"tema\":\"personagens e vínculos pouco cativantes\",\":mencoes_aproximadas\":5,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Este grupo aponta que a relação entre os protagonistas não gera grande envolvimento e que os personagens, especialmente a criança, soam irritantes ou pouco desenvolvidos.\"},{\"tema\":\"conceito e construção de mundo elogiados\",\":mencoes_aproximadas\":5,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"As reviews medianas reconhecem imaginação na premissa e no universo criado, com destaque para a ideia de uma sociedade movida pelo medo infantil.\"},{\"tema\":\"ritmo acelerado e humor irregular\",\":mencoes_aproximadas\":5,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Parte do grupo critica o ritmo apressado e as piadas que nem sempre funcionam, embora alguns reconheçam que o humor e a fluidez sustentam a experiência.\"},{\"tema\":\"dublagem e vozes marcantes\",\":mencoes_aproximadas\":4,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Algumas reviews medianas elogiam o trabalho de voz, seja na versão original ou dublada, como um dos pontos altos do filme.\"},{\"tema\":\"incoerências e falta de lógica\",\":mencoes_aproximadas\":4,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Este grupo menciona furos na lógica interna e situações que não se sustentam se examinadas com atenção, sugerindo que é melhor não analisar demais.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração pelo conceito e pela construção de mundo e frustração com um roteiro simples, vínculos pouco cativantes e humor irregular. Este grupo reconhece qualidades pontuais, mas considera o conjunto apenas adequado, sem o impacto emocional dos grandes trabalhos do estúdio.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3546,
+    "completion_tokens": 582
+   },
+   "ts": "2027-01-01T09:22:38+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "9ed0ce6ab7b8cce1e8f83bb48a27153db276ac16a753c097a56ca1ddd943efbc",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"roteiro e desenvolvimento da história\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"As reviews deste grupo consideram a premissa criativa e o mundo bem construído, mas apontam que o roteiro é básico e previsível, com uma narrativa que se arrasta e não aprofunda as ideias que apresenta.\"},{\"tema\":\"personagens e vínculo entre eles\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Este grupo menciona que os personagens principais não despertam grande apego e que a relação entre eles soa pouco desenvolvida, embora a figura da menina seja vista como especial e frágil.\"},{\"tema\":\"ritmo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"As reviews medianas comentam que o ritmo é apressado em certos momentos e que a história parece diluída, tornando a experiência arrastada para parte do grupo.\"},{\"tema\":\"humor e entretenimento\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Parte deste grupo relata que as piadas nem sempre funcionam e que o filme diverte de forma moderada, sendo descrito como uma produção agradável e leve.\"},{\"tema\":\"originalidade e comparação com outros filmes da Pixar\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Este grupo compara a obra a outros títulos do estúdio e a considera menos marcante, com uma premissa inventiva que não se converte em um resultado à altura dos filmes mais lembrados.\"},{\"tema\":\"incoerências e lógica interna\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"As reviews medianas apontam inconsistências na lógica do universo apresentado e sugerem que o filme pede que o espectador não analise demais as regras que estabelece.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a imaginação do universo e a qualidade da animação, mas destacam um roteiro simples e pouco envolvente. Este grupo descreve a obra como simpática e competente, porém aquém do que esperava de uma produção do estúdio.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3673,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:22:42+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

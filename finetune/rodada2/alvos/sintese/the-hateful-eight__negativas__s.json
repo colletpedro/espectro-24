@@ -1,0 +1,116 @@
+{
+ "id": "the-hateful-eight__negativas__s",
+ "slug": "the-hateful-eight",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "5d20024869901f8e33d3484fd85806723ab35f1fe13b3d04567ef88076dd4b2e",
+ "entrada_sha256": "6b9b20bf6cb2fac96d303d95c49dc7b1e0497c91de3d494e21a101469be9a4ef",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende por três horas sem que muita coisa relevante aconteça, com uma primeira parte especialmente lenta que torna a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se estende por três horas sem que muita coisa relevante aconteça, com uma primeira parte especialmente lenta que torna a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos longos e repetitivos",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica conversas intermináveis que se repetem e soam sem propósito, deixando a narrativa tediosa em vez de envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência excessiva e gratuita",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram a brutalidade do filme exagerada e perturbadora, vista como choque gratuito que compromete o valor artístico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso excessivo de insultos raciais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o volume de termos racistas no roteiro como cansativo e desnecessário, questionando se a justificativa de realismo histórico se sustenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam o volume de termos racistas no roteiro como cansativo e desnecessário, questionando se a justificativa de realismo histórico se sustenta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem carisma ou desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca que não conseguiu se importar com nenhum personagem, descrevendo-os como pouco interessantes e mal desenvolvidos ao longo da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Autocomplacência e maneirismos do diretor",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews falam de um exercício vaidoso e repetitivo dos vícios do diretor, com narração intrusiva e escolhas estilísticas vistas como gratuitas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração arrastada, os diálogos repetitivos e o excesso de violência e insultos, além de considerarem os personagens pouco envolventes e o estilo do diretor autocomplacente. A maioria reconhece qualidades técnicas como fotografia e trilha sonora, mas ainda assim avalia a experiência como cansativa e desagradável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "5d20024869901f8e33d3484fd85806723ab35f1fe13b3d04567ef88076dd4b2e",
+   "texto": "{\"bucket\":\">negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se estende por três horas sem que muita coisa relevante aconteça, com uma primeira parte especialmente lenta que torna a experiência cansativa.\"},{\"tema\":\"Diálogos longos e repetitivos\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica conversas intermináveis que se repetem e soam sem propósito, deixando a narrativa tediosa em vez de envolvente.\"},{\"tema\":\"Violência excessiva e gratuita\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram a brutalidade do filme exagerada e perturbadora, vista como choque gratuito que compromete o valor artístico.\"},{\"tema\":\"Uso excessivo de insultos raciais\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam o volume de termos racistas no roteiro como cansativo e desnecessário, questionando se a justificativa de realismo histórico se sustenta.\"},{\"tema\":\"Personagens sem carisma ou desenvolvimento\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca que não conseguiu se importar com nenhum personagem, descrevendo-os como pouco interessantes e mal desenvolvidos ao longo da história.\"},{\"tema\":\"Autocomplacência e maneirismos do diretor\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews falam de um exercício vaidoso e repetitivo dos vícios do diretor, com narração intrusiva e escolhas estilísticas vistas como gratuitas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração arrastada, os diálogos repetitivos e o excesso de violência e insultos, além de considerarem os personagens pouco envolventes e o estilo do diretor autocomplacente. A maioria reconhece qualidades técnicas como fotografia e trilha sonora, mas ainda assim avalia a experiência como cansativa e desagradável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8728,
+    "completion_tokens": 581
+   },
+   "ts": "2027-01-01T09:29:55+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "spider-man-no-way-home__positivas__o",
+ "slug": "spider-man-no-way-home",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cea42dd1e10037449a7f5c94f4a7035af0fb1226fc1b1395137d16b0f1405a86",
+ "entrada_sha256": "44221eb2e6bff7234e0906117e2316d73c7a52138e50ab3aacc59fe8ab22a8e0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:27+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e fan service",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews assumem abertamente que o filme aposta na nostalgia e no reencontro de elementos das franquias antigas, e dizem que, para este grupo, essa escolha funciona e emociona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews assumem abertamente que o filme aposta na nostalgia e no reencontro de elementos das franquias antigas, e dizem que, para este grupo, essa escolha funciona e emociona.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reencontro dos três Homens-Aranha",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O momento em que as três versões do herói dividem a tela é tratado como o grande atrativo, descrito como especial e arrebatador mesmo por quem reconhece o caráter comercial da ideia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Willem Dafoe como Duende Verde",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O vilão é apontado como o grande destaque do elenco, com sua presença ameaçadora sendo elogiada como o melhor antagonista da franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e tom triste",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O grupo descreve a experiência como profundamente emotiva e melancólica, relatando choro e desconforto diante do peso que recai sobre o protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento e amadurecimento de Peter Parker",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As reviews elogiam a forma como o arco do personagem é concluído, vendo o filme como o amadurecimento de um jovem que assume o peso da responsabilidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Furos e conveniências de roteiro",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Mesmo entre os elogios, há críticas à rapidez com que a trama avança e a soluções convenientes, com ressalvas à lógica do feitiço e ao ritmo do início.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo o valor nostálgico do reencontro entre gerações do herói e a força emocional do arco do protagonista, tratando a experiência como especial apesar das ressalvas ao roteiro. As críticas aqui reunidas elogiam o espetáculo e a sinceridade com que o personagem é conduzido.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "cea42dd1e10037449a7f5c94f4a7035af0fb1226fc1b1395137d16b0f1405a86",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Nostalgia e fan service\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Várias reviews assumem abertamente que o filme aposta na nostalgia e no reencontro de elementos das franquias antigas, e dizem que, para este grupo, essa escolha funciona e emociona.\"},{\"tema\":\"Reencontro dos três Homens-Aranha\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O momento em que as três versões do herói dividem a tela é tratado como o grande atrativo, descrito como especial e arrebatador mesmo por quem reconhece o caráter comercial da ideia.\"},{\"tema\":\"Atuação de Willem Dafoe como Duende Verde\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O vilão é apontado como o grande destaque do elenco, com sua presença ameaçadora sendo elogiada como o melhor antagonista da franquia.\"},{\"tema\":\"Carga emocional e tom triste\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O grupo descreve a experiência como profundamente emotiva e melancólica, relatando choro e desconforto diante do peso que recai sobre o protagonista.\"},{\"tema\":\"Desenvolvimento e amadurecimento de Peter Parker\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o arco do personagem é concluído, vendo o filme como o amadurecimento de um jovem que assume o peso da responsabilidade.\"},{\"tema\":\"Furos e conveniências de roteiro\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Mesmo entre os elogios, há críticas à rapidez com que a trama avança e a soluções convenientes, com ressalvas à lógica do feitiço e ao ritmo do início.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo o valor nostálgico do reencontro entre gerações do herói e a força emocional do arco do protagonista, tratando a experiência como especial apesar das ressalvas ao roteiro. As críticas aqui reunidas elogiam o espetáculo e a sinceridade com que o personagem é conduzido.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9407,
+    "completion_tokens": 623
+   },
+   "ts": "2027-01-01T09:24:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

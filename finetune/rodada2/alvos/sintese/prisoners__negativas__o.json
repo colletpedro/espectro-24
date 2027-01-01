@@ -1,0 +1,116 @@
+{
+ "id": "prisoners__negativas__o",
+ "slug": "prisoners",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "46c60c65abad1178d226a06d0def75d6d56987e7c0f91b02987306495b4593b3",
+ "entrada_sha256": "637c11c1a16a2ecc5ccfc5f89f20aa15a211428567c0902e1a768956e2be2cbb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta por quase duas horas e meia sem que muita coisa aconteça, pedindo que o tempo perdido seja devolvido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se arrasta por quase duas horas e meia sem que muita coisa aconteça, pedindo que o tempo perdido seja devolvido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reviravoltas previsíveis e desfecho decepcionante",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera as reviravoltas óbvias e o desfecho frustrante, deixando a sensação de que toda a construção anterior não leva a lugar nenhum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro incoerente e pontas soltas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam decisões ilógicas dos personagens, subtramas abandonadas e explicações incompletas sobre o que motivou os acontecimentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam decisões ilógicas dos personagens, subtramas abandonadas e explicações incompletas sobre o que motivou os acontecimentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações mal aproveitados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas dizem que os personagens são rasos e irritantes, e que o elenco talentoso acaba desperdiçado em papéis pouco desenvolvidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Moralidade e violência problemáticas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam a forma como o filme retrata a tortura e a vingança, acusando-o de justificar a violência e de tratar pessoas com transtornos de maneira estereotipada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica a forma como o filme retrata a tortura e a vingança, acusando-o de justificar a violência e de tratar pessoas com transtornos de maneira estereotipada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Hype exagerado e tom pretensioso",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam não entender a fama do filme, considerando-o superestimado e excessivamente sério para o que entrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews afirmam não entender a fama do filme, considerando-o superestimado e excessivamente sério para o que entrega.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração arrastada, o roteiro com pontas soltas e reviravoltas previsíveis, além de questionarem o tom sério e a forma como o filme aborda violência e moralidade. Para este recorte, a experiência foi frustrante e aquém das expectativas criadas em torno da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "46c60c65abad1178d226a06d0def75d6d56987e7c0f91b02987306495b4593b3",
+   "texto": "{\"bucket\":[\"negativas\"],\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se arrasta por quase duas horas e meia sem que muita coisa aconteça, pedindo que o tempo perdido seja devolvido.\"},{\"tema\":\"Reviravoltas previsíveis e desfecho decepcionante\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera as reviravoltas óbvias e o desfecho frustrante, deixando a sensação de que toda a construção anterior não leva a lugar nenhum.\"},{\"tema\":\"Roteiro incoerente e pontas soltas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam decisões ilógicas dos personagens, subtramas abandonadas e explicações incompletas sobre o que motivou os acontecimentos.\"},{\"tema\":\"Personagens e atuações mal aproveitados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas dizem que os personagens são rasos e irritantes, e que o elenco talentoso acaba desperdiçado em papéis pouco desenvolvidos.\"},{\"tema\":\"Moralidade e violência problemáticas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica a forma como o filme retrata a tortura e a vingança, acusando-o de justificar a violência e de tratar pessoas com transtornos de maneira estereotipada.\"},{\"tema\":\"Hype exagerado e tom pretensioso\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews afirmam não entender a fama do filme, considerando-o superestimado e excessivamente sério para o que entrega.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração arrastada, o roteiro com pontas soltas e reviravoltas previsíveis, além de questionarem o tom sério e a forma como o filme aborda violência e moralidade. Para este recorte, a experiência foi frustrante e aquém das expectativas criadas em torno da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6435,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:23:37+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

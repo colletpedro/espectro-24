@@ -1,0 +1,116 @@
+{
+ "id": "pearl-2022__medianas__o",
+ "slug": "pearl-2022",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e2e3e0f632e4a9e20f9b9a227010a29736b3741434707d821d63dbe378d5aeb8",
+ "entrada_sha256": "94314e1f98d2f8c2727991726586dec7ddb4e6cada8214f571e0ca18a275748f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Mia Goth",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a performance da protagonista, destacando seu talento e a intensidade com que ela alterna entre fragilidade e fúria ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas elogiam a performance da protagonista, destacando seu talento e a intensidade com que ela alterna entre fragilidade e fúria ao longo do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética, cores e trilha sonora",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza bastante a fotografia vibrante e a musicalidade clássica, comentando o contraste entre a beleza visual e o teor perturbador das cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que o filme demora a engatar, com trechos arrastados que deixam a experiência monótona em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das reviews medianas aponta que o filme demora a engatar, com trechos arrastados que deixam a experiência monótona em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal e sua psicologia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews discutem a mente da protagonista, sua obsessão por reconhecimento e a forma como o contexto familiar e social alimentam seu desequilíbrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o restante da trilogia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas comparam este filme aos outros da trilogia, apontando diferenças de estilo e considerando esta uma entrada mais interessante ou mais arrastada que as demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas comparam este filme aos outros da trilogia, apontando diferenças de estilo e considerando esta uma entrada mais interessante ou mais arrastada que as demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de conteúdo sexual e violência",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama do teor excessivamente lascivo e da violência gráfica, considerando essas escolhas desconfortáveis ou desnecessárias para a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a força da atuação principal e o cuidado visual do filme, mas apontam ritmo arrastado, desconforto com o teor explícito e uma certa frieza na execução. Este grupo destaca qualidades pontuais sem se dizer plenamente convencido pela obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "e2e3e0f632e4a9e20f9b9a227010a29736b3741434707d821d63dbe378d5aeb8",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Atuação de Mia Goth\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas elogiam a performance da protagonista, destacando seu talento e a intensidade com que ela alterna entre fragilidade e fúria ao longo do filme.\"},{\"tema\":\"Estética, cores e trilha sonora\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza bastante a fotografia vibrante e a musicalidade clássica, comentando o contraste entre a beleza visual e o teor perturbador das cenas.\"},{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das reviews medianas aponta que o filme demora a engatar, com trechos arrastados que deixam a experiência monótona em vários momentos.\"},{\"tema\":\"Personagem principal e sua psicologia\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews discutem a mente da protagonista, sua obsessão por reconhecimento e a forma como o contexto familiar e social alimentam seu desequilíbrio.\"},{\"tema\":\"Comparação com o restante da trilogia\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas comparam este filme aos outros da trilogia, apontando diferenças de estilo e considerando esta uma entrada mais interessante ou mais arrastada que as demais.\"},{\"tema\":\"Excesso de conteúdo sexual e violência\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama do teor excessivamente lascivo e da violência gráfica, considerando essas escolhas desconfortáveis ou desnecessárias para a história.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a força da atuação principal e o cuidado visual do filme, mas apontam ritmo arrastado, desconforto com o teor explícito e uma certa frieza na execução. Este grupo destaca qualidades pontuais sem se dizer plenamente convencido pela obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5873,
+    "completion_tokens": 567
+   },
+   "ts": "2027-01-01T09:23:09+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

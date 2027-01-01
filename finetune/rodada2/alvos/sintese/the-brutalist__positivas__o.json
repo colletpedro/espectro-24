@@ -1,0 +1,131 @@
+{
+ "id": "the-brutalist__positivas__o",
+ "slug": "the-brutalist",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "350baad296be755afc39e468647179818de0781f6f9f732fcd3ad5aa7ebf4b3b",
+ "entrada_sha256": "b986eda95da54c6a49cad2c596f6b31d9e065986dd45cfd6df43c063f20e0d61",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a fotografia como espetacular, com enquadramentos marcantes e um visual que impressiona e envolve o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a fotografia como espetacular, com enquadramentos marcantes e um visual que impressiona e envolve o espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é bastante destacado, sobretudo a atuação intensa e contida do protagonista, com elogios também aos coadjuvantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A longa duração divide opiniões: parte do grupo sentiu que as horas passaram rápido, enquanto outros acharam o ritmo lento ou prolongado demais, sobretudo na segunda metade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Sonho americano e crítica social",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews enxergam no filme uma desconstrução do sonho americano, expondo a exploração, a xenofobia e a hipocrisia das promessas feitas aos imigrantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é descrita como imponente e marcante, com ouvintes mencionando voltar à trilha mesmo depois da sessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Arquitetura como metáfora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A arquitetura brutalista é vista como elemento central que funciona quase como personagem, servindo de metáfora para trauma, identidade e criação artística.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas valoriza sobretudo o aspecto visual, as atuações e a ambição temática do filme, com a arquitetura e a crítica ao sonho americano aparecendo como eixos centrais. Ao mesmo tempo, parte do grupo demonstra reservas quanto à duração, ao ritmo da segunda metade e ao desfecho, que consideram apressado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "350baad296be755afc39e468647179818de0781f6f9f732fcd3ad5aa7ebf4b3b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a fotografia como espetacular, com enquadramentos marcantes e um visual que impressiona e envolve o espectador.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é bastante destacado, sobretudo a atuação intensa e contida do protagonista, com elogios também aos coadjuvantes.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A longa duração divide opiniões: parte do grupo sentiu que as horas passaram rápido, enquanto outros acharam o ritmo lento ou prolongado demais, sobretudo na segunda metade.\"},{\"tema\":\"Sonho americano e crítica social\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews enxergam no filme uma desconstrução do sonho americano, expondo a exploração, a xenofobia e a hipocrisia das promessas feitas aos imigrantes.\"},{\"tema\":\"Trilha sonora\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é descrita como imponente e marcante, com ouvintes mencionando voltar à trilha mesmo depois da sessão.\"},{\"tema\":\"Arquitetura como metáfora\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A arquitetura brutalista é vista como elemento central que funciona quase como personagem, servindo de metáfora para trauma, identidade e criação artística.\"}],\"observacao_geral\":\"Este grupo de reviews positivas valoriza sobretudo o aspecto visual, as atuações e a ambição temática do filme, com a arquitetura e a crítica ao sonho americano aparecendo como eixos centrais. Ao mesmo tempo, parte do grupo demonstra reservas quanto à duração, ao ritmo da segunda metade e ao desfecho, que consideram apressado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7899,
+    "completion_tokens": 569
+   },
+   "ts": "2027-01-01T09:24:50+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "350baad296be755afc39e468647179818de0781f6f9f732fcd3ad5aa7ebf4b3b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Adrien Brody\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogios ao trabalho do protagonista, visto como intenso, contido e capaz de carregar o peso dramático do personagem.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários sobre a longa duração: parte do público sente que passa rápido apesar das horas, enquanto outra parte considera o ritmo lento ou arrastado em certos trechos.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destaque para a beleza das imagens, o enquadramento cuidadoso e a força visual das construções em concreto.\"},{\"tema\":\"Crítica ao sonho americano\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é lida como um retrato duro da promessa americana, mostrando como o país explora e desilude quem chega em busca de reconhecimento.\"},{\"tema\":\"Arquitetura como metáfora\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A arquitetura brutalista é vista como espelho da trajetória do protagonista, traduzindo em forma física trauma, ambição e desgaste.\"},{\"tema\":\"Trilha sonora\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é descrita como marcante e imponente, contribuindo para o clima solene da experiência.\"}],\"observacao_geral\":\"As reviews positivas destacam a força das atuações, a beleza visual e a ambição temática da obra, frequentemente associando a arquitetura à trajetória do protagonista. Este grupo também sinaliza reservas quanto à duração e ao ritmo, sem que isso apague o entusiasmo geral pela experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8026,
+    "completion_tokens": 526
+   },
+   "ts": "2027-01-01T09:24:54+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

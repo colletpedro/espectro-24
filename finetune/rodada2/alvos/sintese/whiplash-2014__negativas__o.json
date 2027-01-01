@@ -1,0 +1,131 @@
+{
+ "id": "whiplash-2014__negativas__o",
+ "slug": "whiplash-2014",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "463acdc0d24d6f5df8075300b458f2c0e26d54539abdf045d326ee25a66cfd0b",
+ "entrada_sha256": "5c75d21988911569f9a7e8b2562317186a5c64f2062e66572fca5b7f72a2a7ad",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:00+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Relação abusiva entre professor e aluno",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a dinâmica central como um exercício de sadismo normalizado, em que o mentor humilha e agride fisicamente o aluno e a narrativa parece validar esse método em vez de criticá-lo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ansiedade e desconforto ao assistir",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam que o filme provoca tensão e mal-estar constantes, chegando a compará-lo a um filme de terror e a dizer que precisaram pausar ou desligar a exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e protagonista desagradáveis",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam que o protagonista soa infantil, convencido e egoísta, enquanto o professor é visto como manipulador e cruel, tornando difícil torcer por qualquer um deles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem problemática sobre sofrimento e sucesso",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona a ideia de que a grandeza exige sofrimento e abuso, considerando a moral do filme rasa, previsível e até perigosa ao romantizar a destruição pessoal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo repetitivo e cansativo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a experiência como monótona, com sequências prolongadas de ensaio e bateria que tornam a projeção arrastada e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e exagero na recepção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem que criaram expectativas altas diante do entusiasmo alheio e saíram decepcionados, achando a obra superestimada e sem a profundidade anunciada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na relação abusiva entre mentor e aluno, no desconforto provocado pela tensão constante e na percepção de que o filme romantiza o sofrimento em nome da excelência. Também aparece a sensação de que a obra é superestimada e arrastada, mesmo quando se reconhece a qualidade das atuações.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "463acdc0d24d6f5df8075300b458f2c0e26d54539abdf045d326ee25a66cfd0b",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Relação abusiva entre professor e aluno\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a forma como o filme retrata a relação entre mentor e aprendiz, vista como normalização de humilhação e violência, com o aluno aceitando maus-tratos em troca de aprovação.\"},{\"tema\":\"Ansiedade e desconforto ao assistir\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseadas\":\"\",\"exemplo_parafraseado\":\"Várias reviews relatam que a experiência foi angustiante e estressante, levando algumas pessoas a quererem desligar o filme ou a sentirem desconforto físico durante a exibição.\"},{\"tema\":\"Personagem principal desagradável e imaturo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é descrito como egoísta, infantil e pouco interessante, com atitudes que incomodam, como tratar mal a namorada e desprezar as conquistas dos outros.\"},{\"tema\":\"Exaltação da masculinidade tóxica\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é acusado de ser uma obra sobre homens para homens, com poucas figuras femininas relevantes e uma visão de paixão que glorifica a obsessão e a validação masculina.\"},{\"tema\":\"Ritmo repetitivo e cansativo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas consideram a narrativa monótona, com sequências prolongadas de ensaios e sofrimento que se tornam enfadonhas e pouco envolventes ao longo da projeção.\"},{\"tema\":\"Superestimado e sem profundidade\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews afirmam que o filme não corresponde ao hype, soando previsível e raso, com uma mensagem banal sobre sacrifício em nome do sucesso que não se sustenta.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o incômodo com a relação abusiva entre professor e aluno, a caracterização desagradável do protagonista e a sensação de ansiedade provocada pela obra. Este recorte também aponta cansaço com o ritmo repetitivo e a percepção de que o filme é superestimado e pouco profundo em sua mensagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6711,
+    "completion_tokens": 642
+   },
+   "ts": "2027-01-01T09:27:05+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "463acdc0d24d6f5df8075300b458f2c0e26d54539abdf045d326ee25a66cfd0b",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Relação abusiva entre professor e aluno\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a dinâmica central como um exercício de sadismo normalizado, em que o mentor humilha e agride fisicamente o aluno e a narrativa parece validar esse método em vez de criticá-lo.\"},{\"tema\":\"Ansiedade e desconforto ao assistir\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores relatam que o filme provoca tensão e mal-estar constantes, chegando a compará-lo a um filme de terror e a dizer que precisaram pausar ou desligar a exibição.\"},{\"tema\":\"Personagens e protagonista desagradáveis\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam que o protagonista soa infantil, convencido e egoísta, enquanto o professor é visto como manipulador e cruel, tornando difícil torcer por qualquer um deles.\"},{\"tema\":\"Mensagem problemática sobre sofrimento e sucesso\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona a ideia de que a grandeza exige sofrimento e abuso, considerando a moral do filme rasa, previsível e até perigosa ao romantizar a destruição pessoal.\"},{\"tema\":\"Ritmo repetitivo e cansativo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a experiência como monótona, com sequências prolongadas de ensaio e bateria que tornam a projeção arrastada e pouco envolvente.\"},{\"tema\":\"Expectativa frustrada e exagero na recepção\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores dizem que criaram expectativas altas diante do entusiasmo alheio e saíram decepcionados, achando a obra superestimada e sem a profundidade anunciada.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na relação abusiva entre mentor e aluno, no desconforto provocado pela tensão constante e na percepção de que o filme romantiza o sofrimento em nome da excelência. Também aparece a sensação de que a obra é superestimada e arrastada, mesmo quando se reconhece a qualidade das atuações.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6838,
+    "completion_tokens": 640
+   },
+   "ts": "2027-01-01T09:27:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

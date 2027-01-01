@@ -1,0 +1,116 @@
+{
+ "id": "satantango__medianas__n",
+ "slug": "satantango",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "7177e8b9d21191b218de384913712b6e3e03f2ae68182c865cf6ee6324183439",
+ "entrada_sha256": "b9b7f0086782983edc384bd63a4b2471be1d54ecd2a0d90d8f5f203d197498aa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 31,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se arrasta por mais de sete horas e que os planos longos se prolongam além do necessário, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se arrasta por mais de sete horas e que os planos longos se prolongam além do necessário, tornando a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição visual",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem critica a duração, espectadores elogiam os enquadramentos em preto e branco, os planos-sequência e a força visual das imagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre quem critica a duração, muitos elogiam os enquadramentos em preto e branco, os planos-sequência e a força visual das imagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crueldade contra animais",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Um número relevante de reviews condena uma sequência envolvendo maus-tratos a um animal, considerando-a gratuita e difícil de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e niilismo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma experiência sufocante e desoladora, marcada por um tom de decadência e desesperança.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora repetitiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reclamam da repetição do acordeão ao longo de toda a obra, chegando a incomodar pela monotonia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e roteiro pouco desenvolvidos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews sentem que os personagens são tratados de forma simbólica e que o enredo se dispersa, sem aprofundar quem são.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews sentem que os personagens são tratados de forma simbólica e que o enredo se dispersa, sem aprofundar quem são.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam uma tensão entre a força visual do filme e o desgaste imposto pela duração e pelo ritmo arrastado. Este grupo destaca ainda desconforto com a cena de crueldade animal e com a trilha repetitiva, o que limita o entusiasmo mesmo diante do reconhecimento técnico.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "7177e8b9d21191b218de384913712b6e3e03f2ae68182c865cf6ee6324183439",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":31,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se arrasta por mais de sete horas e que os planos longos se prolongam além do necessário, tornando a experiência cansativa.\"},{\"tema\":\"Fotografia e composição visual\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem critica a duração, muitos elogiam os enquadramentos em preto e branco, os planos-sequência e a força visual das imagens.\"},{\"tema\":\"Crueldade contra animais\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Um número relevante de reviews condena uma sequência envolvendo maus-tratos a um animal, considerando-a gratuita e difícil de assistir.\"},{\"tema\":\"Atmosfera sombria e niilismo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma experiência sufocante e desoladora, marcada por um tom de decadência e desesperança.\"},{\"tema\":\"Trilha sonora repetitiva\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reclamam da repetição do acordeão ao longo de toda a obra, chegando a incomodar pela monotonia.\"},{\"tema\":\"Personagens e roteiro pouco desenvolvidos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews sentem que os personagens são tratados de forma simbólica e que o enredo se dispersa, sem aprofundar quem são.\"}],\"observacao_geral\":\"As reviews medianas apontam uma tensão entre a força visual do filme e o desgaste imposto pela duração e pelo ritmo arrastado. Este grupo destaca ainda desconforto com a cena de crueldade animal e com a trilha repetitiva, o que limita o entusiasmo mesmo diante do reconhecimento técnico.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11956,
+    "completion_tokens": 553
+   },
+   "ts": "2027-01-01T09:29:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

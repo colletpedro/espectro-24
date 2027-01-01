@@ -1,0 +1,116 @@
+{
+ "id": "the-brutalist__positivas__s",
+ "slug": "the-brutalist",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "dce6c4deea37c8a7498714d32a1b69b4f8bda6518797f8c66fe98e0675579cc2",
+ "entrada_sha256": "bc3ee8d30c12d47281c824629fee6a9578e3bcbae00844806c1b68ec497df5e5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Adrien Brody",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a performance do protagonista como o maior trunfo do filme, elogiando a intensidade emocional e a fisicalidade com que ele constrói um personagem complexo e marcado pelo trauma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a performance do protagonista como o maior trunfo do filme, elogiando a intensidade emocional e a fisicalidade com que ele constrói um personagem complexo e marcado pelo trauma.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual é exaltada, com elogios ao formato de captura usado, às cores e à textura de película que recriam com autenticidade a época retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade visual é frequentemente exaltada, com elogios ao formato de captura usado, às cores e à textura de película que recriam com autenticidade a época retratada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo debate o tempo de projeção: espectadores afirmam que as mais de três horas passam sem que se sinta o peso, enquanto outros consideram que a extensão não é totalmente justificada pela história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo debate o tempo de projeção: muitos afirmam que as mais de três horas passam sem que se sinta o peso, enquanto outros consideram que a extensão não é totalmente justificada pela história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é apontada como um dos pontos altos, com menções à sua capacidade de criar tensão e de acompanhar as mudanças de tom ao longo da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao sonho americano",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a forma como o filme disseca a promessa do sonho americano, expondo a exploração e as relações de poder que atingem o imigrante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e epílogo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho divide opiniões dentro deste grupo: parte considera a conclusão apressada ou insatisfatória, enquanto outra parte a vê como um encerramento coerente e emocionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atuação de Adrien Brody, a fotografia e a trilha sonora como os grandes trunfos do filme, além de elogiarem a crítica ao sonho americano. Este grupo se divide quanto à duração e ao desfecho, com elogios à ambição e à escala da obra convivendo com ressalvas pontuais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "dce6c4deea37c8a7498714d32a1b69b4f8bda6518797f8c66fe98e0675579cc2",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Atuação de Adrien Brody\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a performance do protagonista como o maior trunfo do filme, elogiando a intensidade emocional e a fisicalidade com que ele constrói um personagem complexo e marcado pelo trauma.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual é frequentemente exaltada, com elogios ao formato de captura usado, às cores e à textura de película que recriam com autenticidade a época retratada.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo debate o tempo de projeção: muitos afirmam que as mais de três horas passam sem que se sinta o peso, enquanto outros consideram que a extensão não é totalmente justificada pela história.\"},{\"tema\":\"Trilha sonora\",\"mencoes_aproximadas\":8,\"n_reviews_parafraseadas\":40,\"exemplo_parafraseado\":\"A música é apontada como um dos pontos altos, com menções à sua capacidade de criar tensão e de acompanhar as mudanças de tom ao longo da narrativa.\"},{\"tema\":\"Crítica ao sonho americano\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o filme disseca a promessa do sonho americano, expondo a exploração e as relações de poder que atingem o imigrante.\"},{\"tema\":\"Final e epílogo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide opiniões dentro deste grupo: parte considera a conclusão apressada ou insatisfatória, enquanto outra parte a vê como um encerramento coerente e emocionante.\"}],\"observacao_geral\":\"As reviews positivas destacam a atuação de Adrien Brody, a fotografia e a trilha sonora como os grandes trunfos do filme, além de elogiarem a crítica ao sonho americano. Este grupo se divide quanto à duração e ao desfecho, com elogios à ambição e à escala da obra convivendo com ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9855,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:29:51+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

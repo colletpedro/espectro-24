@@ -1,0 +1,131 @@
+{
+ "id": "eighth-grade__medianas__o",
+ "slug": "eighth-grade",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "874a854b11f6cb6a4cccc994e9b7e2ac37059fde0987218d4d749f2911554e53",
+ "entrada_sha256": "cf5829cee1ccdcba5514e9d907355eca84d66a1752d0206df7065022113b4678",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:21+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Vergonha alheia e desconforto",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As pessoas descrevem a experiência de assistir como profundamente desconfortável, com vontade de pausar ou desviar o olhar diante de situações embaraçosas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Identificação nostálgica com a adolescência",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Quem assiste relata reconhecer na protagonista o próprio eu adolescente, revivendo a insegurança e a dificuldade de se encaixar daquela fase.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato realista do ensino fundamental",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por capturar de forma autêntica o comportamento de pré-adolescentes, incluindo o uso constante de celulares e a dinâmica social da escola.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e falta de envolvimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram a narrativa arrastada e pouco envolvente, sentindo que o tempo de tela se estende além do necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do público considera a narrativa arrastada e pouco envolvente, sentindo que o tempo de tela se estende além do necessário.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Elsie Fisher",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance da atriz principal é apontada como o grande sustentáculo do filme, trazendo autenticidade e sensibilidade ao papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação conturbada com o pai",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A maneira ríspida como a protagonista trata o pai gera incômodo em quem assiste, ainda que seja vista como parte da representação da fase.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como um retrato desconfortavelmente identificável da adolescência, dividindo-se entre quem valoriza a autenticidade e a atuação principal e quem reclama do ritmo arrastado e do excesso de cenas embaraçosas. Este grupo oscila entre o reconhecimento nostálgico e a frustração com escolhas de roteiro e montagem.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "874a854b11f6cb6a4cccc994e9b7e2ac37059fde0987218d4d749f2911554e53",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Vergonha alheia e identificação\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam desconforto e vergonha alheia constante ao assistir, ao mesmo tempo em que se reconhecem na experiência retratada.\"},{\"tema\":\"Retrato realista da adolescência\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas consideram a obra uma representação fiel e honesta do que é ser um pré-adolescente, com toda a insegurança e inadequação da fase.\"},{\"tema\":\"Ritmo lento e momentos entediantes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo afirma que o ritmo é arrastado e que certas passagens tornam a experiência cansativa, apesar dos pontos positivos.\"},{\"tema\":\"Atuação de Elsie Fisher\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance da protagonista é elogiada como o principal ponto forte, capaz de sustentar o interesse do espectador.\"},{\"tema\":\"Relação com o pai\",\"mencoes_aproximadas\":5,\"n_reviews_parafraseadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A dinâmica entre a garota e o pai divide opiniões: alguns se comovem com a figura paterna, enquanto outros criticam a forma ríspida como a filha o trata.\"},{\"tema\":\"Vídeos e monólogos redundantes\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As gravações e reflexões em voz alta da protagonista são vistas por alguns como excessivamente explicativas e repetitivas.\"}],\"observacao_geral\":\"As reviews medianas apontam uma experiência dividida: este grupo reconhece a autenticidade e a identificação proporcionadas pelo retrato da adolescência, mas critica o ritmo arrastado, o desconforto constante e recursos narrativos considerados redundantes.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6859,
+    "completion_tokens": 543
+   },
+   "ts": "2027-01-01T09:19:27+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "874a854b11f6cb6a4cccc994e9b7e2ac37059fde0987218d4d749f2911554e53",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Vergonha alheia e desconforto\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As pessoas descrevem a experiência de assistir como profundamente desconfortável, com vontade de pausar ou desviar o olhar diante de situações embaraçosas.\"},{\"tema\":\"Identificação nostálgica com a adolescência\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Quem assiste relata reconhecer na protagonista o próprio eu adolescente, revivendo a insegurança e a dificuldade de se encaixar daquela fase.\"},{\"tema\":\"Retrato realista do ensino fundamental\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é elogiado por capturar de forma autêntica o comportamento de pré-adolescentes, incluindo o uso constante de celulares e a dinâmica social da escola.\"},{\"tema\":\"Ritmo lento e falta de envolvimento\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do público considera a narrativa arrastada e pouco envolvente, sentindo que o tempo de tela se estende além do necessário.\"},{\"tema\":\"Atuação de Elsie Fisher\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance da atriz principal é apontada como o grande sustentáculo do filme, trazendo autenticidade e sensibilidade ao papel.\"},{\"tema\":\"Relação conturbada com o pai\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A maneira ríspida como a protagonista trata o pai gera incômodo em quem assiste, ainda que seja vista como parte da representação da fase.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como um retrato desconfortavelmente identificável da adolescência, dividindo-se entre quem valoriza a autenticidade e a atuação principal e quem reclama do ritmo arrastado e do excesso de cenas embaraçosas. Este grupo oscila entre o reconhecimento nostálgico e a frustração com escolhas de roteiro e montagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6986,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:19:31+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

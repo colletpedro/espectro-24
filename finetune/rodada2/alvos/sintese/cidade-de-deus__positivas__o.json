@@ -1,0 +1,131 @@
+{
+ "id": "cidade-de-deus__positivas__o",
+ "slug": "cidade-de-deus",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9e355de66a0df6aba91c8f499a6e9922c0f88c574d3d9dad510e550e9bc3f5e3",
+ "entrada_sha256": "a9d850f41afe637950492aa5b12e97d8556d04272696df52fa367590eec78fa2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:07+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e trabalho de câmera",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam a câmera na mão pela imersão realista e citam enquadramentos e transições marcantes como parte do impacto visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato cru e realista da violência",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam que o filme expõe a brutalidade sem glamourizar, tratando a violência como algo cotidiano e naturalizado no ambiente retratado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Ressaltam a autenticidade das atuações e o fato de parte do elenco ser formada por moradores locais, o que reforça a sensação de verdade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa não linear e entrelaçamento de histórias",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Admiram a estrutura fragmentada que conecta tramas e personagens sem que nenhuma linha pareça dispensável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Admiram a estrutura fragmentada que conecta várias tramas e personagens sem que nenhuma linha pareça dispensável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e montagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Falam de uma edição dinâmica que prende a atenção, embora parte do grupo considere o trecho inicial mais lento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Impacto emocional e tom de denúncia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Descrevem a obra como emocionante e perturbadora, capaz de permanecer na memória e de provocar reflexão sobre a realidade retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o apuro visual, a autenticidade do elenco e a força do retrato social, tratando o filme como uma experiência marcante. Este grupo também sinaliza ressalvas pontuais quanto ao ritmo inicial, mas prevalece a percepção de uma obra tecnicamente ambiciosa e emocionalmente impactante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9e355de66a0df6aba91c8f499a6e9922c0f88c574d3d9dad510e550e9bc3f5e3",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Retrato realista da favela e da violência\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma crua e autêntica com que o filme expõe a realidade da violência e da pobreza nas favelas, sem romantizar nem usar isso apenas como choque.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enaltece as atuações, destacando especialmente que boa parte do elenco era formada por moradores locais sem experiência, o que reforça a autenticidade das performances.\"},{\"tema\":\"Fotografia e trabalho de câmera\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a câmera na mão são muito citadas como recursos que criam imersão e dão à obra um poder visual marcante.\"},{\"tema\":\"Estrutura narrativa não cronológica\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a forma não linear de contar a história e como os diversos núcleos e personagens se conectam de maneira coesa ao longo do filme.\"},{\"tema\":\"Ritmo e montagem\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo frenético e a edição dinâmica são apontados como pontos fortes, prendendo a atenção do espectador do começo ao fim.\"},{\"tema\":\"Base em fatos reais e impacto emocional\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O fato de o filme se inspirar em histórias reais causa forte impacto neste grupo, que o descreve como uma obra comovente e marcante.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo o retrato realista da favela e da violência, as atuações autênticas, a fotografia imersiva e a narrativa não linear bem amarrada. Este grupo trata a obra como uma experiência cinematográfica impactante e marcante, ainda que algumas ressalvas pontuais sobre ritmo ou expectativa apareçam.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5625,
+    "completion_tokens": 581
+   },
+   "ts": "2027-01-01T09:18:12+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "9e355de66a0df6aba91c8f499a6e9922c0f88c574d3d9dad510e550e9bc3f5e3",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e trabalho de câmera\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam a câmera na mão pela imersão realista e citam enquadramentos e transições marcantes como parte do impacto visual.\"},{\"tema\":\"Retrato cru e realista da violência\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam que o filme expõe a brutalidade sem glamourizar, tratando a violência como algo cotidiano e naturalizado no ambiente retratado.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Ressaltam a autenticidade das atuações e o fato de parte do elenco ser formada por moradores locais, o que reforça a sensação de verdade.\"},{\"tema\":\"Narrativa não linear e entrelaçamento de histórias\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Admiram a estrutura fragmentada que conecta várias tramas e personagens sem que nenhuma linha pareça dispensável.\"},{\"tema\":\"Ritmo e montagem\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Falam de uma edição dinâmica que prende a atenção, embora parte do grupo considere o trecho inicial mais lento.\"},{\"tema\":\"Impacto emocional e tom de denúncia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Descrevem a obra como emocionante e perturbadora, capaz de permanecer na memória e de provocar reflexão sobre a realidade retratada.\"}],\"observacao_geral\":\"As reviews positivas destacam o apuro visual, a autenticidade do elenco e a força do retrato social, tratando o filme como uma experiência marcante. Este grupo também sinaliza ressalvas pontuais quanto ao ritmo inicial, mas prevalece a percepção de uma obra tecnicamente ambiciosa e emocionalmente impactante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5752,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:18:16+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

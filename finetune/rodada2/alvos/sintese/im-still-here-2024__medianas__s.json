@@ -1,0 +1,146 @@
+{
+ "id": "im-still-here-2024__medianas__s",
+ "slug": "im-still-here-2024",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "d65f5d5d4486fa0f1ed2abf957118056fd2d64c4f083dc806870d415d5f672fe",
+ "entrada_sha256": "328b8787234db031ee763c1eb08753e6f671cc25d912b1f4b935fb7ad120ec91",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:54+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se arrasta em pausas longas e se estende além do necessário, fazendo a espera pelo fim competir com a própria história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se arrasta em pausas longas e se estende além do necessário, fazendo a espera pelo fim competir com a própria história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Fernanda Torres",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O destaque recorrente é o trabalho contido de Fernanda Torres, visto como o que sustenta o filme e transmite emoção mesmo quando o restante não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Abordagem política considerada rasa",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a opção de tratar a ditadura de forma contida e genérica, dizendo que o filme evita se aprofundar no que o regime teve de monstruoso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Foco excessivo no drama familiar",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews sentem que o foco recai sobre uma família de classe média e deixa de lado outras perspectivas e vítimas do período.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews sentem que o foco recai sobre uma família de classe média e deixa de lado outras perspectivas e vítimas do período.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cansaço do tema ditadura militar",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que o cinema brasileiro retorna sempre ao mesmo assunto e defenda que outras facetas do país sejam retratadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere que o cinema brasileiro retorna sempre ao mesmo assunto e defenda que outras facetas do país sejam retratadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção contida e impacto morno",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo reconhecem a competência técnica, mas diz que não chegou a se envolver emocionalmente ou que o filme soou superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo reconhece a competência técnica, mas diz que não chegou a se envolver emocionalmente ou que o filme soou superficial.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação de Fernanda Torres e o cuidado técnico, mas criticam o ritmo arrastado, a abordagem política evasiva e o foco restrito ao drama familiar. Este grupo parece dividido entre reconhecer a importância da obra e sentir que ela não se aprofunda nem emociona.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "d65f5d5d4486fa0f1ed2abf957118056fd2d64c4f083dc806870d415d5f672fe",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\":Ritmo\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado:\":\"Várias reviews apontam lentidão e arrasto, com trechos monótonos e uma sensação de que o filme se estende além do necessário.\"},{\"tema:\":\"Foco limitado na ditadura e pouca profundidade política\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado:\":\"Parte do grupo critica que o filme é apolítico ou superficial ao tratar do regime, priorizando o drama familiar em vez de uma abordagem mais ampla e crítica.\"},{\"tema:\":\"Atuação de Fernanda Torres\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado:\":\"A atuação da protagonista é elogiada por sua sutileza e força, sendo apontada como o principal ponto alto mesmo por quem não se envolveu com o restante.\"},{\"tema:\":\"Frieza emocional e falta de conexão\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado:\":\"Algumas reviews relatam que, apesar da tragédia real, o filme não conseguiu emocioná-las, deixando uma sensação de distância em relação aos personagens.\"},{\"tema:\":\"Formulaico e apelativo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado:\":\"Há críticas a um tom excessivamente piegas e ao uso de um molde de drama estadunidense, com momentos que soam manipuladores.\"},{\"tema:\":\"Cansaço do tema ditadura militar\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado:\":\"Algumas reviews defendem que o cinema brasileiro já explorou demais esse período e pedem mais diversidade temática.\"}],\"observacao_geral:\":\"As reviews medianas se dividem entre elogios à atuação de Fernanda Torres e à qualidade técnica, de um lado, e críticas ao ritmo lento, à abordagem política contida e à falta de envolvimento emocional, de outro. Este grupo também demonstra certo cansaço com a repetição do tema da ditadura no cinema nacional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8008,
+    "completion_tokens": 571
+   },
+   "ts": "2027-01-01T09:28:59+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "d65f5d5d4486fa0f1ed2abf957118056fd2d64c4f083dc806870d415d5f672fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se arrasta em pausas longas e se estende além do necessário, fazendo a espera pelo fim competir com a própria história.\"},{\"tema\":\"Atuação de Fernanda Torres\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O destaque recorrente é o trabalho contido de Fernanda Torres, visto como o que sustenta o filme e transmite emoção mesmo quando o restante não convence.\"},{\"tema\":\"Abordagem política considerada rasa\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a opção de tratar a ditadura de forma contida e genérica, dizendo que o filme evita se aprofundar no que o regime teve de monstruoso.\"},{\"tema\":\"Foco excessivo no drama familiar\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews sentem que o foco recai sobre uma família de classe média e deixa de lado outras perspectivas e vítimas do período.\"},{\"tema\":\"Cansaço do tema ditadura militar\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere que o cinema brasileiro retorna sempre ao mesmo assunto e defenda que outras facetas do país sejam retratadas.\"},{\"tema\":\"Emoção contida e impacto morno\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo reconhece a competência técnica, mas diz que não chegou a se envolver emocionalmente ou que o filme soou superficial.\"}],\"observacao_geral\":\"As reviews medianas destacam a atuação de Fernanda Torres e o cuidado técnico, mas criticam o ritmo arrastado, a abordagem política evasiva e o foco restrito ao drama familiar. Este grupo parece dividido entre reconhecer a importância da obra e sentir que ela não se aprofunda nem emociona.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8008,
+    "completion_tokens": 557
+   },
+   "ts": "2027-01-01T09:29:04+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "d65f5d5d4486fa0f1ed2abf957118056fd2d64c4f083dc806870d415d5f672fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado e a longa duração fazem a atenção se dispersar, com trechos que parecem se estender além do necessário.\"},{\"tema\":\"Foco excessivo no drama familiar em detrimento do contexto político\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra se concentra no núcleo familiar e deixa de lado uma abordagem mais ampla do regime, tratando o pano de fundo político de forma superficial.\"},{\"tema\":\"Atuação de Fernanda Torres\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação da protagonista é elogiada por sua contenção e pela força silenciosa que empresta à personagem.\"},{\"tema\":\"Fotografia e ambientação de época\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A reconstrução do período e a fotografia são apontadas como pontos fortes, com destaque para a casa que ganha presença própria.\"},{\"tema\":\"Abordagem considerada covarde ou apolítica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto evita se posicionar com firmeza sobre a repressão, soando morno diante da gravidade do que retrata.\"},{\"tema\":\"Frieza emocional e falta de conexão\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar da temática pesada, o filme não consegue envolver emocionalmente parte do público, que acompanha a história à distância.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente cuidado, com atuações e reconstrução de época elogiadas, mas criticam o ritmo arrastado, a duração e o que consideram um tratamento apolítico e superficial do contexto histórico. Este grupo destaca ainda que o foco no núcleo familiar, embora renda momentos fortes, resulta em distanciamento emocional para parte dos espectadores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8135,
+    "completion_tokens": 566
+   },
+   "ts": "2027-01-01T09:29:09+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

@@ -1,0 +1,116 @@
+{
+ "id": "pinocchio-2022__negativas__o",
+ "slug": "pinocchio-2022",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e6d0bbb61f91e5034a37762ac0571171dcb862163b5699f80c33c6bcb44c82c0",
+ "entrada_sha256": "fce10abd8cb651ec0d734dbe81eebfd09be9afa1364481c7f18513f648b8e0d7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:09+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de alma e artificialidade",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o filme como oco e sem vida, um produto calculado que troca o encanto do original por superfícies digitais polidas e frias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Remake desnecessário e comercial",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas questionam por que refilmar algo que já funcionava, enxergando a produção apenas como exploração de marca e nostalgia sem razão artística.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas questionam por que refilmar algo que já funcionava, enxergando a produção apenas como exploração de marca e nostalgia sem razão artística.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "CGI e visual ruins",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os efeitos digitais são apontados como feios e inquietantes, com personagens e cenários que parecem plástico e afastam qualquer sensação de realidade ou magia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo reclama que o filme se arrasta e entedia, levando o espectador a esperar ansiosamente pelo fim em vez de se envolver com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Tom Hanks",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A interpretação de Hanks é vista como exagerada e constrangedora, com um sotaque instável que não convence nem humaniza o personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Perda do charme e da emoção do original",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que a nova versão reproduz cenas do clássico sem recuperar o humor, o assombro e a emoção que davam personalidade à animação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem um remake vazio, artificial e comercialmente motivado, que perde o encanto e a emoção do original. Este recorte destaca sobretudo a falta de alma, o CGI pouco convincente e o tédio como os pontos mais criticados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e6d0bbb61f91e5034a37762ac0571171dcb862163b5699f80c33c6bcb44c82c0",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Falta de alma e artificialidade\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o filme como oco e sem vida, um produto calculado que troca o encanto do original por superfícies digitais polidas e frias.\"},{\"tema\":\"Remake desnecessário e comercial\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas questionam por que refilmar algo que já funcionava, enxergando a produção apenas como exploração de marca e nostalgia sem razão artística.\"},{\"tema\":\"CGI e visual ruins\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os efeitos digitais são apontados como feios e inquietantes, com personagens e cenários que parecem plástico e afastam qualquer sensação de realidade ou magia.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reclama que o filme se arrasta e entedia, levando o espectador a esperar ansiosamente pelo fim em vez de se envolver com a história.\"},{\"tema\":\"Atuação de Tom Hanks\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação de Hanks é vista como exagerada e constrangedora, com um sotaque instável que não convence nem humaniza o personagem.\"},{\"tema\":\"Perda do charme e da emoção do original\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam que a nova versão reproduz cenas do clássico sem recuperar o humor, o assombro e a emoção que davam personalidade à animação.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem um remake vazio, artificial e comercialmente motivado, que perde o encanto e a emoção do original. Este recorte destaca sobretudo a falta de alma, o CGI pouco convincente e o tédio como os pontos mais criticados.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 14320,
+    "completion_tokens": 565
+   },
+   "ts": "2027-01-01T09:23:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "inception__medianas__o",
+ "slug": "inception",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7f08837f45c6bab5ab49b205d72b1bc5d6e024fb79907ece77b5a3b8511535ef",
+ "entrada_sha256": "e7c010ad993735f5c1c17afb87e9d257f6a97b432c1b8ebeb448ad8ba0bfbca4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:37+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Complexidade e explicação excessiva do enredo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que o filme passa tempo demais explicando suas próprias regras por meio de diálogos expositivos, tornando a trama confusa e difícil de acompanhar; parte do grupo relata ter precisado de material externo para entender o que acontecia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ritmo arrastado e cansaço na experiência",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a narrativa como cansativa e alongada, com trechos em que a atenção se dispersa e a vontade é de que o filme termine logo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ideia original mal aproveitada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem uma premissa criativa e promissora, mas consideram que a execução não explora todo o potencial do conceito de sonhos, soando burocrática e pouco imaginativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens pouco desenvolvidos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a falta de profundidade dos personagens coadjuvantes e o fato de o arco do protagonista não gerar envolvimento emocional, apesar do bom elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e trilha como pontos altos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a fotografia, os efeitos e a trilha sonora, que sustentam a experiência mesmo quando o roteiro não prende.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fim ambíguo que divide o grupo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho aberto é visto como instigante por parte do grupo e previsível ou frustrante por outra parte, sendo o momento em que o filme mais gera reação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma obra com premissa criativa e forte apelo visual, mas que, para este grupo, se perde em explicações excessivas, ritmo cansativo e personagens pouco aprofundados. Este grupo destaca que o filme diverte em partes, porém fica longe do entusiasmo que esperava.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "7f08837f45c6bab5ab49b205d72b1bc5d6e024fb79907ece77b5a3b8511535ef",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"roteiro que se explica demais\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme gasta muito tempo com diálogo expositivo explicando suas próprias regras, em vez de deixar a história correr de forma natural.\"},{\"tema\":\"complexidade que afasta em vez de envolver\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo relata se sentir perdida ou entediada com a quantidade de camadas e regras, e comenta ter precisado de material externo para entender o que assistiu.\"},{\"tema\":\"conceito interessante e visual marcante\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas reconhecem a originalidade da premissa e elogiam a fotografia e os efeitos, mesmo quando a execução não as conquista.\"},{\"tema\":\"personagens pouco desenvolvidos e frios\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"É recorrente a observação de que a equipe funciona mais como peças de um plano do que como pessoas, e de que o drama pessoal do protagonista não gera envolvimento emocional.\"},{\"tema\":\"trilha sonora e som\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam a música de forma ambígua, ora elogiando seu impacto, ora considerando genérica, e há quem reclame da dificuldade de ouvir os diálogos.\"},{\"tema\":\"final ambíguo divide opiniões\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho em aberto é citado tanto como ponto alto quanto como confuso, com parte do grupo achando-o instigante e outra parte o considerando previsível ou frustrante.\"}],\"observacao_geral\":\"As reviews medianas reconhecem uma premissa criativa e um visual forte, mas criticam sobretudo o excesso de explicação e a complexidade que dificulta o envolvimento com a história e os personagens. Este grupo vê o filme como uma boa ideia executada de forma fria e cansativa, com o final ambíguo dividindo opiniões.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7783,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:20:42+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "7f08837f45c6bab5ab49b205d72b1bc5d6e024fb79907ece77b5a3b8511535ef",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Complexidade e explicação excessiva do enredo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que o filme passa tempo demais explicando suas próprias regras por meio de diálogos expositivos, tornando a trama confusa e difícil de acompanhar; parte do grupo relata ter precisado de material externo para entender o que acontecia.\"},{\"tema\":\"Ritmo arrastado e cansaço na experiência\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a narrativa como cansativa e alongada, com trechos em que a atenção se dispersa e a vontade é de que o filme termine logo.\"},{\"tema\":\"Ideia original mal aproveitada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem uma premissa criativa e promissora, mas consideram que a execução não explora todo o potencial do conceito de sonhos, soando burocrática e pouco imaginativa.\"},{\"tema\":\"Elenco e personagens pouco desenvolvidos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a falta de profundidade dos personagens coadjuvantes e o fato de o arco do protagonista não gerar envolvimento emocional, apesar do bom elenco.\"},{\"tema\":\"Visual e trilha como pontos altos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a fotografia, os efeitos e a trilha sonora, que sustentam a experiência mesmo quando o roteiro não prende.\"},{\"tema\":\"Fim ambíguo que divide o grupo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho aberto é visto como instigante por parte do grupo e previsível ou frustrante por outra parte, sendo o momento em que o filme mais gera reação.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma obra com premissa criativa e forte apelo visual, mas que, para este grupo, se perde em explicações excessivas, ritmo cansativo e personagens pouco aprofundados. Este grupo destaca que o filme diverte em partes, porém fica longe do entusiasmo que esperava.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7910,
+    "completion_tokens": 621
+   },
+   "ts": "2027-01-01T09:20:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

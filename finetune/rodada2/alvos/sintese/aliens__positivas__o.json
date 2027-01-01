@@ -1,0 +1,116 @@
+{
+ "id": "aliens__positivas__o",
+ "slug": "aliens",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a685c2c63758bf04a4964a9d385713e4f60c6be80114518d32ab67bd4f66b84b",
+ "entrada_sha256": "7d62df1f6c641256ace12ef0404b17cc5a45cdd2b509229c3165361b32267ea7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:38+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ripley e o protagonismo feminino",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam Ripley como uma protagonista forte e carismática, considerada uma das grandes heroínas do cinema de ação, destacando sua determinação e sensibilidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam Ripley como uma protagonista forte e carismática, considerada uma das grandes heroínas do cinema de ação, destacando sua determinação e sensibilidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mudança de tom para ação",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo observa que o filme troca o horror claustrofóbico do original por uma abordagem mais voltada à ação, o que divide opiniões: espectadores acham a ação bem executada, outros sentem falta da tensão do primeiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo observa que o filme troca o horror claustrofóbico do original por uma abordagem mais voltada à ação, o que divide opiniões: alguns acham a ação bem executada, outros sentem falta da tensão do primeiro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o filme original",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam esta sequência ao primeiro filme, ora considerando-a superior em escala e entretenimento, ora apontando que o original tinha atmosfera mais marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews comparam esta sequência ao primeiro filme, ora considerando-a superior em escala e entretenimento, ora apontando que o original tinha atmosfera mais marcante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e design de produção",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a qualidade dos efeitos práticos e do design de produção, notando que envelheceram bem e impressionam até hoje.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco de apoio e personagens marcantes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam o elenco de apoio, especialmente os fuzileiros e a criança, como carismáticos e bem construídos dentro do conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Núcleo emocional da história",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo valorizam o lado emocional da narrativa, mencionando o vínculo entre personagens e o tratamento de temas como trauma e reconstrução pessoal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo valoriza o lado emocional da narrativa, mencionando o vínculo entre personagens e o tratamento de temas como trauma e reconstrução pessoal.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente o protagonismo de Ripley, a competência técnica dos efeitos e do design, e a transição para um registro mais de ação, frequentemente comparando o filme ao original. Este grupo se divide entre quem prefere a escala maior desta sequência e quem ainda valoriza mais a atmosfera do primeiro filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a685c2c63758bf04a4964a9d385713e4f60c6be80114518d32ab67bd4f66b84b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Ripley e o protagonismo feminino\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam Ripley como uma protagonista forte e carismática, considerada uma das grandes heroínas do cinema de ação, destacando sua determinação e sensibilidade.\"},{\"tema\":\"Mudança de tom para ação\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo observa que o filme troca o horror claustrofóbico do original por uma abordagem mais voltada à ação, o que divide opiniões: alguns acham a ação bem executada, outros sentem falta da tensão do primeiro.\"},{\"tema\":\"Comparação com o filme original\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews comparam esta sequência ao primeiro filme, ora considerando-a superior em escala e entretenimento, ora apontando que o original tinha atmosfera mais marcante.\"},{\"tema\":\"Efeitos práticos e design de produção\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a qualidade dos efeitos práticos e do design de produção, notando que envelheceram bem e impressionam até hoje.\"},{\"tema\":\"Elenco de apoio e personagens marcantes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam o elenco de apoio, especialmente os fuzileiros e a criança, como carismáticos e bem construídos dentro do conjunto.\"},{\"tema\":\"Núcleo emocional da história\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza o lado emocional da narrativa, mencionando o vínculo entre personagens e o tratamento de temas como trauma e reconstrução pessoal.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente o protagonismo de Ripley, a competência técnica dos efeitos e do design, e a transição para um registro mais de ação, frequentemente comparando o filme ao original. Este grupo se divide entre quem prefere a escala maior desta sequência e quem ainda valoriza mais a atmosfera do primeiro filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6221,
+    "completion_tokens": 579
+   },
+   "ts": "2027-01-01T09:16:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

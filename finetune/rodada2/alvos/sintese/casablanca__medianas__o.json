@@ -1,0 +1,116 @@
+{
+ "id": "casablanca__medianas__o",
+ "slug": "casablanca",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "06347d75ea73a46731bab87ce2aec9013424b62315a023b86a2777cec42b0ffb",
+ "entrada_sha256": "3c11c9af37785b0bfe87cfc28b340a5c6bf876b3f011f6c8146ecd1576aad628",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "romance pouco convincente",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que a história de amor central não as envolveu, soando morna, apressada ou difícil de levar a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas dizem que a história de amor central não as envolveu, soando morna, apressada ou difícil de levar a sério.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme demora a engatar, com trechos entediantes que só ganham força perto do encerramento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "expectativa frustrada pela fama do clássico",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews contam que esperavam um marco do cinema e saíram decepcionadas, achando a obra superestimada frente à reputação que carrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews contam que esperavam um marco do cinema e saíram decepcionadas, achando a obra superestimada frente à reputação que carrega.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "química entre os protagonistas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comentam que não enxergaram conexão entre os dois protagonistas e que a atuação feminina não as cativou.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas comentam que não enxergaram conexão entre os dois protagonistas e que a atuação feminina não as cativou.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "contexto histórico e mensagem política",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo valorizam o pano de fundo da Segunda Guerra e a forma como o filme mistura o íntimo com o político, embora isso não baste para empolgá-las.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo valoriza o pano de fundo da Segunda Guerra e a forma como o filme mistura o íntimo com o político, embora isso não baste para empolgá-las.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desfecho e tratamento da personagem feminina",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas ao modo como o arco da protagonista é conduzido nos momentos finais, visto como mal resolvido e pouco autônomo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento da importância histórica e de momentos isolados marcantes, mas revelam distância emocional: o romance não convence e o ritmo é frequentemente sentido como arrastado. Este grupo destaca ainda a sensação de que a fama do clássico não se sustenta na experiência pessoal de assistir.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "06347d75ea73a46731bab87ce2aec9013424b62315a023b86a2777cec42b0ffb",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"romance pouco convincente\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que a história de amor central não as envolveu, soando morna, apressada ou difícil de levar a sério.\"},{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme demora a engatar, com trechos entediantes que só ganham força perto do encerramento.\"},{\"tema\":\"expectativa frustrada pela fama do clássico\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contam que esperavam um marco do cinema e saíram decepcionadas, achando a obra superestimada frente à reputação que carrega.\"},{\"tema\":\"química entre os protagonistas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas comentam que não enxergaram conexão entre os dois protagonistas e que a atuação feminina não as cativou.\"},{\"tema\":\"contexto histórico e mensagem política\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza o pano de fundo da Segunda Guerra e a forma como o filme mistura o íntimo com o político, embora isso não baste para empolgá-las.\"},{\"tema\":\"desfecho e tratamento da personagem feminina\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas ao modo como o arco da protagonista é conduzido nos momentos finais, visto como mal resolvido e pouco autônomo.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento da importância histórica e de momentos isolados marcantes, mas revelam distância emocional: o romance não convence e o ritmo é frequentemente sentido como arrastado. Este grupo destaca ainda a sensação de que a fama do clássico não se sustenta na experiência pessoal de assistir.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5384,
+    "completion_tokens": 559
+   },
+   "ts": "2027-01-01T09:17:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

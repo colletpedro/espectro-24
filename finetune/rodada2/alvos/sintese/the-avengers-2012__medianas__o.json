@@ -1,0 +1,116 @@
+{
+ "id": "the-avengers-2012__medianas__o",
+ "slug": "the-avengers-2012",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "770a12f523e9795aa563444282145fe7b62d4bafe2dca7a1a437e9ce7c4d53f4",
+ "entrada_sha256": "aefd71e6289bd74d404e12eba91333fc9a7917327071bb950b48e4c4b42e5985",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo demais, com uma primeira metade morna e trechos que se estendem sem necessidade, embora a ação da parte final costume ser vista como mais envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme longo demais, com uma primeira metade morna e trechos que se estendem sem necessidade, embora a ação da parte final costume ser vista como mais envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro simples e previsível",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a história como direta e fácil de prever, com acontecimentos que parecem encaixados à força em vez de surgirem de forma natural.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e diálogos datados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam piadas e falas que soam forçadas ou infantis, com um tom que hoje parece mais constrangedor do que engraçado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais envelhecidos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A computação gráfica é vista como irregular, alternando momentos bons com cenas que parecem artificiais ou desatualizadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e química do grupo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo elogiam a caracterização dos heróis e a forma como personalidades distintas convergem para um objetivo comum, enquanto outros acham as brigas entre eles irritantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo elogia a caracterização dos heróis e a forma como personalidades distintas convergem para um objetivo comum, enquanto outros acham as brigas entre eles irritantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão aquém do esperado",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Loki é descrito como um antagonista mediano, cujas motivações parecem rasas e cuja presença rende menos do que se poderia esperar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas enxergam o filme como uma diversão razoável, mas cheia de defeitos: ritmo arrastado, roteiro previsível e humor datado pesam mais do que os bons momentos de ação e a química do elenco. Este grupo reconhece o valor histórico e nostálgico da obra, mas reluta em chamá-la de grande cinema.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "770a12f523e9795aa563444282145fe7b62d4bafe2dca7a1a437e9ce7c4d53f4",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais, com uma primeira metade morna e trechos que se estendem sem necessidade, embora a ação da parte final costume ser vista como mais envolvente.\"},{\"tema\":\"Roteiro simples e previsível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a história como direta e fácil de prever, com acontecimentos que parecem encaixados à força em vez de surgirem de forma natural.\"},{\"tema\":\"Humor e diálogos datados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam piadas e falas que soam forçadas ou infantis, com um tom que hoje parece mais constrangedor do que engraçado.\"},{\"tema\":\"Efeitos visuais envelhecidos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A computação gráfica é vista como irregular, alternando momentos bons com cenas que parecem artificiais ou desatualizadas.\"},{\"tema\":\"Personagens e química do grupo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo elogia a caracterização dos heróis e a forma como personalidades distintas convergem para um objetivo comum, enquanto outros acham as brigas entre eles irritantes.\"},{\"tema\":\"Vilão aquém do esperado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Loki é descrito como um antagonista mediano, cujas motivações parecem rasas e cuja presença rende menos do que se poderia esperar.\"}],\"observacao_geral\":\"As reviews medianas enxergam o filme como uma diversão razoável, mas cheia de defeitos: ritmo arrastado, roteiro previsível e humor datado pesam mais do que os bons momentos de ação e a química do elenco. Este grupo reconhece o valor histórico e nostálgico da obra, mas reluta em chamá-la de grande cinema.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5229,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:24:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

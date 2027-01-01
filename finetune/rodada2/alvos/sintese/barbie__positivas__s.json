@@ -1,0 +1,116 @@
+{
+ "id": "barbie__positivas__s",
+ "slug": "barbie",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "108c2f7d46b217f00a857c4c51c6ccf6f29e199bf04f7ffefece52c993426730",
+ "entrada_sha256": "ce3318e36e00d1c73bed205f3337afad3f2f4e59ec376af2111f112ba451343d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:44+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a performance do elenco, com destaque para a dupla principal e para o ator que interpreta Ken, considerado por espectadores o grande roubo de cena, além de menções ao talento cômico do conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a performance do elenco, com destaque para a dupla principal e para o ator que interpreta Ken, considerado por muitos o grande roubo de cena, além de menções ao talento cômico do conjunto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e diversão",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tom cômico é amplamente exaltado: o grupo descreve o filme como engraçado do início ao fim, com piadas afiadas e um clima leve que torna a sessão uma experiência divertida e prazerosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem feminista e temas de humanidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme carrega uma mensagem sobre o papel da mulher na sociedade e reflexões sobre humanidade, ainda que reviews considerem essa abordagem mais superficial do que profunda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme carrega uma mensagem sobre o papel da mulher na sociedade e reflexões sobre humanidade, ainda que algumas considerem essa abordagem mais superficial do que profunda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e roteiro de Greta Gerwig",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A diretora é bastante celebrada por seu estilo e por conduzir um projeto de grande marca sem perder suas marcas autorais, sendo vista como uma voz forte e talentosa do cinema atual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual, figurino e trilha sonora",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a construção visual colorida, os cenários detalhados, o figurino caprichado e a trilha sonora marcante, itens citados como pontos altos da produção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo elogia a construção visual colorida, os cenários detalhados, o figurino caprichado e a trilha sonora marcante, itens frequentemente citados como pontos altos da produção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e nostalgia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam terem se emocionado ou chorado, mencionando a ligação afetiva com a infância e a sensação de empoderamento proporcionada pelo filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relatam terem se emocionado ou chorado, mencionando a ligação afetiva com a infância e a sensação de empoderamento proporcionada pelo filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente o humor, as atuações do elenco e a mensagem feminista, além do visual colorido e da direção de Greta Gerwig. Este grupo descreve o filme como uma experiência divertida e emocionalmente envolvente, ainda que algumas reviews apontem ressalvas pontuais sobre o roteiro.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "108c2f7d46b217f00a857c4c51c6ccf6f29e199bf04f7ffefece52c993426730",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a performance do elenco, com destaque para a dupla principal e para o ator que interpreta Ken, considerado por muitos o grande roubo de cena, além de menções ao talento cômico do conjunto.\"},{\"tema\":\"Humor e diversão\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tom cômico é amplamente exaltado: o grupo descreve o filme como engraçado do início ao fim, com piadas afiadas e um clima leve que torna a sessão uma experiência divertida e prazerosa.\"},{\"tema\":\"Mensagem feminista e temas de humanidade\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme carrega uma mensagem sobre o papel da mulher na sociedade e reflexões sobre humanidade, ainda que algumas considerem essa abordagem mais superficial do que profunda.\"},{\"tema\":\"Direção e roteiro de Greta Gerwig\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A diretora é bastante celebrada por seu estilo e por conduzir um projeto de grande marca sem perder suas marcas autorais, sendo vista como uma voz forte e talentosa do cinema atual.\"},{\"tema\":\"Visual, figurino e trilha sonora\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a construção visual colorida, os cenários detalhados, o figurino caprichado e a trilha sonora marcante, itens frequentemente citados como pontos altos da produção.\"},{\"tema\":\"Carga emocional e nostalgia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews relatam terem se emocionado ou chorado, mencionando a ligação afetiva com a infância e a sensação de empoderamento proporcionada pelo filme.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente o humor, as atuações do elenco e a mensagem feminista, além do visual colorido e da direção de Greta Gerwig. Este grupo descreve o filme como uma experiência divertida e emocionalmente envolvente, ainda que algumas reviews apontem ressalvas pontuais sobre o roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7386,
+    "completion_tokens": 628
+   },
+   "ts": "2027-01-01T09:27:49+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

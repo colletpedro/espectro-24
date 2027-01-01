@@ -1,0 +1,116 @@
+{
+ "id": "gravity-2013__medianas__s",
+ "slug": "gravity-2013",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "521bef7028c10fa4bc3d98b8864ec48901fcd8ecadfa5782e17e815f70345ff7",
+ "entrada_sha256": "7f798bea1a6bc68f44520bdf38fa6208e8344e152b9188c5a0e0212ca2ca1732",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro fraco e furos de lógica",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história deixa a desejar, com situações pouco críveis e momentos frustrantes que não se sustentam diante do espetáculo visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história deixa a desejar, com situações pouco críveis e momentos frustrantes que não se sustentam diante do espetáculo visual.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e efeitos visuais impressionantes",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a qualidade técnica da imagem, dos efeitos e dos planos longos, ainda que isso não baste para sustentar o filme sozinho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falta de conexão emocional com a personagem",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas destacam que a protagonista não foi desenvolvida o suficiente para gerar envolvimento, deixando o arco emocional distante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e tédio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo relatam que o filme perde força ao longo da projeção e que a atenção se dispersa em certos trechos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo relata que o filme perde força ao longo da projeção e que a atenção se dispersa em certos trechos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "implausibilidade científica",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam escolhas que contrariam leis da física e momentos fisicamente inverossímeis, o que tira a credibilidade da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam escolhas que contrariam leis da física e momentos fisicamente inverossímeis, o que tira a credibilidade da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "excesso de discursos e metáfora óbvia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que os monólogos e a mensagem sobre recomeço soam forçados e explicados de forma demasiadamente direta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere que os monólogos e a mensagem sobre recomeço soam forçados e explicados de forma demasiadamente direta.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um grupo que reconhece o espetáculo visual e a competência técnica do filme, mas critica o roteiro, a falta de conexão emocional com a protagonista e a implausibilidade de várias situações. Este grupo destaca que o aspecto técnico não compensa os problemas de escrita e ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "521bef7028c10fa4bc3d98b8864ec48901fcd8ecadfa5782e17e815f70345ff7",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"roteiro fraco e furos de lógica\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a história deixa a desejar, com situações pouco críveis e momentos frustrantes que não se sustentam diante do espetáculo visual.\"},{\"tema\":\"fotografia e efeitos visuais impressionantes\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a qualidade técnica da imagem, dos efeitos e dos planos longos, ainda que isso não baste para sustentar o filme sozinho.\"},{\"tema\":\"falta de conexão emocional com a personagem\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam que a protagonista não foi desenvolvida o suficiente para gerar envolvimento, deixando o arco emocional distante.\"},{\"tema\":\"ritmo arrastado e tédio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo relata que o filme perde força ao longo da projeção e que a atenção se dispersa em certos trechos.\"},{\"tema\":\"implausibilidade científica\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam escolhas que contrariam leis da física e momentos fisicamente inverossímeis, o que tira a credibilidade da experiência.\"},{\"tema\":\"excesso de discursos e metáfora óbvia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere que os monólogos e a mensagem sobre recomeço soam forçados e explicados de forma demasiadamente direta.\"}],\"observacao_geral\":\"As reviews medianas apontam um grupo que reconhece o espetáculo visual e a competência técnica do filme, mas critica o roteiro, a falta de conexão emocional com a protagonista e a implausibilidade de várias situações. Este grupo destaca que o aspecto técnico não compensa os problemas de escrita e ritmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5261,
+    "completion_tokens": 561
+   },
+   "ts": "2027-01-01T09:28:44+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

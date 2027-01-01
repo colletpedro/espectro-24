@@ -1,0 +1,116 @@
+{
+ "id": "uncut-gems__medianas__o",
+ "slug": "uncut-gems",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b5155f0accd75fcc26c641b3e3e19f7188607f7f8daca5dcbfd1a9725b2fc052",
+ "entrada_sha256": "e3a01c5c3875a244dfbd4d9f8230ebc0eec53e70faf5d608fe3c46527252c41a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:55+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "caos e diálogos sobrepostos",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam uma experiência exaustiva com falas que se atropelam e barulho constante, descrevendo o estilo como nervoso e sufocante, ainda que reconheçam que isso seja proposital.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam uma experiência exaustiva com falas que se atropelam e barulho constante, descrevendo o estilo como nervoso e sufocante, ainda que reconheçam que isso seja proposital.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "dificuldade de conexão com o protagonista",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o protagonista toma decisões erradas sem parar e que, por não haver alguém por quem torcer, fica difícil se envolver ou se importar com o que acontece com ele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e roteiro repetitivo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo demais, com a parte do meio se arrastando e uma sensação de que os mesmos pontos se repetem sem grande progressão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram o filme longo demais, com a parte do meio se arrastando e uma sensação de que os mesmos pontos se repetem sem grande progressão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desfecho como ponto alto",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que os minutos finais são a parte mais envolvente e que o desfecho surpreende, sendo o que eleva a nota de quem ficou morno no restante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews dizem que os minutos finais são a parte mais envolvente e que o desfecho surpreende, sendo o que eleva a nota de quem ficou morno no restante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Adam Sandler",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desempenho dramático do ator é bastante elogiado por este grupo, embora espectadores digam que não corresponde ao hype e que o restante do elenco não recebe o mesmo cuidado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desempenho dramático do ator é bastante elogiado por este grupo, embora alguns digam que não corresponde ao hype e que o restante do elenco não recebe o mesmo cuidado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tensão que divide opiniões",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo valorizam a tensão quase permanente criada pela direção, enquanto outra parte diz que o estresse provocado não se converteu em envolvimento real com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo valoriza a tensão quase permanente criada pela direção, enquanto outra parte diz que o estresse provocado não se converteu em envolvimento real com a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma experiência dividida: reconhecem a tensão, a atuação de Adam Sandler e o desfecho como pontos fortes, mas criticam o caos dos diálogos, a dificuldade de se conectar ao protagonista e um ritmo que se arrasta. Este grupo específico parece ter saído satisfeito apenas em parte, com vários relatos de que o estilo do filme simplesmente não combina com o que procuram.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b5155f0accd75fcc26c641b3e3e19f7188607f7f8daca5dcbfd1a9725b2fc052",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"caos e diálogos sobrepostos\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam uma experiência exaustiva com falas que se atropelam e barulho constante, descrevendo o estilo como nervoso e sufocante, ainda que reconheçam que isso seja proposital.\"},{\"tema\":\"dificuldade de conexão com o protagonista\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o protagonista toma decisões erradas sem parar e que, por não haver alguém por quem torcer, fica difícil se envolver ou se importar com o que acontece com ele.\"},{\"tema\":\"ritmo arrastado e roteiro repetitivo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas consideram o filme longo demais, com a parte do meio se arrastando e uma sensação de que os mesmos pontos se repetem sem grande progressão.\"},{\"tema\":\"desfecho como ponto alto\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews dizem que os minutos finais são a parte mais envolvente e que o desfecho surpreende, sendo o que eleva a nota de quem ficou morno no restante.\"},{\"tema\":\"atuação de Adam Sandler\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho dramático do ator é bastante elogiado por este grupo, embora alguns digam que não corresponde ao hype e que o restante do elenco não recebe o mesmo cuidado.\"},{\"tema\":\"tensão que divide opiniões\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza a tensão quase permanente criada pela direção, enquanto outra parte diz que o estresse provocado não se converteu em envolvimento real com a história.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida: reconhecem a tensão, a atuação de Adam Sandler e o desfecho como pontos fortes, mas criticam o caos dos diálogos, a dificuldade de se conectar ao protagonista e um ritmo que se arrasta. Este grupo específico parece ter saído satisfeito apenas em parte, com vários relatos de que o estilo do filme simplesmente não combina com o que procuram.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5323,
+    "completion_tokens": 641
+   },
+   "ts": "2027-01-01T09:27:00+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

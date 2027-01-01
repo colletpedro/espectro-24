@@ -1,0 +1,49 @@
+{
+ "id": "parasite-2019__negativas__o",
+ "slug": "parasite-2019",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f9ae49095307a9dab1ab401bde9b4318463221f596eb469a3518651d33d76616",
+ "entrada_sha256": "b04c301327052e5bc3e7755e96e2ba7b2e9767f901d138c48ba5334d27683712",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:56+00:00",
+ "estado": "sem_alvo",
+ "erros_anteriores": [],
+ "motivo": "resposta_quebrada",
+ "detalhe": "resposta quebrada duas vezes: menos de 6 temas",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "f9ae49095307a9dab1ab401bde9b4318463221f596eb469a3518651d33d76616",
+   "texto": "{\"bucket\":\": \"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4720,
+    "completion_tokens": 7
+   },
+   "ts": "2027-01-01T09:22:59+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "f9ae49095307a9dab1ab401bde9b4318463221f596eb469a3518651d33d76616",
+   "texto": "{\"bucket\":\":\",\",\":\",\",\"=\":\" , \"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4720,
+    "completion_tokens": 15
+   },
+   "ts": "2027-01-01T09:23:01+00:00",
+   "recusada": "menos de 6 temas"
+  }
+ ],
+ "n_chamadas": 2
+}

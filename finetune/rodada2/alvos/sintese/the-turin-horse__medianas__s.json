@@ -1,0 +1,131 @@
+{
+ "id": "the-turin-horse__medianas__s",
+ "slug": "the-turin-horse",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "359d7d1d097a99ae1b08fa8c19dd798aed11cf1affdd2d7c4f01c149038b53ec",
+ "entrada_sha256": "08980276b9953fb19d94282b70ce5952c99aded5566873e9d674dbc3281a1664",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:30:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o ritmo deliberadamente lento e a longa duração um teste de paciência, com planos que se estendem além do necessário e uma sensação de que o filme justificaria um tempo de tela menor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o ritmo deliberadamente lento e a longa duração um teste de paciência, com planos que se estendem além do necessário e uma sensação de que o filme justificaria um tempo de tela menor.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Repetição e monotonia da rotina",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a repetição mecânica das tarefas cotidianas é intencional, mas que, para espectadores, ela acaba por gerar tédio em vez de envolvimento, mesmo reconhecendo o propósito por trás da escolha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que a repetição mecânica das tarefas cotidianas é intencional, mas que, para parte dos espectadores, ela acaba por gerar tédio em vez de envolvimento, mesmo reconhecendo o propósito por trás da escolha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia em preto e branco e planos longos",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a beleza da fotografia monocromática e a habilidade dos longos planos-sequência, ainda que espectadores considerem esse virtuosismo mais narcísico do que contemplativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas elogiam com frequência a beleza da fotografia monocromática e a habilidade dos longos planos-sequência, ainda que alguns considerem esse virtuosismo mais narcísico do que contemplativo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Clima pessimista e niilista",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como uma experiência pesada e desoladora, que transmite uma visão de mundo sem esperança, e divergem sobre se essa atmosfera é profunda ou apenas sufocante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem o filme como uma experiência pesada e desoladora, que transmite uma visão de mundo sem esperança, e divergem sobre se essa atmosfera é profunda ou apenas sufocante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som repetitivos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O som constante do vento e a trilha musical repetitiva são citados tanto como elementos que reforçam a atmosfera opressiva quanto como fatores que, para espectadores, se tornam cansativos ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O som constante do vento e a trilha musical repetitiva são citados tanto como elementos que reforçam a atmosfera opressiva quanto como fatores que, para alguns, se tornam cansativos ao longo da projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Simbolismo e filosofia explícitos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores deste grupo sentem que a carga simbólica e filosófica é apresentada de forma por demais literal e redundante, com discursos que explicitam o que as imagens já sugeriam, prejudicando a sutileza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo sente que a carga simbólica e filosófica é apresentada de forma por demais literal e redundante, com discursos que explicitam o que as imagens já sugeriam, prejudicando a sutileza.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma obra tecnicamente admirável, mas que, para este grupo, não sustenta o interesse ao longo de sua duração, oscilando entre o reconhecimento da beleza visual e a frustração com a lentidão e a repetição.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "359d7d1d097a99ae1b08fa8c19dd798aed11cf1affdd2d7c4f01c149038b53ec",
+   "texto": "{\"bucket\":true,\"temas\":[{\"tema\":true,\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram o ritmo excessivamente lento e a duração longa demais, com planos que se estendem além do necessário e uma repetição que, embora reconhecida como intencional, acaba por cansar.\"},{\"tema\":true,\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas deste grupo elogiam a fotografia em preto e branco e a composição dos planos, tratando o aspecto visual como o ponto mais forte do filme mesmo quando a experiência geral não agradou.\"},{\"tema\":true,\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a obra como propositalmente monótona e opressiva, reconhecendo que a rotina repetitiva e o clima de desolação são escolhas deliberadas, ainda que isso torne a sessão sofrida.\"},{\"tema\":true,\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews medianas apontam que o filme comunica uma visão niilista e fatalista de forma por vezes literal demais, com simbolismo e discursos filosóficos que soam redundantes em vez de profundos.\"},{\"tema\":true,\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha e o desenho de som, com o vento constante e a melodia repetida, dividem opiniões: alguns os veem como essenciais para a atmosfera, outros os acham repetitivos e cansativos.\"},{\"tema\":true,\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo relata falta de conexão emocional com os personagens e a história, mencionando ausência de enredo e dificuldade de se envolver com figuras pouco desenvolvidas.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida entre o reconhecimento técnico e a dificuldade de envolvimento: este grupo costuma elogiar a fotografia e a coerência da proposta, mas reclama do ritmo arrastado, da duração e da frieza emocional. Em geral, tratam o filme como uma experiência deliberadamente árida que admiram sem necessariamente gostar.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8846,
+    "completion_tokens": 614
+   },
+   "ts": "2027-01-01T09:30:06+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "359d7d1d097a99ae1b08fa8c19dd798aed11cf1affdd2d7c4f01c149038b53ec",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o ritmo deliberadamente lento e a longa duração um teste de paciência, com planos que se estendem além do necessário e uma sensação de que o filme justificaria um tempo de tela menor.\"},{\"tema\":\"Repetição e monotonia da rotina\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que a repetição mecânica das tarefas cotidianas é intencional, mas que, para parte dos espectadores, ela acaba por gerar tédio em vez de envolvimento, mesmo reconhecendo o propósito por trás da escolha.\"},{\"tema\":\"Fotografia em preto e branco e planos longos\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam com frequência a beleza da fotografia monocromática e a habilidade dos longos planos-sequência, ainda que alguns considerem esse virtuosismo mais narcísico do que contemplativo.\"},{\"tema\":\"Clima pessimista e niilista\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem o filme como uma experiência pesada e desoladora, que transmite uma visão de mundo sem esperança, e divergem sobre se essa atmosfera é profunda ou apenas sufocante.\"},{\"tema\":\"Trilha sonora e som repetitivos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O som constante do vento e a trilha musical repetitiva são citados tanto como elementos que reforçam a atmosfera opressiva quanto como fatores que, para alguns, se tornam cansativos ao longo da projeção.\"},{\"tema\":\"Simbolismo e filosofia explícitos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo sente que a carga simbólica e filosófica é apresentada de forma por demais literal e redundante, com discursos que explicitam o que as imagens já sugeriam, prejudicando a sutileza.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma obra tecnicamente admirável, mas que, para este grupo, não sustenta o interesse ao longo de sua duração, oscilando entre o reconhecimento da beleza visual e a frustração com a lentidão e a repetição.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8846,
+    "completion_tokens": 656
+   },
+   "ts": "2027-01-01T09:30:12+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

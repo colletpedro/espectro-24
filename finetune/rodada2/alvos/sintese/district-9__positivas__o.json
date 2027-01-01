@@ -1,0 +1,131 @@
+{
+ "id": "district-9__positivas__o",
+ "slug": "district-9",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a45b21a768639bb2e7063eabe08e47617187c761c067e6dc3e72b5ed1be096f8",
+ "entrada_sha256": "c6252b2d6dacca869e996682974a63a782e36709a7635abc21f8bfa1dc52dc1d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:49+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Alegoria ao apartheid e crítica social",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews enxergam no filme uma metáfora sobre segregação, xenofobia e desumanização, ligada ao contexto sul-africano, e elogiam como o tema permanece atual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e práticos",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de efeitos é destacado como impressionante para a época e para o orçamento, com criaturas e body horror que ainda se sustentam bem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Formato de falso documentário",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O estilo de mockumentary e a mistura com telejornais são vistos como um acerto que dá realismo e originalidade à narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Sharlto Copley",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é elogiada por carregar o filme com estranheza e intensidade, sendo apontada como um dos pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Originalidade da ficção científica",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews consideram a premissa distinta das ficções científicas habituais e valorizam a abordagem fora do comum do contato alienígena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O entretenimento e a fluidez da história são exaltados, embora haja ressalvas sobre o desenvolvimento dos personagens secundários e o desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca a originalidade da premissa, a força da alegoria social e a qualidade dos efeitos, tratando o formato de falso documentário como um diferencial. As críticas dentro da faixa elogiam a atuação principal e o entretenimento, com ressalvas pontuais sobre ritmo e aprofundamento dos personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a45b21a768639bb2e7063eabe08e47617187c761c067e6dc3e72b5ed1be096f8",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Alegoria social e crítica ao apartheid\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam como o filme usa a ficção científica para tratar de segregação, xenofobia e desumanização, com a metáfora do apartheid tratada de forma direta e pertinente.\"},{\"tema\":\"Efeitos visuais e práticos\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a qualidade dos efeitos, tanto os visuais quanto os práticos de body horror, e se surpreende com o resultado alcançado com orçamento baixo.\"},{\"tema\":\"Formato de falso documentário\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O estilo de mockumentary é bastante comentado, com elogios à mistura de formato documental e narrativa tradicional e às transições entre eles.\"},{\"tema\":\"Atuação de Sharlto Copley\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é frequentemente elogiada como o grande destaque do elenco, com menções à sua intensidade e entrega.\"},{\"tema\":\"Originalidade e impacto emocional\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam o filme como uma abordagem original de primeiro contato, com história poderosa e capaz de emocionar o espectador.\"},{\"tema\":\"Desejo de sequência\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo manifesta expectativa por uma continuação, pedindo abertamente por Distrito 10.\"}],\"observacao_geral\":\"As reviews positivas destacam a originalidade do filme, a força da alegoria social e o bom uso do formato de falso documentário. Este grupo elogia também a atuação principal e os efeitos visuais, com muitos pedindo uma sequência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5454,
+    "completion_tokens": 534
+   },
+   "ts": "2027-01-01T09:18:53+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "a45b21a768639bb2e7063eabe08e47617187c761c067e6dc3e72b5ed1be096f8",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Alegoria ao apartheid e crítica social\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews enxergam no filme uma metáfora sobre segregação, xenofobia e desumanização, ligada ao contexto sul-africano, e elogiam como o tema permanece atual.\"},{\"tema\":\"Efeitos visuais e práticos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de efeitos é destacado como impressionante para a época e para o orçamento, com criaturas e body horror que ainda se sustentam bem.\"},{\"tema\":\"Formato de falso documentário\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O estilo de mockumentary e a mistura com telejornais são vistos como um acerto que dá realismo e originalidade à narrativa.\"},{\"tema\":\"Atuação de Sharlto Copley\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é elogiada por carregar o filme com estranheza e intensidade, sendo apontada como um dos pontos altos.\"},{\"tema\":\"Originalidade da ficção científica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews consideram a premissa distinta das ficções científicas habituais e valorizam a abordagem fora do comum do contato alienígena.\"},{\"tema\":\"Ritmo e desenvolvimento da trama\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O entretenimento e a fluidez da história são exaltados, embora haja ressalvas sobre o desenvolvimento dos personagens secundários e o desfecho.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca a originalidade da premissa, a força da alegoria social e a qualidade dos efeitos, tratando o formato de falso documentário como um diferencial. As críticas dentro da faixa elogiam a atuação principal e o entretenimento, com ressalvas pontuais sobre ritmo e aprofundamento dos personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5581,
+    "completion_tokens": 568
+   },
+   "ts": "2027-01-01T09:18:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

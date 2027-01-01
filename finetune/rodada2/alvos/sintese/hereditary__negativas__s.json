@@ -1,0 +1,116 @@
+{
+ "id": "hereditary__negativas__s",
+ "slug": "hereditary",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "3449149dbfdedd4e2d8c53a8397fe65d109a407e17c08dfc74a658f2e39f76c9",
+ "entrada_sha256": "18e394719fd7d0d54967a3cc2af07e35ca5bb19630c79068df6303dcb1559f2f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro confuso e falta de explicação",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam dificuldade em acompanhar a lógica interna do filme, dizendo que só entenderam do que se tratava ao pesquisar na internet depois da sessão, e que a narrativa carece de contexto e de amarração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam dificuldade em acompanhar a lógica interna do filme, dizendo que só entenderam do que se tratava ao pesquisar na internet depois da sessão, e que a narrativa carece de contexto e de amarração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "não é assustador / falha como terror",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma que o filme quase não provoca medo, com espectadores rindo de cenas que deveriam ser tensas e saindo da sessão sem qualquer sensação de pavor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e entediante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas descrevem longos trechos sem acontecimentos, com o filme se estendendo além do necessário e levando o público a checar o relógio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "final decepcionante e previsível",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é caracterizado como óbvio, apressado ou ridículo, destoando do clima construído antes e soando como um golpe para quem esperava uma resolução à altura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "superestimado / hype exagerado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews expressam estranheza diante da aclamação recebida, considerando o filme superestimado e sugerindo que o entusiasmo da crítica não se sustenta na experiência de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews expressam estranheza diante da aclamação recebida, considerando o filme superestimado e sugerindo que o entusiasmo da crítica não se sustenta na experiência de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "história derivada e sem originalidade",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é acusado de reciclar elementos já vistos em outros filmes de terror, funcionando como uma colagem de tropos do gênero sem identidade própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na percepção de um filme arrastado, pouco assustador e de narrativa confusa, com desfecho considerado fraco. Este grupo também questiona a aclamação recebida e aponta falta de originalidade, embora algumas reviews reconheçam méritos técnicos e o desempenho do elenco.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3449149dbfdedd4e2d8c53a8397fe65d109a407e17c08dfc74a658f2e39f76c9",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"roteiro confuso e falta de explicação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam dificuldade em acompanhar a lógica interna do filme, dizendo que só entenderam do que se tratava ao pesquisar na internet depois da sessão, e que a narrativa carece de contexto e de amarração.\"},{\"tema\":\"não é assustador / falha como terror\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo afirma que o filme quase não provoca medo, com espectadores rindo de cenas que deveriam ser tensas e saindo da sessão sem qualquer sensação de pavor.\"},{\"tema\":\"ritmo arrastado e entediante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem longos trechos sem acontecimentos, com o filme se estendendo além do necessário e levando o público a checar o relógio.\"},{\"tema\":\"final decepcionante e previsível\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é caracterizado como óbvio, apressado ou ridículo, destoando do clima construído antes e soando como um golpe para quem esperava uma resolução à altura.\"},{\"tema\":\"superestimado / hype exagerado\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews expressam estranheza diante da aclamação recebida, considerando o filme superestimado e sugerindo que o entusiasmo da crítica não se sustenta na experiência de assistir.\"},{\"tema\":\"história derivada e sem originalidade\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é acusado de reciclar elementos já vistos em outros filmes de terror, funcionando como uma colagem de tropos do gênero sem identidade própria.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na percepção de um filme arrastado, pouco assustador e de narrativa confusa, com desfecho considerado fraco. Este grupo também questiona a aclamação recebida e aponta falta de originalidade, embora algumas reviews reconheçam méritos técnicos e o desempenho do elenco.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7555,
+    "completion_tokens": 626
+   },
+   "ts": "2027-01-01T09:28:54+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

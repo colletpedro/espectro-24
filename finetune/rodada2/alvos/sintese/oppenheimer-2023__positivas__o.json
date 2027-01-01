@@ -1,0 +1,131 @@
+{
+ "id": "oppenheimer-2023__positivas__o",
+ "slug": "oppenheimer-2023",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ad3650d61906809a2b6e58603b7c7acb009ed8b6b505dde5905cac3e6d203b00",
+ "entrada_sha256": "925b48ae967b46cf06d3653c0010e9ed2b9d6cb54bf14aebfcc3d7c90b59f27f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:56+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desempenho de Cillian Murphy",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas elogiam a atuação do protagonista como o centro emocional do filme, destacando sua capacidade de transmitir o peso e a contenção do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas elogiam a atuação do protagonista como o centro emocional do filme, destacando sua capacidade de transmitir o peso e a contenção do personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é descrita como intensa e fundamental para criar tensão e atmosfera, sendo mencionada como um dos pontos mais marcantes da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme é longo e que o ritmo pesa em certos trechos, ainda que espectadores considerem a duração justificada pela amplitude da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo aponta que o filme é longo e que o ritmo pesa em certos trechos, ainda que muitos considerem a duração justificada pela amplitude da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e recursos visuais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a beleza das imagens, o uso de formatos de tela amplos e os efeitos visuais que dão grandiosidade à narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Complexidade do roteiro e da estrutura",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estrutura não linear e a densidade de informações são vistas como desafiadoras, mas recompensadoras para quem presta atenção plena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas morais e impacto emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca a reflexão sobre culpa, responsabilidade científica e as consequências da descoberta, que deixam uma impressão duradoura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força das atuações, da trilha sonora e da ambição temática do filme, ainda que muitas ressalvem a duração e a densidade da estrutura. Este grupo, de forma geral, considera a experiência recompensadora apesar dos desafios de ritmo e complexidade.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "ad3650d61906809a2b6e58603b7c7acb009ed8b6b505dde5905cac3e6d203b00",
+   "texto": "{\"bucket\":null,\"temas\":null,\"observacao_geral\":null}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8131,
+    "completion_tokens": 19
+   },
+   "ts": "2027-01-01T09:22:58+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "ad3650d61906809a2b6e58603b7c7acb009ed8b6b505dde5905cac3e6d203b00",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Desempenho de Cillian Murphy\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam a atuação do protagonista como o centro emocional do filme, destacando sua capacidade de transmitir o peso e a contenção do personagem.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é descrita como intensa e fundamental para criar tensão e atmosfera, sendo mencionada como um dos pontos mais marcantes da obra.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme é longo e que o ritmo pesa em certos trechos, ainda que muitos considerem a duração justificada pela amplitude da história.\"},{\"tema\":\"Fotografia e recursos visuais\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a beleza das imagens, o uso de formatos de tela amplos e os efeitos visuais que dão grandiosidade à narrativa.\"},{\"tema\":\"Complexidade do roteiro e da estrutura\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estrutura não linear e a densidade de informações são vistas como desafiadoras, mas recompensadoras para quem presta atenção plena.\"},{\"tema\":\"Temas morais e impacto emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca a reflexão sobre culpa, responsabilidade científica e as consequências da descoberta, que deixam uma impressão duradoura.\"}],\"observacao_geral\":\"As reviews positivas destacam a força das atuações, da trilha sonora e da ambição temática do filme, ainda que muitas ressalvem a duração e a densidade da estrutura. Este grupo, de forma geral, considera a experiência recompensadora apesar dos desafios de ritmo e complexidade.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8131,
+    "completion_tokens": 546
+   },
+   "ts": "2027-01-01T09:23:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

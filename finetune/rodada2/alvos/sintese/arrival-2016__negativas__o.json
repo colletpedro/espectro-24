@@ -1,0 +1,131 @@
+{
+ "id": "arrival-2016__negativas__o",
+ "slug": "arrival-2016",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "689dd02af878ecca310e69c16a1f48a90c68682e48f73ec25abdb68fe2a8bfa6",
+ "entrada_sha256": "eb92910db24b254bdfd6e6f766ebc0155b25c90413229f45f2d2541d80ccd2fa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo arrastado e tédio",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "o filme é lento e entediante, com trechos que se estendem sem necessidade e uma sensação de que quase nada acontece por longos períodos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e execução fracos",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a premissa tem potencial, mas a execução é corrida e mal amarrada, deixando tramas soltas e explicações insuficientes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "dificuldade de conexão com personagens",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "os personagens são difíceis de acompanhar e não despertam envolvimento, o que torna a experiência pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "reviravolta decepcionante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a reviravolta é vista como preguiçosa ou previsível, soando mais como um truque do que como um desfecho merecido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "boas qualidades técnicas isoladas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a fotografia, o som e a atuação de Amy Adams são elogiados, mas são vistos como insuficientes para salvar o conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "abordagem ocidental e política",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a forma como o filme retrata o exército americano e antagoniza países asiáticos é criticada como propaganda ocidental.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro pouco convincente e a dificuldade de se conectar com os personagens, mesmo quando reconhecem qualidades técnicas isoladas. Este grupo também critica a reviravolta e a abordagem política ocidental do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "689dd02af878ecca310e69c16a1f48a90c68682e48f73ec25abdb68fe2a8bfa6",
+   "texto": "{\"bucket\":\">=0.5 <2.0\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme é arrastado e entediante, com trechos em que parece que nada acontece, levando alguns a abandonar a sessão antes do final.\"},{\"tema\":\"Roteiro fraco e execução decepcionante\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas consideram a premissa interessante, mas acham que a execução deixa a desejar, com diálogos artificiais e subtramas mal amarradas.\"},{\"tema\":\"Falta de conexão com os personagens\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que os personagens são difíceis de se importar, apesar do esforço da atriz principal, e que a empatia não é construída de forma convincente.\"},{\"tema\":\"Reviravolta artificial e desfecho decepcionante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certos espectadores sentem que a reviravolta soa como uma saída fácil em vez de uma revelação merecida, e que o desfecho não compensa o que veio antes.\"},{\"tema\":\"Estilo frio e autossério do diretor\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique a abordagem do diretor como excessivamente sisuda e estéril, com enquadramentos planos e uma atmosfera pouco envolvente.\"},{\"tema\":\"Mensagem e política ocidental vistas como problemáticas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews repudiam o que enxergam como propaganda familiar tradicional americana e uma representação simplista de nações asiáticas como antagonistas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a dificuldade de se conectar com os personagens e uma execução que consideram fraca apesar da premissa promissora. Também aparecem críticas ao estilo do diretor e a leituras políticas da obra, com elogios pontuais à fotografia e à atuação principal.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5965,
+    "completion_tokens": 610
+   },
+   "ts": "2027-01-01T09:16:59+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "689dd02af878ecca310e69c16a1f48a90c68682e48f73ec25abdb68fe2a8bfa6",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"ritmo arrastado e tédio\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o filme é lento e entediante, com trechos que se estendem sem necessidade e uma sensação de que quase nada acontece por longos períodos.\"},{\"tema\":\"roteiro e execução fracos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a premissa tem potencial, mas a execução é corrida e mal amarrada, deixando tramas soltas e explicações insuficientes.\"},{\"tema\":\"dificuldade de conexão com personagens\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"os personagens são difíceis de acompanhar e não despertam envolvimento, o que torna a experiência pouco envolvente.\"},{\"tema\":\"reviravolta decepcionante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a reviravolta é vista como preguiçosa ou previsível, soando mais como um truque do que como um desfecho merecido.\"},{\"tema\":\"boas qualidades técnicas isoladas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a fotografia, o som e a atuação de Amy Adams são elogiados, mas são vistos como insuficientes para salvar o conjunto.\"},{\"tema\":\"abordagem ocidental e política\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a forma como o filme retrata o exército americano e antagoniza países asiáticos é criticada como propaganda ocidental.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro pouco convincente e a dificuldade de se conectar com os personagens, mesmo quando reconhecem qualidades técnicas isoladas. Este grupo também critica a reviravolta e a abordagem política ocidental do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6092,
+    "completion_tokens": 526
+   },
+   "ts": "2027-01-01T09:17:03+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,131 @@
+{
+ "id": "dune-part-two__negativas__o",
+ "slug": "dune-part-two",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d80b7e1afa4019df1cb53d30e863414cc7440953aefb7e6a64d9248f28e9927d",
+ "entrada_sha256": "2af0499e22c97e6fd3ccdb579bf262a649147b4013d3ccc39adaa710b99a0105",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatos descrevem a obra como cansativa e alongada demais, com trechos em que a história parece não avançar, levando espectadores a cochilar ou a abandonar a sessão antes do término.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e falta de envolvimento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários dizem que o filme não desperta interesse, que a experiência é apática e que a atenção se dispersa, restando pouco para recordar depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e química pouco convincentes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam personagens sem personalidade marcante e uma relação central sem química, o que torna os vínculos e os conflitos pouco envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e desenvolvimento fraco",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como confuso, com tramas desconexas e desenvolvimento insuficiente, exigindo conhecimento prévio da obra original para acompanhar o que se passa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de grandiosidade vazia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A produção é reconhecida como tecnicamente elaborada, mas avaliada como solene e sem alma, pesada e artificiosa, prendendo-se mais à escala do que ao conteúdo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som desagradáveis",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é criticada por ser monótona e insistente, com trechos de metais e cordas tensos que soam exagerados e chegam a provocar riso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem uma experiência arrastada e enfadonha, na qual o espetáculo visual não compensa um roteiro sentido como confuso e personagens pouco cativantes. Este grupo reconhece o acabamento técnico, mas o considera solene e vazio, sem envolvimento emocional.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "d80b7e1afa4019df1cb53d30e863414cc7440953aefb7e6a64d9248f28e9927d",
+   "texto": "{\"bucket\":\">negativas\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme é longo demais e lento, com trechos em que a história parece não avançar, levando algumas pessoas a cochilar ou a abandonar a sessão antes do fim.\"},{\"tema\":\"Tédio e falta de envolvimento\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma parte do grupo descreve a experiência como entediante e sem emoção, dizendo que passou o filme esperando o término e que não sentiu nada pelo que via na tela.\"},{\"tema\":\"Personagens e desenvolvimento fracos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam que os personagens parecem sem personalidade e que os arcos soam mal ritmados ou incoerentes, dificultando se importar com qualquer um deles.\"},{\"tema\":\"Roteiro confuso e expositivo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews mencionam que a trama é confusa e depende de explicações arrastadas, deixando a sensação de que os acontecimentos se sucedem sem impacto ou conexão clara.\"},{\"tema\":\"Química e escalação do elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas questionam a escalação do casal principal e afirmam que a química entre os dois atores é fraca ou forçada, o que torna o romance pouco convincente.\"},{\"tema\":\"Figura do messias pouco convincente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a forma como o protagonista é tratado como figura messiânica, achando que o filme afirma esse status sem construir uma razão convincente para isso, e que a devoção ao redor dele soa artificial.\"}],\"observacao_geral\":\"As reviews negativas deste recorte destacam sobretudo o ritmo arrastado e o tédio, além de ressalvas ao roteiro, aos personagens e à construção da figura messiânica. Mesmo quando reconhecem qualidades técnicas, essas reviews afirmam que a experiência não conseguiu envolvê-las.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6162,
+    "completion_tokens": 614
+   },
+   "ts": "2027-01-01T09:19:16+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "d80b7e1afa4019df1cb53d30e863414cc7440953aefb7e6a64d9248f28e9927d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos descrevem a obra como cansativa e alongada demais, com trechos em que a história parece não avançar, levando espectadores a cochilar ou a abandonar a sessão antes do término.\"},{\"tema\":\"Tédio e falta de envolvimento\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários dizem que o filme não desperta interesse, que a experiência é apática e que a atenção se dispersa, restando pouco para recordar depois.\"},{\"tema\":\"Personagens e química pouco convincentes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas apontam personagens sem personalidade marcante e uma relação central sem química, o que torna os vínculos e os conflitos pouco envolventes.\"},{\"tema\":\"Roteiro confuso e desenvolvimento fraco\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como confuso, com tramas desconexas e desenvolvimento insuficiente, exigindo conhecimento prévio da obra original para acompanhar o que se passa.\"},{\"tema\":\"Sensação de grandiosidade vazia\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A produção é reconhecida como tecnicamente elaborada, mas avaliada como solene e sem alma, pesada e artificiosa, prendendo-se mais à escala do que ao conteúdo.\"},{\"tema\":\"Trilha sonora e som desagradáveis\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é criticada por ser monótona e insistente, com trechos de metais e cordas tensos que soam exagerados e chegam a provocar riso.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem uma experiência arrastada e enfadonha, na qual o espetáculo visual não compensa um roteiro sentido como confuso e personagens pouco cativantes. Este grupo reconhece o acabamento técnico, mas o considera solene e vazio, sem envolvimento emocional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6289,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:19:21+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

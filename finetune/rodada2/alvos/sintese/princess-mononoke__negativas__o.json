@@ -1,0 +1,131 @@
+{
+ "id": "princess-mononoke__negativas__o",
+ "slug": "princess-mononoke",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3bb2ddbd9813efd253aabf4259fc500bc0c26149754993173719439de6d0dd7b",
+ "entrada_sha256": "c193d72e913d4a2b4004854fa4760f1a846497628cf0ba8684bb6f5b5b12fe61",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:25+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatos descrevem o filme como entediante e longo demais, com trechos de silêncio e conversas lentas que fazem o espectador perder o foco ou sentir sono.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e previsível",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam uma trama genérica e previsível, com mensagem apresentada de forma direta e sem sutileza, difícil de levar a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História confusa e mal explicada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas mencionam enredo bagunçado, com cortes de cena bruscos e explicações insuficientes sobre o que está acontecendo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal sem carisma",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é descrito como aborrecido e indeciso, tentando agradar os dois lados e sem posição clara, o que gera irritação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem política simplista",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há incômodo com a ideia de conciliação entre lados em conflito, vista como uma postura excessivamente neutra diante de temas como destruição da natureza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam decepção por terem ido com expectativas altas, baseadas na fama do estúdio e em recomendações, e não terem se conectado com a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro visto como raso ou confuso e um protagonista sem carisma, além de incômodo com a mensagem política considerada simplista. Apesar disso, a animação e a trilha sonora são elogiadas com frequência mesmo entre as críticas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3bb2ddbd9813efd253aabf4259fc500bc0c26149754993173719439de6d0dd7b",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme se arrasta, com trechos contemplativos e silêncios que poderiam ser encurtados, chegando a provocar sono em algumas pessoas.\"},{\"tema\":\"Roteiro clichê e previsível\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o enredo genérico e fácil de antecipar, com cortes de cena abruptos e uma sensação de que os momentos importantes perdem impacto pela condução.\"},{\"tema\":\"Protagonista vista como indeciso\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews criticam o protagonista por adotar uma postura neutra e conciliadora diante de conflitos que o grupo acha que exigiriam posicionamento mais firme.\"},{\"tema\":\"Mensagem percebida como simplista ou centrista\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere o discurso do filme ingênuo ao pregar coexistência entre lados com razões desiguais, soando panfletário ou pouco sutil para parte do público.\"},{\"tema\":\"Personagens sem carisma ou profundidade\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas relatam não ter se apegado aos personagens, achando-os rasos ou entediantes, e sentiram falta de mais desenvolvimento ao longo da história.\"},{\"tema\":\"Expectativa frustrada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo chegou com expectativas altas por conta de recomendações e da fama do estúdio, mas saiu desapontada por não ter sido envolvida pelo filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro visto como previsível e um protagonista percebido como indeciso, mesmo quando elogiam a animação e a trilha sonora. A mensagem do filme é frequentemente lida como simplista ou conciliadora demais, e várias pessoas relatam frustração diante das expectativas que traziam.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5335,
+    "completion_tokens": 614
+   },
+   "ts": "2027-01-01T09:23:29+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "3bb2ddbd9813efd253aabf4259fc500bc0c26149754993173719439de6d0dd7b",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos descrevem o filme como entediante e longo demais, com trechos de silêncio e conversas lentas que fazem o espectador perder o foco ou sentir sono.\"},{\"tema\":\"Roteiro raso e previsível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam uma trama genérica e previsível, com mensagem apresentada de forma direta e sem sutileza, difícil de levar a sério.\"},{\"tema\":\"História confusa e mal explicada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas mencionam enredo bagunçado, com cortes de cena bruscos e explicações insuficientes sobre o que está acontecendo.\"},{\"tema\":\"Personagem principal sem carisma\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é descrito como aborrecido e indeciso, tentando agradar os dois lados e sem posição clara, o que gera irritação.\"},{\"tema\":\"Mensagem política simplista\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há incômodo com a ideia de conciliação entre lados em conflito, vista como uma postura excessivamente neutra diante de temas como destruição da natureza.\"},{\"tema\":\"Expectativa frustrada\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores relatam decepção por terem ido com expectativas altas, baseadas na fama do estúdio e em recomendações, e não terem se conectado com a obra.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro visto como raso ou confuso e um protagonista sem carisma, além de incômodo com a mensagem política considerada simplista. Apesar disso, a animação e a trilha sonora são elogiadas com frequência mesmo entre as críticas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5462,
+    "completion_tokens": 581
+   },
+   "ts": "2027-01-01T09:23:34+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "whiplash-2014__medianas__o",
+ "slug": "whiplash-2014",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2636bd6badd6726027d9055e093596cff9619cde127d7c842092eca922631138",
+ "entrada_sha256": "57c18cebd5eb91c1c0e6bd2c0740c033d77edc70d0121eb666f23f0d876a9a70",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:00+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Obsessão por perfeição e ambição",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme retrata bem a busca obsessiva por excelência, mas reviews consideram essa mensagem simplista ou questionável na forma como justifica sacrifícios extremos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme retrata bem a busca obsessiva por excelência, mas algumas consideram essa mensagem simplista ou questionável na forma como justifica sacrifícios extremos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação abusiva entre aluno e professor",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca o desconforto com a dinâmica de humilhação e pressão constante exercida pelo instrutor, discutindo onde termina a disciplina e começa o dano psicológico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de Miles Teller e J.K. Simmons",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam o desempenho dos dois atores, com destaque para a intensidade e as mudanças de tom do personagem do professor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela superestimação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o filme não correspondeu à fama e ao entusiasmo que ouviu antes de assistir, achando-o superestimado apesar das qualidades técnicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o filme não correspondeu à fama e ao entusiasmo que ouviu antes de assistir, achando-o superestimado apesar das qualidades técnicas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo repetitivo e foco excessivo nas cenas de bateria",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a repetição do mesmo ciclo de ensaio, grito e confronto cansa, e que a insistência nos mesmos enquadramentos da bateria se torna monótona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a repetição do mesmo ciclo de ensaio, grito e confronto cansa, e que a insistência nos mesmos enquadramentos da bateria se torna monótona.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com Cisne Negro",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas traçam paralelos com Cisne Negro pela temática da obsessão, reviews considerando a comparação desfavorável a este filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas traçam paralelos com Cisne Negro pela temática da obsessão, algumas considerando a comparação desfavorável a este filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a intensidade e a competência técnica do filme, mas frequentemente apontam desconforto com a dinâmica abusiva retratada, repetição no ritmo e uma sensação de que a obra não correspondeu à expectativa criada em torno dela.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2636bd6badd6726027d9055e093596cff9619cde127d7c842092eca922631138",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Obsessão por perfeição e ambição\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme retrata bem a busca obsessiva por excelência, mas algumas consideram essa mensagem simplista ou questionável na forma como justifica sacrifícios extremos.\"},{\"tema\":\"Relação abusiva entre aluno e professor\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca o desconforto com a dinâmica de humilhação e pressão constante exercida pelo instrutor, discutindo onde termina a disciplina e começa o dano psicológico.\"},{\"tema\":\"Atuações de Miles Teller e J.K. Simmons\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam o desempenho dos dois atores, com destaque para a intensidade e as mudanças de tom do personagem do professor.\"},{\"tema\":\"Expectativa frustrada pela superestimação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme não correspondeu à fama e ao entusiasmo que ouviu antes de assistir, achando-o superestimado apesar das qualidades técnicas.\"},{\"tema\":\"Ritmo repetitivo e foco excessivo nas cenas de bateria\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que a repetição do mesmo ciclo de ensaio, grito e confronto cansa, e que a insistência nos mesmos enquadramentos da bateria se torna monótona.\"},{\"tema\":\"Comparação com Cisne Negro\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas traçam paralelos com Cisne Negro pela temática da obsessão, algumas considerando a comparação desfavorável a este filme.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a intensidade e a competência técnica do filme, mas frequentemente apontam desconforto com a dinâmica abusiva retratada, repetição no ritmo e uma sensação de que a obra não correspondeu à expectativa criada em torno dela.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6411,
+    "completion_tokens": 595
+   },
+   "ts": "2027-01-01T09:27:05+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "whiplash-2014__positivas__o",
+ "slug": "whiplash-2014",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9277f47e4a4e9e16044eb6cc760fefdbe1cf39f83e5a200067373f82f47ad0af",
+ "entrada_sha256": "033551c9b6ac2c245aa04b98fd6561d3fc5a5e9e0056361947a8571dbbb0ef99",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:05+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "atuações marcantes (destaque para J.K. Simmons e Miles Teller)",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a entrega do elenco, com destaque para a intensidade de J.K. Simmons no papel do professor e a atuação de Miles Teller como o jovem baterista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a entrega do elenco, com destaque para a intensidade de J.K. Simmons no papel do professor e a atuação de Miles Teller como o jovem baterista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "obsessão e busca pela perfeição",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga o filme como um retrato da obsessão e do preço emocional de perseguir a excelência, discutindo até que ponto vale se sacrificar pela grandiosidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tensão e desconforto constantes",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam ansiedade e nervosismo durante a projeção, descrevendo uma experiência imersiva que mantém o espectador tenso do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relatam ansiedade e nervosismo durante a projeção, descrevendo uma experiência imersiva que mantém o espectador tenso do início ao fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "universo do jazz e da música",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por mergulhar nos bastidores do cenário musical e por transmitir com autenticidade a rotina, a pressão e a paixão de quem vive de música.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "relação tóxica entre professor e aluno",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a dinâmica abusiva e manipuladora entre o instrutor e o aluno, questionando os métodos extremos usados como forma de motivação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desfecho impactante",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O final é descrito como eletrizante e marcante, com pessoas elogiando sua força cênica e outras apontando que gostariam de um encerramento menos abrupto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O final é frequentemente descrito como eletrizante e marcante, com algumas pessoas elogiando sua força cênica e outras apontando que gostariam de um encerramento menos abrupto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a intensidade das atuações, a tensão constante e a reflexão sobre obsessão e perfeição no meio artístico. Este grupo valoriza muito a energia do filme e o impacto de suas cenas musicais, ainda que alguns apontem ressalvas pontuais sobre o ritmo ou o desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9277f47e4a4e9e16044eb6cc760fefdbe1cf39f83e5a200067373f82f47ad0af",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"atuações marcantes (destaque para J.K. Simmons e Miles Teller)\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a entrega do elenco, com destaque para a intensidade de J.K. Simmons no papel do professor e a atuação de Miles Teller como o jovem baterista.\"},{\"tema\":\"obsessão e busca pela perfeição\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga o filme como um retrato da obsessão e do preço emocional de perseguir a excelência, discutindo até que ponto vale se sacrificar pela grandiosidade.\"},{\"tema\":\"tensão e desconforto constantes\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews relatam ansiedade e nervosismo durante a projeção, descrevendo uma experiência imersiva que mantém o espectador tenso do início ao fim.\"},{\"tema\":\"universo do jazz e da música\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é elogiado por mergulhar nos bastidores do cenário musical e por transmitir com autenticidade a rotina, a pressão e a paixão de quem vive de música.\"},{\"tema\":\"relação tóxica entre professor e aluno\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a dinâmica abusiva e manipuladora entre o instrutor e o aluno, questionando os métodos extremos usados como forma de motivação.\"},{\"tema\":\"desfecho impactante\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O final é frequentemente descrito como eletrizante e marcante, com algumas pessoas elogiando sua força cênica e outras apontando que gostariam de um encerramento menos abrupto.\"}],\"observacao_geral\":\"As reviews positivas destacam a intensidade das atuações, a tensão constante e a reflexão sobre obsessão e perfeição no meio artístico. Este grupo valoriza muito a energia do filme e o impacto de suas cenas musicais, ainda que alguns apontem ressalvas pontuais sobre o ritmo ou o desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4675,
+    "completion_tokens": 606
+   },
+   "ts": "2027-01-01T09:27:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

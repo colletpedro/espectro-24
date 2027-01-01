@@ -1,0 +1,116 @@
+{
+ "id": "se7en__negativas__o",
+ "slug": "se7en",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9ad73d56512e881036f2065337596ceef73d7d939e093fa51fd815d2a130d121",
+ "entrada_sha256": "240ab7964e1e8b3b4283ea99e98f0692707df6488ae05abec450fbb0b2cd7c11",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Filme entediante e arrastado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme demora a engatar, com um ritmo lento que fez mais de um espectador cochilar ou adiantar cenas antes de chegar a algo interessante",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme demora a engatar, com um ritmo lento que fez mais de um espectador cochilar ou adiantar cenas antes de chegar a algo interessante",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final previsível",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas afirmam que a reviravolta final era óbvia desde cedo, tirando qualquer surpresa do desfecho",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas afirmam que a reviravolta final era óbvia desde cedo, tirando qualquer surpresa do desfecho",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História vazia e sem mensagem",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram que o filme não diz nada além de repetir que o mundo é mau, sem aprofundar o tema nem entregar um comentário que justifique o tom sombrio",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews consideram que o filme não diz nada além de repetir que o mundo é mau, sem aprofundar o tema nem entregar um comentário que justifique o tom sombrio",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Investigação fraca e pouco convincente",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam a investigação por depender de coincidências e soluções fáceis, com pistas que se resolvem rápido demais e pouco espaço para o trabalho real dos detetives",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique a investigação por depender de coincidências e soluções fáceis, com pistas que se resolvem rápido demais e pouco espaço para o trabalho real dos detetives",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela fama do filme",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem ter criado expectativas altas por causa da fama e das boas avaliações, mas saíram decepcionadas por não acharem tudo o que prometiam",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem ter criado expectativas altas por causa da fama e das boas avaliações, mas saíram decepcionadas por não acharem tudo o que prometiam",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens criticados",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam da atuação de Brad Pitt e da falta de carisma ou desenvolvimento dos personagens, com destaque negativo para a dupla de detetives",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews reclamam da atuação de Brad Pitt e da falta de carisma ou desenvolvimento dos personagens, com destaque negativo para a dupla de detetives",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas destaca sobretudo o ritmo arrastado, um desfecho considerado previsível e a sensação de que a história não sustenta a expectativa criada em torno do filme. As críticas também recaem sobre a investigação pouco convincente e sobre atuações e personagens vistos como fracos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "9ad73d56512e881036f2065337596ceef73d7d939e093fa51fd815d2a130d121",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"Filme entediante e arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme demora a engatar, com um ritmo lento que fez mais de um espectador cochilar ou adiantar cenas antes de chegar a algo interessante\"},{\"tema\":\"Final previsível\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas afirmam que a reviravolta final era óbvia desde cedo, tirando qualquer surpresa do desfecho\"},{\"tema\":\"História vazia e sem mensagem\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews consideram que o filme não diz nada além de repetir que o mundo é mau, sem aprofundar o tema nem entregar um comentário que justifique o tom sombrio\"},{\"tema\":\"Investigação fraca e pouco convincente\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique a investigação por depender de coincidências e soluções fáceis, com pistas que se resolvem rápido demais e pouco espaço para o trabalho real dos detetives\"},{\"tema\":\"Expectativa frustrada pela fama do filme\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem ter criado expectativas altas por causa da fama e das boas avaliações, mas saíram decepcionadas por não acharem tudo o que prometiam\"},{\"tema\":\"Atuações e personagens criticados\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews reclamam da atuação de Brad Pitt e da falta de carisma ou desenvolvimento dos personagens, com destaque negativo para a dupla de detetives\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo o ritmo arrastado, um desfecho considerado previsível e a sensação de que a história não sustenta a expectativa criada em torno do filme. As críticas também recaem sobre a investigação pouco convincente e sobre atuações e personagens vistos como fracos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7486,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:24:09+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "aliens__medianas__s",
+ "slug": "aliens",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "c71385517cfb526ebe87876778a54c050c11c38ac8e66fc3190db508d1b5eb11",
+ "entrada_sha256": "c82ce77b0ce59ceb647870c3c9d6a51fcd611279b14271caf3ab03b591404801",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mudança de tom para ação em detrimento do terror",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a troca do horror claustrofóbico e contido do original por um registro de ação oitentista descaracteriza o que se esperava da franquia, com os alienígenas perdendo o fator de ameaça ao virarem alvos fáceis de tiros e explosões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a troca do horror claustrofóbico e contido do original por um registro de ação oitentista descaracteriza o que se esperava da franquia, com os alienígenas perdendo o fator de ameaça ao virarem alvos fáceis de tiros e explosões.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens militares irritantes e rasos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama do excesso de personagens militares estereotipados e sem profundidade, considerando os diálogos cafonas e o humor forçado do esquadrão difíceis de tolerar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas sobre o filme se alongar demais, com trechos que parecem se arrastar e levar o espectador a perder o interesse ou até cochilar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e design de produção elogiados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem não gostou, as reviews medianas reconhecem a qualidade dos efeitos práticos, dos cenários e da estética dos xenomorfos como um ponto forte do longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Sigourney Weaver e arco de Ripley",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A protagonista é vista como o melhor elemento do filme, com uma atuação sólida, embora parte do grupo considere pouco convincente a decisão da personagem de voltar a enfrentar a ameaça.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Perda do suspense e da atmosfera do original",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários indicam que a tensão e o clima do primeiro filme não se repetem, tornando o resultado mais previsível e sem o mesmo impacto assustador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a competência técnica da produção e a força de sua protagonista, mas criticam a mudança para um registro de ação que dilui o terror, o elenco militar pouco envolvente e o ritmo prolongado. Este grupo demonstra uma certa divisão entre reconhecer a qualidade artesanal do filme e sentir que ele não corresponde ao que esperava de uma sequência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "c71385517cfb526ebe87876778a54c050c11c38ac8e66fc3190db508d1b5eb11",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mudança de tom para ação em detrimento do terror\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a troca do horror claustrofóbico e contido do original por um registro de ação oitentista descaracteriza o que se esperava da franquia, com os alienígenas perdendo o fator de ameaça ao virarem alvos fáceis de tiros e explosões.\"},{\"tema\":\"Personagens militares irritantes e rasos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama do excesso de personagens militares estereotipados e sem profundidade, considerando os diálogos cafonas e o humor forçado do esquadrão difíceis de tolerar.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas sobre o filme se alongar demais, com trechos que parecem se arrastar e levar o espectador a perder o interesse ou até cochilar.\"},{\"tema\":\"Efeitos práticos e design de produção elogiados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem não gostou, as reviews medianas reconhecem a qualidade dos efeitos práticos, dos cenários e da estética dos xenomorfos como um ponto forte do longa.\"},{\"tema\":\"Atuação de Sigourney Weaver e arco de Ripley\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A protagonista é vista como o melhor elemento do filme, com uma atuação sólida, embora parte do grupo considere pouco convincente a decisão da personagem de voltar a enfrentar a ameaça.\"},{\"tema\":\"Perda do suspense e da atmosfera do original\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários indicam que a tensão e o clima do primeiro filme não se repetem, tornando o resultado mais previsível e sem o mesmo impacto assustador.\"}],\"observacao_geral\":\"As reviews medianas destacam a competência técnica da produção e a força de sua protagonista, mas criticam a mudança para um registro de ação que dilui o terror, o elenco militar pouco envolvente e o ritmo prolongado. Este grupo demonstra uma certa divisão entre reconhecer a qualidade artesanal do filme e sentir que ele não corresponde ao que esperava de uma sequência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7738,
+    "completion_tokens": 667
+   },
+   "ts": "2027-01-01T09:27:24+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "c71385517cfb526ebe87876778a54c050c11c38ac8e66fc3190db508d1b5eb11",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mudança de tom para ação em detrimento do horror\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo lamenta que a atmosfera claustrofóbica e o suspense do original tenham dado lugar a um espetáculo de tiroteios e explosões, com a criatura perdendo o poder de ameaça.\"},{\"tema\":\"Personagens militares unidimensionais e irritantes\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas criticam o elenco de soldados como caricato e sem profundidade, afirmando que torceram pela criatura em vez de se importarem com os humanos.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A percepção é de que o filme se alonga sem necessidade, com trechos entediantes que levam a olhar o relógio ou até cochilar.\"},{\"tema\":\"Efeitos práticos e design de produção elogiados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre ressalvas, este grupo reconhece a qualidade dos cenários, figurinos e efeitos práticos, considerando impressionante o resultado técnico para a época.\"},{\"tema\":\"Sequência inferior ao primeiro filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A comparação com o original é desfavorável: este grupo considera que a continuação perde a essência e a força do antecessor.\"},{\"tema\":\"Relação materna entre Ripley e a criança\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo protetor entre a protagonista e a menina divide opiniões, sendo visto como tocante por parte do grupo e genérico por outra parte.\"}],\"observacao_geral\":\"As reviews medianas apontam uma decepção recorrente com a troca do horror claustrofóbico por um registro de ação, somada a personagens militares vistos como rasos e a um ritmo arrastado. Este grupo reconhece méritos técnicos nos efeitos práticos e no design de produção, mas em geral considera a obra inferior ao primeiro filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7865,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:27:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

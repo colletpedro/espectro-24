@@ -1,0 +1,116 @@
+{
+ "id": "hard-to-be-a-god__medianas__n",
+ "slug": "hard-to-be-a-god",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "3a7b2316714e2b5fbc2a40485041a95084ebb553b3ccafc70b8096f8829bd5bf",
+ "entrada_sha256": "abd2170da6ccc0c0b8d7891e07b966d815f6d2827f662130dda78d3e6db34472",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:47+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Direção de arte, fotografia e figurino impressionantes",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam os cenários elaborados, a fotografia texturizada e o design de produção como tecnicamente notáveis, criando uma imersão visual marcante mesmo entre quem não gostou do conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas elogiam os cenários elaborados, a fotografia texturizada e o design de produção como tecnicamente notáveis, criando uma imersão visual marcante mesmo entre quem não gostou do conjunto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa confusa e de difícil acompanhamento",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam dificuldade em compreender o que se passa em cena, com uma trama que quase não se decifra, o que reduz o envolvimento do espectador ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam dificuldade em compreender o que se passa em cena, com uma trama que quase não se decifra, o que reduz o envolvimento do espectador ao longo da projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e ritmo repetitivo",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comentário é que as cerca de três horas se tornam cansativas, com a estrutura se repetindo e a experiência pendendo para o tédio após a primeira metade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comentário recorrente é que as cerca de três horas se tornam cansativas, com a estrutura se repetindo e a experiência pendendo para o tédio após a primeira metade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética imunda e repulsiva como proposta central",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma experiência sensorial agressiva, repleta de fluidos corporais e sujeira que, embora coerente com a proposta, acaba gerando saturação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa e potencial desperdiçados",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a ideia de partida fascinante, mas lamentam que o filme não a desenvolva, deixando a impressão de uma grande oportunidade não aproveitada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram a ideia de partida fascinante, mas lamentam que o filme não a desenvolva, deixando a impressão de uma grande oportunidade não aproveitada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Encenação caótica e teatral",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção é descrita como um caos coreografado, com a câmera vagando entre personagens que se intrometem e gritam, criando uma sensação de desordem deliberada que divide as opiniões do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem amplamente o virtuosismo técnico e a força das imagens, mas criticam a duração prolongada, a repetição e a dificuldade de acompanhar a história. Este grupo vê a estética repulsiva como coerente com a proposta, porém considera que ela se esgota e torna a experiência cansativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "3a7b2316714e2b5fbc2a40485041a95084ebb553b3ccafc70b8096f8829bd5bf",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Direção de arte, fotografia e figurino impressionantes\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas elogiam os cenários elaborados, a fotografia texturizada e o design de produção como tecnicamente notáveis, criando uma imersão visual marcante mesmo entre quem não gostou do conjunto.\"},{\"tema\":\"Narrativa confusa e de difícil acompanhamento\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam dificuldade em compreender o que se passa em cena, com uma trama que quase não se decifra, o que reduz o envolvimento do espectador ao longo da projeção.\"},{\"tema\":\"Duração excessiva e ritmo repetitivo\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comentário recorrente é que as cerca de três horas se tornam cansativas, com a estrutura se repetindo e a experiência pendendo para o tédio após a primeira metade.\"},{\"tema\":\"Estética imunda e repulsiva como proposta central\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma experiência sensorial agressiva, repleta de fluidos corporais e sujeira que, embora coerente com a proposta, acaba gerando saturação.\"},{\"tema\":\"Premissa e potencial desperdiçados\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas consideram a ideia de partida fascinante, mas lamentam que o filme não a desenvolva, deixando a impressão de uma grande oportunidade não aproveitada.\"},{\"tema\":\"Encenação caótica e teatral\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção é descrita como um caos coreografado, com a câmera vagando entre personagens que se intrometem e gritam, criando uma sensação de desordem deliberada que divide as opiniões do grupo.\"}],\"observacao_geral\":\"As reviews medianas reconhecem amplamente o virtuosismo técnico e a força das imagens, mas criticam a duração prolongada, a repetição e a dificuldade de acompanhar a história. Este grupo vê a estética repulsiva como coerente com a proposta, porém considera que ela se esgota e torna a experiência cansativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9084,
+    "completion_tokens": 643
+   },
+   "ts": "2027-01-01T09:28:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

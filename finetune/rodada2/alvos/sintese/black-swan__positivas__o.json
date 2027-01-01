@@ -1,0 +1,116 @@
+{
+ "id": "black-swan__positivas__o",
+ "slug": "black-swan",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "723504b7b1118427a4ad8ef530ca5e46fc63c048a89d7533c00ef079300b5a02",
+ "entrada_sha256": "061bc57682f1715abf2b3d3de02a9e1fe49a9cba0559eff32edc5c50d29fe885",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:23+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Perfeccionismo e obsessão",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Reviews destacam como o filme transforma a busca pela perfeição em uma obsessão que consome a protagonista, física e mentalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam como o filme transforma a busca pela perfeição em uma obsessão que consome a protagonista, física e mentalmente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Natalie Portman",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Pessoas elogiam a performance da atriz principal, dizendo que ela sustenta o filme e torna palpável a angústia da personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas elogiam a performance da atriz principal, dizendo que ela sustenta o filme e torna palpável a angústia da personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Horror psicológico e confusão entre real e imaginário",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Reviews apontam o clima de tensão psicológica e a dificuldade de distinguir o que é real do que é alucinação ao longo da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam o clima de tensão psicológica e a dificuldade de distinguir o que é real do que é alucinação ao longo da narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pressão no universo do balé",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "O grupo comenta como a obra retrata a exigência extrema e a competitividade da indústria da dança, com destaque para o sofrimento por trás do espetáculo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Simbolismo e dualidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Reviews mencionam o uso do simbolismo entre o cisne branco e o negro para falar de dualidade, repressão e construção de identidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam o uso do simbolismo entre o cisne branco e o negro para falar de dualidade, repressão e construção de identidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, trilha e atmosfera",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Há elogios à parte visual, à música clássica e à construção de uma atmosfera sombria que potencializa o desconforto da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a intensidade psicológica do filme, a atuação da protagonista e a forma como o perfeccionismo é transformado em tema central. Este grupo também valoriza o simbolismo e a atmosfera densa, ainda que alguns apontem confusão ou estranhamento com o excesso de alucinações.",
+  "n_validas": 38,
+  "n_analisadas": 38,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "723504b7b1118427a4ad8ef530ca5e46fc63c048a89d7533c00ef079300b5a02",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Perfeccionismo e obsessão\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Diversas reviews destacam como o filme transforma a busca pela perfeição em uma obsessão que consome a protagonista, física e mentalmente.\"},{\"tema\":\"Atuação de Natalie Portman\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Várias pessoas elogiam a performance da atriz principal, dizendo que ela sustenta o filme e torna palpável a angústia da personagem.\"},{\"tema\":\"Horror psicológico e confusão entre real e imaginário\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Muitas reviews apontam o clima de tensão psicológica e a dificuldade de distinguir o que é real do que é alucinação ao longo da narrativa.\"},{\"tema\":\"Pressão no universo do balé\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"O grupo comenta como a obra retrata a exigência extrema e a competitividade da indústria da dança, com destaque para o sofrimento por trás do espetáculo.\"},{\"tema\":\"Simbolismo e dualidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Algumas reviews mencionam o uso do simbolismo entre o cisne branco e o negro para falar de dualidade, repressão e construção de identidade.\"},{\"tema\":\"Fotografia, trilha e atmosfera\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Há elogios à parte visual, à música clássica e à construção de uma atmosfera sombria que potencializa o desconforto da história.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a intensidade psicológica do filme, a atuação da protagonista e a forma como o perfeccionismo é transformado em tema central. Este grupo também valoriza o simbolismo e a atmosfera densa, ainda que alguns apontem confusão ou estranhamento com o excesso de alucinações.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6053,
+    "completion_tokens": 564
+   },
+   "ts": "2027-01-01T09:17:28+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

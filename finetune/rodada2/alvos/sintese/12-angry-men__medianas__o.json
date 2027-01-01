@@ -1,0 +1,116 @@
+{
+ "id": "12-angry-men__medianas__o",
+ "slug": "12-angry-men",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a936823aa0b05acfbdef23f48de3d7802915eb5640d09cb23d49d470c1cf595a",
+ "entrada_sha256": "2a88bd1e5cb8458e2fd4e5b3d7082ebd3a641b802226cedde55ccdb51c2a0bd4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:18+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e monotonia da locação única",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a experiência cansativa, achando o formato de sala única e a conversa incessante pouco envolventes, com momentos em que a atenção se dispersa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram a experiência cansativa, achando o formato de sala única e a conversa incessante pouco envolventes, com momentos em que a atenção se dispersa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada frente à reputação de clássico",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata que a fama de obra-prima e o lugar em rankings criaram expectativas que o filme não conseguiu cumprir, deixando a sensação de estar superestimado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e argumentação como ponto forte",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Ainda que com ressalvas, reviews medianas elogiam a construção dos diálogos e a forma como os argumentos são apresentados ao longo da discussão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Ainda que com ressalvas, algumas reviews medianas elogiam a construção dos diálogos e a forma como os argumentos são apresentados ao longo da discussão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Previsibilidade do desfecho",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores deste grupo afirmam que o rumo da história é fácil de antecipar, o que reduziu o prazer de acompanhar a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo afirma que o rumo da história é fácil de antecipar, o que reduziu o prazer de acompanhar a trama.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos intensos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem a qualidade da atuação e a força das discussões, embora espectadores achem o volume de gritos excessivo para o próprio gosto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas reconhecem a qualidade da atuação e a força das discussões, embora alguns achem o volume de gritos excessivo para o próprio gosto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção em preto e branco",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam o uso do preto e branco e os movimentos de câmera que intensificam a tensão do ambiente fechado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas destacam o uso do preto e branco e os movimentos de câmera que intensificam a tensão do ambiente fechado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem um filme tecnicamente competente, com roteiro e atuações elogiados, mas que, para este grupo, sofre com ritmo arrastado e previsibilidade, ficando aquém da fama de clássico. Este recorte reflete apenas as impressões das notas entre 2,5 e 3 estrelas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "a936823aa0b05acfbdef23f48de3d7802915eb5640d09cb23d49d470c1cf595a",
+   "texto": "{\"bucket\":\"> medianas (2.5–3 estrelas)\",\"temas\":[{\"tema\":\"Ritmo arrastado e monotonia da locação única\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a experiência cansativa, achando o formato de sala única e a conversa incessante pouco envolventes, com momentos em que a atenção se dispersa.\"},{\"tema\":\"Expectativa frustrada frente à reputação de clássico\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata que a fama de obra-prima e o lugar em rankings criaram expectativas que o filme não conseguiu cumprir, deixando a sensação de estar superestimado.\"},{\"tema\":\"Roteiro e argumentação como ponto forte\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Ainda que com ressalvas, algumas reviews medianas elogiam a construção dos diálogos e a forma como os argumentos são apresentados ao longo da discussão.\"},{\"tema\":\"Previsibilidade do desfecho\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo afirma que o rumo da história é fácil de antecipar, o que reduziu o prazer de acompanhar a trama.\"},{\"tema\":\"Atuações e diálogos intensos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a qualidade da atuação e a força das discussões, embora alguns achem o volume de gritos excessivo para o próprio gosto.\"},{\"tema\":\"Fotografia e direção em preto e branco\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas destacam o uso do preto e branco e os movimentos de câmera que intensificam a tensão do ambiente fechado.\"}],\"observacao_geral\":\"As reviews medianas descrevem um filme tecnicamente competente, com roteiro e atuações elogiados, mas que, para este grupo, sofre com ritmo arrastado e previsibilidade, ficando aquém da fama de clássico. Este recorte reflete apenas as impressões das notas entre 2,5 e 3 estrelas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5137,
+    "completion_tokens": 603
+   },
+   "ts": "2027-01-01T09:16:23+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "happy-hour-2015-1__medianas__n",
+ "slug": "happy-hour-2015-1",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "c6aca6771546df04ca26439a7ca4ef881f14803bfe7d5f0ea3bdf2cffc2a1052",
+ "entrada_sha256": "ec54d4af625021553cffb380ebe6530be877c84910ca241992923b7c7eef6b40",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:41+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo consideram que a extensão de mais de cinco horas não se justifica, com cenas arrastadas que tornam a experiência cansativa e fazem o interesse oscilar ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo consideram que a extensão de mais de cinco horas não se justifica, com cenas arrastadas que tornam a experiência cansativa e fazem o interesse oscilar ao longo da projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações contidas e frias",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo descrevem uma interpretação muito recessiva e contida, por vezes percebida como monótona ou robótica, o que enfraquece o peso dramático das cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo descreve uma interpretação muito recessiva e contida, por vezes percebida como monótona ou robótica, o que enfraquece o peso dramático das cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos longos e naturais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores valorizam as conversas extensas e de tom realista, que dão sensação de vida cotidiana, embora outros achem que esse fluxo de fala se torna repetitivo e sem propósito dramático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem valorize as conversas extensas e de tom realista, que dão sensação de vida cotidiana, embora outros achem que esse fluxo de fala se torna repetitivo e sem propósito dramático.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam enquadramentos bonitos e um olhar atento ao cotidiano, com planos que criam imersão, ainda que isso não baste para sustentar todo o tempo de projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relações humanas e comunicação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a reflexão sobre amizade, casamento e a dificuldade de comunicar sentimentos, tratada de forma sóbria, mas por vezes sentida como superficial para a duração proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura que pediria formato de série",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews sugerem que o material funcionaria melhor como minissérie, com episódios dedicados a cada personagem, em vez de um único filme tão longo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews sugerem que o material funcionaria melhor como minissérie, com episódios dedicados a cada personagem, em vez de um único filme tão longo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para um filme tecnicamente cuidadoso e com boas ideias sobre convivência e comunicação, mas quase sempre ressentem a duração excessiva e o ritmo arrastado. Este grupo valoriza a fotografia e os diálogos realistas, porém considera que o conjunto se dilui e perde força ao longo da projeção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "c6aca6771546df04ca26439a7ca4ef881f14803bfe7d5f0ea3bdf2cffc2a1052",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews deste grupo consideram que a extensão de mais de cinco horas não se justifica, com cenas arrastadas que tornam a experiência cansativa e fazem o interesse oscilar ao longo da projeção.\"},{\"tema\":\"Atuações contidas e frias\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo descreve uma interpretação muito recessiva e contida, por vezes percebida como monótona ou robótica, o que enfraquece o peso dramático das cenas.\"},{\"tema\":\"Diálogos longos e naturais\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem valorize as conversas extensas e de tom realista, que dão sensação de vida cotidiana, embora outros achem que esse fluxo de fala se torna repetitivo e sem propósito dramático.\"},{\"tema\":\"Fotografia e composição visual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam enquadramentos bonitos e um olhar atento ao cotidiano, com planos que criam imersão, ainda que isso não baste para sustentar todo o tempo de projeção.\"},{\"tema\":\"Relações humanas e comunicação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca a reflexão sobre amizade, casamento e a dificuldade de comunicar sentimentos, tratada de forma sóbria, mas por vezes sentida como superficial para a duração proposta.\"},{\"tema\":\"Estrutura que pediria formato de série\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews sugerem que o material funcionaria melhor como minissérie, com episódios dedicados a cada personagem, em vez de um único filme tão longo.\"}],\"observacao_geral\":\"As reviews medianas apontam para um filme tecnicamente cuidadoso e com boas ideias sobre convivência e comunicação, mas quase sempre ressentem a duração excessiva e o ritmo arrastado. Este grupo valoriza a fotografia e os diálogos realistas, porém considera que o conjunto se dilui e perde força ao longo da projeção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8840,
+    "completion_tokens": 629
+   },
+   "ts": "2027-01-01T09:28:47+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

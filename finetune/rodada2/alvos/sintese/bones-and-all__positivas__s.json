@@ -1,0 +1,116 @@
+{
+ "id": "bones-and-all__positivas__s",
+ "slug": "bones-and-all",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "e6a6ec67b7122a0860eaa1fe208eb29b07963da0ced58df1d7290a4485500fa1",
+ "entrada_sha256": "69e8ab1212e0e53c9c9ebf36d31678cdd12f4193d98e785e45292964d86640bb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Romance e conexão entre os protagonistas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a química e a entrega dos dois protagonistas, descrevendo o relacionamento central como terno, verdadeiro e capaz de gerar identificação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a química e a entrega dos dois protagonistas, descrevendo o relacionamento central como terno, verdadeiro e capaz de gerar identificação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cannibalismo como metáfora",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga o elemento canibalístico como uma alegoria sobre aceitação, isolamento, dependência ou a necessidade de ser compreendido sem esconder partes de si.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo visual e direção de Guadagnino",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a assinatura visual do diretor, com enquadramentos, cores e uma direção elegante que sustenta o tom da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são bastante valorizadas, especialmente as dos protagonistas, com destaque também para o teor assustador de uma das atuações coadjuvantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom agridoce entre horror e delicadeza",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews falam de um equilíbrio incomum entre cenas viscerais e um clima terno e poético, que mesmo diante do grotesco consegue emocionar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam de um equilíbrio incomum entre cenas viscerais e um clima terno e poético, que mesmo diante do grotesco consegue emocionar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e fotografia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e a fotografia recebem elogios, sendo apontadas como responsáveis por reforçar a atmosfera intimista e envolvente do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a sensibilidade do diretor ao construir uma história de afeto entre pessoas isoladas, valorizando a química dos protagonistas, as atuações e a fusão entre desconforto e beleza. Este grupo enxerga o lado metafórico da proposta e se deixa levar pela atmosfera visual e sonora, ainda que algumas ressalvas apareçam quanto ao ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e6a6ec67b7122a0860eaa1fe208eb29b07963da0ced58df1d7290a4485500fa1",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Romance e conexão entre os protagonistas\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a química e a entrega dos dois protagonistas, descrevendo o relacionamento central como terno, verdadeiro e capaz de gerar identificação.\"},{\"tema\":\"Cannibalismo como metáfora\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga o elemento canibalístico como uma alegoria sobre aceitação, isolamento, dependência ou a necessidade de ser compreendido sem esconder partes de si.\"},{\"tema\":\"Estilo visual e direção de Guadagnino\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a assinatura visual do diretor, com enquadramentos, cores e uma direção elegante que sustenta o tom da obra.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são bastante valorizadas, especialmente as dos protagonistas, com destaque também para o teor assustador de uma das atuações coadjuvantes.\"},{\"tema\":\"Tom agridoce entre horror e delicadeza\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews falam de um equilíbrio incomum entre cenas viscerais e um clima terno e poético, que mesmo diante do grotesco consegue emocionar.\"},{\"tema\":\"Trilha sonora e fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e a fotografia recebem elogios, sendo apontadas como responsáveis por reforçar a atmosfera intimista e envolvente do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a sensibilidade do diretor ao construir uma história de afeto entre pessoas isoladas, valorizando a química dos protagonistas, as atuações e a fusão entre desconforto e beleza. Este grupo enxerga o lado metafórico da proposta e se deixa levar pela atmosfera visual e sonora, ainda que algumas ressalvas apareçam quanto ao ritmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7018,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:27:56+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

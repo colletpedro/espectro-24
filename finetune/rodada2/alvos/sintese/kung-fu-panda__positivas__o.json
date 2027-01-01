@@ -1,0 +1,116 @@
+{
+ "id": "kung-fu-panda__positivas__o",
+ "slug": "kung-fu-panda",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4c0c8e3ba383cbc55411ed1926feaa4ecf16bb878be3d7bdf951bce9c6ef74a5",
+ "entrada_sha256": "3817e2c926e71528656caa7e0835dfe52ac0fadb821ddb4f4adc829b29fc56d7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:37+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e leveza",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews positivas destacam o humor como um dos pontos mais fortes, com piadas que funcionam tanto para crianças quanto para adultos e que continuam engraçadas mesmo em revisões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam o humor como um dos pontos mais fortes, com piadas que funcionam tanto para crianças quanto para adultos e que continuam engraçadas mesmo em revisões.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A qualidade da animação é elogiada como atemporal, com estilos que se misturam bem e cenas de luta visualmente marcantes, incluindo o uso expressivo das cores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e infância",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews contam que o filme marcou a infância e que, revisto anos depois, continua funcionando, sendo comparado a um abraço afetuoso da memória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews contam que o filme marcou a infância e que, revisto anos depois, continua funcionando, sendo comparado a um abraço afetuoso da memória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O grupo elogia personagens carismáticos e arcos bem construídos, em especial o protagonista, os Cinco Furiosos e o mestre, que ganham profundidade mesmo com pouco tempo de tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e temas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews destacam lições sobre autoconfiança, crença em si mesmo e a ideia de que algo se torna especial pela crença que se deposita nele, além de temas como amizade e relações familiares.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de ação e luta",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As sequências de luta são descritas como dinâmicas e criativas, com estilos de combate distintos para cada personagem e um planejamento visual cuidadoso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca o humor, a animação e o fator nostálgico como principais atrativos, além de elogiar personagens carismáticos e mensagens edificantes. As notas mais altas reforçam a criatividade da obra e seu valor afetivo duradouro para quem a assistiu na infância.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "4c0c8e3ba383cbc55411ed1926feaa4ecf16bb878be3d7bdf951bce9c6ef74a5",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Humor e leveza\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam o humor como um dos pontos mais fortes, com piadas que funcionam tanto para crianças quanto para adultos e que continuam engraçadas mesmo em revisões.\"},{\"tema\":\"Animação e visual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A qualidade da animação é elogiada como atemporal, com estilos que se misturam bem e cenas de luta visualmente marcantes, incluindo o uso expressivo das cores.\"},{\"tema\":\"Nostalgia e infância\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Muitas reviews contam que o filme marcou a infância e que, revisto anos depois, continua funcionando, sendo comparado a um abraço afetuoso da memória.\"},{\"tema\":\"Personagens e desenvolvimento\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O grupo elogia personagens carismáticos e arcos bem construídos, em especial o protagonista, os Cinco Furiosos e o mestre, que ganham profundidade mesmo com pouco tempo de tela.\"},{\"tema\":\"Mensagem e temas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews destacam lições sobre autoconfiança, crença em si mesmo e a ideia de que algo se torna especial pela crença que se deposita nele, além de temas como amizade e relações familiares.\"},{\"tema\":\"Cenas de ação e luta\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As sequências de luta são descritas como dinâmicas e criativas, com estilos de combate distintos para cada personagem e um planejamento visual cuidadoso.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca o humor, a animação e o fator nostálgico como principais atrativos, além de elogiar personagens carismáticos e mensagens edificantes. As notas mais altas reforçam a criatividade da obra e seu valor afetivo duradouro para quem a assistiu na infância.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4268,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:21:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

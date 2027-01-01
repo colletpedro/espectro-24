@@ -1,0 +1,116 @@
+{
+ "id": "the-truman-show__positivas__o",
+ "slug": "the-truman-show",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6936ed4f2dd838ebc02bde886b5c7c4e37204e8550d5a0d68142defe95348693",
+ "entrada_sha256": "5e85906b8a3ca0993c9c6f658113d4980f5a47efc9e93afdb4d005b38052ba57",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica social e midiática",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam como o filme transforma entretenimento, vigilância e exploração da vida alheia em uma crítica ácida e ainda atual sobre reality shows e a cultura da celebridade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o trabalho de Jim Carrey como um dos melhores da carreira dele, destacando o equilíbrio entre energia exagerada e momentos mais contidos e dramáticos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam o trabalho de Jim Carrey como um dos melhores da carreira dele, destacando o equilíbrio entre energia exagerada e momentos mais contidos e dramáticos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa e reflexão existencial",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo valoriza a ideia central de alguém que descobre que sua realidade é fabricada, tratando o conceito como um convite a questionar a própria vida e as estruturas que a moldam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem da direção e da fotografia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam o trabalho de Peter Weir, os ângulos de câmera variados e a encenação que imita programas de TV e câmeras de vigilância como parte do charme do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom emocional e atmosfera inquietante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a obra como engraçada mas também perturbadora, combinando humor e desconforto ao retratar controle e manipulação de forma opressiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho e arco de transformação",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários elogiam a conclusão do arco do protagonista como emocionante e potente, considerando o desfecho da jornada um dos pontos altos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte tratam o filme como uma obra instigante e ainda relevante, destacando a crítica social, a atuação de Jim Carrey e a reflexão existencial que a premissa provoca. Este grupo também valoriza a direção e a atmosfera que mistura humor e inquietação, embora a amostra reflita apenas a faixa de notas altas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "6936ed4f2dd838ebc02bde886b5c7c4e37204e8550d5a0d68142defe95348693",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Crítica social e midiática\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam como o filme transforma entretenimento, vigilância e exploração da vida alheia em uma crítica ácida e ainda atual sobre reality shows e a cultura da celebridade.\"},{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o trabalho de Jim Carrey como um dos melhores da carreira dele, destacando o equilíbrio entre energia exagerada e momentos mais contidos e dramáticos.\"},{\"tema\":\"Premissa e reflexão existencial\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo valoriza a ideia central de alguém que descobre que sua realidade é fabricada, tratando o conceito como um convite a questionar a própria vida e as estruturas que a moldam.\"},{\"tema\":\"Abordagem da direção e da fotografia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam o trabalho de Peter Weir, os ângulos de câmera variados e a encenação que imita programas de TV e câmeras de vigilância como parte do charme do filme.\"},{\"tema\":\"Tom emocional e atmosfera inquietante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a obra como engraçada mas também perturbadora, combinando humor e desconforto ao retratar controle e manipulação de forma opressiva.\"},{\"tema\":\"Desfecho e arco de transformação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários elogiam a conclusão do arco do protagonista como emocionante e potente, considerando o desfecho da jornada um dos pontos altos do filme.\"}],\"observacao_geral\":\"As reviews positivas deste recorte tratam o filme como uma obra instigante e ainda relevante, destacando a crítica social, a atuação de Jim Carrey e a reflexão existencial que a premissa provoca. Este grupo também valoriza a direção e a atmosfera que mistura humor e inquietação, embora a amostra reflita apenas a faixa de notas altas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7136,
+    "completion_tokens": 618
+   },
+   "ts": "2027-01-01T09:26:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

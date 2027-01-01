@@ -1,0 +1,131 @@
+{
+ "id": "cure__medianas__s",
+ "slug": "cure",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "19d9597cf66bf5adf8bc1f16eca11776b53d988410604417678d472c436efa4c",
+ "entrada_sha256": "1227d7a676aaf7b1231b4e8784fc3699de2896e027703f7603e2e62efb588b12",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o ritmo deliberadamente lento demais e relatam tédio ou sono durante boa parte da projeção, com a tensão concentrada apenas no trecho final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o ritmo deliberadamente lento demais e relatam tédio ou sono durante boa parte da projeção, com a tensão concentrada apenas no trecho final.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Roteiro confuso e resolução insatisfatória",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica um roteiro que se dispersa e um desfecho ambíguo que não amarra as ideias apresentadas, deixando a sensação de que faltou explicação ou propósito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera elogiadas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas destacam a direção de fotografia, a iluminação e a ambientação densa como os pontos mais fortes, mesmo quando o conjunto não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade de compreensão",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews admitem não ter entendido totalmente o filme e mencionam a necessidade de uma revisão ou de ler explicações depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews admitem não ter entendido totalmente o filme e mencionam a necessidade de uma revisão ou de ler explicações depois.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistério pouco envolvente",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que a investigação não prende e que o suspense policial fica aquém do esperado para o gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que a investigação não prende e que o suspense policial fica aquém do esperado para o gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação do antagonista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O intérprete do suspeito divide opiniões: espectadores elogiam a atuação, enquanto outros a consideram repetitiva ou irritante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O intérprete do suspeito divide opiniões: alguns elogiam a atuação, enquanto outros a consideram repetitiva ou irritante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem qualidades técnicas e atmosféricas, mas apontam ritmo arrastado, roteiro confuso e dificuldade de conexão com a história. Este grupo demonstra ambivalência, elogiando a forma enquanto questiona o conteúdo e a clareza do desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "19d9597cf66bf5adf8bc1f16eca11776b53d988410604417678d472c436efa4c",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o ritmo deliberadamente lento demais e relatam tédio ou sono durante boa parte da projeção, com a tensão concentrada apenas no trecho final.\"},{\"tema\":\"Roteiro confuso e resolução insatisfatória\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica um roteiro que se dispersa e um desfecho ambíguo que não amarra as ideias apresentadas, deixando a sensação de que faltou explicação ou propósito.\"},{\"tema\":\"Fotografia e atmosfera elogiadas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam a direção de fotografia, a iluminação e a ambientação densa como os pontos mais fortes, mesmo quando o conjunto não convence.\"},{\"tema\":\"Dificuldade de compreensão\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews admitem não ter entendido totalmente o filme e mencionam a necessidade de uma revisão ou de ler explicações depois.\"},{\"tema\":\"Mistério pouco envolvente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que a investigação não prende e que o suspense policial fica aquém do esperado para o gênero.\"},{\"tema\":\"Atuação do antagonista\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O intérprete do suspeito divide opiniões: alguns elogiam a atuação, enquanto outros a consideram repetitiva ou irritante.\"}],\"observacao_geral\":\"As reviews medianas reconhecem qualidades técnicas e atmosféricas, mas apontam ritmo arrastado, roteiro confuso e dificuldade de conexão com a história. Este grupo demonstra ambivalência, elogiando a forma enquanto questiona o conteúdo e a clareza do desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5567,
+    "completion_tokens": 558
+   },
+   "ts": "2027-01-01T09:28:14+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "19d9597cf66bf5adf8bc1f16eca11776b53d988410604417678d472c436efa4c",
+   "texto": "{\"bucket\":[\"medianas\"],\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo reclamam que o filme se arrasta e que a tensão demora a aparecer, deixando a sensação de que quase nada acontece por longos trechos.\"},{\"tema\":\"Roteiro confuso e falta de explicação\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem ter saído sem entender o que o filme queria dizer, sentindo que o roteiro não amarra as ideias e deixa pontas soltas.\"},{\"tema\":\"Fotografia e atmosfera elogiadas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo sem se conectarem com a história, as pessoas comentam que a imagem é bonita, a ambientação é pesada e o som contribui para um clima inquietante.\"},{\"tema\":\"Atuação do antagonista\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação do suspeito divide opiniões: parte do grupo a considera marcante, enquanto outra parte acha o personagem repetitivo e irritante.\"},{\"tema\":\"Final ambíguo e pouco satisfatório\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam que o desfecho deixa questões demais em aberto, com uma ambiguidade que soa exagerada para uma parcela do grupo.\"},{\"tema\":\"Mistério pouco envolvente\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo sente que a investigação não prende, que as pistas se repetem e que o suspense esperado de um thriller policial fica aquém.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida: reconhecem valor na fotografia, no som e em trechos isolados, mas apontam ritmo arrastado, roteiro que não se amarra e um desfecho ambíguo que não convence. Muitas pessoas deste grupo dizem ter ficado sem entender o filme ou sem se conectar emocionalmente com ele.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5694,
+    "completion_tokens": 585
+   },
+   "ts": "2027-01-01T09:28:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

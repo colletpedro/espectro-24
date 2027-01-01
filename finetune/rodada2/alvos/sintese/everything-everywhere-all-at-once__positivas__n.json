@@ -1,0 +1,116 @@
+{
+ "id": "everything-everywhere-all-at-once__positivas__n",
+ "slug": "everything-everywhere-all-at-once",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "2923ccbd58d6fe72e49db1b91312685ba7a4acd0a8d88487f54efb67527af0d5",
+ "entrada_sha256": "937d0c60dbe79db688322d8a96018c01b536dd1f15af34d219f61523b622bb1a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:34+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Criatividade e originalidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam que o filme é único, inventivo e ousado, combinando elementos absurdos com emoção genuína.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam que o filme é único, inventivo e ousado, combinando elementos absurdos com emoção genuína.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e lágrimas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há relatos de espectadores que riram e choraram muito, emocionados com o arco dos personagens e com o desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação mãe e filha",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vínculo entre mãe e filha é apontado como o coração da história, trazendo reflexões sobre família e aceitação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é bastante elogiado, com destaque para a protagonista e para os atores que interpretam múltiplas versões de seus personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e ridículo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews celebram o tom anárquico e engraçado do filme, com piadas bizarras e situações exageradas que divertem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews celebram o tom anárquico e engraçado do filme, com piadas bizarras e situações exageradas que divertem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Multiverso e conceito filosófico",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a abordagem criativa do multiverso, explorando temas existenciais e a ideia de vidas alternativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a originalidade, a carga emocional e o humor absurdo do filme, com elogios frequentes à atuação e à relação entre mãe e filha. Este grupo aponta uma experiência intensa, que mistura riso e choro.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "2923ccbd58d6fe72e49db1b91312685ba7a4acd0a8d88487f54efb67527af0d5",
+   "texto": "{\"bucket\":\":as positivas\",\"temas\":[{\"tema\":\"Criatividade e originalidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam que o filme é único, inventivo e ousado, combinando elementos absurdos com emoção genuína.\"},{\"tema\":\"Emoção e lágrimas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há relatos de espectadores que riram e choraram muito, emocionados com o arco dos personagens e com o desfecho.\"},{\"tema\":\"Relação mãe e filha\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo entre mãe e filha é apontado como o coração da história, trazendo reflexões sobre família e aceitação.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é bastante elogiado, com destaque para a protagonista e para os atores que interpretam múltiplas versões de seus personagens.\"},{\"tema\":\"Humor e ridículo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews celebram o tom anárquico e engraçado do filme, com piadas bizarras e situações exageradas que divertem.\"},{\"tema\":\"Multiverso e conceito filosófico\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a abordagem criativa do multiverso, explorando temas existenciais e a ideia de vidas alternativas.\"}],\"observacao_geral\":\"As reviews positivas destacam a originalidade, a carga emocional e o humor absurdo do filme, com elogios frequentes à atuação e à relação entre mãe e filha. Este grupo aponta uma experiência intensa, que mistura riso e choro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5476,
+    "completion_tokens": 519
+   },
+   "ts": "2027-01-01T09:28:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

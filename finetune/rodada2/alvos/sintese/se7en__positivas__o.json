@@ -1,0 +1,131 @@
+{
+ "id": "se7en__positivas__o",
+ "slug": "se7en",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "746d39e57d27a93c75b27cb886462283831caccbf04edaea57d2765f06505d55",
+ "entrada_sha256": "95703084e48f4abcee2d8bc83060892d3c3d0858a0bcb2ab4540f1cdcd5a4f78",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera sombria e tensa",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a construção de um clima pesado, melancólico e opressivo, com uma cidade chuvosa e uma sensação de desconforto que envolve do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de Brad Pitt e Morgan Freeman",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca a química e o contraste entre os dois protagonistas, com um detetive impulsivo e outro mais experiente e sereno, além da intensidade das performances.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final impactante e reviravolta",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas consideram os minutos finais de grande impacto emocional, com uma reviravolta que deixa o espectador abalado e pensando no assunto depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e construção do suspense",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "David Fincher é elogiado pela condução precisa da investigação, pela montagem e pela capacidade de manter a tensão mesmo em uma trama de detetives já familiar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Parte do grupo sente que a primeira metade é mais lenta e menos envolvente, enquanto a reta final compensa com intensidade, e alguns notam que o todo fica mais coeso em uma revisão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Estética e fotografia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia escura e a direção de arte são citadas como elementos que reforçam o clima do filme e permanecem marcantes mesmo com o passar do tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca a atmosfera opressiva, as atuações dos protagonistas e a força do desfecho como principais pontos altos. Apesar de algumas ressalvas sobre o ritmo, a percepção geral dentro desta faixa é de um thriller muito bem executado e memorável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "746d39e57d27a93c75b27cb886462283831caccbf04edaea57d2765f06505d55",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Atmosfera sombria e tensa\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de um clima pesado, melancólico e opressivo, com uma cidade chuvosa e uma sensação de desconforto que envolve do começo ao fim.\"},{\"tema\":\"Atuações de Brad Pitt e Morgan Freeman\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca a química e o contraste entre os dois protagonistas, com um detetive impulsivo e outro mais experiente e sereno, além da intensidade das performances.\"},{\"tema\":\"Final impactante e reviravolta\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas consideram os minutos finais de grande impacto emocional, com uma reviravolta que deixa o espectador abalado e pensando no assunto depois.\"},{\"tema\":\"Direção e construção do suspense\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"David Fincher é elogiado pela condução precisa da investigação, pela montagem e pela capacidade de manter a tensão mesmo em uma trama de detetives já familiar.\"},{\"tema\":\"Ritmo e desenvolvimento da trama\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que a primeira metade é mais lenta e menos envolvente, enquanto a reta final compensa com intensidade, e alguns notam que o todo fica mais coeso em uma revisão.\"},{\"tema\":\"Estética e fotografia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia escura e a direção de arte são citadas como elementos que reforçam o clima do filme e permanecem marcantes mesmo com o passar do tempo.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca a atmosfera opressiva, as atuações dos protagonistas e a força do desfecho como principais pontos altos. Apesar de algumas ressalvas sobre o ritmo, a percepção geral dentro desta faixa é de um thriller muito bem executado e memorável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5133,
+    "completion_tokens": 578
+   },
+   "ts": "2027-01-01T09:24:11+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "746d39e57d27a93c75b27cb886462283831caccbf04edaea57d2765f06505d55",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera sombria e tensão\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de um clima denso, melancólico e opressivo, com uma cidade chuvosa que prende o espectador do começo ao fim.\"},{\"tema\":\"Atuações de Brad Pitt e Morgan Freeman\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca a química entre os dois detetives e a força das atuações, descrevendo o contraste entre a experiência de um e o ímpeto do outro.\"},{\"tema\":\"Final impactante\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é descrito como brutal e emocionalmente devastador, deixando espectadores reflexivos muito tempo depois dos créditos.\"},{\"tema\":\"Direção e execução técnica de Fincher\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A realização é exaltada pela precisão da direção, da fotografia e da montagem, com elogios à forma como tudo se encaixa.\"},{\"tema\":\"Investigação policial e roteiro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é elogiado por conduzir bem a investigação e prender o interesse, ainda que parte do grupo considere o ritmo lento em certos trechos.\"},{\"tema\":\"Reviravolta marcante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A reviravolta é lembrada como chocante e perturbadora, embora espectadores atentos digam tê-la previsto e sentido impacto menor.\"}],\"observacao_geral\":\"As reviews positivas destacam a atmosfera opressiva, as atuações dos protagonistas e a força do desfecho como os principais pontos altos do filme. Este grupo também valoriza a direção e a tensão construída, com ressalvas pontuais sobre o ritmo e a previsibilidade da reviravolta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5260,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:24:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,131 @@
+{
+ "id": "memories-of-murder__medianas__o",
+ "slug": "memories-of-murder",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "44d2e9fb4001545a3acd0a3368cd0cc6338d8b14a45a2594c1cccd96ef7e9529",
+ "entrada_sha256": "a1a44828ffb3082198bc2f4c4340af79a7d6d2ae5a037ac52dc9eac62d487f3c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:17+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Final em aberto e frustrante",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram a ausência de uma solução clara para o caso o principal motivo de irritação, ainda que reconheçam que essa escolha dá força ao conjunto ou reflita a realidade do caso original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "há quem considere a ausência de uma solução clara para o caso o principal motivo de irritação, ainda que reconheçam que essa escolha dá força ao conjunto ou reflita a realidade do caso original.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a percepção é de que o filme demora a engatar, com trechos mornos e uma sensação de repetição que torna a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de supervalorização",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "o texto sugere que a obra é tratada como um clássico maior do que a experiência proporcionada, sem que o espectador encontre nela o nível de excelência que se costuma atribuir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Policiais incompetentes e violentos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "o comportamento dos investigadores, marcado por erros e excesso de força, incomoda, e a crítica à postura autoritária da polícia aparece como algo notado no retrato do período.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e chutes excessivos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "as cenas de chutes e o tom de comédia em meio a um assunto sério dividem opiniões, chegando a soar deslocadas ou difíceis de levar a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a direção, a luz e a ambientação rural e chuvosa são elogiadas como os pontos que sustentam a tensão e dão identidade ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre virtudes técnicas e frustrações narrativas: este grupo valoriza a atmosfera e a fotografia, mas cobra um ritmo mais firme e uma conclusão que corresponda à expectativa criada. A desconfiança em relação ao prestígio da obra aparece com frequência entre estas opiniões.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "44d2e9fb4001545a3acd0a3368cd0cc6338d8b14a45a2594c1cccd96ef7e9529",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Final pouco conclusivo e frustrante\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas reclamam que a obra termina sem uma resolução do mistério, deixando uma sensação de frustração após tantas pistas falsas, embora algumas reconheçam que essa escolha tem inteligência e coerência com a história real.\"},{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme demora a engatar, com uma primeira metade arrastada e momentos maçantes, embora parte das reviews admita que a segunda metade melhora e prende mais a atenção.\"},{\"tema\":\"Investigações e policiais incompetentes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam a retratação de policiais violentos e pouco eficientes, que se apoiam em intuições e confissões forçadas em vez de fatos, o que gera incômodo em parte do grupo.\"},{\"tema\":\"Humor e cenas de chutes exageradas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas mencionam o tom cômico e os chutes desferidos pelos policiais, vistos ora como alívio engraçado, ora como exagero que tira a seriedade do filme.\"},{\"tema\":\"Sensação de supervalorização\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo considera a obra sobrestimada, afirmando não entender o prestígio que ela recebe apesar de reconhecer qualidades pontuais na direção e na atuação.\"},{\"tema\":\"Fotografia e atmosfera elogiadas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a fotografia, a ambientação rural e chuvosa e a atmosfera densa, apontando esses elementos como os principais trunfos do filme.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração técnica e frustração narrativa: este grupo elogia a atmosfera, a fotografia e a atuação, mas critica o ritmo lento, o tom por vezes excessivamente cômico e o desfecho sem conclusão, o que gera a sensação de obra sobrevalorizada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6705,
+    "completion_tokens": 647
+   },
+   "ts": "2027-01-01T09:22:22+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "44d2e9fb4001545a3acd0a3368cd0cc6338d8b14a45a2594c1cccd96ef7e9529",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Final em aberto e frustrante\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"há quem considere a ausência de uma solução clara para o caso o principal motivo de irritação, ainda que reconheçam que essa escolha dá força ao conjunto ou reflita a realidade do caso original.\"},{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a percepção é de que o filme demora a engatar, com trechos mornos e uma sensação de repetição que torna a experiência cansativa.\"},{\"tema\":\"Sensação de supervalorização\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o texto sugere que a obra é tratada como um clássico maior do que a experiência proporcionada, sem que o espectador encontre nela o nível de excelência que se costuma atribuir.\"},{\"tema\":\"Policiais incompetentes e violentos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o comportamento dos investigadores, marcado por erros e excesso de força, incomoda, e a crítica à postura autoritária da polícia aparece como algo notado no retrato do período.\"},{\"tema\":\"Humor e chutes excessivos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"as cenas de chutes e o tom de comédia em meio a um assunto sério dividem opiniões, chegando a soar deslocadas ou difíceis de levar a sério.\"},{\"tema\":\"Fotografia e atmosfera\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a direção, a luz e a ambientação rural e chuvosa são elogiadas como os pontos que sustentam a tensão e dão identidade ao filme.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre virtudes técnicas e frustrações narrativas: este grupo valoriza a atmosfera e a fotografia, mas cobra um ritmo mais firme e uma conclusão que corresponda à expectativa criada. A desconfiança em relação ao prestígio da obra aparece com frequência entre estas opiniões.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6832,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:22:27+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

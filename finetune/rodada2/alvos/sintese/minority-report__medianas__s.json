@@ -1,0 +1,131 @@
+{
+ "id": "minority-report__medianas__s",
+ "slug": "minority-report",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "74e27d04583d77b03cd35ea23dc00ffaf2c7b3b1319e06e47622304ac387a404",
+ "entrada_sha256": "6e9e7fcba6dba6ed9d3a95f8757108dc64bc4799220a167ab3901d4a43987c93",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:18+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro previsível e explicativo demais",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história é fácil de antecipar e que o filme insiste em explicar o enredo repetidas vezes, sem confiar na compreensão do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história é fácil de antecipar e que o filme insiste em explicar o enredo repetidas vezes, sem confiar na compreensão do espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética visual datada ou exagerada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual é descrito como marcante, mas envelhecido, com excesso de brilho, tons lavados e efeitos que hoje soam toscos ou pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa interessante, execução fraca",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a ideia central sobre previsão de crimes, mas consideram que o filme não a desenvolve bem e troca o potencial por um caminho convencional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a ideia central sobre previsão de crimes, mas consideram que o filme não a desenvolve bem e troca o potencial por um caminho convencional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e toques camp involuntários",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca situações e piadas que soam fora de tom, fazendo o filme parecer bobo ou acidentalmente cômico em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo destaca situações e piadas que soam fora de tom, fazendo o filme parecer bobo ou acidentalmente cômico em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas mencionam que a obra é longa demais e perde fôlego, com trechos que parecem se arrastar sem necessidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos questionáveis",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam falas pouco naturais e atuações irregulares, embora espectadores reconheçam que o protagonista funciona bem em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Comentários apontam falas pouco naturais e atuações irregulares, embora alguns reconheçam que o protagonista funciona bem em cena.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews medianas reconhece uma premissa instigante, mas critica a execução, o roteiro previsível e o visual datado. As opiniões se dividem entre o interesse pela proposta e o desapontamento com o resultado final.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "74e27d04583d77b03cd35ea23dc00ffaf2c7b3b1319e06e47622304ac387a404",
+   "texto": "{\"bucket\":null}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5349,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:29:20+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "74e27d04583d77b03cd35ea23dc00ffaf2c7b3b1319e06e47622304ac387a404",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Roteiro previsível e explicativo demais\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a história é fácil de antecipar e que o filme insiste em explicar o enredo repetidas vezes, sem confiar na compreensão do espectador.\"},{\"tema\":\"Estética visual datada ou exagerada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual é descrito como marcante, mas envelhecido, com excesso de brilho, tons lavados e efeitos que hoje soam toscos ou pouco convincentes.\"},{\"tema\":\"Premissa interessante, execução fraca\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews elogiam a ideia central sobre previsão de crimes, mas consideram que o filme não a desenvolve bem e troca o potencial por um caminho convencional.\"},{\"tema\":\"Humor e toques camp involuntários\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca situações e piadas que soam fora de tom, fazendo o filme parecer bobo ou acidentalmente cômico em vários momentos.\"},{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas mencionam que a obra é longa demais e perde fôlego, com trechos que parecem se arrastar sem necessidade.\"},{\"tema\":\"Atuações e diálogos questionáveis\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam falas pouco naturais e atuações irregulares, embora alguns reconheçam que o protagonista funciona bem em cena.\"}],\"observacao_geral\":\"Este grupo de reviews medianas reconhece uma premissa instigante, mas critica a execução, o roteiro previsível e o visual datado. As opiniões se dividem entre o interesse pela proposta e o desapontamento com o resultado final.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5349,
+    "completion_tokens": 563
+   },
+   "ts": "2027-01-01T09:29:25+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

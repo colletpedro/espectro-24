@@ -1,0 +1,116 @@
+{
+ "id": "the-wailing__positivas__o",
+ "slug": "the-wailing",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e3cffc38e63b2a244dfa8e1c697cd8cfcd4de44ce18adf089010cbc6815eab0f",
+ "entrada_sha256": "4b92d714c431a28cc9fb8758abd0690b0ad68ecfff7023a431a47b8dedc7dd78",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:30+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva / ritmo lento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que o filme é longo demais, com longas passagens arrastadas que poderiam ser encurtadas sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas apontam que o filme é longo demais, com longas passagens arrastadas que poderiam ser encurtadas sem prejuízo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera tensa e climática",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a construção de tensão e de uma ambientação opressiva, valorizando o desconforto crescente ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aspectos técnicos: fotografia e maquiagem",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a maquiagem são destacadas como pontos fortes, com imagens marcantes e efeitos visuais impactantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trama confusa / mistério ambíguo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como intrincado e ambíguo, deixando o espectador em dúvida sobre o que realmente está acontecendo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações exageradas / infantis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam atuações intensas e até caricatas, especialmente do protagonista e da criança, que dividem opiniões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam atuações intensas e até caricatas, especialmente do protagonista e da criança, que dividem opiniões.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de gêneros e elementos culturais",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por combinar terror, drama e folclore coreano, criando uma experiência única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a atmosfera tensa e a qualidade técnica, embora apontem problemas de duração e complexidade. A mistura de gêneros e os elementos culturais são vistos como diferenciais, apesar das atuações irregulares.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e3cffc38e63b2a244dfa8e1c697cd8cfcd4de44ce18adf089010cbc6815eab0f",
+   "texto": "{\"bucket\":\">=3.5<4.5\",\"temas\":[{\"tema\":\"Duração excessiva / ritmo lento\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas apontam que o filme é longo demais, com longas passagens arrastadas que poderiam ser encurtadas sem prejuízo.\"},{\"tema\":\"Atmosfera tensa e climática\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de tensão e de uma ambientação opressiva, valorizando o desconforto crescente ao longo da projeção.\"},{\"tema\":\"Aspectos técnicos: fotografia e maquiagem\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a maquiagem são destacadas como pontos fortes, com imagens marcantes e efeitos visuais impactantes.\"},{\"tema\":\"Trama confusa / mistério ambíguo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como intrincado e ambíguo, deixando o espectador em dúvida sobre o que realmente está acontecendo.\"},{\"tema\":\"Atuações exageradas / infantis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam atuações intensas e até caricatas, especialmente do protagonista e da criança, que dividem opiniões.\"},{\"tema\":\"Mistura de gêneros e elementos culturais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é elogiado por combinar terror, drama e folclore coreano, criando uma experiência única.\"}],\"observacao_geral\":\"As reviews positivas destacam a atmosfera tensa e a qualidade técnica, embora apontem problemas de duração e complexidade. A mistura de gêneros e os elementos culturais são vistos como diferenciais, apesar das atuações irregulares.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7096,
+    "completion_tokens": 540
+   },
+   "ts": "2027-01-01T09:26:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

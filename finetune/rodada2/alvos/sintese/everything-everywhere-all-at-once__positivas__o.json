@@ -1,0 +1,131 @@
+{
+ "id": "everything-everywhere-all-at-once__positivas__o",
+ "slug": "everything-everywhere-all-at-once",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4ae72374b2083b79607f5f4c9aff137653277be0ffe833732bae057ce3c58e97",
+ "entrada_sha256": "7f97a833e1847517f0fbe73c7ca70b0280286740dd3425ba90d0557525b4bfbb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:31+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Absurdo e humor bizarro",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a obra como uma experiência bizarra e caótica, com ideias esquisitas que misturam exagero visual e humor nonsense, mantendo o espectador preso à tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Família e trauma geracional",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que, por trás do caos, o filme trata de relações familiares, cura de feridas emocionais e do esforço de mãe e filha para se entenderem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Multiverso e vidas alternativas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam a reflexão sobre outras versões de si mesmo e a aceitação de que a vida vivida, apesar das falhas, ainda pode ser suficiente e bonita.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam o desempenho do quarteto principal, com menção especial à protagonista e à força das personagens femininas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e lágrimas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatam que a experiência emocionou até as lágrimas, alternando riso e choro ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Originalidade e criatividade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Enfatizam a inventividade da proposta, considerando-a única e surpreendente diante do que costuma ser produzido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam uma experiência intensa e incomum, que combina absurdo, humor e emoção para falar de família e de escolhas de vida. Este grupo valoriza sobretudo a originalidade e as atuações, ainda que reconheça o caráter caótico da proposta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "4ae72374b2083b79607f5f4c9aff137653277be0ffe833732bae057ce3c58e97",
+   "texto": "{\"bucket\":\"Yes positivas\",\"temas\":[{\"tema\":\"Absurdo e humor bizarro\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam o lado caótico e engraçado do filme, que mistura situações sem sentido com uma estética visual excêntrica, gerando estranhamento seguido de diversão.\"},{\"tema\":\"Carga emocional e catarse\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contam que o longa arrancou lágrimas ou provocou uma resposta emocional intensa, sendo descrito como uma experiência que surpreende e comove apesar do tom brincalhão.\"},{\"tema\":\"Reflexão sobre vidas alternativas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reflete sobre as vidas que poderia ter vivido e sobre a ideia de aceitar a própria realidade, vendo no filme uma mensagem sobre contentar-se com a vida que se tem.\"},{\"tema\":\"Relações familiares e aceitação\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam o laço entre mãe e filha e o tema de compreensão mútua, com espectadores mencionando identificação pessoal e reconciliação familiar.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das críticas favoráveis elogia as performances do quarteto principal, apontando força dramática e carisma da equipe de atores.\"},{\"tema\":\"Criatividade da direção e originalidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews falam da inventividade da dupla de diretores, chamando o filme de uma das obras mais originais e ousadas em muito tempo.\"}],\"observacao_geral\":\"As reviews positivas destacam uma experiência intensa e incomum, na qual o absurdo visual e o humor se combinam com uma forte carga emocional e familiar. Este grupo ressalta a originalidade do filme e o impacto afetivo que ele provoca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5841,
+    "completion_tokens": 579
+   },
+   "ts": "2027-01-01T09:19:36+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "4ae72374b2083b79607f5f4c9aff137653277be0ffe833732bae057ce3c58e97",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Absurdo e humor bizarro\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como uma experiência bizarra e caótica, com ideias esquisitas que misturam exagero visual e humor nonsense, mantendo o espectador preso à tela.\"},{\"tema\":\"Família e trauma geracional\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que, por trás do caos, o filme trata de relações familiares, cura de feridas emocionais e do esforço de mãe e filha para se entenderem.\"},{\"tema\":\"Multiverso e vidas alternativas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam a reflexão sobre outras versões de si mesmo e a aceitação de que a vida vivida, apesar das falhas, ainda pode ser suficiente e bonita.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam o desempenho do quarteto principal, com menção especial à protagonista e à força das personagens femininas.\"},{\"tema\":\"Emoção e lágrimas\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatam que a experiência emocionou até as lágrimas, alternando riso e choro ao longo da projeção.\"},{\"tema\":\"Originalidade e criatividade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Enfatizam a inventividade da proposta, considerando-a única e surpreendente diante do que costuma ser produzido.\"}],\"observacao_geral\":\"As reviews positivas destacam uma experiência intensa e incomum, que combina absurdo, humor e emoção para falar de família e de escolhas de vida. Este grupo valoriza sobretudo a originalidade e as atuações, ainda que reconheça o caráter caótico da proposta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5968,
+    "completion_tokens": 545
+   },
+   "ts": "2027-01-01T09:19:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

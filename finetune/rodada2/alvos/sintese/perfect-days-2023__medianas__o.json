@@ -1,0 +1,116 @@
+{
+ "id": "perfect-days-2023__medianas__o",
+ "slug": "perfect-days-2023",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "fd3f901379f9ee96928e4f72bd79a06443535a5a4ec6511881a50edb72923343",
+ "entrada_sha256": "f9001996c369354c62aab6de99c12b9f0717e15ea492c15bcb5f556858611b22",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e repetitivo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o ritmo arrastado e a repetição da rotina exaustivos, chegando a causar dispersão, embora reviews reconheçam que a lentidão serve ao propósito contemplativo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o ritmo arrastado e a repetição da rotina exaustivos, chegando a causar dispersão, embora algumas reconheçam que a lentidão serve ao propósito contemplativo do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "simplicidade e beleza do cotidiano",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a mensagem sobre encontrar beleza nas pequenas coisas e valorizar o presente, mas a considera óbvia ou pouco aprofundada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece a mensagem sobre encontrar beleza nas pequenas coisas e valorizar o presente, mas muitas vezes a considera óbvia ou pouco aprofundada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e estética",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a fotografia, a paleta de cores, a trilha sonora e o visual cuidadoso, mesmo quando o conjunto não as conquista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas elogiam com frequência a fotografia, a paleta de cores, a trilha sonora e o visual cuidadoso, mesmo quando o conjunto não as conquista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falta de desenvolvimento do protagonista",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o filme não investiga quem é o protagonista nem seu passado, deixando-o opaco e dificultando o envolvimento emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o filme não investiga quem é o protagonista nem seu passado, deixando-o opaco e dificultando o envolvimento emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "romantização da precariedade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews questionam se o filme idealiza um trabalho precário e uma vida de privações, soando artificial ou pouco honesto sobre a realidade de quem vive disso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews questionam se o filme idealiza um trabalho precário e uma vida de privações, soando artificial ou pouco honesto sobre a realidade de quem vive disso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom contemplativo e mensagem edificante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reconhecem um tom zen e reflexivo agradável, mas ache que a mensagem se esgota rápido e poderia ter sido comunicada em bem menos tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem reconheça um tom zen e reflexivo agradável, mas ache que a mensagem se esgota rápido e poderia ter sido comunicada em bem menos tempo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas dividem-se entre reconhecer a beleza formal e a mensagem contemplativa e criticar o ritmo arrastado, a repetição e a superficialidade do retrato do protagonista. Este grupo destaca sobretudo a fotografia e a intenção do filme, mas frequentemente sente que a execução não sustenta o interesse ao longo da duração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "fd3f901379f9ee96928e4f72bd79a06443535a5a4ec6511881a50edb72923343",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"ritmo lento e repetitivo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o ritmo arrastado e a repetição da rotina exaustivos, chegando a causar dispersão, embora algumas reconheçam que a lentidão serve ao propósito contemplativo do filme.\"},{\"tema\":\"simplicidade e beleza do cotidiano\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a mensagem sobre encontrar beleza nas pequenas coisas e valorizar o presente, mas muitas vezes a considera óbvia ou pouco aprofundada.\"},{\"tema\":\"fotografia e estética\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam com frequência a fotografia, a paleta de cores, a trilha sonora e o visual cuidadoso, mesmo quando o conjunto não as conquista.\"},{\"tema\":\"falta de desenvolvimento do protagonista\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme não investiga quem é o protagonista nem seu passado, deixando-o opaco e dificultando o envolvimento emocional.\"},{\"tema\":\"romantização da precariedade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews questionam se o filme idealiza um trabalho precário e uma vida de privações, soando artificial ou pouco honesto sobre a realidade de quem vive disso.\"},{\"tema\":\"tom contemplativo e mensagem edificante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem reconheça um tom zen e reflexivo agradável, mas ache que a mensagem se esgota rápido e poderia ter sido comunicada em bem menos tempo.\"}],\"observacao_geral\":\"As reviews medianas dividem-se entre reconhecer a beleza formal e a mensagem contemplativa e criticar o ritmo arrastado, a repetição e a superficialidade do retrato do protagonista. Este grupo destaca sobretudo a fotografia e a intenção do filme, mas frequentemente sente que a execução não sustenta o interesse ao longo da duração.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7161,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:15:56+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

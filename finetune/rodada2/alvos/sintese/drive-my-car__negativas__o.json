@@ -1,0 +1,116 @@
+{
+ "id": "drive-my-car__negativas__o",
+ "slug": "drive-my-car",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "05d67ba21d1294ab4eee0477487b43517e5526082d00684ae3b654e9be97ad2c",
+ "entrada_sha256": "bf62785344d7e52121f9b80b7737a6b21d040cec04e41d6a5e12d9a1cde0391b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta por quase três horas sem que a duração se justifique, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que o filme se arrasta por quase três horas sem que a duração se justifique, tornando a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "frieza emocional e personagens apáticos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a ausência de emoção nas atuações e nos personagens, descrevendo um distanciamento que impede qualquer conexão afetiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro arrastado e diálogos excessivos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam um roteiro que se apoia demais em conversas longas e cenas de ensaio, sem que isso faça a história avançar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "adaptação de Murakami e temas repetitivos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo rejeitam o material de origem e considera que os temas são repetidos à exaustão, sem ganhar profundidade na tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo rejeita o material de origem e considera que os temas são repetidos à exaustão, sem ganhar profundidade na tela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia bela mas insuficiente",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo reconhecendo a qualidade visual e o cuidado com a imagem, este grupo afirma que a beleza plástica não sustenta o interesse pelo filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "expectativa frustrada e sensação de supervalorização",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem ter entrado com expectativas altas por causa do prestígio do filme e saíram decepcionadas, considerando-o sobrevalorizado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem ter entrado com expectativas altas por causa do prestígio do filme e saíram decepcionadas, considerando-o sobrevalorizado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na duração percebida como excessiva, no ritmo lento e na frieza emocional dos personagens, com várias pessoas descrevendo dificuldade de conexão com a história. Mesmo quando elogiam a fotografia, este grupo considera que o aspecto visual não compensa o que veem como um roteiro arrastado e supervalorizado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "05d67ba21d1294ab4eee0477487b43517e5526082d00684ae3b654e9be97ad2c",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"duração excessiva e ritmo lento\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme se arrasta por quase três horas sem que a duração se justifique, tornando a experiência cansativa.\"},{\"tema\":\"frieza emocional e personagens apáticos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a ausência de emoção nas atuações e nos personagens, descrevendo um distanciamento que impede qualquer conexão afetiva.\"},{\"tema\":\"roteiro arrastado e diálogos excessivos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam um roteiro que se apoia demais em conversas longas e cenas de ensaio, sem que isso faça a história avançar.\"},{\"tema\":\"adaptação de Murakami e temas repetitivos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo rejeita o material de origem e considera que os temas são repetidos à exaustão, sem ganhar profundidade na tela.\"},{\"tema\":\"fotografia bela mas insuficiente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo reconhecendo a qualidade visual e o cuidado com a imagem, este grupo afirma que a beleza plástica não sustenta o interesse pelo filme.\"},{\"tema\":\"expectativa frustrada e sensação de supervalorização\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem ter entrado com expectativas altas por causa do prestígio do filme e saíram decepcionadas, considerando-o sobrevalorizado.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na duração percebida como excessiva, no ritmo lento e na frieza emocional dos personagens, com várias pessoas descrevendo dificuldade de conexão com a história. Mesmo quando elogiam a fotografia, este grupo considera que o aspecto visual não compensa o que veem como um roteiro arrastado e supervalorizado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7500,
+    "completion_tokens": 579
+   },
+   "ts": "2027-01-01T09:19:08+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

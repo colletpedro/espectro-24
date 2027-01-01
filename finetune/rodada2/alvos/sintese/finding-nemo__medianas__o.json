@@ -1,0 +1,116 @@
+{
+ "id": "finding-nemo__medianas__o",
+ "slug": "finding-nemo",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "68ecb4c496823b1dd0398e77269b206a38cc0c6ef00737f7484f640934158cee",
+ "entrada_sha256": "b30536122c3a6b5d71090b91dc3cd2e541e0739e67b79581b84ee8886bed064b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:44+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Dory vista como irritante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews medianas consideram a Dory cansativa e repetitiva, com um humor que não funciona para todo mundo, embora reviews reconheçam certo carisma no personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram a Dory cansativa e repetitiva, com um humor que não funciona para todo mundo, embora algumas reconheçam certo carisma no personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e progressão da jornada",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Este grupo critica a jornada por parecer um encadeamento de cenas sem peso emocional, com um ritmo às vezes acelerado demais e sem desenvolvimento convincente dos laços entre os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional abaixo do esperado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews medianas apontam que o filme não emociona como outros trabalhos da Pixar, deixando uma sensação de experiência morna e pouco marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o padrão Pixar",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Para este grupo, o filme fica abaixo de outros clássicos do estúdio por não deixar uma impressão duradoura, apesar de ser considerado uma produção competente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e arcos pouco marcantes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews consideram os personagens pouco icônicos e o arco do pai aquém do que o tema exigia, mesmo quando há apreço por figuras específicas do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews considera os personagens pouco icônicos e o arco do pai aquém do que o tema exigia, mesmo quando há apreço por figuras específicas do elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e entretenimento funcional",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews medianas acham as piadas apenas razoáveis, observando que o tom leve e a pegada familiar funcionam sem se destacar, o que gera uma apreciação moderada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas acham as piadas apenas razoáveis, observando que o tom leve e a pegada familiar funcionam sem se destacar, o que gera uma apreciação moderada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas indicam uma apreciação morna: reconhecem a boa animação e o entretenimento funcional, mas destacam falta de impacto emocional, ritmo irregular e personagens que dividem opiniões.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "68ecb4c496823b1dd0398e77269b206a38cc0c6ef00737f7484f640934158cee",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Dory vista como irritante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a Dory cansativa e repetitiva, com um humor que não funciona para todo mundo, embora algumas reconheçam certo carisma no personagem.\"},{\"tema\":\"Ritmo e progressão da jornada\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Este grupo critica a jornada por parecer um encadeamento de cenas sem peso emocional, com um ritmo às vezes acelerado demais e sem desenvolvimento convincente dos laços entre os personagens.\"},{\"tema\":\"Impacto emocional abaixo do esperado\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews medianas apontam que o filme não emociona como outros trabalhos da Pixar, deixando uma sensação de experiência morna e pouco marcante.\"},{\"tema\":\"Comparação com o padrão Pixar\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Para este grupo, o filme fica abaixo de outros clássicos do estúdio por não deixar uma impressão duradoura, apesar de ser considerado uma produção competente.\"},{\"tema\":\"Personagens e arcos pouco marcantes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Parte das reviews considera os personagens pouco icônicos e o arco do pai aquém do que o tema exigia, mesmo quando há apreço por figuras específicas do elenco.\"},{\"tema\":\"Humor e entretenimento funcional\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Algumas reviews medianas acham as piadas apenas razoáveis, observando que o tom leve e a pegada familiar funcionam sem se destacar, o que gera uma apreciação moderada.\"}],\"observacao_geral\":\"As reviews medianas indicam uma apreciação morna: reconhecem a boa animação e o entretenimento funcional, mas destacam falta de impacto emocional, ritmo irregular e personagens que dividem opiniões.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4184,
+    "completion_tokens": 562
+   },
+   "ts": "2027-01-01T09:19:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

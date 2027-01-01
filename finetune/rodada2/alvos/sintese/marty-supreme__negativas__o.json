@@ -1,0 +1,116 @@
+{
+ "id": "marty-supreme__negativas__o",
+ "slug": "marty-supreme",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "872a1ba87a1b1251249c1b52fa025751137f9c7c5108576ad4452fc0891bb5bf",
+ "entrada_sha256": "3d36b1dd1da30841ef862e66e844185c31f1d92cf8a773e6a84cd35a4f3b5e42",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "protagonista detestável e sem carisma",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam não conseguir torcer pelo personagem central, descrito como egoísta, arrogante e insuportável, e lamentam que o filme não ofereça alguém por quem se importar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam não conseguir torcer pelo personagem central, descrito como egoísta, arrogante e insuportável, e lamentam que o filme não ofereça alguém por quem se importar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O longa é criticado como longo demais e cansativo, com pessoas dizendo que ficaram checando o tempo restante para poder terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O longa é criticado como longo demais e cansativo, com várias pessoas dizendo que ficaram checando o tempo restante para poder terminar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro disperso e subtramas sem conclusão",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam que o filme abre frentes e tramas paralelas que não levam a lugar nenhum, resultando numa narrativa confusa e desorganizada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews apontam que o filme abre muitas frentes e tramas paralelas que não levam a lugar nenhum, resultando numa narrativa confusa e desorganizada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação histriônica de Chalamet",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o desempenho principal exagerado e gritado, com comentários de que o ator oscila entre hiperatividade e histeria sem nuance.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o desempenho principal exagerado e gritado, com comentários de que o ator oscila entre hiperatividade e histeria sem nuance.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falta de arco ou redenção convincente",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o protagonista não evolui de forma crível e que a virada emocional no fim soa forçada ou incoerente com o que veio antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews reclamam que o protagonista não evolui de forma crível e que a virada emocional no fim soa forçada ou incoerente com o que veio antes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens femininas rasas e mal aproveitadas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas de que as figuras femininas funcionam apenas como apoio para a jornada do protagonista, com pouco desenvolvimento próprio e relação tratada de forma problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra-se sobretudo na aversão ao protagonista e no cansaço diante da longa duração, apontando um roteiro disperso e uma condução que não gera envolvimento. Mesmo reconhecendo qualidades técnicas e algumas boas atuações, essas pessoas dizem não ter encontrado motivo para se importar com a história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "872a1ba87a1b1251249c1b52fa025751137f9c7c5108576ad4452fc0891bb5bf",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"protagonista detestável e sem carisma\",\"mencoes_aproximadas\":26,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam não conseguir torcer pelo personagem central, descrito como egoísta, arrogante e insuportável, e lamentam que o filme não ofereça alguém por quem se importar.\"},{\"tema\":\"duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é criticado como longo demais e cansativo, com várias pessoas dizendo que ficaram checando o tempo restante para poder terminar.\"},{\"tema\":\"roteiro disperso e subtramas sem conclusão\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam que o filme abre muitas frentes e tramas paralelas que não levam a lugar nenhum, resultando numa narrativa confusa e desorganizada.\"},{\"tema\":\"atuação histriônica de Chalamet\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o desempenho principal exagerado e gritado, com comentários de que o ator oscila entre hiperatividade e histeria sem nuance.\"},{\"tema\":\"falta de arco ou redenção convincente\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews reclamam que o protagonista não evolui de forma crível e que a virada emocional no fim soa forçada ou incoerente com o que veio antes.\"},{\"tema\":\"personagens femininas rasas e mal aproveitadas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas de que as figuras femininas funcionam apenas como apoio para a jornada do protagonista, com pouco desenvolvimento próprio e relação tratada de forma problemática.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra-se sobretudo na aversão ao protagonista e no cansaço diante da longa duração, apontando um roteiro disperso e uma condução que não gera envolvimento. Mesmo reconhecendo qualidades técnicas e algumas boas atuações, essas pessoas dizem não ter encontrado motivo para se importar com a história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6542,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:22:07+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

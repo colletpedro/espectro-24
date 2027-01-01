@@ -1,0 +1,131 @@
+{
+ "id": "avengers-endgame__medianas__o",
+ "slug": "avengers-endgame",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8c2d272df3b3d767bf496501341d5ef81ec84ac992fd5db9ed7a22a56296fb36",
+ "entrada_sha256": "9b9792b63411e50bc42a83e38e6edc91d4a12bd687403749b49ed56c54795db9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:03+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Viagem no tempo e furos de roteiro",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a solução da viagem no tempo preguiçosa e cheia de incoerências, sentindo que ela enfraquece as apostas e abre brechas demais na lógica interna da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas consideram a solução da viagem no tempo preguiçosa e cheia de incoerências, sentindo que ela enfraquece as apostas e abre brechas demais na lógica interna da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e ritmo irregular",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme é longo demais e mal ritmado, com trechos arrastados que cansam e um ato final que concentra quase toda a energia e o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fan service e nostalgia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam um excesso de referências e acenos ao público, vistos ora como divertidos, ora como artificiais e previsíveis, que substituem substância por nostalgia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e desfechos de personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo com ressalvas, parte deste grupo admite ter se emocionado com os arcos dos personagens e com o encerramento de trajetórias, embora alguns achem as conclusões apressadas ou fora de personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Batalha final e clímax",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sequência final é descrita como épica e tecnicamente impressionante por reviews, ainda que reviews a considerem puro espetáculo e desnecessariamente prolongada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A sequência final é descrita como épica e tecnicamente impressionante por várias reviews, ainda que algumas a considerem puro espetáculo e desnecessariamente prolongada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tratamento do tom",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a mistura de tons, com piadas que quebram momentos dramáticos e decisões cômicas que soam forçadas ou deslocadas em relação à seriedade proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas deste grupo destacam um espetáculo tecnicamente competente e emocionalmente eficaz em certos momentos, mas criticam fortemente a viagem no tempo, a duração arrastada e o excesso de fan service. Este recorte vê o filme como um encerramento necessário porém irregular, que divide opiniões sobre sua coesão narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "8c2d272df3b3d767bf496501341d5ef81ec84ac992fd5db9ed7a22a56296fb36",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Viagem no tempo e furos de roteiro\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram a solução da viagem no tempo preguiçosa e cheia de incoerências, sentindo que ela enfraquece as apostas e abre brechas demais na lógica interna da história.\"},{\"tema\":\"Duração excessiva e ritmo irregular\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme é longo demais e mal ritmado, com trechos arrastados que cansam e um ato final que concentra quase toda a energia e o interesse.\"},{\"tema\":\"Fan service e nostalgia\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam um excesso de referências e acenos ao público, vistos ora como divertidos, ora como artificiais e previsíveis, que substituem substância por nostalgia.\"},{\"tema\":\"Emoção e desfechos de personagens\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo com ressalvas, parte deste grupo admite ter se emocionado com os arcos dos personagens e com o encerramento de trajetórias, embora alguns achem as conclusões apressadas ou fora de personagem.\"},{\"tema\":\"Batalha final e clímax\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência final é descrita como épica e tecnicamente impressionante por várias reviews, ainda que algumas a considerem puro espetáculo e desnecessariamente prolongada.\"},{\"tema\":\"Humor e tratamento do tom\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a mistura de tons, com piadas que quebram momentos dramáticos e decisões cômicas que soam forçadas ou deslocadas em relação à seriedade proposta.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam um espetáculo tecnicamente competente e emocionalmente eficaz em certos momentos, mas criticam fortemente a viagem no tempo, a duração arrastada e o excesso de fan service. Este recorte vê o filme como um encerramento necessário porém irregular, que divide opiniões sobre sua coesão narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7796,
+    "completion_tokens": 626
+   },
+   "ts": "2027-01-01T09:17:08+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "8c2d272df3b3d767bf496501341d5ef81ec84ac992fd5db9ed7a22a56296fb36",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"viagem no tempo como solução preguiçosa\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mecânica de viagem no tempo é vista como artificial; soa como um recurso conveniente para contornar becos sem saída do roteiro, e não como algo que se sustente.\"},{\"tema\":\"duração excessiva e ritmo irregular\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme se arrasta em boa parte da projeção e só engrena em um trecho mais adiantado, quando a duração já pesa.\"},{\"tema\":\"roteiro frágil e conveniências de trama\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As escolhas narrativas são apontadas como apressadas, pouco coerentes e cheias de facilitações, deixando vários desdobramentos mal resolvidos.\"},{\"tema\":\"fan service e nostalgia\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme funciona quase como um desfile de referências e reencontros para agradar os fãs, o que emociona de um lado, mas soa artificial de outro.\"},{\"tema\":\"arco e tratamento do Thor\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mudança de tom do Thor incomoda; o humor em torno de seu estado e de suas crises é visto como desrespeitoso com o personagem.\"},{\"tema\":\"monotonia nas cenas de ação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências de luta divertem, mas o restante do filme é arrastado o suficiente para quase fazer dormir.\"}],\"observacao_geral\":\"As reviews medianas apontam um espetáculo que emociona em momentos isolados, sobretudo no trecho final, mas que decepciona pela viagem no tempo, pela duração esticada e por escolhas de roteiro tidas como apressadas. Este grupo reconhece o peso nostálgico do encerramento, ainda que com reservas quanto ao fan service e ao tratamento de personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7923,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:17:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

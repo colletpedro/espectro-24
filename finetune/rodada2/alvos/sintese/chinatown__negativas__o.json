@@ -1,0 +1,116 @@
+{
+ "id": "chinatown__negativas__o",
+ "slug": "chinatown",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "4706d70e31945a7b9a4fc043672b90f3148eaaeac5958147bfe4d5b69bb26539",
+ "entrada_sha256": "ac6ed2bbcc140f5e27f2184ca45c0a202a0adaf1338fd86653a43563dc507783",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como arrastada e entediante, com uma investigação que demora a engrenar e conversas que não prendem a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como arrastada e entediante, com uma investigação que demora a engrenar e conversas que não prendem a atenção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e reviravoltas inverossímeis",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o enredo complicado demais e mal amarrado, com reviravoltas que soam forçadas ou sem sentido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o enredo complicado demais e mal amarrado, com reviravoltas que soam forçadas ou sem sentido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Associação com Roman Polanski",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem não conseguir separar a obra do diretor, citando o histórico dele como motivo de desconforto e repulsa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews dizem não conseguir separar a obra do diretor, citando o histórico dele como motivo de desconforto e repulsa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final decepcionante ou repulsivo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é descrito como amargo, prepotente ou moralmente revoltante, deixando a sensação de ter sido enganado ou manipulado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão com personagens",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata não se importar com nenhum personagem nem com o mistério, achando o protagonista apagado e o romance sem química.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas de abuso e incesto mal recebidos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o tratamento de temas como misoginia, abuso e incesto, considerando-os gratuitos ou perturbadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o tratamento de temas como misoginia, abuso e incesto, considerando-os gratuitos ou perturbadores.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro confuso e a dificuldade de se envolver com os personagens, além do desconforto com o desfecho e com o histórico do diretor. Mesmo reconhecendo qualidades técnicas e atuações, essas reviews dizem que a experiência não funcionou para elas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "4706d70e31945a7b9a4fc043672b90f3148eaaeac5958147bfe4d5b69bb26539",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como arrastada e entediante, com uma investigação que demora a engrenar e conversas que não prendem a atenção.\"},{\"tema\":\"Roteiro confuso e reviravoltas inverossímeis\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o enredo complicado demais e mal amarrado, com reviravoltas que soam forçadas ou sem sentido.\"},{\"tema\":\"Associação com Roman Polanski\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews dizem não conseguir separar a obra do diretor, citando o histórico dele como motivo de desconforto e repulsa.\"},{\"tema\":\"Final decepcionante ou repulsivo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é descrito como amargo, prepotente ou moralmente revoltante, deixando a sensação de ter sido enganado ou manipulado.\"},{\"tema\":\"Falta de conexão com personagens\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata não se importar com nenhum personagem nem com o mistério, achando o protagonista apagado e o romance sem química.\"},{\"tema\":\"Temas de abuso e incesto mal recebidos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam o tratamento de temas como misoginia, abuso e incesto, considerando-os gratuitos ou perturbadores.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro confuso e a dificuldade de se envolver com os personagens, além do desconforto com o desfecho e com o histórico do diretor. Mesmo reconhecendo qualidades técnicas e atuações, essas reviews dizem que a experiência não funcionou para elas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5757,
+    "completion_tokens": 558
+   },
+   "ts": "2027-01-01T09:15:12+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "interstellar__positivas__o",
+ "slug": "interstellar",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "347705132e293c88c46e9a911254b96a85d19b5913d6fc0c6360ff279605d929",
+ "entrada_sha256": "c281a7d9ec1bf2bb30b64718873df7a4257dfdf68f49ec132cd0902d78ef5ad5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam a música como elemento inesquecível, com destaque para o órgão e para a força emocional que ela imprime às cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual do espaço",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Descrevem as imagens como deslumbrantes e arrebatadoras, com cenas espaciais que impressionam pela beleza e pela escala.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e choro",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatam que o filme comove profundamente e deixa o espectador pensativo e emocionado muito depois do término.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação entre pai e filha",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam o vínculo familiar como o coração da história, capaz de gerar uma carga emocional maior do que os conceitos científicos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Complexidade do roteiro e do tempo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que a trama exige atenção e revisões para ser plenamente compreendida, e que a abordagem do tempo e das dimensões rende boas discussões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Matthew McConaughey",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam a performance do protagonista como potente e digna de reconhecimento, apontando-a entre os pontos altos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a trilha sonora, a fotografia e a carga emocional ligada à relação familiar como os principais atrativos. Este grupo também valoriza a ambição conceitual do roteiro, ainda que parte das impressões registre dificuldade em acompanhar a complexidade da trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "347705132e293c88c46e9a911254b96a85d19b5913d6fc0c6360ff279605d929",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a música como um dos pontos mais fortes, descrevendo o uso do órgão e a composição como algo que provoca arrepios e permanece na memória.\"},{\"tema\":\"Fotografia e visual deslumbrantes\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enaltece a beleza das imagens, o retrato do espaço e a grandiosidade visual, com vários elogios à fotografia e à escala das cenas.\"},{\"tema\":\"Carga emocional ligada à relação familiar\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas enfatizam como o vínculo entre os personagens centrais, especialmente o laço familiar, atinge o espectador e provoca choro, sendo apontado por muitos como o coração do filme.\"},{\"tema\":\"Ambição conceitual e física do espaço-tempo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a ousadia de tratar temas complexos como relatividade, buracos negros e tempo, considerando fascinante a forma como o filme equilibra ciência e emoção.\"},{\"tema\":\"Atuação de Matthew McConaughey\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é citada como um dos grandes trunfos, sendo descrita como intensa e digna de premiação por parte deste grupo.\"},{\"tema\":\"Roteiro e reviravoltas engenhosas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam o roteiro como engenhoso e cheio de detalhes e reviravoltas que recompensam revisões, com comparações favoráveis a outras obras recentes do gênero.\"}],\"observacao_geral\":\"As reviews positivas deste grupo apontam uma forte admiração pela trilha sonora, pela fotografia e pela carga emocional do vínculo familiar, mesmo quando registram ressalvas pontuais sobre o ritmo ou a clareza do roteiro. Este recorte destaca o filme como uma experiência visual e sonora marcante, com a emoção e a ambição conceitual sendo os pontos mais recorrentes de elogio.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5739,
+    "completion_tokens": 640
+   },
+   "ts": "2027-01-01T09:21:07+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "347705132e293c88c46e9a911254b96a85d19b5913d6fc0c6360ff279605d929",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam a música como elemento inesquecível, com destaque para o órgão e para a força emocional que ela imprime às cenas.\"},{\"tema\":\"Fotografia e visual do espaço\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Descrevem as imagens como deslumbrantes e arrebatadoras, com cenas espaciais que impressionam pela beleza e pela escala.\"},{\"tema\":\"Impacto emocional e choro\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatam que o filme comove profundamente e deixa o espectador pensativo e emocionado muito depois do término.\"},{\"tema\":\"Relação entre pai e filha\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam o vínculo familiar como o coração da história, capaz de gerar uma carga emocional maior do que os conceitos científicos.\"},{\"tema\":\"Complexidade do roteiro e do tempo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que a trama exige atenção e revisões para ser plenamente compreendida, e que a abordagem do tempo e das dimensões rende boas discussões.\"},{\"tema\":\"Atuação de Matthew McConaughey\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam a performance do protagonista como potente e digna de reconhecimento, apontando-a entre os pontos altos do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam a trilha sonora, a fotografia e a carga emocional ligada à relação familiar como os principais atrativos. Este grupo também valoriza a ambição conceitual do roteiro, ainda que parte das impressões registre dificuldade em acompanhar a complexidade da trama.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5866,
+    "completion_tokens": 531
+   },
+   "ts": "2027-01-01T09:21:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

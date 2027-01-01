@@ -1,0 +1,116 @@
+{
+ "id": "hard-to-be-a-god__negativas__o",
+ "slug": "hard-to-be-a-god",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e90014f631fe520bcad15ea4ccd78b12d2c6d5f9bdd3b56d6da0f668a0e5443d",
+ "entrada_sha256": "28000890c3cef9762f071ba8124df25b95aadf29d98a514ebdce77447a5f895f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "sujeira e grotesco como recurso",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a obra como um espetáculo de lama, fluidos e dejetos que se repete sem propósito, como se o filme se comprazesse em provocar nojo em vez de contar uma história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatos apontam que as três horas de projeção se tornam um teste de resistência, com trechos monótonos e uma sensação de que quase nada avança.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro confuso e falta de narrativa",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como incoerente e sem fio condutor, deixando a impressão de que a trama se dissolve em cenas desconexas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas mencionam personagens sem motivação clara e uma condução de atores que parece exagerar no grotesco sem construir figuras interessantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e design de produção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem rejeita o filme, há reconhecimento de que a imagem e os cenários impressionam pela imersão, ainda que isso não baste para sustentar a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "pretensão e experimentalismo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews acusam a obra de querer parecer profunda sem entregar reflexão, tratando o estilo autoral como pose e não como conteúdo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews acusam a obra de querer parecer profunda sem entregar reflexão, tratando o estilo autoral como pose e não como conteúdo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem uma experiência exaustiva, marcada pela sujeira constante, pela duração longa e por uma narrativa que consideram confusa ou vazia. Mesmo quando reconhecem mérito na imagem e nos cenários, esses espectadores avaliam que o conjunto não sustenta o desconforto proposto.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e90014f631fe520bcad15ea4ccd78b12d2c6d5f9bdd3b56d6da0f668a0e5443d",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"sujeira e grotesco como recurso\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como um espetáculo de lama, fluidos e dejetos que se repete sem propósito, como se o filme se comprazesse em provocar nojo em vez de contar uma história.\"},{\"tema\":\"ritmo arrastado e longa duração\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos apontam que as três horas de projeção se tornam um teste de resistência, com trechos monótonos e uma sensação de que quase nada avança.\"},{\"tema\":\"roteiro confuso e falta de narrativa\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como incoerente e sem fio condutor, deixando a impressão de que a trama se dissolve em cenas desconexas.\"},{\"tema\":\"personagens e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas mencionam personagens sem motivação clara e uma condução de atores que parece exagerar no grotesco sem construir figuras interessantes.\"},{\"tema\":\"fotografia e design de produção\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem rejeita o filme, há reconhecimento de que a imagem e os cenários impressionam pela imersão, ainda que isso não baste para sustentar a experiência.\"},{\"tema\":\"pretensão e experimentalismo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews acusam a obra de querer parecer profunda sem entregar reflexão, tratando o estilo autoral como pose e não como conteúdo.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem uma experiência exaustiva, marcada pela sujeira constante, pela duração longa e por uma narrativa que consideram confusa ou vazia. Mesmo quando reconhecem mérito na imagem e nos cenários, esses espectadores avaliam que o conjunto não sustenta o desconforto proposto.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11309,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:20:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

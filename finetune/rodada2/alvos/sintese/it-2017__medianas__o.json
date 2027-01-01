@@ -1,0 +1,131 @@
+{
+ "id": "it-2017__medianas__o",
+ "slug": "it-2017",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "843ab47664f021255da94b863098281c72d654ced09b7f1afb3c108dd9f8f4f0",
+ "entrada_sha256": "b17aa11938b847561cb78107c423a6a7ff3d8e9a27e8ffd35fc8be5b145deaae",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Efeitos de CGI e sustos fáceis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "As reviews medianas apontam que o uso excessivo de CGI e de jump scares enfraquece o clima de terror, tornando as criaturas mais cômicas do que assustadoras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química do grupo de amigos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Este grupo destaca que o vínculo entre os personagens infantis parece fraco, com a amizade soando pouco convincente em comparação com outras versões da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "As reviews medianas mencionam que a narrativa alterna entre momentos arrastados e sequências mais envolventes, com a sensação de que o filme se estende além do necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Bill Skarsgård",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Este grupo elogia a performance de Bill Skarsgård como Pennywise, considerando-a icônica mesmo quando o restante do filme não funciona tão bem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fidelidade ao livro e contexto",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "As reviews medianas indicam que a adaptação deixa de fora detalhes importantes do livro, o que faz com que o contexto da história pareça incompleto para quem conhece a obra original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom juvenil e saudosismo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Este grupo observa que o filme mistura horror com uma atmosfera juvenil e nostálgica, o que agrada em parte, mas também soa como fórmula repetida de outras produções.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência morna: este grupo reconhece a competência da atuação de Bill Skarsgård e a ambientação, mas critica o uso excessivo de CGI, os sustos previsíveis e a falta de química entre os personagens. Este grupo destaca ainda que o ritmo irregular e a distância em relação ao livro tornam o filme menos envolvente do que o esperado.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "843ab47664f021255da94b863098281c72d654ced09b7f1afb3c108dd9f8f4f0",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Efeitos de CGI e sustos fáceis\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o CGI exagerado ou caricato e apontam que os sustos dependem de artifícios previsíveis, sem construir tensão de verdade.\"},{\"tema\":\"Atuação do elenco infantil\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O grupo de crianças é frequentemente elogiado pela atuação e pelo carisma, ainda que algumas reviews achem que nem todos se destacam igualmente.\"},{\"tema\":\"Química e amizade entre os personagens\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Este grupo questiona se o vínculo entre os amigos convence, com parte das reviews achando a amizade fraca ou pouco crível em comparação com outras versões.\"},{\"tema\":\"Pennywise e a atuação de Bill Skarsgård\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A interpretação de Skarsgård é vista como marcante, mas há quem diga que o palhaço não chega a causar medo ou não é levado a sério.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"As reviews medianas mencionam um ritmo irregular, com trechos arrastados ou repetitivos e uma sensação de que o filme se alonga demais.\"},{\"tema\":\"Falta de medo e comparação com a obra original\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Parte do grupo afirma que o filme não assusta e lamenta o que foi cortado ou alterado em relação ao livro e a versões anteriores.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre virtudes e problemas: elogiam o elenco infantil e a figura de Pennywise, mas criticam o CGI exagerado, o ritmo irregular e a falta de tensão. Este grupo destaca ainda que o vínculo entre os amigos e o clima de medo não convencem tanto quanto esperavam.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4316,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:21:15+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "843ab47664f021255da94b863098281c72d654ced09b7f1afb3c108dd9f8f4f0",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Efeitos de CGI e sustos fáceis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"As reviews medianas apontam que o uso excessivo de CGI e de jump scares enfraquece o clima de terror, tornando as criaturas mais cômicas do que assustadoras.\"},{\"tema\":\"Química do grupo de amigos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Este grupo destaca que o vínculo entre os personagens infantis parece fraco, com a amizade soando pouco convincente em comparação com outras versões da história.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"As reviews medianas mencionam que a narrativa alterna entre momentos arrastados e sequências mais envolventes, com a sensação de que o filme se estende além do necessário.\"},{\"tema\":\"Atuação de Bill Skarsgård\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Este grupo elogia a performance de Bill Skarsgård como Pennywise, considerando-a icônica mesmo quando o restante do filme não funciona tão bem.\"},{\"tema\":\"Fidelidade ao livro e contexto\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"As reviews medianas indicam que a adaptação deixa de fora detalhes importantes do livro, o que faz com que o contexto da história pareça incompleto para quem conhece a obra original.\"},{\"tema\":\"Tom juvenil e saudosismo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Este grupo observa que o filme mistura horror com uma atmosfera juvenil e nostálgica, o que agrada em parte, mas também soa como fórmula repetida de outras produções.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência morna: este grupo reconhece a competência da atuação de Bill Skarsgård e a ambientação, mas critica o uso excessivo de CGI, os sustos previsíveis e a falta de química entre os personagens. Este grupo destaca ainda que o ritmo irregular e a distância em relação ao livro tornam o filme menos envolvente do que o esperado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4443,
+    "completion_tokens": 604
+   },
+   "ts": "2027-01-01T09:21:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

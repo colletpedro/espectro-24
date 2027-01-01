@@ -1,0 +1,131 @@
+{
+ "id": "longlegs__positivas__o",
+ "slug": "longlegs",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "ed568ae91d7c1b3a44ecca4b6e31dc7e5c52e73f62caf11262f4333738f1d5c9",
+ "entrada_sha256": "497d9d39e4ef9d4599277cb00aa02975e48d6781825d61fb6ade0041544e280f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:41+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera e tensão crescentes",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a construção de um clima opressivo e desconfortável que se sustenta do começo ao fim, com uma sensação constante de que algo está errado, mesmo nas cenas mais quietas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Nicolas Cage",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vilão interpretado por Nicolas Cage é descrito como perturbador e bizarro, com uma presença que assusta e marca, sendo apontado como um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e enquadramentos",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de fotografia, os enquadramentos e o uso de formatos de imagem variados são bastante elogiados, com destaque para os planos abertos que deixam o espectador em alerta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo de slow burn",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo lento e a construção gradual do mistério dividem opiniões dentro deste grupo, sendo vistos como um mérito por quem gosta de horror psicológico, embora reconheçam que exige paciência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Maika Monroe",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A protagonista é elogiada por uma performance contida e enigmática, que contribui para o clima de apreensão e é descrita como um ponto alto do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistério e reviravoltas do roteiro",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama investigativa e as revelações são consideradas envolventes, com elogios à forma como as pistas são distribuídas, ainda que parte do grupo ache o roteiro confuso ou apressado em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo a atmosfera densa, a fotografia marcante e as atuações de Nicolas Cage e Maika Monroe. As opiniões se dividem quanto ao ritmo lento e ao roteiro, que ora é visto como instigante, ora como confuso.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "ed568ae91d7c1b3a44ecca4b6e31dc7e5c52e73f62caf11262f4333738f1d5c9",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera e tensão crescentes\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como um pesadelo de ritmo lento que se apoia mais em desconforto psicológico constante do que em sustos fáceis, criando uma sensação de que algo está sempre prestes a acontecer.\"},{\"tema\":\"Atuação de Nicolas Cage\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews positivas destacam o vilão como perturbador, excêntrico e memorável, elogiando a entrega intensa e bizarra do ator como um dos grandes trunfos do filme.\"},{\"tema\":\"Fotografia e enquadramentos\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de câmera é muito elogiada, com planos abertos, enquadramentos estreitos e um jogo de cores e formatos que ampliam a sensação de ameaça e deixam o espectador atento ao que pode surgir no fundo do quadro.\"},{\"tema\":\"Atuação de Maika Monroe\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A protagonista é descrita como contida e enigmática, com um desempenho sutil que contribui para o clima de apreensão e faz o público se colocar no lugar dela.\"},{\"tema\":\"Mistério e estrutura de investigação\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aprecia a forma como a trama revela pistas aos poucos, comparando o filme a um procedimento de investigação que recompensa quem presta atenção aos detalhes, embora alguns achem a narrativa um pouco confusa ou arrastada no meio.\"},{\"tema\":\"Horror psicológico e elementos sobrenaturais\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios à mistura de suspense com ocultismo e religião, com parte das reviews preferindo o tom realista inicial e outras considerando o viés sobrenatural um diferencial marcante do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atmosfera densa e perturbadora, as atuações de Nicolas Cage e Maika Monroe e o trabalho visual da direção. Este grupo reconhece algumas ressalvas pontuais, como a confusão no meio da trama ou o rumo sobrenatural, mas em geral considera a experiência envolvente e assustadora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5751,
+    "completion_tokens": 665
+   },
+   "ts": "2027-01-01T09:15:46+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "ed568ae91d7c1b3a44ecca4b6e31dc7e5c52e73f62caf11262f4333738f1d5c9",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera e tensão crescentes\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de um clima opressivo e desconfortável que se sustenta do começo ao fim, com uma sensação constante de que algo está errado, mesmo nas cenas mais quietas.\"},{\"tema\":\"Atuação de Nicolas Cage\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vilão interpretado por Nicolas Cage é descrito como perturbador e bizarro, com uma presença que assusta e marca, sendo apontado como um dos grandes trunfos do filme.\"},{\"tema\":\"Fotografia e enquadramentos\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de fotografia, os enquadramentos e o uso de formatos de imagem variados são bastante elogiados, com destaque para os planos abertos que deixam o espectador em alerta.\"},{\"tema\":\"Ritmo de slow burn\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo lento e a construção gradual do mistério dividem opiniões dentro deste grupo, sendo vistos como um mérito por quem gosta de horror psicológico, embora reconheçam que exige paciência.\"},{\"tema\":\"Atuação de Maika Monroe\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A protagonista é elogiada por uma performance contida e enigmática, que contribui para o clima de apreensão e é descrita como um ponto alto do elenco.\"},{\"tema\":\"Mistério e reviravoltas do roteiro\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama investigativa e as revelações são consideradas envolventes, com elogios à forma como as pistas são distribuídas, ainda que parte do grupo ache o roteiro confuso ou apressado em certos momentos.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo a atmosfera densa, a fotografia marcante e as atuações de Nicolas Cage e Maika Monroe. As opiniões se dividem quanto ao ritmo lento e ao roteiro, que ora é visto como instigante, ora como confuso.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5878,
+    "completion_tokens": 613
+   },
+   "ts": "2027-01-01T09:15:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

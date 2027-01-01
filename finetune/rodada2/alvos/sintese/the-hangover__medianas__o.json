@@ -1,0 +1,131 @@
+{
+ "id": "the-hangover__medianas__o",
+ "slug": "the-hangover",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b3b37cbbd96503a0dff0fc2beaaa95c51efeccb3ece1faa0ac6b9888a3247bbb",
+ "entrada_sha256": "21e80e1b79ecaa223983647a2077abaf15b9075ea7ef5a5f3acd5f635516c0ee",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:22+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor deficiente ou desatualizado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "As reviews medianas apontam que as piadas não funcionam mais ou soam forçadas, com um humor considerado datado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura de mistério e reconstituição da noite",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Espectadores do grupo valorizam a ideia de reconstruir os eventos da noite como uma investigação, achando a estrutura engenhosa mesmo quando o resultado não empolga.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo valoriza a ideia de reconstruir os eventos da noite como uma investigação, achando a estrutura engenhosa mesmo quando o resultado não empolga.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "O trio de protagonistas e certos coadjuvantes são mencionados, com destaque para o alívio cômico e para a presença física de Bradley Cooper.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O trio de protagonistas e alguns coadjuvantes são mencionados, com destaque para o alívio cômico e para a presença física de Bradley Cooper.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e atmosfera",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "A ambientação em Las Vegas e o ritmo do filme dividem opiniões, sendo elogiados pela energia mas criticados pela falta de desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Este grupo relata que o filme ficou abaixo do que esperava, já que a fama e a nota alta não corresponderam à experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Piadas sobre masculinidade e excessos",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "As reviews medianas questionam a celebração do exagero masculino e dos clichês sobre bebida e comportamento, vistos como problemáticos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um humor que não funcionou ou envelheceu mal, ainda que reconheçam a estrutura de investigação e a química do elenco. Este grupo destaca expectativas frustradas e reservas sobre os clichês de masculinidade e excesso.",
+  "n_validas": 20,
+  "n_analisadas": 20,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b3b37cbbd96503a0dff0fc2beaaa95c51efeccb3ece1faa0ac6b9888a3247bbb",
+   "texto": "{\"bucket\":\"Butterfly Effect\",\"temas\":[{\"tema\":\"Humor deficiente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram as piadas fracas ou sem graça, mesmo reconhecendo que o filme tenta ser engraçado.\"},{\"tema\":\"Envelhecimento mal\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Algumas reviews afirmam que o humor não envelheceu bem e que certas piadas soam datadas ou forçadas.\"},{\"tema\":\"Estrutura de mistério\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"A reconstrução da noite em formato de investigação é vista como a parte mais interessante por parte deste grupo.\"},{\"tema\":\"Personagens e elenco\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Reviews medianas destacam atuações específicas, como a de Zach Galifianakis, e criticam outros personagens por serem rasos.\"},{\"tema\":\"Expectativa frustrada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Algumas pessoas esperavam rir muito mais e saíram decepcionadas com o resultado final.\"},{\"tema\":\"Representação problemática\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Certas reviews apontam clichês e uma visão problemática de masculinidade e de figuras femininas.\"}],\"observacao_geral\":\"As reviews medianas apontam um humor que não funcionou para boa parte deste grupo e que envelheceu mal, embora a estrutura de mistério e a atuação de alguns nomes do elenco sejam elogiadas. Este recorte destaca decepção com as expectativas e críticas a clichês, sem representar a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3472,
+    "completion_tokens": 498
+   },
+   "ts": "2027-01-01T09:25:27+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "b3b37cbbd96503a0dff0fc2beaaa95c51efeccb3ece1faa0ac6b9888a3247bbb",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Humor deficiente ou desatualizado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"As reviews medianas apontam que as piadas não funcionam mais ou soam forçadas, com um humor considerado datado.\"},{\"tema\":\"Estrutura de mistério e reconstituição da noite\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Parte do grupo valoriza a ideia de reconstruir os eventos da noite como uma investigação, achando a estrutura engenhosa mesmo quando o resultado não empolga.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"O trio de protagonistas e alguns coadjuvantes são mencionados, com destaque para o alívio cômico e para a presença física de Bradley Cooper.\"},{\"tema\":\"Ritmo e atmosfera\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"A ambientação em Las Vegas e o ritmo do filme dividem opiniões, sendo elogiados pela energia mas criticados pela falta de desenvolvimento.\"},{\"tema\":\"Expectativa frustrada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Este grupo relata que o filme ficou abaixo do que esperava, já que a fama e a nota alta não corresponderam à experiência.\"},{\"tema\":\"Piadas sobre masculinidade e excessos\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"As reviews medianas questionam a celebração do exagero masculino e dos clichês sobre bebida e comportamento, vistos como problemáticos.\"}],\"observacao_geral\":\"As reviews medianas apontam um humor que não funcionou ou envelheceu mal, ainda que reconheçam a estrutura de investigação e a química do elenco. Este grupo destaca expectativas frustradas e reservas sobre os clichês de masculinidade e excesso.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3599,
+    "completion_tokens": 531
+   },
+   "ts": "2027-01-01T09:25:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

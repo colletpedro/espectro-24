@@ -1,0 +1,116 @@
+{
+ "id": "casablanca__negativas__o",
+ "slug": "casablanca",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cf514a42a383d745d32fdf034ccddfc7c3443089d98abccab6e121aef2e74b69",
+ "entrada_sha256": "b3c4e9071ed38d5feb6294e3804cc6b5499f5b2267462b39aa0aa33b675f49a9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como arrastada e enfadonha, com longos trechos de conversa e pouca movimentação, o que torna a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a obra como arrastada e enfadonha, com longos trechos de conversa e pouca movimentação, o que torna a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e romance pouco convincentes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o triângulo amoroso mal explicado e os personagens imaturos, com motivações que não se sustentam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o triângulo amoroso mal explicado e os personagens imaturos, com motivações que não se sustentam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reputação de clássico superestimada",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews questionam o status de obra-prima, dizendo que a fama e os prêmios não se traduzem em uma experiência envolvente para quem assiste hoje.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews questionam o status de obra-prima, dizendo que a fama e os prêmios não se traduzem em uma experiência envolvente para quem assiste hoje.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento de personagens femininas e minorias",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à forma como as mulheres são escritas apenas em função dos protagonistas masculinos, além de estereótipos raciais e ausência de personagens locais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Propaganda política e visão americana",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo aponta que o filme funciona como peça de propaganda de guerra, idealizando os Estados Unidos e simplificando o contexto histórico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo teatral e diálogos datados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam a encenação estática, com cara de peça de teatro, e uma atuação excessivamente dramática típica da época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam a encenação estática, com cara de peça de teatro, e uma atuação excessivamente dramática típica da época.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o romance pouco convincente e a percepção de que o prestígio de clássico não se sustenta na experiência atual. Também aparecem ressalvas ao tratamento de personagens femininas e minorias e à carga de propaganda política.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "cf514a42a383d745d32fdf034ccddfc7c3443089d98abccab6e121aef2e74b69",
+   "texto": "{\"bucket\":\",negativas\",\"temas\":[{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como arrastada e enfadonha, com longos trechos de conversa e pouca movimentação, o que torna a experiência cansativa.\"},{\"tema\":\"Roteiro e romance pouco convincentes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o triângulo amoroso mal explicado e os personagens imaturos, com motivações que não se sustentam.\"},{\"tema\":\"Reputação de clássico superestimada\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews questionam o status de obra-prima, dizendo que a fama e os prêmios não se traduzem em uma experiência envolvente para quem assiste hoje.\"},{\"tema\":\"Tratamento de personagens femininas e minorias\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas à forma como as mulheres são escritas apenas em função dos protagonistas masculinos, além de estereótipos raciais e ausência de personagens locais.\"},{\"tema\":\"Propaganda política e visão americana\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aponta que o filme funciona como peça de propaganda de guerra, idealizando os Estados Unidos e simplificando o contexto histórico.\"},{\"tema\":\"Estilo teatral e diálogos datados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam a encenação estática, com cara de peça de teatro, e uma atuação excessivamente dramática típica da época.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o romance pouco convincente e a percepção de que o prestígio de clássico não se sustenta na experiência atual. Também aparecem ressalvas ao tratamento de personagens femininas e minorias e à carga de propaganda política.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6094,
+    "completion_tokens": 565
+   },
+   "ts": "2027-01-01T09:17:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

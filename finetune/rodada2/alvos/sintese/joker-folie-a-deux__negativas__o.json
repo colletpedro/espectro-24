@@ -1,0 +1,116 @@
+{
+ "id": "joker-folie-a-deux__negativas__o",
+ "slug": "joker-folie-a-deux",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "295fff3ef843f8bce254462e0295a36ec0dc229a42a325ba9e722142d45901e3",
+ "entrada_sha256": "cf1edaf4705ea5035b5e4bb02ac01045240ec1f63bc5336800482d8e36f176d3",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Formato musical inadequado",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas criticam a decisão de transformar a continuação em musical, considerando que o formato não combina com o tom sombrio do personagem e interrompe o desenvolvimento da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews negativas criticam a decisão de transformar a continuação em musical, considerando que o formato não combina com o tom sombrio do personagem e interrompe o desenvolvimento da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo de reviews reclama que o filme é arrastado, com longos trechos em que nada de relevante avança, tornando a experiência entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sequência desnecessária",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas questionam por que a continuação foi feita, afirmando que ela não acrescenta nada ao original e chega a prejudicar a imagem do primeiro filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas questionam por que a continuação foi feita, afirmando que ela não acrescenta nada ao original e chega a prejudicar a imagem do primeiro filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e sem desenvolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam falta de trama consistente, personagens secundários rasos e ausência de evolução do protagonista ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Descaracterização do protagonista",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o personagem principal foi descaracterizado em relação ao filme anterior, perdendo a complexidade que o tornava interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso de Lady Gaga como chamariz",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a impressão de que a atriz foi utilizada como estratégia de divulgação, com sua personagem tendo pouco peso efetivo na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a impressão de que a atriz foi utilizada como estratégia de divulgação, com sua personagem tendo pouco peso efetivo na história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na rejeição ao formato musical, no ritmo arrastado e na percepção de que a continuação é desnecessária e descaracteriza o protagonista. Este recorte representa apenas a faixa de notas mais baixas e não deve ser lido como a recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "295fff3ef843f8bce254462e0295a36ec0dc229a42a325ba9e722142d45901e3",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Formato musical inadequado\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews negativas criticam a decisão de transformar a continuação em musical, considerando que o formato não combina com o tom sombrio do personagem e interrompe o desenvolvimento da história.\"},{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo de reviews reclama que o filme é arrastado, com longos trechos em que nada de relevante avança, tornando a experiência entediante.\"},{\"tema\":\"Sequência desnecessária\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews negativas questionam por que a continuação foi feita, afirmando que ela não acrescenta nada ao original e chega a prejudicar a imagem do primeiro filme.\"},{\"tema\":\"Roteiro fraco e sem desenvolvimento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam falta de trama consistente, personagens secundários rasos e ausência de evolução do protagonista ao longo do filme.\"},{\"tema\":\"Descaracterização do protagonista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que o personagem principal foi descaracterizado em relação ao filme anterior, perdendo a complexidade que o tornava interessante.\"},{\"tema\":\"Uso de Lady Gaga como chamariz\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam a impressão de que a atriz foi utilizada como estratégia de divulgação, com sua personagem tendo pouco peso efetivo na história.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na rejeição ao formato musical, no ritmo arrastado e na percepção de que a continuação é desnecessária e descaracteriza o protagonista. Este recorte representa apenas a faixa de notas mais baixas e não deve ser lido como a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5557,
+    "completion_tokens": 560
+   },
+   "ts": "2027-01-01T09:21:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

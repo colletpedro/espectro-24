@@ -1,0 +1,116 @@
+{
+ "id": "cure__negativas__o",
+ "slug": "cure",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "72af71480b8b2e12bdc823a7d873b3c5f31547dbc8d0b27f377475fdf62fde2b",
+ "entrada_sha256": "75635580147d7abf6cc6af0f3bfae830494d1b409946642bdaf10f8b43c76e8e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme se arrasta, com cenas longas demais e uma sensação de que duas horas parecem muito mais, levando espectadores a cochilar ou a avançar partes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme se arrasta, com cenas longas demais e uma sensação de que duas horas parecem muito mais, levando espectadores a cochilar ou a avançar partes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de explicação",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas afirmam que o enredo permanece nebuloso, com perguntas sem resposta e uma abordagem ambígua que deixa o espectador sem entender o propósito ou as motivações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas afirmam que o enredo permanece nebuloso, com perguntas sem resposta e uma abordagem ambígua que deixa o espectador sem entender o propósito ou as motivações.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e desfecho insatisfatórios",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem frustração com um desfecho que não recompensa a construção, considerado anticlimático ou sem o retorno esperado para tanta preparação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem frustração com um desfecho que não recompensa a construção, considerado anticlimático ou sem o retorno esperado para tanta preparação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem carisma ou distantes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a falta de conexão com os personagens, considerados apáticos, mal desenvolvidos ou simplesmente entediantes, tornando difícil se importar com o que acontece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Antagonista irritante e hipnose inverossímil",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vilão é descrito como cansativo e o uso da hipnose como mecanismo central soa bobo ou pseudocientífico para pessoas, que não compram essa premissa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O vilão é descrito como cansativo e o uso da hipnose como mecanismo central soa bobo ou pseudocientífico para várias pessoas, que não compram essa premissa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de filme superestimado e pretensioso",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas sugerem que a obra é supervalorizada e tenta parecer mais profunda do que é, com uma suposta pretensão intelectual que não se sustenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas sugerem que a obra é supervalorizada e tenta parecer mais profunda do que é, com uma suposta pretensão intelectual que não se sustenta.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro que consideram confuso e um desfecho frustrante; mesmo quando elogiam a fotografia, a maioria diz não ter se conectado com a história ou com os personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "72af71480b8b2e12bdc823a7d873b3c5f31547dbc8d0b27f377475fdf62fde2b",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme se arrasta, com cenas longas demais e uma sensação de que duas horas parecem muito mais, levando espectadores a cochilar ou a avançar partes.\"},{\"tema\":\"Roteiro confuso e falta de explicação\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas afirmam que o enredo permanece nebuloso, com perguntas sem resposta e uma abordagem ambígua que deixa o espectador sem entender o propósito ou as motivações.\"},{\"tema\":\"Final e desfecho insatisfatórios\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem frustração com um desfecho que não recompensa a construção, considerado anticlimático ou sem o retorno esperado para tanta preparação.\"},{\"tema\":\"Personagens sem carisma ou distantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a falta de conexão com os personagens, considerados apáticos, mal desenvolvidos ou simplesmente entediantes, tornando difícil se importar com o que acontece.\"},{\"tema\":\"Antagonista irritante e hipnose inverossímil\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vilão é descrito como cansativo e o uso da hipnose como mecanismo central soa bobo ou pseudocientífico para várias pessoas, que não compram essa premissa.\"},{\"tema\":\"Sensação de filme superestimado e pretensioso\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas sugerem que a obra é supervalorizada e tenta parecer mais profunda do que é, com uma suposta pretensão intelectual que não se sustenta.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro que consideram confuso e um desfecho frustrante; mesmo quando elogiam a fotografia, a maioria diz não ter se conectado com a história ou com os personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6757,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:18:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

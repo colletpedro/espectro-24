@@ -1,0 +1,116 @@
+{
+ "id": "my-neighbor-totoro__negativas__o",
+ "slug": "my-neighbor-totoro",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "522c40435eeabe52e2c57bedc44396f61b5253aa4a8fe6797033d44ac98f0b3f",
+ "entrada_sha256": "db243cd71b018f8128f077e8e4b137855f84fd1183b515e9732a6fdf8472d099",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:37+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Reviews relatam dificuldade em permanecer acordado e consideram o filme arrastado, sem energia para sustentar a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam dificuldade em permanecer acordado e consideram o filme arrastado, sem energia para sustentar a atenção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ausência de trama e conflito",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "O grupo critica a falta de uma narrativa com desenvolvimento claro, afirmando que quase nada acontece e que não há conflito ou objetivo definido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens infantis irritantes e desenvolvimento fraco",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews apontam que as crianças são difíceis de tolerar e que os personagens não passam por transformação ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Totoro com pouca presença",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Críticas reclamam que a criatura que dá título ao filme aparece muito pouco e faz quase nada, deixando a sensação de expectativa frustrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas reclamam que a criatura que dá título ao filme aparece muito pouco e faz quase nada, deixando a sensação de expectativa frustrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e sensação de superestimação",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Este grupo diz que o filme não correspondeu ao que prometia e questiona a reputação elevada que ele carrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elementos incômodos e inadequados",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Reviews mencionam cenas consideradas estranhas ou desconfortáveis, julgando-as desnecessárias para a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam cenas consideradas estranhas ou desconfortáveis, julgando-as desnecessárias para a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a ausência de uma trama com conflito claro e a pouca participação da criatura-título. Mesmo reconhecendo a qualidade da animação e das paisagens, este grupo considera a experiência entediante e aquém das expectativas.",
+  "n_validas": 28,
+  "n_analisadas": 28,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "522c40435eeabe52e2c57bedc44396f61b5253aa4a8fe6797033d44ac98f0b3f",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Diversas reviews relatam dificuldade em permanecer acordado e consideram o filme arrastado, sem energia para sustentar a atenção.\"},{\"tema\":\"Ausência de trama e conflito\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"O grupo critica a falta de uma narrativa com desenvolvimento claro, afirmando que quase nada acontece e que não há conflito ou objetivo definido.\"},{\"tema\":\"Personagens infantis irritantes e desenvolvimento fraco\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews apontam que as crianças são difíceis de tolerar e que os personagens não passam por transformação ao longo do filme.\"},{\"tema\":\"Totoro com pouca presença\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Várias críticas reclamam que a criatura que dá título ao filme aparece muito pouco e faz quase nada, deixando a sensação de expectativa frustrada.\"},{\"tema\":\"Expectativa frustrada e sensação de superestimação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Este grupo diz que o filme não correspondeu ao que prometia e questiona a reputação elevada que ele carrega.\"},{\"tema\":\"Elementos incômodos e inadequados\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Algumas reviews mencionam cenas consideradas estranhas ou desconfortáveis, julgando-as desnecessárias para a história.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a ausência de uma trama com conflito claro e a pouca participação da criatura-título. Mesmo reconhecendo a qualidade da animação e das paisagens, este grupo considera a experiência entediante e aquém das expectativas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3768,
+    "completion_tokens": 533
+   },
+   "ts": "2027-01-01T09:22:42+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

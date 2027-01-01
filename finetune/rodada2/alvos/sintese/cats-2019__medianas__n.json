@@ -1,0 +1,131 @@
+{
+ "id": "cats-2019__medianas__n",
+ "slug": "cats-2019",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "1d39639c775bf85263af6ca4299c34652b39e04aac2fff4bd57142c6911c1e8e",
+ "entrada_sha256": "fbe149d7ff1e4f66f3b4863739bcd9e6d76f670ca421b52030128eb8db53dbee",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:55+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "CGI e design dos gatos",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo apontam que o visual híbrido entre humano e felino causa estranheza, com corpos peludos mas mãos e pés humanos, e que a textura digital dos rostos incomoda mesmo quando o conjunto melhora com o tempo de tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que o time de atores tem nomes talentosos e carismáticos, com destaque para as performances vocais, embora certas escolhas de elenco sejam vistas como mal aproveitadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e números musicais",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a força das canções e a energia dos números musicais, citando momentos específicos como os mais marcantes, mas também reclama de letras pouco compreensíveis e de uma versão decepcionante de uma das canções principais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e ausência de trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Dizem que a história é confusa e sem fio condutor claro, com dificuldade de entender o que motiva os acontecimentos, ainda que reconheçam uma tentativa de dar mais coerência narrativa do que a versão teatral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Transposição do palco para o cinema",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Refletem que o material funciona melhor ao vivo e que a adaptação não encontra o tom certo para a tela, mantendo o exagero teatral sem conseguir traduzir o encanto do espetáculo original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom excêntrico e surreal",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Descrevem a obra como bizarra e hipnótica, um espetáculo de estranheza assumida que diverte justamente por abraçar o absurdo, ainda que provoque desconforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como um musical teatral transposto de forma irregular para o cinema, divididas entre o incômodo com o visual digital dos gatos e o reconhecimento de números musicais e de um elenco talentoso. Este grupo destaca a falta de fio narrativo e o tom excêntrico como marcas centrais da experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "1d39639c775bf85263af6ca4299c34652b39e04aac2fff4bd57142c6911c1e8e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"CGI e design dos gatos (uncanny valley)\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o visual humanizado dos gatos como o ponto mais perturbador, com corpos peludos mas rostos, mãos e pés humanos gerando estranheza; algumas admitem que, com o tempo, o efeito passa a incomodar menos ou até se torna tolerável.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a entrega de parte do elenco, citando nomes como Ian McKellen, Jennifer Hudson e Judi Dench como os momentos mais interessantes, enquanto critica escalações específicas que soam deslocadas ou mal aproveitadas.\"},{\"tema\":\"Números musicais e trilha sonora\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas dividem-se entre quem destaca canções memoráveis e a força vocal do elenco e quem considera as músicas pouco cativantes ou irregulares, com destaque recorrente para o número do gato ferroviário e para a balada de Jennifer Hudson.\"},{\"tema\":\"Roteiro e ausência de trama\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que a estrutura narrativa é confusa e sem fio condutor claro, apontando que a transposição do palco para a tela não conseguiu dar coesão à história.\"},{\"tema\":\"Coreografia, dança e fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo ressalta a qualidade da dança, dos cenários em escala de gato e da iluminação como os elementos mais bem-sucedidos, mesmo quando o conjunto não funciona.\"},{\"tema\":\"Tom excêntrico e diversão culposa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas descrevem o filme como bizarro e descontrolado, mas admitem se divertir com o absurdo e enxergam certo charme na ousadia das escolhas criativas.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida: criticam o CGI dos gatos, a falta de trama clara e os números musicais irregulares, mas reconhecem qualidades no elenco, na dança e no design, e muitas admitem uma diversão culposa diante do absurdo. Este grupo tende a considerar a obra bizarra e falha, porém mais tolerável do que o esperado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5530,
+    "completion_tokens": 699
+   },
+   "ts": "2027-01-01T09:28:00+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "1d39639c775bf85263af6ca4299c34652b39e04aac2fff4bd57142c6911c1e8e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"CGI e design dos gatos\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo apontam que o visual híbrido entre humano e felino causa estranheza, com corpos peludos mas mãos e pés humanos, e que a textura digital dos rostos incomoda mesmo quando o conjunto melhora com o tempo de tela.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que o time de atores tem nomes talentosos e carismáticos, com destaque para as performances vocais, embora certas escolhas de elenco sejam vistas como mal aproveitadas.\"},{\"tema\":\"Trilha sonora e números musicais\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a força das canções e a energia dos números musicais, citando momentos específicos como os mais marcantes, mas também reclama de letras pouco compreensíveis e de uma versão decepcionante de uma das canções principais.\"},{\"tema\":\"Roteiro e ausência de trama\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Dizem que a história é confusa e sem fio condutor claro, com dificuldade de entender o que motiva os acontecimentos, ainda que reconheçam uma tentativa de dar mais coerência narrativa do que a versão teatral.\"},{\"tema\":\"Transposição do palco para o cinema\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Refletem que o material funciona melhor ao vivo e que a adaptação não encontra o tom certo para a tela, mantendo o exagero teatral sem conseguir traduzir o encanto do espetáculo original.\"},{\"tema\":\"Tom excêntrico e surreal\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Descrevem a obra como bizarra e hipnótica, um espetáculo de estranheza assumida que diverte justamente por abraçar o absurdo, ainda que provoque desconforto.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como um musical teatral transposto de forma irregular para o cinema, divididas entre o incômodo com o visual digital dos gatos e o reconhecimento de números musicais e de um elenco talentoso. Este grupo destaca a falta de fio narrativo e o tom excêntrico como marcas centrais da experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5657,
+    "completion_tokens": 666
+   },
+   "ts": "2027-01-01T09:28:05+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

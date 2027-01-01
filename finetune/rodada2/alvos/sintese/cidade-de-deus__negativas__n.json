@@ -1,0 +1,116 @@
+{
+ "id": "cidade-de-deus__negativas__n",
+ "slug": "cidade-de-deus",
+ "bucket": "negativas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "fe086d306769e686867b01734abace8dee5417bab69afbb730b71e97be798489",
+ "entrada_sha256": "16ee7351ee38f0a4fa35bdf69a5f6aef910e774c2960c05e68c645444e6e9d78",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:57+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "violência excessiva e choque gratuito",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme acumula cenas de brutalidade e morte em sequência, usando o choque como efeito em vez de reflexão, o que torna a experiência desgastante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme acumula cenas de brutalidade e morte em sequência, usando o choque como efeito em vez de reflexão, o que torna a experiência desgastante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens difíceis de se apegar",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo aponta que quase ninguém no elenco desperta empatia, os personagens entram e saem sem impacto e falta profundidade emocional para se torcer por alguém.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "edição e câmera cansativas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam de uma montagem frenética e de câmera trêmula constante, que em vez de envolver acabam deixando a sessão confusa e até fisicamente incômoda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "narrativa confusa e dispersa",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Dizem que a história se espalha em frentes e personagens, com excesso de narração explicativa, o que dificulta acompanhar o fio condutor e gera tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Dizem que a história se espalha em muitas frentes e personagens, com excesso de narração explicativa, o que dificulta acompanhar o fio condutor e gera tédio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estilo sobrecarregado e artificial",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o visual estilizado bonito porém vazio, com truques de câmera e ritmo publicitário que substituem substância por pirotecnia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o visual estilizado bonito porém vazio, com truques de câmera e ritmo publicitário que substituem substância por pirotecnia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "exibição da violência contra mulheres",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o tratamento dado às mulheres, retratadas como propriedade ou recurso narrativo, e consideram de mau gosto o uso de agressões contra elas como gatilho para conflitos masculinos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o tratamento dado às mulheres, retratadas como propriedade ou recurso narrativo, e consideram de mau gosto o uso de agressões contra elas como gatilho para conflitos masculinos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas destaca sobretudo o excesso de violência, a montagem acelerada e a falta de personagens com quem se identificar, lendo o estilo do filme como espetáculo vazio. Ainda que reconheçam qualidades técnicas pontuais, este grupo considera a experiência cansativa, confusa ou moralmente desconfortável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "fe086d306769e686867b01734abace8dee5417bab69afbb730b71e97be798489",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"violência excessiva e choque gratuito\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme acumula cenas de brutalidade e morte em sequência, usando o choque como efeito em vez de reflexão, o que torna a experiência desgastante.\"},{\"tema\":\"personagens difíceis de se apegar\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aponta que quase ninguém no elenco desperta empatia, os personagens entram e saem sem impacto e falta profundidade emocional para se torcer por alguém.\"},{\"tema\":\"edição e câmera cansativas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam de uma montagem frenética e de câmera trêmula constante, que em vez de envolver acabam deixando a sessão confusa e até fisicamente incômoda.\"},{\"tema\":\"narrativa confusa e dispersa\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Dizem que a história se espalha em muitas frentes e personagens, com excesso de narração explicativa, o que dificulta acompanhar o fio condutor e gera tédio.\"},{\"tema\":\"estilo sobrecarregado e artificial\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o visual estilizado bonito porém vazio, com truques de câmera e ritmo publicitário que substituem substância por pirotecnia.\"},{\"tema\":\"exibição da violência contra mulheres\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam o tratamento dado às mulheres, retratadas como propriedade ou recurso narrativo, e consideram de mau gosto o uso de agressões contra elas como gatilho para conflitos masculinos.\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo o excesso de violência, a montagem acelerada e a falta de personagens com quem se identificar, lendo o estilo do filme como espetáculo vazio. Ainda que reconheçam qualidades técnicas pontuais, este grupo considera a experiência cansativa, confusa ou moralmente desconfortável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7092,
+    "completion_tokens": 620
+   },
+   "ts": "2027-01-01T09:28:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

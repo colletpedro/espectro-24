@@ -1,0 +1,116 @@
+{
+ "id": "the-northman__medianas__o",
+ "slug": "the-northman",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "15c580531376f675c5525e5c6ca29167766c63d7302d2893b17770b4b784bfc9",
+ "entrada_sha256": "0812eab7067bed2977cbf5b8c01fc3720179557af4df6b34f2f3107a398b616e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro previsível e pouco envolvente",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a trama de vingança simples e previsível, dizendo que a história não consegue gerar envolvimento e que o roteiro parece raso apesar da grandiosidade da produção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas consideram a trama de vingança simples e previsível, dizendo que a história não consegue gerar envolvimento e que o roteiro parece raso apesar da grandiosidade da produção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens difíceis de se apegar",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam não ter criado vínculo com os personagens, achando o protagonista emocionalmente distante e os coadjuvantes rasos, o que prejudica a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas relatam não ter criado vínculo com os personagens, achando o protagonista emocionalmente distante e os coadjuvantes rasos, o que prejudica a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e visual elogiados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual é destacada, com elogios à fotografia, à direção de arte e à construção de atmosfera, tratadas como o ponto mais forte do filme por este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade visual é frequentemente destacada, com elogios à fotografia, à direção de arte e à construção de atmosfera, tratadas como o ponto mais forte do filme por este grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e cansativo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como longa e arrastada, mencionando trechos em que a narrativa perde o fôlego e o interesse diminui.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews descrevem a experiência como longa e arrastada, mencionando trechos em que a narrativa perde o fôlego e o interesse diminui.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom excessivamente masculino e gritado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam o excesso de testosterona, os gritos constantes e a violência performática, dizendo que isso torna o filme cansativo ou pouco atraente para quem não se identifica com esse tipo de proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica o excesso de testosterona, os gritos constantes e a violência performática, dizendo que isso torna o filme cansativo ou pouco atraente para quem não se identifica com esse tipo de proposta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mitologia e elementos fantásticos como destaque",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As cenas ligadas ao misticismo e ao folclore nórdico são apontadas como os momentos mais interessantes, com o desejo de que esse lado sobrenatural tivesse recebido mais espaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente impressionante, mas que, para este grupo, carece de força narrativa e de personagens cativantes. Este recorte destaca a tensão entre a belleza visual e a sensação de frieza ou previsibilidade da história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "15c580531376f675c5525e5c6ca29167766c63d7302d2893b17770b4b784bfc9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"roteiro previsível e pouco envolvente\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram a trama de vingança simples e previsível, dizendo que a história não consegue gerar envolvimento e que o roteiro parece raso apesar da grandiosidade da produção.\"},{\"tema\":\"personagens difíceis de se apegar\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam não ter criado vínculo com os personagens, achando o protagonista emocionalmente distante e os coadjuvantes rasos, o que prejudica a experiência.\"},{\"tema\":\"fotografia e visual elogiados\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual é frequentemente destacada, com elogios à fotografia, à direção de arte e à construção de atmosfera, tratadas como o ponto mais forte do filme por este grupo.\"},{\"tema\":\"ritmo arrastado e cansativo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews descrevem a experiência como longa e arrastada, mencionando trechos em que a narrativa perde o fôlego e o interesse diminui.\"},{\"tema\":\"tom excessivamente masculino e gritado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica o excesso de testosterona, os gritos constantes e a violência performática, dizendo que isso torna o filme cansativo ou pouco atraente para quem não se identifica com esse tipo de proposta.\"},{\"tema\":\"mitologia e elementos fantásticos como destaque\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As cenas ligadas ao misticismo e ao folclore nórdico são apontadas como os momentos mais interessantes, com o desejo de que esse lado sobrenatural tivesse recebido mais espaço.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente impressionante, mas que, para este grupo, carece de força narrativa e de personagens cativantes. Este recorte destaca a tensão entre a belleza visual e a sensação de frieza ou previsibilidade da história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6554,
+    "completion_tokens": 612
+   },
+   "ts": "2027-01-01T09:25:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

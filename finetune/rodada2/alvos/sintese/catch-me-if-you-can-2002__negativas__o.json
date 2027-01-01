@@ -1,0 +1,131 @@
+{
+ "id": "catch-me-if-you-can-2002__negativas__o",
+ "slug": "catch-me-if-you-can-2002",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e77ac333d91ab66efc26ce82dd1852e418f0a4d8f72f0e897c8117e71dc0e704",
+ "entrada_sha256": "1c36b4d53a4ee7cf24a1a734a52e8e8f48c69a3f7ddc575f8c1075e8db63dc75",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e cansativo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatam que a projeção se arrasta e chega a dar sono, com trechos em que nada parece avançar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro repetitivo e sem tensão",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Dizem que a trama se repete e que a perseguição esperada nunca gera suspense ou imprevisibilidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História real questionável",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Questionam a veracidade das façanhas atribuídas ao protagonista e acham difícil acreditar que tudo tenha ocorrido como o filme mostra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Criticam a forma como as mulheres são retratadas, reduzidas a interesse amoroso ou a pessoas ingênuas e facilmente enganadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e caracterização",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam a presença de Leonardo DiCaprio, mas estranham o sotaque adotado por Tom Hanks e consideram a atuação exagerada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Moralidade e tom acrítico",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Incomoda-se com o que veem como glamourização dos golpes e com a falta de peso moral diante dos prejuízos causados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem a obra como arrastada e repetitiva, com uma perseguição que não gera tensão. Também questionam a veracidade da história real e criticam o retrato dado às personagens femininas e o tom excessivamente tolerante com os golpes.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e77ac333d91ab66efc26ce82dd1852e418f0a4d8f72f0e897c8117e71dc0e704",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme é lento e entediante, com uma duração excessiva e trechos que parecem se repetir sem avançar, chegando a provocar sono em algumas pessoas.\"},{\"tema\":\"Roteiro raso e sem tensão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o roteiro arrastado e vazio, apontando que a disputa de gato e rato entre os protagonistas nunca gera o suspense ou o ímpeto esperado para esse tipo de história.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews criticam a forma como as mulheres são retratadas, reduzidas a interesse amoroso ou a pessoas ingênuas que se deixam enganar facilmente, o que incomoda parte do público.\"},{\"tema\":\"História real questionável\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem questione a veracidade da história, já que o próprio personagem real teria inventado boa parte do que narra, o que enfraquece o impacto do filme para essas pessoas.\"},{\"tema\":\"Direção e estilo formulaicos de Spielberg\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews descrevem a direção como segura e previsível, com fotografia sem graça e trilha sonora genérica, faltando ousadia e personalidade.\"},{\"tema\":\"Moralidade e romantização do golpista\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certo grupo sente incômodo com o tom celebratório em torno das fraudes, argumentando que o filme embeleza um comportamento destrutivo em vez de problematizá-lo.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o tédio e o ritmo arrastado, além do roteiro que consideram sem tensão, e criticam a forma como as personagens femininas e a moralidade da história são tratadas. Para estas pessoas, o filme parece seguro e formulaico, apoiado no carisma de DiCaprio mais do que na força da narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6278,
+    "completion_tokens": 630
+   },
+   "ts": "2027-01-01T09:17:53+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "e77ac333d91ab66efc26ce82dd1852e418f0a4d8f72f0e897c8117e71dc0e704",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Ritmo lento e cansativo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatam que a projeção se arrasta e chega a dar sono, com trechos em que nada parece avançar.\"},{\"tema\":\"Roteiro repetitivo e sem tensão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Dizem que a trama se repete e que a perseguição esperada nunca gera suspense ou imprevisibilidade.\"},{\"tema\":\"História real questionável\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Questionam a veracidade das façanhas atribuídas ao protagonista e acham difícil acreditar que tudo tenha ocorrido como o filme mostra.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Criticam a forma como as mulheres são retratadas, reduzidas a interesse amoroso ou a pessoas ingênuas e facilmente enganadas.\"},{\"tema\":\"Atuações e caracterização\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam a presença de Leonardo DiCaprio, mas estranham o sotaque adotado por Tom Hanks e consideram a atuação exagerada.\"},{\"tema\":\"Moralidade e tom acrítico\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Incomoda-se com o que veem como glamourização dos golpes e com a falta de peso moral diante dos prejuízos causados.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem a obra como arrastada e repetitiva, com uma perseguição que não gera tensão. Também questionam a veracidade da história real e criticam o retrato dado às personagens femininas e o tom excessivamente tolerante com os golpes.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6405,
+    "completion_tokens": 523
+   },
+   "ts": "2027-01-01T09:17:57+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

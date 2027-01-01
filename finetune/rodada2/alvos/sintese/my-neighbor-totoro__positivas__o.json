@@ -1,0 +1,116 @@
+{
+ "id": "my-neighbor-totoro__positivas__o",
+ "slug": "my-neighbor-totoro",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9a0721d7663095d6faeb5fcc0fb31e1b39e7e57f63cc803746971f5f59aca5f4",
+ "entrada_sha256": "3218c1f6a73bd818cd3338b4c2e75e270bf855d0da771a0c9a67aee356f572a1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:42+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera acolhedora e reconfortante",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews descrevem o filme como um abraço caloroso, um refúgio afetivo que traz aconchego e serenidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem o filme como um abraço caloroso, um refúgio afetivo que traz aconchego e serenidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Simplicidade e ausência de trama tradicional",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Pessoas comentam que a obra dispensa vilões e conflitos grandiosos, focando apenas no cotidiano tranquilo das personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas comentam que a obra dispensa vilões e conflitos grandiosos, focando apenas no cotidiano tranquilo das personagens.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fofura e carisma dos personagens e criaturas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews destacam o quanto Totoro e as demais criaturas são adoráveis, despertando vontade de abraçá-los.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual deslumbrantes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "O traço feito à mão e os cenários pintados são elogiados como verdadeiros quadros que dão vontade de habitar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante de Hisaishi",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "A música é apontada como um dos pontos altos, com temas que ficam na cabeça e reforçam o clima da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e olhar infantil",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews relacionam o filme à própria infância, à imaginação e ao olhar curioso da criança sobre o mundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relacionam o filme à própria infância, à imaginação e ao olhar curioso da criança sobre o mundo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo o aconchego, a simplicidade narrativa e a beleza visual e sonora da obra, tratando-a como uma experiência afetiva e nostálgica. Algumas ressalvas aparecem quanto à falta de trama mais elaborada e ao ritmo, mas prevalece o tom caloroso.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9a0721d7663095d6faeb5fcc0fb31e1b39e7e57f63cc803746971f5f59aca5f4",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Atmosfera acolhedora e reconfortante\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Diversas reviews descrevem o filme como um abraço caloroso, um refúgio afetivo que traz aconchego e serenidade.\"},{\"tema\":\"Simplicidade e ausência de trama tradicional\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Várias pessoas comentam que a obra dispensa vilões e conflitos grandiosos, focando apenas no cotidiano tranquilo das personagens.\"},{\"tema\":\"Fofura e carisma dos personagens e criaturas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews destacam o quanto Totoro e as demais criaturas são adoráveis, despertando vontade de abraçá-los.\"},{\"tema\":\"Animação e visual deslumbrantes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O traço feito à mão e os cenários pintados são elogiados como verdadeiros quadros que dão vontade de habitar.\"},{\"tema\":\"Trilha sonora marcante de Hisaishi\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"A música é apontada como um dos pontos altos, com temas que ficam na cabeça e reforçam o clima da obra.\"},{\"tema\":\"Nostalgia e olhar infantil\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Muitas reviews relacionam o filme à própria infância, à imaginação e ao olhar curioso da criança sobre o mundo.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo o aconchego, a simplicidade narrativa e a beleza visual e sonora da obra, tratando-a como uma experiência afetiva e nostálgica. Algumas ressalvas aparecem quanto à falta de trama mais elaborada e ao ritmo, mas prevalece o tom caloroso.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4667,
+    "completion_tokens": 545
+   },
+   "ts": "2027-01-01T09:22:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

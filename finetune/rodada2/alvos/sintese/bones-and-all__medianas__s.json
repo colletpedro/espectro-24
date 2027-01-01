@@ -1,0 +1,116 @@
+{
+ "id": "bones-and-all__medianas__s",
+ "slug": "bones-and-all",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "d73f1ce3097cd4ada4be5ffe967976b9bf7746baefc7b9c34cf161aef46b4da6",
+ "entrada_sha256": "ceefdf878caf855b44eded0131edbc40309417b55dc12a4ca8d3073459e92b13",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:49+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam que o filme demora a engrenar, com trechos em que parece que nada acontece, e que a narrativa se estende além do necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas relatam que o filme demora a engrenar, com trechos em que parece que nada acontece, e que a narrativa se estende além do necessário.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Coadjuvantes e elenco de apoio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia atuações do elenco de apoio, tratadas como o ponto mais forte, ao mesmo tempo em que reclama que esses talentos são pouco aproveitados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e desenvolvimento do casal central",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que a conexão entre os protagonistas não convence, com a relação soando apressada ou pouco construída, o que enfraquece o romance.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Timothée Chalamet e o papel central",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores deste grupo consideram a escalação do ator principal equivocada, achando que ele repete maneirismos e não sustenta o personagem, embora outros o elogiem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo considera a escalação do ator principal equivocada, achando que ele repete maneirismos e não sustenta o personagem, embora outros o elogiem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Metáfora do canibalismo e execução",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentem que o canibalismo funciona apenas como recurso chocante, sem aprofundar o simbolismo que a premissa sugeria, enquanto outros o acham bem integrado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem sinta que o canibalismo funciona apenas como recurso chocante, sem aprofundar o simbolismo que a premissa sugeria, enquanto outros o acham bem integrado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, trilha e atmosfera",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas ressalvas, o grupo reconhece a beleza visual do filme e a força da trilha sonora, que ajudam a sustentar a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como uma experiência mista: reconhecem a beleza visual e a força de parte do elenco, mas criticam o ritmo arrastado, a química pouco convincente do casal central e a sensação de que o canibalismo não aprofunda seu simbolismo. Este grupo destaca ainda desconforto com a violência e divisão quanto à escalação do protagonista.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "d73f1ce3097cd4ada4be5ffe967976b9bf7746baefc7b9c34cf161aef46b4da6",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas relatam que o filme demora a engrenar, com trechos em que parece que nada acontece, e que a narrativa se estende além do necessário.\"},{\"tema\":\"Coadjuvantes e elenco de apoio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia atuações do elenco de apoio, tratadas como o ponto mais forte, ao mesmo tempo em que reclama que esses talentos são pouco aproveitados.\"},{\"tema\":\"Química e desenvolvimento do casal central\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que a conexão entre os protagonistas não convence, com a relação soando apressada ou pouco construída, o que enfraquece o romance.\"},{\"tema\":\"Timothée Chalamet e o papel central\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo considera a escalação do ator principal equivocada, achando que ele repete maneirismos e não sustenta o personagem, embora outros o elogiem.\"},{\"tema\":\"Metáfora do canibalismo e execução\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem sinta que o canibalismo funciona apenas como recurso chocante, sem aprofundar o simbolismo que a premissa sugeria, enquanto outros o acham bem integrado.\"},{\"tema\":\"Fotografia, trilha e atmosfera\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas ressalvas, o grupo reconhece a beleza visual do filme e a força da trilha sonora, que ajudam a sustentar a experiência.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma experiência mista: reconhecem a beleza visual e a força de parte do elenco, mas criticam o ritmo arrastado, a química pouco convincente do casal central e a sensação de que o canibalismo não aprofunda seu simbolismo. Este grupo destaca ainda desconforto com a violência e divisão quanto à escalação do protagonista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8616,
+    "completion_tokens": 611
+   },
+   "ts": "2027-01-01T09:27:55+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

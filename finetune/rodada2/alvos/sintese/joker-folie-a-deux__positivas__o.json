@@ -1,0 +1,116 @@
+{
+ "id": "joker-folie-a-deux__positivas__o",
+ "slug": "joker-folie-a-deux",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c7812119263b35bc22a81227eb2f3a0853eff6550515a0d1609832f35cc3a893",
+ "entrada_sha256": "be98c3a48131c8ed623ee517333fd5b4a5ee9c2cf8dbb04e024cdcbb5f8420fb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Formato musical e números cantados",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews defendem a escolha do musical, argumentando que as canções expressam a desconexão da dupla com a realidade e funcionam como fuga mental do protagonista; outras, mesmo gostando do filme, acham os números irregulares ou pouco memoráveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews defendem a escolha do musical, argumentando que as canções expressam a desconexão da dupla com a realidade e funcionam como fuga mental do protagonista; outras, mesmo gostando do filme, acham os números irregulares ou pouco memoráveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconstrução do mito do Coringa",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo valoriza a decisão de recusar a fantasia do gênio criminoso e mostrar o homem frágil por trás da persona, encarando isso como a ideia central e mais corajosa da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à cultura de fãs e à idolatria",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews leem o filme como um espelho desconfortável para o público que romantizou o personagem, defendendo que a obra provoca justamente quem esperava uma exaltação da violência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews leem o filme como um espelho desconfortável para o público que romantizou o personagem, defendendo que a obra provoca justamente quem esperava uma exaltação da violência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de Joaquin Phoenix e Lady Gaga",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas pela intensidade e pelo carisma, com destaque para a performance de Gaga, embora espectadores lamentem que sua personagem tenha pouco espaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações são elogiadas pela intensidade e pelo carisma, com destaque para a performance de Gaga, embora alguns lamentem que sua personagem tenha pouco espaço.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, visual e atmosfera",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual gótico e escuro, a iluminação cuidadosa e os planos elaborados são apontados como grandes trunfos, mesmo por quem faz ressalvas ao conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experimentalismo e risco artístico",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga a ousadia de misturar drama psicológico, tribunal e musical como um mérito, ainda que reconheça que a aposta não agrada a todos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a coragem conceitual da sequência, o formato musical como expressão do estado mental do protagonista e as atuações, defendendo o filme das críticas que o cercam. Mesmo neste grupo, há ressalvas pontuais sobre ritmo, canções e escolhas estruturais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "c7812119263b35bc22a81227eb2f3a0853eff6550515a0d1609832f35cc3a893",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Formato musical e números cantados\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews defendem a escolha do musical, argumentando que as canções expressam a desconexão da dupla com a realidade e funcionam como fuga mental do protagonista; outras, mesmo gostando do filme, acham os números irregulares ou pouco memoráveis.\"},{\"tema\":\"Desconstrução do mito do Coringa\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo valoriza a decisão de recusar a fantasia do gênio criminoso e mostrar o homem frágil por trás da persona, encarando isso como a ideia central e mais corajosa da obra.\"},{\"tema\":\"Crítica à cultura de fãs e à idolatria\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews leem o filme como um espelho desconfortável para o público que romantizou o personagem, defendendo que a obra provoca justamente quem esperava uma exaltação da violência.\"},{\"tema\":\"Atuações de Joaquin Phoenix e Lady Gaga\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são elogiadas pela intensidade e pelo carisma, com destaque para a performance de Gaga, embora alguns lamentem que sua personagem tenha pouco espaço.\"},{\"tema\":\"Fotografia, visual e atmosfera\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual gótico e escuro, a iluminação cuidadosa e os planos elaborados são apontados como grandes trunfos, mesmo por quem faz ressalvas ao conjunto.\"},{\"tema\":\"Experimentalismo e risco artístico\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga a ousadia de misturar drama psicológico, tribunal e musical como um mérito, ainda que reconheça que a aposta não agrada a todos.\"}],\"observacao_geral\":\"As reviews positivas destacam a coragem conceitual da sequência, o formato musical como expressão do estado mental do protagonista e as atuações, defendendo o filme das críticas que o cercam. Mesmo neste grupo, há ressalvas pontuais sobre ritmo, canções e escolhas estruturais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7266,
+    "completion_tokens": 625
+   },
+   "ts": "2027-01-01T09:21:36+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

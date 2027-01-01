@@ -1,0 +1,116 @@
+{
+ "id": "do-the-right-thing__positivas__s",
+ "slug": "do-the-right-thing",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "569f3ffeaeed495411408ec66a651d77151c9a641bb3bac777701e16d75f19e1",
+ "entrada_sha256": "6070d69dcdae6075e7ecd2cb79579d46bb56a26bc0790f5681ddf2f40ee6fac0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Relevância e atualidade do racismo sistêmico",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam como o retrato do racismo e das tensões raciais do Brooklyn permanece dolorosamente atual, mesmo décadas depois do lançamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam como o retrato do racismo e das tensões raciais do Brooklyn permanece dolorosamente atual, mesmo décadas depois do lançamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo visual, cores e fotografia",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a paleta vibrante, a fotografia marcante e o design de figurino, vistos como parte essencial da identidade do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e identidade sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a trilha jazzística e o papel da rádio comunitária como fio condutor da ambientação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Construção da tensão e clímax",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews falam do aumento gradual da pressão ao longo da projeção e de como o desfecho é sentido como consequência inevitável dessa acumulação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam do aumento gradual da pressão ao longo da projeção e de como o desfecho é sentido como consequência inevitável dessa acumulação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações do elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo enaltece a vivacidade do elenco e a forma como cada personagem, mesmo os contraditórios, recebe humanidade suficiente para não virar caricatura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ambiguidade moral e dilemas do roteiro",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews exploram como o roteiro evita heróis limpos e apresenta indivíduos com queixas legítimas, levantando a questão do que significa agir de forma justa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews exploram como o roteiro evita heróis limpos e apresenta indivíduos com queixas legítimas, levantando a questão do que significa agir de forma justa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem o filme como uma obra visualmente vibrante e sonoramente rica, cujo prazer estético convive com uma tensão crescente e um retrato complexo de comunidade e racismo. Este grupo valoriza sobretudo a ambição temática e a humanidade dos personagens, com frequência notando que o filme permanece relevante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "569f3ffeaeed495411408ec66a651d77151c9a641bb3bac777701e16d75f19e1",
+   "texto": "{\"bucket\":\",positivas\",\"temas\":[{\"tema\":\"Relevância e atualidade do racismo sistêmico\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam como o retrato do racismo e das tensões raciais do Brooklyn permanece dolorosamente atual, mesmo décadas depois do lançamento.\"},{\"tema\":\"Estilo visual, cores e fotografia\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a paleta vibrante, a fotografia marcante e o design de figurino, vistos como parte essencial da identidade do filme.\"},{\"tema\":\"Trilha sonora e identidade sonora\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a trilha jazzística e o papel da rádio comunitária como fio condutor da ambientação.\"},{\"tema\":\"Construção da tensão e clímax\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews falam do aumento gradual da pressão ao longo da projeção e de como o desfecho é sentido como consequência inevitável dessa acumulação.\"},{\"tema\":\"Personagens e atuações do elenco\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enaltece a vivacidade do elenco e a forma como cada personagem, mesmo os contraditórios, recebe humanidade suficiente para não virar caricatura.\"},{\"tema\":\"Ambiguidade moral e dilemas do roteiro\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews exploram como o roteiro evita heróis limpos e apresenta indivíduos com queixas legítimas, levantando a questão do que significa agir de forma justa.\"}],\"observacao_geral\":\"As reviews positivas descrevem o filme como uma obra visualmente vibrante e sonoramente rica, cujo prazer estético convive com uma tensão crescente e um retrato complexo de comunidade e racismo. Este grupo valoriza sobretudo a ambição temática e a humanidade dos personagens, com frequência notando que o filme permanece relevante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7490,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:28:24+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

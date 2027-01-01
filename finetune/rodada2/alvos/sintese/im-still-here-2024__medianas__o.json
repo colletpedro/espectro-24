@@ -1,0 +1,116 @@
+{
+ "id": "im-still-here-2024__medianas__o",
+ "slug": "im-still-here-2024",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6c84f166ac905bf1fa7d4f9afa7ee5ae714ffc8780bfda430d2fc07baef32891",
+ "entrada_sha256": "1c4cef22d572059c25d4942a89f8c5cc0190bb4b9d0a086130886bf8b8af7ab9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Fernanda Torres",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo elogiam a performance da protagonista como o ponto mais forte do filme, destacando a expressividade contida e a capacidade de transmitir angústia sem excessos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews deste grupo elogiam a performance da protagonista como o ponto mais forte do filme, destacando a expressividade contida e a capacidade de transmitir angústia sem excessos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas medianas reclamam da lentidão e do tempo de tela prolongado, com trechos avaliados como arrastados ou monótonos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das críticas medianas reclama da lentidão e do tempo de tela prolongado, com trechos avaliados como arrastados ou monótonos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional contido",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que, apesar do tema pesado, o filme não conseguiu comover ou envolver emocionalmente como esperavam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews dizem que, apesar do tema pesado, o filme não conseguiu comover ou envolver emocionalmente como esperavam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da ditadura militar",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews discutem como o filme aborda o regime militar e o desaparecimento forçado, considerando o recorte histórico importante porém limitado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews discutem como o filme aborda o regime militar e o desaparecimento forçado, considerando o recorte histórico importante porém limitado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à abordagem política",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários consideram o filme politicamente enviesado ou pouco incisivo, apontando que a mensagem soa superficial ou partidária.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certos comentários consideram o filme politicamente enviesado ou pouco incisivo, apontando que a mensagem soa superficial ou partidária.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Montagem e edição",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam escolhas de montagem, como cortes abruptos e saltos temporais, vistos como confusos ou desnecessários dentro da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique escolhas de montagem, como cortes abruptos e saltos temporais, vistos como confusos ou desnecessários dentro da narrativa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a importância histórica da obra e o destaque da atuação principal, mas apontam limitações no ritmo, na montagem e no envolvimento emocional, resultando em uma recepção morna e dividida dentro deste grupo específico.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6c84f166ac905bf1fa7d4f9afa7ee5ae714ffc8780bfda430d2fc07baef32891",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Atuação de Fernanda Torres\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews deste grupo elogiam a performance da protagonista como o ponto mais forte do filme, destacando a expressividade contida e a capacidade de transmitir angústia sem excessos.\"},{\"tema\":\"Ritmo lento e duração\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das críticas medianas reclama da lentidão e do tempo de tela prolongado, com trechos avaliados como arrastados ou monótonos.\"},{\"tema\":\"Impacto emocional contido\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews dizem que, apesar do tema pesado, o filme não conseguiu comover ou envolver emocionalmente como esperavam.\"},{\"tema\":\"Retrato da ditadura militar\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews discutem como o filme aborda o regime militar e o desaparecimento forçado, considerando o recorte histórico importante porém limitado.\"},{\"tema\":\"Crítica à abordagem política\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certos comentários consideram o filme politicamente enviesado ou pouco incisivo, apontando que a mensagem soa superficial ou partidária.\"},{\"tema\":\"Montagem e edição\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique escolhas de montagem, como cortes abruptos e saltos temporais, vistos como confusos ou desnecessários dentro da narrativa.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a importância histórica da obra e o destaque da atuação principal, mas apontam limitações no ritmo, na montagem e no envolvimento emocional, resultando em uma recepção morna e dividida dentro deste grupo específico.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6553,
+    "completion_tokens": 539
+   },
+   "ts": "2027-01-01T09:20:36+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

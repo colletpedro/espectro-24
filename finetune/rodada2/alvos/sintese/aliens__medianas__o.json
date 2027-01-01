@@ -1,0 +1,131 @@
+{
+ "id": "aliens__medianas__o",
+ "slug": "aliens",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "11c85e188a7325411f25fceb0c5f3ed2177505f8774179e62a33c0bde51b193d",
+ "entrada_sha256": "16fc123260a179ee176586028ba8e6ce0d67f6d2be9b7e9dc27c15a918d53c8d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mudança de tom do terror para a ação",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que a continuação troca a atmosfera de terror lento e claustrofóbico do original por uma abordagem militarista e repleta de tiroteios, perdendo a tensão e o isolamento que faziam o primeiro filme funcionar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que a continuação troca a atmosfera de terror lento e claustrofóbico do original por uma abordagem militarista e repleta de tiroteios, perdendo a tensão e o isolamento que faziam o primeiro filme funcionar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e elenco militar pouco desenvolvidos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica os soldados e demais coadjuvantes por serem unidimensionais e caricatos, apontando que a incompetência e o humor forçado tornam difícil se importar com o que acontece com eles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Facilidade em matar os xenomorfos",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas questionam como as criaturas, antes ameaçadoras, passam a ser abatidas com poucos disparos, o que reduz em vez de aumentar a sensação de perigo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Atuação infantil de Newt",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram a performance da criança que interpreta Newt irritante e pouco convincente, com gritos constantes e expressividade limitada, atribuindo a culpa à direção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera a performance da criança que interpreta Newt irritante e pouco convincente, com gritos constantes e expressividade limitada, atribuindo a culpa à direção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Perda do clima de suspense e da atmosfera do original",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews sentem falta do mistério, do ritmo contemplativo e da estética claustrofóbica do primeiro filme, dizendo que a continuação explica demais e entrega respostas que enfraquecem o medo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews sentem falta do mistério, do ritmo contemplativo e da estética claustrofóbica do primeiro filme, dizendo que a continuação explica demais e entrega respostas que enfraquecem o medo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme é longo demais e que a segunda metade se estende em sequências de ação repetitivas e previsíveis, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas deste grupo destacam sobretudo a mudança de tom em relação ao original, a fragilidade dos personagens militares e a perda do suspense em favor da ação. Apesar de reconhecerem qualidades técnicas e o carisma de Ripley, este grupo trata a continuação como inferior ao primeiro filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "11c85e188a7325411f25fceb0c5f3ed2177505f8774179e62a33c0bde51b193d",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mudança de tom do terror para a ação\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas reclamam que a continuação troca a atmosfera de terror lento e claustrofóbico do original por uma abordagem militarista e repleta de tiroteios, perdendo a tensão e o isolamento que faziam o primeiro filme funcionar.\"},{\"tema\":\"Personagens e elenco militar pouco desenvolvidos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica os soldados e demais coadjuvantes por serem unidimensionais e caricatos, apontando que a incompetência e o humor forçado tornam difícil se importar com o que acontece com eles.\"},{\"tema\":\"Facilidade em matar os xenomorfos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas questionam como as criaturas, antes ameaçadoras, passam a ser abatidas com poucos disparos, o que reduz em vez de aumentar a sensação de perigo.\"},{\"tema\":\"Atuação infantil de Newt\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a performance da criança que interpreta Newt irritante e pouco convincente, com gritos constantes e expressividade limitada, atribuindo a culpa à direção.\"},{\"tema\":\"Perda do clima de suspense e da atmosfera do original\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews sentem falta do mistério, do ritmo contemplativo e da estética claustrofóbica do primeiro filme, dizendo que a continuação explica demais e entrega respostas que enfraquecem o medo.\"},{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme é longo demais e que a segunda metade se estende em sequências de ação repetitivas e previsíveis, tornando a experiência cansativa.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam sobretudo a mudança de tom em relação ao original, a fragilidade dos personagens militares e a perda do suspense em favor da ação. Apesar de reconhecerem qualidades técnicas e o carisma de Ripley, este grupo trata a continuação como inferior ao primeiro filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6747,
+    "completion_tokens": 644
+   },
+   "ts": "2027-01-01T09:16:40+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "11c85e188a7325411f25fceb0c5f3ed2177505f8774179e62a33c0bde51b193d",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mudança de tom para ação\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo lamenta que a continuação troque o horror lento e claustrofóbico do original por uma abordagem militar e repleta de tiroteios, o que, para estas reviews, soa como uma descaracterização da franquia.\"},{\"tema\":\"Facilidade em matar os aliens\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas estranham que criaturas antes tratadas como quase indestrutíveis caiam com poucos tiros, o que, na visão deste grupo, reduz a tensão em vez de aumentá-la.\"},{\"tema\":\"Personagens secundários superficiais\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica aponta que os militares e demais coadjuvantes soam unidimensionais e caricatos, tornando difícil se importar com o que acontece com eles.\"},{\"tema\":\"Atuação da criança e do elenco jovem\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama da atuação infantil, considerando a criança do filme irritante e pouco expressiva.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas consideram o filme longo demais e com um ritmo irregular, com trechos que se arrastam e cenas que parecem desnecessárias.\"},{\"tema\":\"Ripley e a questão de gênero\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica discute como a protagonista é reposicionada em papéis de mãe e interesse romântico, algo visto como um retrocesso frente à subversão de expectativas do filme original.\"}],\"observacao_geral\":\"As reviews medianas apontam uma continuação competente como filme de ação, mas que troca o horror atmosférico do original por uma abordagem militar barulhenta. Este grupo destaca ainda personagens superficiais, ritmo arrastado e a perda da tensão que fazia a franquia funcionar.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6874,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:16:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

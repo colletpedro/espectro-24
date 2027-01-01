@@ -1,0 +1,116 @@
+{
+ "id": "neighboring-sounds__medianas__o",
+ "slug": "neighboring-sounds",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ba3fcee54f11f77bd7fcc9e16ff9abdbbb92162bcec1ff96291256a71a5402f3",
+ "entrada_sha256": "8f38357bb2580c7f9472069d956409d995ed7746f575f87403c3c8fc78faf625",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:42+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e monótono",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo reclamam que a cadência contemplativa e o ritmo arrastado tornam a experiência cansativa, com sequências que parecem se estender sem necessidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews deste grupo reclamam que a cadência contemplativa e o ritmo arrastado tornam a experiência cansativa, com sequências que parecem se estender sem necessidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro sem trama tradicional e subtramas dispersas",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas apontam que o filme abre núcleos que não se completam, meandrando entre personagens e terminando de forma que parece arbitrária, o que prejudica o envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas apontam que o filme abre vários núcleos que não se completam, meandrando entre personagens e terminando de forma que parece arbitrária, o que prejudica o envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica social e retrato de classe média",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece um comentário sobre desigualdade e privilégio na classe média urbana, mas reviews consideram que a abordagem se torna esquemática ou didática demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece um comentário sobre desigualdade e privilégio na classe média urbana, mas parte das reviews considera que a abordagem se torna esquemática ou didática demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desenho de som e atmosfera de tensão",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção sonora é elogiada por criar inquietação e sensação de vigilância, embora reviews considerem a mixagem desequilibrada ou difícil de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A construção sonora é elogiada por criar inquietação e sensação de vigilância, embora algumas reviews considerem a mixagem desequilibrada ou difícil de acompanhar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações pouco expressivas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam atuações mornas ou sem sal, ainda que parte delas veja isso como coerente com o tom naturalista proposto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam atuações mornas ou sem sal, ainda que parte delas veja isso como coerente com o tom naturalista proposto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e direção com identidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A composição dos planos, o uso de muros e grades e a ambientação do Recife são destacados como pontos fortes mesmo por quem saiu insatisfeito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento da proposta crítica e da força atmosférica do filme, mas destacam de forma recorrente o ritmo lento, a ausência de uma trama tradicional e a dispersão das subtramas como fatores que reduzem o envolvimento. Este grupo específico vê méritos na direção e no som, ainda que considere que a execução se alonga e perde tensão.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "ba3fcee54f11f77bd7fcc9e16ff9abdbbb92162bcec1ff96291256a71a5402f3",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"ritmo lento e monótono\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews deste grupo reclamam que a cadência contemplativa e o ritmo arrastado tornam a experiência cansativa, com sequências que parecem se estender sem necessidade.\"},{\"tema\":\"roteiro sem trama tradicional e subtramas dispersas\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas apontam que o filme abre vários núcleos que não se completam, meandrando entre personagens e terminando de forma que parece arbitrária, o que prejudica o envolvimento.\"},{\"tema\":\"crítica social e retrato de classe média\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece um comentário sobre desigualdade e privilégio na classe média urbana, mas parte das reviews considera que a abordagem se torna esquemática ou didática demais.\"},{\"tema\":\"desenho de som e atmosfera de tensão\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção sonora é elogiada por criar inquietação e sensação de vigilância, embora algumas reviews considerem a mixagem desequilibrada ou difícil de acompanhar.\"},{\"tema\":\"atuações pouco expressivas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam atuações mornas ou sem sal, ainda que parte delas veja isso como coerente com o tom naturalista proposto.\"},{\"tema\":\"fotografia e direção com identidade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A composição dos planos, o uso de muros e grades e a ambientação do Recife são destacados como pontos fortes mesmo por quem saiu insatisfeito.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento da proposta crítica e da força atmosférica do filme, mas destacam de forma recorrente o ritmo lento, a ausência de uma trama tradicional e a dispersão das subtramas como fatores que reduzem o envolvimento. Este grupo específico vê méritos na direção e no som, ainda que considere que a execução se alonga e perde tensão.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8487,
+    "completion_tokens": 607
+   },
+   "ts": "2027-01-01T09:22:47+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

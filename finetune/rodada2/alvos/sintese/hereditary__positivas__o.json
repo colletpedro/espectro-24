@@ -1,0 +1,131 @@
+{
+ "id": "hereditary__positivas__o",
+ "slug": "hereditary",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "13500d48edcda3d37c3e4267666efd6b0125f452dd26254877580b67046ba83c",
+ "entrada_sha256": "74a9b17db2c7c2d550ea8b900a987466e96ce9837951238b28ffbe001d2fb8b1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiosà entrega intensa do elenco, com destaque para a atriz principal e para a atuação crua do jovem que interpreta o filho, considerados o coração emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera e tensão",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A capacidade do filme de criar um clima de mau agouro e tensão crescente, fazendo o espectador sentir que algo errado está por vir a todo momento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de desconforto e medo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatos de que o filme provoca arrepios e um medo perturbador que permanece após o término, com cenas que assustam de forma visceral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a direção são exaltadas pela construção de enquadramentos que lembram as maquetes da personagem, criando espaços estranhos e imagens marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e o som do filme são lembrados como elementos que elevam a experiência, com destaque para o impacto da trilha em momentos-chave.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e roteiro",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários sobre a condução lenta que, para espectadores do grupo, funciona na construção do clima, mas para outros demora a engatar ou apresenta furos na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Comentários sobre a condução lenta que, para parte do grupo, funciona na construção do clima, mas para outros demora a engatar ou apresenta furos na história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam para uma experiência de forte desconforto e tensão, com atuações destacadas como um dos pontos mais elogiados e uma construção gradual de clima sombrio. Este grupo destaca a fotografia, a trilha e a sensação de angústia constante, ainda que alguns reclamações sobre ritmo lento ou furos no roteiro apareçam.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "13500d48edcda3d37c3e4267666efd6b0125f452dd26254877580b67046ba83c",
+   "texto": "{\"bucket\":\":positivas\",\"temas\":[{\"tema\":\"Atuações\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam as performances do elenco, com destaque para a atriz principal, cuja entrega é descrita como intensa e digna de premiação, além da atuação do jovem que interpreta o filho.\"},{\"tema\":\"Atmosfera e tensão\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a construção de um clima de pavor constante, com tensão crescente e uma sensação de desconforto que permanece durante toda a projeção.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a fotografia cuidadosa, os enquadramentos que criam espaços inquietantes e a direção segura de Ari Aster em seu trabalho de estreia.\"},{\"tema\":\"Terror psicológico e sobrenatural\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aprecia a mistura entre drama psicológico e elementos sobrenaturais, considerando o filme assustador e original em relação aos filmes de terror convencionais.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha sonora e o desenho de som são citados como pontos fortes, contribuindo para a tensão e para o impacto das cenas.\"},{\"tema\":\"Ritmo e desenvolvimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo comenta que o filme é um slow burn que constrói o suspense aos poucos, embora algumas reviews apontem que o ritmo demora a engatar.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente as atuações, a atmosfera de tensão e o trabalho de direção e fotografia, tratando o filme como um terror psicológico eficaz e perturbador. Este grupo também menciona a trilha sonora e o ritmo cadenciado como fatores que reforçam a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4867,
+    "completion_tokens": 574
+   },
+   "ts": "2027-01-01T09:20:32+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "13500d48edcda3d37c3e4267666efd6b0125f452dd26254877580b67046ba83c",
+   "texto": "{\"bucket\":true,\"observacao_geral\":\"As reviews positivas apontam para uma experiência de forte desconforto e tensão, com atuações destacadas como um dos pontos mais elogiados e uma construção gradual de clima sombrio. Este grupo destaca a fotografia, a trilha e a sensação de angústia constante, ainda que alguns reclamações sobre ritmo lento ou furos no roteiro apareçam.\",\"temas\":[{\"tema\":\"Atuações\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiosà entrega intensa do elenco, com destaque para a atriz principal e para a atuação crua do jovem que interpreta o filho, considerados o coração emocional do filme.\"},{\"tema\":\"Atmosfera e tensão\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A capacidade do filme de criar um clima de mau agouro e tensão crescente, fazendo o espectador sentir que algo errado está por vir a todo momento.\"},{\"tema\":\"Sensação de desconforto e medo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos de que o filme provoca arrepios e um medo perturbador que permanece após o término, com cenas que assustam de forma visceral.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a direção são exaltadas pela construção de enquadramentos que lembram as maquetes da personagem, criando espaços estranhos e imagens marcantes.\"},{\"tema\":\"Trilha sonora\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o som do filme são lembrados como elementos que elevam a experiência, com destaque para o impacto da trilha em momentos-chave.\"},{\"tema\":\"Ritmo e roteiro\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários sobre a condução lenta que, para parte do grupo, funciona na construção do clima, mas para outros demora a engatar ou apresenta furos na história.\"},{\"tema\":\"Temas de família e luto\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A abordagem do trauma geracional e do luto familiar é vista como um diferencial que afasta o filme do terror convencional.\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4994,
+    "completion_tokens": 645
+   },
+   "ts": "2027-01-01T09:20:37+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

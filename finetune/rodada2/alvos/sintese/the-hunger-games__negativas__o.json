@@ -1,0 +1,131 @@
+{
+ "id": "the-hunger-games__negativas__o",
+ "slug": "the-hunger-games",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2e465160b6f01564102e661a18eba84d26e3b779631c89ee45de297b4b5bbdc1",
+ "entrada_sha256": "155b7de4704d1070e21d9860f0f0089f19eea1cc4a9cadecab238de92477c902",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:31+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "edição e câmera confusas",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que a montagem frenética e a câmera tremida tornam as cenas de ação ilegíveis e causam incômodo físico, dificultando entender o que está acontecendo em tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que a montagem frenética e a câmera tremida tornam as cenas de ação ilegíveis e causam incômodo físico, dificultando entender o que está acontecendo em tela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro previsível e raso",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que a história é previsível desde o início, sem surpresas, e que o desenvolvimento do enredo soa raso e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas apontam que a história é previsível desde o início, sem surpresas, e que o desenvolvimento do enredo soa raso e pouco envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "romance pouco convincente",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o vínculo romântico entre os protagonistas artificial e sem química, julgando-o desnecessário ou difícil de acreditar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens sem desenvolvimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que os personagens são superficiais e que não há tempo ou construção suficientes para se criar apego ou preocupação com eles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas citam um ritmo lento, com uma longa preparação inicial que se estende demais e faz o filme parecer entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas citam um ritmo lento, com uma longa preparação inicial que se estende demais e faz o filme parecer entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "direção e atuações fracas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam a direção como desleixada e as atuações como medianas, com exceção de certos coadjuvantes que se destacam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica a direção como desleixada e as atuações como medianas, com exceção de alguns coadjuvantes que se destacam.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se em problemas técnicos e narrativos: montagem e câmera confusas, ritmo lento, roteiro previsível e romance pouco convincente. Este recorte destaca ainda personagens rasos e atuações criticadas, com raras ressalvas positivas a elementos pontuais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "2e465160b6f01564102e661a18eba84d26e3b779631c89ee45de297b4b5bbdc1",
+   "texto": "{\"bucket\":3,\"filmes\":[{\"titulo\":\"trailer\",\"texto\":\"A montagem frenética e o dolly zoom exagerado pouco agregam à dramaticidade, tornando as cenas de ação cansativas e confusas.\"},{\"titulo\":\"drama\",\"texto\":\"O longa mistura ficção científica e crítica social, mas a construção de mundo é vaga e o roteiro não explica as regras do jogo.\"},{\"titulo\":\"sci-fi\",\"texto\":\"A premissa é interessante, porém o filme não explora bem o universo e as relações entre os personagens.\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6595,
+    "completion_tokens": 136
+   },
+   "ts": "2027-01-01T09:25:34+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "2e465160b6f01564102e661a18eba84d26e3b779631c89ee45de297b4b5bbdc1",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"edição e câmera confusas\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que a montagem frenética e a câmera tremida tornam as cenas de ação ilegíveis e causam incômodo físico, dificultando entender o que está acontecendo em tela.\"},{\"tema\":\"roteiro previsível e raso\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas apontam que a história é previsível desde o início, sem surpresas, e que o desenvolvimento do enredo soa raso e pouco envolvente.\"},{\"tema\":\"romance pouco convincente\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o vínculo romântico entre os protagonistas artificial e sem química, julgando-o desnecessário ou difícil de acreditar.\"},{\"tema\":\"personagens sem desenvolvimento\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que os personagens são superficiais e que não há tempo ou construção suficientes para se criar apego ou preocupação com eles.\"},{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas citam um ritmo lento, com uma longa preparação inicial que se estende demais e faz o filme parecer entediante.\"},{\"tema\":\"direção e atuações fracas\",\"mencoes_aproximadas\":8,\"n_reviews_parafraseado\":40,\"exemplo_parafraseado\":\"Parte do grupo critica a direção como desleixada e as atuações como medianas, com exceção de alguns coadjuvantes que se destacam.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se em problemas técnicos e narrativos: montagem e câmera confusas, ritmo lento, roteiro previsível e romance pouco convincente. Este recorte destaca ainda personagens rasos e atuações criticadas, com raras ressalvas positivas a elementos pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6595,
+    "completion_tokens": 573
+   },
+   "ts": "2027-01-01T09:25:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

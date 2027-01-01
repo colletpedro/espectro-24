@@ -1,0 +1,116 @@
+{
+ "id": "speak-no-evil-2022__medianas__o",
+ "slug": "speak-no-evil-2022",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "38b9eb64b3fbc8395c6ebdc431500af858bf1bf6ae38ad8b204b38a7d0196bb2",
+ "entrada_sha256": "04c35048e6b727aa5ed9757de2b08062eca0682cc00287dd2847571632302093",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:18+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Passividade e falta de instinto de sobrevivência dos protagonistas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o casal central toma decisões absurdamente passivas e ignoram sinais evidentes de perigo, o que gera mais irritação do que tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o casal central toma decisões absurdamente passivas e ignoram sinais evidentes de perigo, o que gera mais irritação do que tensão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o remake americano",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comparam esta versão ao remake e dizem ter preferido o remake em termos de arco, ritmo ou desenvolvimento, embora reviews prefiram o desfecho da original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas comparam esta versão ao remake e dizem ter preferido o remake em termos de arco, ritmo ou desenvolvimento, embora algumas prefiram o desfecho da original.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconforto e tensão construídos lentamente",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece que o filme constrói bem o mal-estar social e o clima sufocante, com uma progressão gradual do desconforto até momentos mais sinistros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final controverso e desfecho brutal",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho divide opiniões: pessoas o consideram marcante e bem executado, outras o acham niilista, abrupto ou pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho divide opiniões: algumas pessoas o consideram marcante e bem executado, outras o acham niilista, abrupto ou pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e decisões de personagem pouco críveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que o roteiro exige suspender demais a descrença e que as escolhas dos personagens beiram o inverossímil, prejudicando a conexão com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidades técnicas: atuações e fotografia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem critica a trama, há elogios às atuações e à fotografia, vistos como os pontos mais sólidos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam uma tensão social bem construída e qualidades técnicas, mas criticam fortemente a passividade dos protagonistas e decisões de roteiro pouco convincentes. Este grupo também compara frequentemente esta versão ao remake, com preferências divididas quanto ao desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "38b9eb64b3fbc8395c6ebdc431500af858bf1bf6ae38ad8b204b38a7d0196bb2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Passividade e falta de instinto de sobrevivência dos protagonistas\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o casal central toma decisões absurdamente passivas e ignoram sinais evidentes de perigo, o que gera mais irritação do que tensão.\"},{\"tema\":\"Comparação com o remake americano\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas comparam esta versão ao remake e dizem ter preferido o remake em termos de arco, ritmo ou desenvolvimento, embora algumas prefiram o desfecho da original.\"},{\"tema\":\"Desconforto e tensão construídos lentamente\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece que o filme constrói bem o mal-estar social e o clima sufocante, com uma progressão gradual do desconforto até momentos mais sinistros.\"},{\"tema\":\"Final controverso e desfecho brutal\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide opiniões: algumas pessoas o consideram marcante e bem executado, outras o acham niilista, abrupto ou pouco convincente.\"},{\"tema\":\"Roteiro e decisões de personagem pouco críveis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas apontam que o roteiro exige suspender demais a descrença e que as escolhas dos personagens beiram o inverossímil, prejudicando a conexão com a história.\"},{\"tema\":\"Qualidades técnicas: atuações e fotografia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem critica a trama, há elogios às atuações e à fotografia, vistos como os pontos mais sólidos do filme.\"}],\"observacao_geral\":\"As reviews medianas destacam uma tensão social bem construída e qualidades técnicas, mas criticam fortemente a passividade dos protagonistas e decisões de roteiro pouco convincentes. Este grupo também compara frequentemente esta versão ao remake, com preferências divididas quanto ao desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6305,
+    "completion_tokens": 588
+   },
+   "ts": "2027-01-01T09:24:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

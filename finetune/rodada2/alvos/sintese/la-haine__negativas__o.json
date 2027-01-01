@@ -1,0 +1,146 @@
+{
+ "id": "la-haine__negativas__o",
+ "slug": "la-haine",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0aec83d40f91ee578a6cc909241fc8ed3101c2ac8d11c1458cbf7bc6cea570d1",
+ "entrada_sha256": "155fd993c80010aade839f8a0cf5cca31627d5e31fb0cc490636038ed9a25b54",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:38+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme se arrasta, com longos trechos em que nada parece acontecer, levando ao tédio e à vontade de desligar antes do final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme se arrasta, com longos trechos em que nada parece acontecer, levando ao tédio e à vontade de desligar antes do final.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens desagradáveis",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera os protagonistas irritantes e pouco carismáticos, o que dificulta qualquer conexão emocional ou empatia com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História mínima e roteiro vazio",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o roteiro carece de enredo e desenvolvimento, resumindo-se a conversas repetitivas e cenas que não levam a lugar algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Preto e branco e estilo pretensioso",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Parte do grupo critica a escolha do preto e branco como recurso pretensioso, embora alguns reconheçam que há enquadramentos visualmente bonitos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Expectativa frustrada e superestimação",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews expressam decepção diante da fama do filme, dizendo não entender o hype e sentindo que a obra não corresponde à reputação que tem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews expressam decepção diante da fama do filme, dizendo não entender o hype e sentindo que a obra não corresponde à reputação que tem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem social mal transmitida",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas questionam a abordagem do tema social, argumentando que o filme retrata os moradores de forma negativa ou não desenvolve bem a crítica que propõe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas questionam a abordagem do tema social, argumentando que o filme retrata os moradores de forma negativa ou não desenvolve bem a crítica que propõe.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e o tédio, a falta de conexão com personagens considerados irritantes e um roteiro visto como vazio. A decepção com a expectativa criada em torno do filme e a rejeição ao estilo em preto e branco também aparecem com frequência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0aec83d40f91ee578a6cc909241fc8ed3101c2ac8d11c1458cbf7bc6cea570d1",
+   "texto": "{\"bucket\":\": \",\"negativas\":\": \",\"temas\":\":\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7440,
+    "completion_tokens": 18
+   },
+   "ts": "2027-01-01T09:21:41+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0aec83d40f91ee578a6cc909241fc8ed3101c2ac8d11c1458cbf7bc6cea570d1",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme se arrasta, com longos trechos em que nada parece acontecer, levando ao tédio e à vontade de desligar antes do final.\"},{\"tema\":\"Personagens desagradáveis\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera os protagonistas irritantes e pouco carismáticos, o que dificulta qualquer conexão emocional ou empatia com a história.\"},{\"tema\":\"História mínima e roteiro vazio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que o roteiro carece de enredo e desenvolvimento, resumindo-se a conversas repetitivas e cenas que não levam a lugar algum.\"},{\"tema\":\"Preto e branco e estilo pretensioso\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica a escolha do preto e branco como recurso pretensioso, embora alguns reconheçam que há enquadramentos visualmente bonitos.\"},{\"tema\":\"Expectativa frustrada e superestimação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews expressam decepção diante da fama do filme, dizendo não entender o hype e sentindo que a obra não corresponde à reputação que tem.\"},{\"tema\":\"Mensagem social mal transmitida\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas críticas questionam a abordagem do tema social, argumentando que o filme retrata os moradores de forma negativa ou não desenvolve bem a crítica que propõe.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e o tédio, a falta de conexão com personagens considerados irritantes e um roteiro visto como vazio. A decepção com a expectativa criada em torno do filme e a rejeição ao estilo em preto e branco também aparecem com frequência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7440,
+    "completion_tokens": 582
+   },
+   "ts": "2027-01-01T09:21:45+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "0aec83d40f91ee578a6cc909241fc8ed3101c2ac8d11c1458cbf7bc6cea570d1",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos descrevem a experiência de assistir como arrastada e entediante, com a sensação de que quase nada acontece na maior parte da projeção e que o interesse só desperta muito perto do encerramento.\"},{\"tema\":\"Personagens desagradáveis\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam que os protagonistas soam irritantes e imaturos, com reações exageradas e conduta difícil de acompanhar, o que afasta qualquer envolvimento emocional.\"},{\"tema\":\"Roteiro vazio e pouca história\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica recai sobre a ausência de uma linha narrativa envolvente, com conversas repetitivas e situações cotidianas que não parecem construir um arco dramático satisfatório.\"},{\"tema\":\"Mensagem mal entregue\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reconhece-se que existe uma intenção social por trás da obra, mas avalia-se que ela é comunicada de forma pouco eficaz, chegando a soar contraditória ou a reforçar estereótipos em vez de problematizá-los.\"},{\"tema\":\"Fotografia em preto e branco questionada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A escolha estética do preto e branco divide opiniões: é vista como bonita em certos enquadramentos, mas também como recurso pretensioso ou cansativo quando mantida sem variação ao longo de toda a obra.\"},{\"tema\":\"Final e desfecho insatisfatórios\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é descrito como abrupto, confuso ou aquém do que o restante do filme parecia prometer, ainda que parte do grupo admita que ele chama atenção.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem uma experiência marcada por tédio, ritmo arrastado e dificuldade de conexão com os personagens, mesmo quando reconhecem qualidades estéticas ou a relevância da temática social. Este recorte específico avalia que a obra não sustenta o interesse ao longo da projeção e que sua mensagem chega de forma pouco convincente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7567,
+    "completion_tokens": 642
+   },
+   "ts": "2027-01-01T09:21:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

@@ -1,0 +1,116 @@
+{
+ "id": "the-wolf-of-wall-street__negativas__o",
+ "slug": "the-wolf-of-wall-street",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c79304ecd5b7f4e615571240fc9f3cd0c9802ffe4a31050ea50b347147c38ef3",
+ "entrada_sha256": "26b6f27e52e63031ea13882b0b9cdf5e0e34b406dace4538550de82c8389c899",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso de nudez e conteúdo sexual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme abusa de cenas de sexo e nudez, tratando isso como recheio em vez de narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme abusa de cenas de sexo e nudez, tratando isso como recheio em vez de narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Glorificação em vez de crítica",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que a obra retrata o protagonista e seu estilo de vida de forma sedutora, enfraquecendo qualquer intenção satírica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que a obra retrata o protagonista e seu estilo de vida de forma sedutora, enfraquecendo qualquer intenção satírica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que quase três horas de projeção tornam a experiência repetitiva e cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que quase três horas de projeção tornam a experiência repetitiva e cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens desprezíveis e sem empatia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo relata dificuldade em se envolver com figuras que considera desagradáveis e moralmente vazias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato misógino e objetificação feminina",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a forma como as mulheres são retratadas, vistas apenas como corpos e adereços decorativos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a forma como as mulheres são retratadas, vistas apenas como corpos e adereços decorativos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e tom confuso",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem que a história não aprofunda as consequências das ações do protagonista e mistura comédia com crítica sem definir bem o que quer ser.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem diga que a história não aprofunda as consequências das ações do protagonista e mistura comédia com crítica sem definir bem o que quer ser.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o excesso de nudez e conteúdo sexual, a percepção de que o filme glamouriza o protagonista em vez de criticá-lo e a duração arrastada. Para esta faixa de notas, o conjunto é sentido como desconfortável, repetitivo e pouco envolvente do ponto de vista emocional.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "c79304ecd5b7f4e615571240fc9f3cd0c9802ffe4a31050ea50b347147c38ef3",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"Excesso de nudez e conteúdo sexual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme abusa de cenas de sexo e nudez, tratando isso como recheio em vez de narrativa.\"},{\"tema\":\"Glorificação em vez de crítica\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que a obra retrata o protagonista e seu estilo de vida de forma sedutora, enfraquecendo qualquer intenção satírica.\"},{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam que quase três horas de projeção tornam a experiência repetitiva e cansativa.\"},{\"tema\":\"Personagens desprezíveis e sem empatia\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo relata dificuldade em se envolver com figuras que considera desagradáveis e moralmente vazias.\"},{\"tema\":\"Retrato misógino e objetificação feminina\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam a forma como as mulheres são retratadas, vistas apenas como corpos e adereços decorativos.\"},{\"tema\":\"Roteiro raso e tom confuso\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem diga que a história não aprofunda as consequências das ações do protagonista e mistura comédia com crítica sem definir bem o que quer ser.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o excesso de nudez e conteúdo sexual, a percepção de que o filme glamouriza o protagonista em vez de criticá-lo e a duração arrastada. Para esta faixa de notas, o conjunto é sentido como desconfortável, repetitivo e pouco envolvente do ponto de vista emocional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8444,
+    "completion_tokens": 539
+   },
+   "ts": "2027-01-01T09:26:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

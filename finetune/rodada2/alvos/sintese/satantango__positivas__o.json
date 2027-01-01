@@ -1,0 +1,116 @@
+{
+ "id": "satantango__positivas__o",
+ "slug": "satantango",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "03edd917276089559966b40c75f277c5f12af4f3f510e0880c274d0c0f400f5c",
+ "entrada_sha256": "da50c0c51e0b705c04621cbf142fe3915257a5f013dbb4d73c222e172cfb8db1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:59+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo contemplativo",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews defendem que a extensão colossal e a lentidão são recursos essenciais para criar imersão e fazer o espectador sentir o tempo como os personagens, enquanto outras admitem que o exagero de metragem cansa em certos trechos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews defendem que a extensão colossal e a lentidão são recursos essenciais para criar imersão e fazer o espectador sentir o tempo como os personagens, enquanto outras admitem que o exagero de metragem cansa em certos trechos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia em preto e branco e planos longos",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia repetidamente a beleza da imagem monocromática, os enquadramentos e os planos-sequência intermináveis, tratados como hipnóticos e deliberados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e melancolia",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a paisagem desolada, a chuva e a lama como parte da história, criando uma sensação opressiva e ao mesmo tempo hipnótica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura em capítulos e narrativa cíclica",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews admiram a organização em capítulos que revisitam os mesmos acontecimentos sob perspectivas diferentes, comparada à cadência de um tango e a um movimento circular.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews admiram a organização em capítulos que revisitam os mesmos acontecimentos sob perspectivas diferentes, comparada à cadência de um tango e a um movimento circular.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas filosóficos e alegóricos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga uma obra densa de leituras sobre decadência coletiva, falsos profetas e fatalidade, elogiando justamente a abertura para interpretações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência de assistir no cinema",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam sessões em salas lotadas, com intervalos, como um acontecimento marcante e uma das melhores experiências cinematográficas que tiveram.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews relatam sessões em salas lotadas, com intervalos, como um acontecimento marcante e uma das melhores experiências cinematográficas que tiveram.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas tratam a obra como uma experiência exigente e hipnótica, elogiando sobretudo a fotografia, a duração imersiva e a estrutura em capítulos. Mesmo neste grupo, há ressalvas quanto ao ritmo excessivamente esticado em alguns trechos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "03edd917276089559966b40c75f277c5f12af4f3f510e0880c274d0c0f400f5c",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Duração e ritmo contemplativo\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews defendem que a extensão colossal e a lentidão são recursos essenciais para criar imersão e fazer o espectador sentir o tempo como os personagens, enquanto outras admitem que o exagero de metragem cansa em certos trechos.\"},{\"tema\":\"Fotografia em preto e branco e planos longos\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia repetidamente a beleza da imagem monocromática, os enquadramentos e os planos-sequência intermináveis, tratados como hipnóticos e deliberados.\"},{\"tema\":\"Atmosfera sombria e melancolia\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a paisagem desolada, a chuva e a lama como parte da história, criando uma sensação opressiva e ao mesmo tempo hipnótica.\"},{\"tema\":\"Estrutura em capítulos e narrativa cíclica\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews admiram a organização em capítulos que revisitam os mesmos acontecimentos sob perspectivas diferentes, comparada à cadência de um tango e a um movimento circular.\"},{\"tema\":\"Temas filosóficos e alegóricos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga uma obra densa de leituras sobre decadência coletiva, falsos profetas e fatalidade, elogiando justamente a abertura para interpretações.\"},{\"tema\":\"Experiência de assistir no cinema\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews relatam sessões em salas lotadas, com intervalos, como um acontecimento marcante e uma das melhores experiências cinematográficas que tiveram.\"}],\"observacao_geral\":\"As reviews positivas tratam a obra como uma experiência exigente e hipnótica, elogiando sobretudo a fotografia, a duração imersiva e a estrutura em capítulos. Mesmo neste grupo, há ressalvas quanto ao ritmo excessivamente esticado em alguns trechos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 14676,
+    "completion_tokens": 606
+   },
+   "ts": "2027-01-01T09:24:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

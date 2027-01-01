@@ -1,0 +1,131 @@
+{
+ "id": "barbie__negativas__s",
+ "slug": "barbie",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "49a98b51c056e54fc2c2fc0893d3986bcf3c1d43c32c3eadf7c54cdd4f3b02dc",
+ "entrada_sha256": "faee9b7e196d0ae32161fb5ec0e97d86580e08a6e3b029495c88e388282861a8",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem feminista simplista ou contraditória",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram que o discurso feminista do filme soa caricato, raso e por vezes incoerente, trocando uma opressão por outra em vez de propor equilíbrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro inconsistente e ritmo irregular",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme começa envolvente mas perde o foco, com desenvolvimento apressado dos personagens e cenas que parecem longas demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom de propaganda corporativa da Mattel",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas descrevem a obra como um anúncio de longa-metragem que finge criticar a própria marca enquanto a promove.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente ou forçado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata que as piadas soam calculadas, autoparódia vazia e irritantes em vez de genuinamente engraçadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco questionáveis",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas elogiam pontualmente o trabalho de parte do elenco, mas criticam escalações que parecem deslocadas e papéis desperdiçados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual bonito, mas vazio de substância",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a qualidade do design de produção e figurino, mas sente que a estética não sustenta uma experiência significativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem o filme como uma experiência visualmente caprichada, porém vazia, com discurso feminista simplista, humor calculado e tom de propaganda corporativa. Este grupo destaca ainda ritmo irregular e roteiro inconsistente como os principais pontos de insatisfação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "49a98b51c056e54fc2c2fc0893d3986bcf3c1d43c32c3eadf7c54cdd4f3b02dc",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"mensagem feminista simplista ou contraditória\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o discurso feminista do filme soa caricato, raso e por vezes incoerente, trocando uma opressão por outra em vez de propor equilíbrio.\"},{\"tema\":\"roteiro Calculado e Superficial\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como óbvio e previsível demais, repetindo frases de efeito em vez de desenvolver as ideias, com piadas autorreferentes a cada instante.\"},{\"tema\":\"humor que não funciona\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A comédia é vista como boba, constrangedora ou genérica, com vários momentos em que se tem vontade de avançar a cena.\"},{\"tema\":\"ritmo irregular e queda após o início\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O começo no mundo cor-de-rosa diverte, mas o filme se arrasta depois e perde o foco, tornando-se entediante em boa parte da duração.\"},{\"tema\":\"sátira corporativa à Mattel\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enxerga o longa como um grande anúncio da Mattel que zomba de si mesmo, lucrando com um feminismo que não incomoda ninguém.\"},{\"tema\":\"visual bonito mas vazio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Cenários, figurinos e direção de arte são elogiados, porém várias reviews dizem que a beleza plástica não compensa a falta de substância e emoção.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a mensagem feminista vista como rasteira e contraditória, o roteiro calculado e o humor que não funciona, reconhecendo apenas o acabamento visual. Este recorte é composto apenas por notas baixas e não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9560,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:27:44+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "49a98b51c056e54fc2c2fc0893d3986bcf3c1d43c32c3eadf7c54cdd4f3b02dc",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Mensagem feminista simplista ou contraditória\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram que o discurso feminista do filme soa caricato, raso e por vezes incoerente, trocando uma opressão por outra em vez de propor equilíbrio.\"},{\"tema\":\"Roteiro inconsistente e ritmo irregular\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme começa envolvente mas perde o foco, com desenvolvimento apressado dos personagens e cenas que parecem longas demais.\"},{\"tema\":\"Tom de propaganda corporativa da Mattel\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem a obra como um anúncio de longa-metragem que finge criticar a própria marca enquanto a promove.\"},{\"tema\":\"Humor deficiente ou forçado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata que as piadas soam calculadas, autoparódia vazia e irritantes em vez de genuinamente engraçadas.\"},{\"tema\":\"Atuações e elenco questionáveis\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas elogiam pontualmente o trabalho de parte do elenco, mas criticam escalações que parecem deslocadas e papéis desperdiçados.\"},{\"tema\":\"Visual bonito, mas vazio de substância\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a qualidade do design de produção e figurino, mas sente que a estética não sustenta uma experiência significativa.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem o filme como uma experiência visualmente caprichada, porém vazia, com discurso feminista simplista, humor calculado e tom de propaganda corporativa. Este grupo destaca ainda ritmo irregular e roteiro inconsistente como os principais pontos de insatisfação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9687,
+    "completion_tokens": 561
+   },
+   "ts": "2027-01-01T09:27:49+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

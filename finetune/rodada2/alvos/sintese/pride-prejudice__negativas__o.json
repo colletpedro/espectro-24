@@ -1,0 +1,131 @@
+{
+ "id": "pride-prejudice__negativas__o",
+ "slug": "pride-prejudice",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "631773c63c50c75ffa5e8ae052494f914fc80e98d823eb82da9ef31a9bf7ef1d",
+ "entrada_sha256": "2d5cef6f424d9d13e43e454879a9906aad0808e68884b629129aab5b9541e27b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:17+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo apressado e montagem fragmentada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A impressão é de que as cenas se atropelam, sem dar tempo para o público absorver o que foi dito ou sentido, e a sensação é de que faltam pedaços na montagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e romance pouco convincentes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O vínculo entre o casal principal não convence, com o vaivém emocional mal traduzido e uma declaração que surge de forma repentina e sem construção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pelo hype",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A fama de obra-prima romântica gerou expectativas altas que não se sustentaram, deixando a sensação de que o filme não entrega o que prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem masculino antipático e pouco expressivo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O protagonista é visto como arrogante, indiferente e incapaz de expressar sentimentos, sendo criticado por um comportamento que o filme parece romantizar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e adaptação aquém do livro",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A obra é considerada superficial na construção dos personagens e falha em capturar a profundidade e as nuances da obra literária original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e história arrastada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A narrativa se estende demais sem que a trama avance, tornando a experiência entediante e a duração excessiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo apressado e a montagem fragmentada, além de uma química entre o casal principal que não convence. Também aparece a frustração com o hype e a insatisfação com o protagonista masculino, vistos como obstáculos ao envolvimento com a história.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "631773c63c50c75ffa5e8ae052494f914fc80e98d823eb82da9ef31a9bf7ef1d",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Ritmo acelerado e montagem corrida\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme corre demais de uma cena para outra, sem deixar tempo para o público absorver o que foi dito ou sentido, e que a história parece picotada e confusa.\"},{\"tema\":\"Química e romance pouco convincentes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Várias pessoas afirmam não enxergar a construção da atração entre o casal principal, achando o romance sem faísca, repentino ou arrastado demais sem recompensa.\"},{\"tema\":\"Expectativa frustrada e sensação de superestimado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Muitas reviews contam que criaram expectativa alta por causa da fama e da repercussão nas redes, mas saíram decepcionadas, considerando o filme superestimado e sem o impacto prometido.\"},{\"tema\":\"Personagens e desenvolvimento rasos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O grupo critica a falta de profundidade dos personagens, dizendo que são reduzidos a poucos traços e que o protagonista masculino soa raso, mal-humorado ou mal explicado.\"},{\"tema\":\"Fidelidade ao livro e qualidade da adaptação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Leitores do romance apontam que o filme omite detalhes, trai o caráter dos personagens e tenta cobrir demais a obra original, resultando numa adaptação apressada e pouco satisfatória.\"},{\"tema\":\"Tédio e foco excessivo no casamento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Algumas reviews descrevem a obra como lenta e entediante, reclamando que quase tudo gira em torno da obsessão por casamento, o que torna a experiência repetitiva.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo apressado, a química pouco crível do casal e a falta de profundidade dos personagens, além da decepção com a fama do filme. Também aparecem queixas sobre a adaptação do romance e o tédio diante da ênfase no casamento.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4463,
+    "completion_tokens": 633
+   },
+   "ts": "2027-01-01T09:23:22+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "631773c63c50c75ffa5e8ae052494f914fc80e98d823eb82da9ef31a9bf7ef1d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo apressado e montagem fragmentada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A impressão é de que as cenas se atropelam, sem dar tempo para o público absorver o que foi dito ou sentido, e a sensação é de que faltam pedaços na montagem.\"},{\"tema\":\"Química e romance pouco convincentes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O vínculo entre o casal principal não convence, com o vaivém emocional mal traduzido e uma declaração que surge de forma repentina e sem construção.\"},{\"tema\":\"Expectativa frustrada pelo hype\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A fama de obra-prima romântica gerou expectativas altas que não se sustentaram, deixando a sensação de que o filme não entrega o que prometia.\"},{\"tema\":\"Personagem masculino antipático e pouco expressivo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O protagonista é visto como arrogante, indiferente e incapaz de expressar sentimentos, sendo criticado por um comportamento que o filme parece romantizar.\"},{\"tema\":\"Roteiro raso e adaptação aquém do livro\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A obra é considerada superficial na construção dos personagens e falha em capturar a profundidade e as nuances da obra literária original.\"},{\"tema\":\"Tédio e história arrastada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A narrativa se estende demais sem que a trama avance, tornando a experiência entediante e a duração excessiva.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo apressado e a montagem fragmentada, além de uma química entre o casal principal que não convence. Também aparece a frustração com o hype e a insatisfação com o protagonista masculino, vistos como obstáculos ao envolvimento com a história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4590,
+    "completion_tokens": 567
+   },
+   "ts": "2027-01-01T09:23:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "a-dogs-will__positivas__o",
+ "slug": "a-dogs-will",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3085010362d52af5eae82f51ef2f8fd7ac5df3da99068dabadfdd3604ede4ee7",
+ "entrada_sha256": "392b4f18c2eb814863c7e1e3c6d6d6ea38a5f281caae2193a8905d0ebbc13846",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e comicidade",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam o humor como o grande trunfo, com situações que fazem rir mesmo em revisões e uma veia ácida e surreal que agrada a quem gosta desse tipo de comédia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam o humor como o grande trunfo, com situações que fazem rir mesmo em revisões e uma veia ácida e surreal que agrada a quem gosta desse tipo de comédia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e dupla de protagonistas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a química dos dois protagonistas e a entrega do elenco, com atuações exageradas na medida certa para o tom cômico e menções entusiasmadas a nomes como Selton Mello, Matheus Nachtergaele e Fernanda Montenegro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e sátira",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas apontam uma sátira afiada da desigualdade, da corrupção e das instituições religiosas, vista como atual e capaz de fazer rir sem abrir mão da crítica ao país.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Identidade e cultura nordestina",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews valorizam o retrato do sertão, a oralidade regional e as referências à cultura popular, tratando a obra como um patrimônio nacional e um retrato afetuoso do Nordeste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews valorizam o retrato do sertão, a oralidade regional e as referências à cultura popular, tratando a obra como um patrimônio nacional e um retrato afetuoso do Nordeste.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Caráter teatral e adaptação da peça",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a estética assumidamente teatral, a origem na peça e na série, e observa que certos cortes da versão de cinema são notados, embora o texto e a direção sustentem a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca a estética assumidamente teatral, a origem na peça e na série, e observa que alguns cortes da versão de cinema são notados, embora o texto e a direção sustentem a obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação religiosa e dimensão espiritual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a ousadia da representação do sagrado, com uma divindade negra e uma figura materna intercessora, tratando a dimensão espiritual como um dos pontos mais marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem a obra como uma comédia marcante, sustentada pelo humor, pela dupla de protagonistas e por uma sátira social e religiosa que muitos consideram atemporal. Este grupo também valoriza o vínculo afetivo com a cultura nordestina e com a tradição teatral que o filme carrega.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "3085010362d52af5eae82f51ef2f8fd7ac5df3da99068dabadfdd3604ede4ee7",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Humor e comicidade\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam o humor como o grande trunfo, com situações que fazem rir mesmo em revisões e uma veia ácida e surreal que agrada a quem gosta desse tipo de comédia.\"},{\"tema\":\"Atuações e dupla de protagonistas\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a química dos dois protagonistas e a entrega do elenco, com atuações exageradas na medida certa para o tom cômico e menções entusiasmadas a nomes como Selton Mello, Matheus Nachtergaele e Fernanda Montenegro.\"},{\"tema\":\"Crítica social e sátira\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas apontam uma sátira afiada da desigualdade, da corrupção e das instituições religiosas, vista como atual e capaz de fazer rir sem abrir mão da crítica ao país.\"},{\"tema\":\"Identidade e cultura nordestina\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews valorizam o retrato do sertão, a oralidade regional e as referências à cultura popular, tratando a obra como um patrimônio nacional e um retrato afetuoso do Nordeste.\"},{\"tema\":\"Caráter teatral e adaptação da peça\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca a estética assumidamente teatral, a origem na peça e na série, e observa que alguns cortes da versão de cinema são notados, embora o texto e a direção sustentem a obra.\"},{\"tema\":\"Representação religiosa e dimensão espiritual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam a ousadia da representação do sagrado, com uma divindade negra e uma figura materna intercessora, tratando a dimensão espiritual como um dos pontos mais marcantes.\"}],\"observacao_geral\":\"As reviews positivas descrevem a obra como uma comédia marcante, sustentada pelo humor, pela dupla de protagonistas e por uma sátira social e religiosa que muitos consideram atemporal. Este grupo também valoriza o vínculo afetivo com a cultura nordestina e com a tradição teatral que o filme carrega.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7206,
+    "completion_tokens": 650
+   },
+   "ts": "2027-01-01T09:16:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

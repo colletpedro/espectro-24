@@ -1,0 +1,116 @@
+{
+ "id": "satantango__positivas__n",
+ "slug": "satantango",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "08b5fb555d0220959fe2a8b85f8e536ecfd6756bd6a7e2f0fa6e9cd5c25c0864",
+ "entrada_sha256": "4e21070a0caf8f87290e7737a2fcce09ff001d937a5d944856f9a7ae355292c4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e planos longos",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam que a duração de mais de sete horas e os planos-sequência intermináveis, embora exigentes, criam uma experiência imersiva que espectadores descrevem como hipnótica e surpreendentemente fluida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam que a duração de mais de sete horas e os planos-sequência intermináveis, embora exigentes, criam uma experiência imersiva que muitos descrevem como hipnótica e surpreendentemente fluida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e pessimismo",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo ressalta a construção de um mundo decadente, chuvoso e lamacento, que transmite uma sensação de purgatório e desolação, sendo essa atmosfera opressiva vista como um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia em preto e branco",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a fotografia em preto e branco, descrevendo cada enquadramento como uma pintura e destacando a habilidade da câmera em compor imagens de rara beleza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a fotografia em preto e branco, descrevendo cada enquadramento como uma pintura e destacando a habilidade da câmera em compor imagens de rara beleza.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura narrativa e circularidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas apontam para a estrutura fragmentada e circular, com perspectivas que se repetem e se entrelaçam, recurso que espectadores consideram fascinante e que reforça a temática da repetição e do estancamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews positivas apontam para a estrutura fragmentada e circular, com perspectivas que se repetem e se entrelaçam, recurso que muitos consideram fascinante e que reforça a temática da repetição e do estancamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música, especialmente o acordeão, e o uso do som — por vezes repetitivo, por vezes silencioso — são citados como elementos que amplificam a melancolia e a imersão da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que as atuações soam naturais e que o elenco consegue dar vida a personagens complexos, contribuindo para a autenticidade do retrato social.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que as atuações soam naturais e que o elenco consegue dar vida a personagens complexos, contribuindo para a autenticidade do retrato social.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem uma experiência exigente, mas recompensadora, marcada pela duração monumental, pela fotografia em preto e branco e por uma atmosfera densa e pessimista. Este grupo destaca a imersão sensorial e a força visual da obra, ainda que reconheça o caráter desafiador do formato.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "08b5fb555d0220959fe2a8b85f8e536ecfd6756bd6a7e2f0fa6e9cd5c25c0864",
+   "texto": "{\"bucket\":\">=3.5 estrelas\",\"temas\":[{\"tema\":\"Duração e planos longos\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam que a duração de mais de sete horas e os planos-sequência intermináveis, embora exigentes, criam uma experiência imersiva que muitos descrevem como hipnótica e surpreendentemente fluida.\"},{\"tema\":\"Atmosfera sombria e pessimismo\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo ressalta a construção de um mundo decadente, chuvoso e lamacento, que transmite uma sensação de purgatório e desolação, sendo essa atmosfera opressiva vista como um dos grandes trunfos do filme.\"},{\"tema\":\"Fotografia em preto e branco\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews elogiam a fotografia em preto e branco, descrevendo cada enquadramento como uma pintura e destacando a habilidade da câmera em compor imagens de rara beleza.\"},{\"tema\":\"Estrutura narrativa e circularidade\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas apontam para a estrutura fragmentada e circular, com perspectivas que se repetem e se entrelaçam, recurso que muitos consideram fascinante e que reforça a temática da repetição e do estancamento.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música, especialmente o acordeão, e o uso do som — por vezes repetitivo, por vezes silencioso — são citados como elementos que amplificam a melancolia e a imersão da obra.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que as atuações soam naturais e que o elenco consegue dar vida a personagens complexos, contribuindo para a autenticidade do retrato social.\"}],\"observacao_geral\":\"As reviews positivas descrevem uma experiência exigente, mas recompensadora, marcada pela duração monumental, pela fotografia em preto e branco e por uma atmosfera densa e pessimista. Este grupo destaca a imersão sensorial e a força visual da obra, ainda que reconheça o caráter desafiador do formato.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11511,
+    "completion_tokens": 663
+   },
+   "ts": "2027-01-01T09:29:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

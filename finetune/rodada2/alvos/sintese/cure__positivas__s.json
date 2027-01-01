@@ -1,0 +1,116 @@
+{
+ "id": "cure__positivas__s",
+ "slug": "cure",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "a79e32a80ba68104a76fc46890ceb46dd4e940c025edd5f707ac23f1f64ff6a2",
+ "entrada_sha256": "bb9d9113552162c59b96e1bb0ca242f946bdc17058c1504779ef4b08af82e964",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:14+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera e clima opressivo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a construção de um clima frio, inquietante e sufocante, que gera desconforto constante sem recorrer a sustos fáceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e desenho de som",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a imagem cuidadosamente composta e o uso do som e do silêncio como elementos que intensificam a tensão e hipnotizam o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ambiguidade e mistério do roteiro",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a trama permanece propositalmente enigmática, deixando perguntas em aberto e recompensando quem aceita não compreender tudo de imediato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a trama permanece propositalmente enigmática, deixando perguntas em aberto e recompensando quem aceita não compreender tudo de imediato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas existenciais e natureza humana",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como uma reflexão sobre o vazio interior, a fragilidade da identidade e a violência latente nas pessoas comuns.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e exigente",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews citam o ritmo deliberadamente devagar como ponto de atenção, visto ora como imersivo, ora como um obstáculo para quem busca mais movimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é elogiado pela contenção e pela força das interpretações, com destaque para a figura do antagonista e o arco do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atmosfera densa e inquietante, a fotografia e o desenho de som, além da ambiguidade que estimula reflexão. Este grupo também valoriza a carga existencial do roteiro e as atuações contidas, embora parte reconheça que o ritmo lento pode afastar espectadores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a79e32a80ba68104a76fc46890ceb46dd4e940c025edd5f707ac23f1f64ff6a2",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera e clima opressivo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de um clima frio, inquietante e sufocante, que gera desconforto constante sem recorrer a sustos fáceis.\"},{\"tema\":\"Fotografia e desenho de som\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca a imagem cuidadosamente composta e o uso do som e do silêncio como elementos que intensificam a tensão e hipnotizam o espectador.\"},{\"tema\":\"Ambiguidade e mistério do roteiro\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a trama permanece propositalmente enigmática, deixando perguntas em aberto e recompensando quem aceita não compreender tudo de imediato.\"},{\"tema\":\"Temas existenciais e natureza humana\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como uma reflexão sobre o vazio interior, a fragilidade da identidade e a violência latente nas pessoas comuns.\"},{\"tema\":\"Ritmo lento e exigente\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews citam o ritmo deliberadamente devagar como ponto de atenção, visto ora como imersivo, ora como um obstáculo para quem busca mais movimento.\"},{\"tema\":\"Atuações e personagens\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é elogiado pela contenção e pela força das interpretações, com destaque para a figura do antagonista e o arco do protagonista.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atmosfera densa e inquietante, a fotografia e o desenho de som, além da ambiguidade que estimula reflexão. Este grupo também valoriza a carga existencial do roteiro e as atuações contidas, embora parte reconheça que o ritmo lento pode afastar espectadores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7164,
+    "completion_tokens": 568
+   },
+   "ts": "2027-01-01T09:28:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

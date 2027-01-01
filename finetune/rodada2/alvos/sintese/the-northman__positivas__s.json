@@ -1,0 +1,146 @@
+{
+ "id": "the-northman__positivas__s",
+ "slug": "the-northman",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "f16c25fe30028d9ffc39c87299c18b88899e39c5f55168b5fecf70ad5c350fd7",
+ "entrada_sha256": "46a234a093c21434878195ed7020ab4e0ddcc76b7eecafcfe0625f44e7176715",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:55+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam a composição de imagem e a fotografia como impecáveis, com planos que parecem quadros e uma ambientação visualmente marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera e direção de Eggers",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam a atmosfera única e imersiva construída pelo diretor, que transporta o espectador para a época retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência brutal e retrato histórico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apreciam a forma crua e brutal como o filme retrata o estilo de vida viking, sem amenizar a violência, com senso de fidelidade histórica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam o desempenho do elenco, citando a intensidade do protagonista e as participações marcantes de atrizes e atores coadjuvantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mitologia e elementos sobrenaturais",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Valorizam a integração da mitologia nórdica e dos elementos místicos, que dão personalidade à obra sem abandonar a base realista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História de vingança e ritmo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama de vingança é considerada clássica e às vezes arrastada, mas o desfecho e a intensidade compensam a duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força visual, a atmosfera imersiva e o retrato brutal e historicamente cuidadoso da era viking, além do elenco e da mitologia bem integrada. Este grupo também aponta ressalvas quanto ao roteiro de vingança convencional e a um certo arrastamento no ritmo, sem que isso comprometa o entusiasmo geral.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "f16c25fe30028d9ffc39c87299c18b88899e39c5f55168b5fecf70ad5c350fd7",
+   "texto": "{\"bucket\":408,\"temas\":[{\"tema\":408,\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a fotografia e a construção visual, com planos e composições tidos como impecáveis e capazes de criar uma atmosfera marcante.\"},{\"tema\":408,\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A recriação histórica e a mitologia nórdica são vistas como ponto alto, com um retrato cru e sem meias-medidas do modo de vida viking e dos elementos espirituais.\"},{\"tema\":408,\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é bastante valorizado, com destaque para Alexander Skarsgård, Anya Taylor-Joy, Willem Dafoe e Björk, elogiados por suas atuações intensas.\"},{\"tema\":408,\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A violência é tratada de forma brutal e direta, algo apreciado por reforçar a imersão e a fúria primitiva da obra.\"},{\"tema\":408,\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de Robert Eggers é elogiada por sua consistência e estilo próprio, sendo considerada uma das grandes forças do filme.\"},{\"tema\":408,\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é apontado como convencional ou até previsível, com uma história de vingança clássica que, apesar disso, é bem executada.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo a força visual e a ambientação histórica e mitológica, além do elenco e da brutalidade retratada. Boa parte pondera que a trama de vingança é clássica e o filme se alonga, mas ainda assim avalia a experiência como marcante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5727,
+    "completion_tokens": 522
+   },
+   "ts": "2027-01-01T09:30:01+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "f16c25fe30028d9ffc39c87299c18b88899e39c5f55168b5fecf70ad5c350fd7",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a composição de imagem, os planos sequência e o esmero visual, descrevendo o filme como uma experiência estética marcante.\"},{\"tema\":\"Atmosfera e direção de Eggers\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam a assinatura do diretor na criação de ambientes imersivos, sombrios e coerentes, mesmo quando a história é mais convencional.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia o desempenho do elenco, citando a intensidade do protagonista e a presença de atores coadjuvantes, com ressalvas pontuais a algumas escalações.\"},{\"tema\":\"Mitologia nórdica e elementos sobrenaturais\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews valorizam a forma como o filme integra rituais, divindades e crenças nórdicas, criando uma mistura entre realismo histórico e fantasia.\"},{\"tema\":\"Historicidade e brutalidade viking\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o retrato cru da violência e da vida viking como um dos pontos fortes, elogiando a pesquisa histórica e a falta de romantização.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme arrastado em alguns trechos ou longo demais, embora muitos digam que isso não compromete a experiência.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força visual, a atmosfera imersiva e o retrato brutal da era viking, com elogios frequentes à direção de Eggers e ao elenco. Este grupo também aponta ressalvas quanto ao roteiro de vingança mais convencional e ao ritmo por vezes arrastado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5727,
+    "completion_tokens": 572
+   },
+   "ts": "2027-01-01T09:30:06+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "f16c25fe30028d9ffc39c87299c18b88899e39c5f55168b5fecf70ad5c350fd7",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam a composição de imagem e a fotografia como impecáveis, com planos que parecem quadros e uma ambientação visualmente marcante.\"},{\"tema\":\"Atmosfera e direção de Eggers\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam a atmosfera única e imersiva construída pelo diretor, que transporta o espectador para a época retratada.\"},{\"tema\":\"Violência brutal e retrato histórico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apreciam a forma crua e brutal como o filme retrata o estilo de vida viking, sem amenizar a violência, com senso de fidelidade histórica.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam o desempenho do elenco, citando a intensidade do protagonista e as participações marcantes de atrizes e atores coadjuvantes.\"},{\"tema\":\"Mitologia e elementos sobrenaturais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Valorizam a integração da mitologia nórdica e dos elementos místicos, que dão personalidade à obra sem abandonar a base realista.\"},{\"tema\":\"História de vingança e ritmo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama de vingança é considerada clássica e às vezes arrastada, mas o desfecho e a intensidade compensam a duração.\"}],\"observacao_geral\":\"As reviews positivas destacam a força visual, a atmosfera imersiva e o retrato brutal e historicamente cuidadoso da era viking, além do elenco e da mitologia bem integrada. Este grupo também aponta ressalvas quanto ao roteiro de vingança convencional e a um certo arrastamento no ritmo, sem que isso comprometa o entusiasmo geral.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5854,
+    "completion_tokens": 557
+   },
+   "ts": "2027-01-01T09:30:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

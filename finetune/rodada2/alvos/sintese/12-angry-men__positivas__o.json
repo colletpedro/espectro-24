@@ -1,0 +1,116 @@
+{
+ "id": "12-angry-men__positivas__o",
+ "slug": "12-angry-men",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "5d22f7f74c855cb9d4aeaa5bb971b39217436e7cda38bc12758df30c3b1df0bf",
+ "entrada_sha256": "c14d06be4ea934bda0c840fe542eddba5973806546cb46ce0312351b0f4b1e16",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e diálogo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a qualidade da escrita, com diálogos densos que sustentam o interesse do espectador do começo ao fim, mesmo sem trocas de cenário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a qualidade da escrita, com diálogos densos que sustentam o interesse do espectador do começo ao fim, mesmo sem trocas de cenário.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Unidade de tempo e espaço",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas se impressionam com o fato de o filme se passar quase inteiramente em uma sala, transformando a limitação espacial em fonte de tensão em vez de obstáculo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas se impressionam com o fato de o filme se passar quase inteiramente em uma sala, transformando a limitação espacial em fonte de tensão em vez de obstáculo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é bastante destacado, com elogios à construção individual de cada jurado e à intensidade das performances em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reflexão sobre dúvida e justiça",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza como a obra discute dúvida, preconceito e pressão coletiva, incentivando o público a não aceitar conclusões de imediato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e encenação",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia em preto e branco, os enquadramentos claustrofóbicos e a direção de cena são citados como elementos que ampliam a tensão psicológica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e progressão dramática",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam um ritmo envolvente, que prende a atenção gradualmente à medida que os debates ganham força.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das reviews aponta um ritmo envolvente, que prende a atenção gradualmente à medida que os debates ganham força.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a força do roteiro, das atuações e da encenação contida em um único espaço, além da reflexão sobre dúvida e justiça. Este grupo reconhece a obra como um clássico marcante, embora algumas vozes dentro da faixa considerem o filme superestimado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "5d22f7f74c855cb9d4aeaa5bb971b39217436e7cda38bc12758df30c3b1df0bf",
+   "texto": "{\"bucket\":\">= 3.5 estrelas\",\"temas\":[{\"tema\":\"Roteiro e diálogo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a qualidade da escrita, com diálogos densos que sustentam o interesse do espectador do começo ao fim, mesmo sem trocas de cenário.\"},{\"tema\":\"Unidade de tempo e espaço\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas se impressionam com o fato de o filme se passar quase inteiramente em uma sala, transformando a limitação espacial em fonte de tensão em vez de obstáculo.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é bastante destacado, com elogios à construção individual de cada jurado e à intensidade das performances em cena.\"},{\"tema\":\"Reflexão sobre dúvida e justiça\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza como a obra discute dúvida, preconceito e pressão coletiva, incentivando o público a não aceitar conclusões de imediato.\"},{\"tema\":\"Fotografia e encenação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia em preto e branco, os enquadramentos claustrofóbicos e a direção de cena são citados como elementos que ampliam a tensão psicológica.\"},{\"tema\":\"Ritmo e progressão dramática\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das reviews aponta um ritmo envolvente, que prende a atenção gradualmente à medida que os debates ganham força.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a força do roteiro, das atuações e da encenação contida em um único espaço, além da reflexão sobre dúvida e justiça. Este grupo reconhece a obra como um clássico marcante, embora algumas vozes dentro da faixa considerem o filme superestimado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7531,
+    "completion_tokens": 566
+   },
+   "ts": "2027-01-01T09:16:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

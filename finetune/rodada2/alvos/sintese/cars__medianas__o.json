@@ -1,0 +1,116 @@
+{
+ "id": "cars__medianas__o",
+ "slug": "cars",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6a5f3b3af5dff11a7ced010962e2d8a5950961ce87767f1bea8ce4d8d8db1a1d",
+ "entrada_sha256": "eca5f4c14f362e7d52fced60b3599d720b1690cdbe9da4618ae91cdcc501c17c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:41+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e experiência de rever o filme",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam que rever o filme, sobretudo no relançamento em comemoração de 20 anos, despertou uma forte nostalgia de infância, funcionando quase como uma máquina do tempo para quem cresceu com ele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas relatam que rever o filme, sobretudo no relançamento em comemoração de 20 anos, despertou uma forte nostalgia de infância, funcionando quase como uma máquina do tempo para quem cresceu com ele.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme se estende demais para uma animação infantil e que grandes trechos parecem não avançar, tornando a experiência mais lenta do que o esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas consideram a história bastante formulaica e o arco de redenção do protagonista previsível, ainda que funcional, faltando originalidade em comparação a outros filmes da Pixar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mundo dos carros e lógica interna",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews exploram, em tom de brincadeira, as incoerências do universo habitado só por carros e levantam dúvidas sobre como essa sociedade funciona, às vezes mais divertidas de imaginar do que o próprio filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews exploram, em tom de brincadeira, as incoerências do universo habitado só por carros e levantam dúvidas sobre como essa sociedade funciona, às vezes mais divertidas de imaginar do que o próprio filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Posição mediana dentro da filmografia Pixar",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas situam o filme como um esforço mais fraco da Pixar, abaixo de títulos como Ratatouille ou Toy Story, embora reconheçam que ele tem charme e não chega a ser ruim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas situam o filme como um esforço mais fraco da Pixar, abaixo de títulos como Ratatouille ou Toy Story, embora reconheçam que ele tem charme e não chega a ser ruim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de voz e personagens",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a escalação de vozes e personagens como Doc Hudson e Mater, mas critica que o protagonista soe mais irritante no início e que o desenvolvimento dos personagens não seja dos mais marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como uma animação competente, porém sem grandes ambições: reconhecem charme, nostalgia e bons momentos, mas apontam ritmo arrastado, roteiro previsível e lugar apenas mediano dentro da Pixar. Este grupo não o considera ruim, e sim um entretenimento sólido e afetivo que raramente impressiona.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6a5f3b3af5dff11a7ced010962e2d8a5950961ce87767f1bea8ce4d8d8db1a1d",
+   "texto": "{\"bucket\":[\"medianas\"],\"temas\":[{\"tema\":\"Nostalgia e experiência de rever o filme\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas relatam que rever o filme, sobretudo no relançamento em comemoração de 20 anos, despertou uma forte nostalgia de infância, funcionando quase como uma máquina do tempo para quem cresceu com ele.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme se estende demais para uma animação infantil e que grandes trechos parecem não avançar, tornando a experiência mais lenta do que o esperado.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas consideram a história bastante formulaica e o arco de redenção do protagonista previsível, ainda que funcional, faltando originalidade em comparação a outros filmes da Pixar.\"},{\"tema\":\"Mundo dos carros e lógica interna\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews exploram, em tom de brincadeira, as incoerências do universo habitado só por carros e levantam dúvidas sobre como essa sociedade funciona, às vezes mais divertidas de imaginar do que o próprio filme.\"},{\"tema\":\"Posição mediana dentro da filmografia Pixar\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas situam o filme como um esforço mais fraco da Pixar, abaixo de títulos como Ratatouille ou Toy Story, embora reconheçam que ele tem charme e não chega a ser ruim.\"},{\"tema\":\"Atuações de voz e personagens\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a escalação de vozes e personagens como Doc Hudson e Mater, mas critica que o protagonista soe mais irritante no início e que o desenvolvimento dos personagens não seja dos mais marcantes.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma animação competente, porém sem grandes ambições: reconhecem charme, nostalgia e bons momentos, mas apontam ritmo arrastado, roteiro previsível e lugar apenas mediano dentro da Pixar. Este grupo não o considera ruim, e sim um entretenimento sólido e afetivo que raramente impressiona.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6096,
+    "completion_tokens": 663
+   },
+   "ts": "2027-01-01T09:17:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "the-northman__positivas__o",
+ "slug": "the-northman",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7e4f0dd3313608097ef85639fa99ea3b245cc47f28790f389b64f80b52396f1e",
+ "entrada_sha256": "109d7eadcd2fbeb9ca45ccba08f0e69511b13b8634b37b802b596507454eab9f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores enaltecem a fotografia do filme, com paleta rústica, luz natural e planos sequência marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Robert Eggers",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Fãs exaltam o estilo único de Eggers, elogiando sua capacidade de criar atmosfera e imersão histórica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Alexander Skarsgård",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance visceral e animalesca de Skarsgård é destacada como um dos pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência e brutalidade retratadas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crueza com que o filme mostra violência e rituais é vista como autêntica e impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mitologia nórdica e realismo histórico",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A incorporação séria da mitologia nórdica e o cuidado histórico são elogiados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas apontam que o filme se arrasta em certos momentos, mas compensa com sequências de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas apontam que o filme se arrasta em certos momentos, mas compensa com sequências de ação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a fotografia impecável, a direção marcante de Robert Eggers e a atuação intensa de Alexander Skarsgård, além do tratamento sério da mitologia nórdica. Este grupo também menciona certa irregularidade no ritmo, mas considera o conjunto visual e temático recompensador.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "7e4f0dd3313608097ef85639fa99ea3b245cc47f28790f389b64f80b52396f1e",
+   "texto": "{\"bucket\":\".positivas\",\"temas\":[{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a fotografia, a paleta rústica, a luz natural e os planos-sequência, considerando as imagens um dos pontos mais fortes do filme.\"},{\"tema\":\"Direção de Robert Eggers\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas destacam a assinatura autoral de Eggers, sua atmosfera única e a capacidade de transportar o espectador para a época retratada, com alguns o considerando um dos melhores diretores em atividade.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de Alexander Skarsgård é bastante elogiada pela intensidade e fisicalidade, enquanto outros nomes do elenco também recebem comentários positivos, mesmo quando o desempenho é descrito como exagerado.\"},{\"tema\":\"Retrato da era viking e da mitologia nórdica\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a forma crua e sangrenta como o filme retrata os rituais, as crenças e a violência da cultura viking, tratando a mitologia como realidade em vez de mera fantasia.\"},{\"tema\":\"Violência e brutalidade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas apreciam o tom visceral e as cenas de ação brutais, embora algumas desejassem mais sequências de luta ou considerem que a violência nem sempre compensa as partes mais lentas.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música, especialmente o uso de percussão, e a força sonora do filme são citadas como elementos que contribuem para a imersão.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força visual, a direção de Eggers e o retrato cru da mitologia viking, com atuações intensas sendo elogiadas. Ainda assim, parte deste grupo considera o ritmo irregular e o desfecho apressado, o que mantém várias notas na faixa das 3,5 a 4 estrelas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5444,
+    "completion_tokens": 619
+   },
+   "ts": "2027-01-01T09:25:50+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "7e4f0dd3313608097ef85639fa99ea3b245cc47f28790f389b64f80b52396f1e",
+   "texto": "{\"bucket\":\">=3.5 e <=5.0\",\"temas\":[{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores enaltecem a fotografia do filme, com paleta rústica, luz natural e planos sequência marcantes.\"},{\"tema\":\"Direção de Robert Eggers\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Fãs exaltam o estilo único de Eggers, elogiando sua capacidade de criar atmosfera e imersão histórica.\"},{\"tema\":\"Atuação de Alexander Skarsgård\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance visceral e animalesca de Skarsgård é destacada como um dos pontos altos.\"},{\"tema\":\"Violência e brutalidade retratadas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crueza com que o filme mostra violência e rituais é vista como autêntica e impactante.\"},{\"tema\":\"Mitologia nórdica e realismo histórico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A incorporação séria da mitologia nórdica e o cuidado histórico são elogiados.\"},{\"tema\":\"Ritmo e desenvolvimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas apontam que o filme se arrasta em certos momentos, mas compensa com sequências de ação.\"}],\"observacao_geral\":\"As reviews positivas destacam a fotografia impecável, a direção marcante de Robert Eggers e a atuação intensa de Alexander Skarsgård, além do tratamento sério da mitologia nórdica. Este grupo também menciona certa irregularidade no ritmo, mas considera o conjunto visual e temático recompensador.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5571,
+    "completion_tokens": 496
+   },
+   "ts": "2027-01-01T09:25:54+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

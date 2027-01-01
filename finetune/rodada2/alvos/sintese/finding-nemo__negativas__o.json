@@ -1,0 +1,116 @@
+{
+ "id": "finding-nemo__negativas__o",
+ "slug": "finding-nemo",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "012defade6c94bebdbb2def9ec7f0175659abfe54eeeb23a91bf5b29364e8abd",
+ "entrada_sha256": "abf7e421742b5893f20727f62c01ec3a688381b8ed878848eea2142873dbcf85",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Cansaço por repetição/overdose",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews relatam ter assistido ao filme vezes demais, em contextos repetitivos, e atribuem a isso o tédio e o desgosto, já que a obra perde qualquer novidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam ter assistido ao filme vezes demais, em contextos repetitivos, e atribuem a isso o tédio e o desgosto, já que a obra perde qualquer novidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo agitado e cansativo",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Comentários apontam energia frenética constante, sequência de cenas sem pausa para contemplação e duração percebida como longa demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e tom irritantes",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews criticam a insistência em tratar personagens hiperativos e esquecidos como algo encantador, além do excesso de mensagens forçadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a insistência em tratar personagens hiperativos e esquecidos como algo encantador, além do excesso de mensagens forçadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e falta de interesse",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Espectadores do grupo descrevem a experiência como entediante e sem graça, comparando o filme a algo monótono.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo descreve a experiência como entediante e sem graça, comparando o filme a algo monótono.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual/estética desconfortável",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Espectadores relatam incômodo físico com a aparência do filme, achando a imagem desagradável apesar de considerar a história razoável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem relate incômodo físico com a aparência do filme, achando a imagem desagradável apesar de considerar a história razoável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com outros estúdios",
+    "mencoes_aproximadas": 1,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Uma review contrasta o filme com animações de outro estúdio, considerando a obra americana forçada e sem espaço para quietude.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo cansaço por repetição, tédio, ritmo frenético e incômodo com personagens e tom. Trata-se de um recorte específico de notas baixas, que não representa a recepção geral do filme.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "012defade6c94bebdbb2def9ec7f0175659abfe54eeeb23a91bf5b29364e8abd",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Cansaço por repetição/overdose\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Diversas reviews relatam ter assistido ao filme vezes demais, em contextos repetitivos, e atribuem a isso o tédio e o desgosto, já que a obra perde qualquer novidade.\"},{\"tema\":\"Ritmo agitado e cansativo\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Comentários apontam energia frenética constante, sequência de cenas sem pausa para contemplação e duração percebida como longa demais.\"},{\"tema\":\"Personagens e tom irritantes\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Algumas reviews criticam a insistência em tratar personagens hiperativos e esquecidos como algo encantador, além do excesso de mensagens forçadas.\"},{\"tema\":\"Tédio e falta de interesse\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Parte do grupo descreve a experiência como entediante e sem graça, comparando o filme a algo monótono.\"},{\"tema\":\"Visual/estética desconfortável\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Há quem relate incômodo físico com a aparência do filme, achando a imagem desagradável apesar de considerar a história razoável.\"},{\"tema\":\"Comparação desfavorável com outros estúdios\",\"mencoes_aproximadas\":1,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Uma review contrasta o filme com animações de outro estúdio, considerando a obra americana forçada e sem espaço para quietude.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo cansaço por repetição, tédio, ritmo frenético e incômodo com personagens e tom. Trata-se de um recorte específico de notas baixas, que não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2838,
+    "completion_tokens": 547
+   },
+   "ts": "2027-01-01T09:19:44+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

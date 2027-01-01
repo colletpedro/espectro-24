@@ -1,0 +1,146 @@
+{
+ "id": "longlegs__negativas__o",
+ "slug": "longlegs",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "8c1a35e9b45c294af8498be5c871fa09ca7ff7b524d5b3c42d12423d25ecbc43",
+ "entrada_sha256": "18ca65fcb1f26b50fe75bf0dd74d2b56a02bcbaad070ebdffd7c8b7c7ceed370",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro confuso e sem nexo",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história não faz sentido, com explicações preguiçosas para os mistérios sobrenaturais e uma trama que se perde em lacunas e reviravoltas previsíveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história não faz sentido, com explicações preguiçosas para os mistérios sobrenaturais e uma trama que se perde em lacunas e reviravoltas previsíveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pouco ou nada assustador",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme foi vendido como aterrorizante, mas não assustou em nenhum momento, trocando o medo por uma tensão arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam de uma duração que parece arrastada, com passagens tediosas e pouco envolvimento ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e desfecho decepcionantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os críticos deste grupo defendem que o desfecho não compensa a construção anterior, termina de forma corrida e deixa a sensação de que faltou profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Hype e expectativas frustradas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews contam que foram influenciadas pela divulgação e pela repercussão nas redes, e saíram decepcionadas por não encontrar o filme assustador que esperavam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews contam que foram influenciadas pela divulgação e pela repercussão nas redes, e saíram decepcionadas por não encontrar o filme assustador que esperavam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens pouco convincentes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Uma parte do grupo critica atuações apáticas e personagens rasos, com uma protagonista que não desperta empatia e um vilão tratado como caricato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam um roteiro confuso, ritmo arrastado e uma promessa de terror que não se concretiza, com desfecho considerado fraco. Este grupo também aponta personagens pouco envolventes e decepção em relação à expectativa criada pela divulgação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "8c1a35e9b45c294af8498be5c871fa09ca7ff7b524d5b3c42d12423d25ecbc43",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4736,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:15:42+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "8c1a35e9b45c294af8498be5c871fa09ca7ff7b524d5b3c42d12423d25ecbc43",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Roteiro confuso e sem nexo\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a história não faz sentido, com explicações preguiçosas para os mistérios sobrenaturais e uma trama que se perde em lacunas e reviravoltas previsíveis.\"},{\"tema\":\"Pouco ou nada assustador\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o filme foi vendido como aterrorizante, mas não assustou em nenhum momento, trocando o medo por uma tensão arrastada.\"},{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam de uma duração que parece arrastada, com passagens tediosas e pouco envolvimento ao longo da projeção.\"},{\"tema\":\"Final e desfecho decepcionantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os críticos deste grupo defendem que o desfecho não compensa a construção anterior, termina de forma corrida e deixa a sensação de que faltou profundidade.\"},{\"tema\":\"Hype e expectativas frustradas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contam que foram influenciadas pela divulgação e pela repercussão nas redes, e saíram decepcionadas por não encontrar o filme assustador que esperavam.\"},{\"tema\":\"Elenco e personagens pouco convincentes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma parte do grupo critica atuações apáticas e personagens rasos, com uma protagonista que não desperta empatia e um vilão tratado como caricato.\"}],\"observacao_geral\":\"As reviews negativas destacam um roteiro confuso, ritmo arrastado e uma promessa de terror que não se concretiza, com desfecho considerado fraco. Este grupo também aponta personagens pouco envolventes e decepção em relação à expectativa criada pela divulgação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4736,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:15:47+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "8c1a35e9b45c294af8498be5c871fa09ca7ff7b524d5b3c42d12423d25ecbc43",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"roteiro confuso e sem explicação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o espectador relata que a história não faz sentido em vários pontos, com furos na trama e explicações que soam forçadas ou aleatórias.\"},{\"tema\":\"ritmo lento e monótono\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"quem assistiu descreve uma experiência arrastada, em que o filme demora a engrenar e boa parte da projeção passa sem prender a atenção.\"},{\"tema\":\"expectativa frustrada pelo marketing\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o público comenta que a divulgação prometia um marco do terror, mas a experiência não correspondeu ao que foi anunciado.\"},{\"tema\":\"falta de medo e sustos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o espectador conta que esperava sentir medo e saiu indiferente, achando o filme mais esquisito do que assustador.\"},{\"tema\":\"final e reviravolta decepcionantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a conclusão é descrita como fraca e previsível, deixando a sensação de que o desfecho não compensa a espera.\"},{\"tema\":\"fotografia bonita, conteúdo raso\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o grupo elogia a parte visual e a atmosfera, mas considera que a aparência caprichada não sustenta a história nem os personagens.\"}],\"observacao_geral\":\"As reviews negativas apontam para uma experiência marcada por roteiro confuso, ritmo arrastado e expectativas não cumpridas. Este grupo destaca que o cuidado visual não compensa a falta de tensão, de coesão narrativa e de um desfecho satisfatório.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4863,
+    "completion_tokens": 529
+   },
+   "ts": "2027-01-01T09:15:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

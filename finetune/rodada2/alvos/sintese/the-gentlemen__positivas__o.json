@@ -1,0 +1,131 @@
+{
+ "id": "the-gentlemen__positivas__o",
+ "slug": "the-gentlemen",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "29198d90dce34ccaa7da632d6ac4a5b1387081923ab3b30f7391960975189ba0",
+ "entrada_sha256": "2d0302a90659910a8f5110bdcf9037f2d9aeaaf5a5af83f996f0a592a559beef",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam o conjunto de atores e o carisma de cada um, com destaque para a energia de Hugh Grant em um papel fora do comum e para a presença marcante de Colin Farrell e Matthew McConaughey.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo e assinatura de Guy Ritchie",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que o filme traz o estilo característico do diretor, com humor, violência estilizada e elegância, sendo visto como um retorno à sua zona de conforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa e estrutura da história",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A forma de contar a história, com camadas que se encaixam e reviravoltas, é descrita como envolvente e criativa, prendendo a atenção do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com obras anteriores do diretor",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como uma versão atualizada de trabalhos anteriores do diretor, mantendo a fórmula conhecida, mas com menos surpresa e ainda assim eficaz.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e entretenimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam que a obra é divertida e ágil, sem momentos de tédio, mantendo um ritmo constante que torna a experiência prazerosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos e humor",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os diálogos afiados e as tiradas cômicas são apontados como pontos fortes, com falas que ficam na memória e divertem pela mistura de deboche e personalidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o retorno do diretor ao seu estilo característico, com elenco carismático, narrativa envolvente e diálogos afiados. Este grupo considera a obra divertida e bem executada, ainda que alguns a vejam como uma releitura de fórmulas anteriores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "29198d90dce34ccaa7da632d6ac4a5b1387081923ab3b30f7391960975189ba0",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia repetidamente o elenco, citando a presença carismática de Matthew McConaughey, o destaque cômico de Colin Farrell e a versatilidade de Hugh Grant em um papel muito diferente do habitual.\"},{\"tema\":\"Estilo e retorno à forma de Guy Ritchie\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews positivas descrevem o filme como um retorno ao território em que o diretor se sente à vontade, com humor, violência estilizada e diálogos afiados, ainda que algumas considerem a fórmula já conhecida.\"},{\"tema\":\"Narrativa e estrutura da história\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O modo não linear de contar a história, com personagens narrando os acontecimentos, é apontado como envolvente e criativo, prendendo a atenção mesmo quando exige mais do espectador no início.\"},{\"tema\":\"Humor e entretenimento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam o tom divertido e descontraído, com piadas e situações que tornam a sessão leve e agradável do começo ao fim.\"},{\"tema\":\"Personagens marcantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo ressalta que quase todos os personagens têm personalidades próprias e memoráveis, o que torna fácil acompanhar e se interessar por cada um deles.\"},{\"tema\":\"Comparação com obras anteriores do diretor\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews positivas comparam o filme a trabalhos anteriores do diretor, chamando-o de versão modernizada de sua fórmula clássica, com menos surpresa mas ainda eficaz.\"}],\"observacao_geral\":\"As reviews positivas destacam o elenco carismático, o humor e a narrativa estilizada como os principais atrativos, elogiando o retorno do diretor a um formato que domina. Este grupo reconhece certa repetição de fórmula, mas considera o resultado envolvente e divertido.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6817,
+    "completion_tokens": 602
+   },
+   "ts": "2027-01-01T09:16:06+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "29198d90dce34ccaa7da632d6ac4a5b1387081923ab3b30f7391960975189ba0",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam o conjunto de atores e o carisma de cada um, com destaque para a energia de Hugh Grant em um papel fora do comum e para a presença marcante de Colin Farrell e Matthew McConaughey.\"},{\"tema\":\"Estilo e assinatura de Guy Ritchie\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que o filme traz o estilo característico do diretor, com humor, violência estilizada e elegância, sendo visto como um retorno à sua zona de conforto.\"},{\"tema\":\"Narrativa e estrutura da história\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A forma de contar a história, com camadas que se encaixam e reviravoltas, é descrita como envolvente e criativa, prendendo a atenção do começo ao fim.\"},{\"tema\":\"Comparação com obras anteriores do diretor\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como uma versão atualizada de trabalhos anteriores do diretor, mantendo a fórmula conhecida, mas com menos surpresa e ainda assim eficaz.\"},{\"tema\":\"Ritmo e entretenimento\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam que a obra é divertida e ágil, sem momentos de tédio, mantendo um ritmo constante que torna a experiência prazerosa.\"},{\"tema\":\"Diálogos e humor\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os diálogos afiados e as tiradas cômicas são apontados como pontos fortes, com falas que ficam na memória e divertem pela mistura de deboche e personalidade.\"}],\"observacao_geral\":\"As reviews positivas destacam o retorno do diretor ao seu estilo característico, com elenco carismático, narrativa envolvente e diálogos afiados. Este grupo considera a obra divertida e bem executada, ainda que alguns a vejam como uma releitura de fórmulas anteriores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6944,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:16:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

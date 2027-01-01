@@ -1,0 +1,116 @@
+{
+ "id": "iron-man-2008__medianas__o",
+ "slug": "iron-man-2008",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "964b4ef01ac4a5280beacd173536edc280c7c79564af6df194533faddac67514",
+ "entrada_sha256": "5ec909f3cf31f51ceb1f20c4f97bcb18bef0f5a97703bbb277ff102cbdc82be5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:07+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Arco e carisma de Tony Stark / atuação de Robert Downey Jr.",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o carisma e o arco de Tony Stark, considerando Robert Downey Jr. o grande destaque do filme, embora reviews achem que ele parece velho demais para o papel ou que o personagem ainda não estava totalmente escrito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam o carisma e o arco de Tony Stark, considerando Robert Downey Jr. o grande destaque do filme, embora algumas achem que ele parece velho demais para o papel ou que o personagem ainda não estava totalmente escrito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo irregular e momentos arrastados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme prende no começo mas perde fôlego depois, com trechos longos e cenas que não sustentam o interesse até o fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos, CGI e visual envelhecido",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há elogios à construção prática da armadura e à qualidade dos efeitos para a época, mas também a percepção de que o visual e a fotografia soam genéricos e datados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à propaganda militar e à política do filme",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam o viés patriótico e a forma simplista como o filme trata guerras, armas e o Oriente Médio, considerando esse aspecto problemático apesar do entretenimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas criticam o viés patriótico e a forma simplista como o filme trata guerras, armas e o Oriente Médio, considerando esse aspecto problemático apesar do entretenimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e confrontos pouco memoráveis",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas acham as cenas de ação curtas ou genéricas, com um clímax que parece de escala pequena e sem grandes momentos marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas acham as cenas de ação curtas ou genéricas, com um clímax que parece de escala pequena e sem grandes momentos marcantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens femininas e coadjuvantes rasos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que Pepper Potts e outras mulheres são reduzidas a papéis planos e funcionais, e que o vilão soa genérico e sem carisma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews reclamam que Pepper Potts e outras mulheres são reduzidas a papéis planos e funcionais, e que o vilão soa genérico e sem carisma.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas veem o filme como um entretenimento competente e simpático, mas irregular: reconhecem o carisma de Robert Downey Jr. e o marco que ele representa, ao mesmo tempo que apontam ritmo arrastado, ação pouco inspirada e um viés político propagandístico incômodo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "964b4ef01ac4a5280beacd173536edc280c7c79564af6df194533faddac67514",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Arco e carisma de Tony Stark / atuação de Robert Downey Jr.\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam o carisma e o arco de Tony Stark, considerando Robert Downey Jr. o grande destaque do filme, embora algumas achem que ele parece velho demais para o papel ou que o personagem ainda não estava totalmente escrito.\"},{\"tema\":\"Ritmo irregular e momentos arrastados\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme prende no começo mas perde fôlego depois, com trechos longos e cenas que não sustentam o interesse até o fim.\"},{\"tema\":\"Efeitos práticos, CGI e visual envelhecido\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios à construção prática da armadura e à qualidade dos efeitos para a época, mas também a percepção de que o visual e a fotografia soam genéricos e datados.\"},{\"tema\":\"Crítica à propaganda militar e à política do filme\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas criticam o viés patriótico e a forma simplista como o filme trata guerras, armas e o Oriente Médio, considerando esse aspecto problemático apesar do entretenimento.\"},{\"tema\":\"Ação e confrontos pouco memoráveis\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas acham as cenas de ação curtas ou genéricas, com um clímax que parece de escala pequena e sem grandes momentos marcantes.\"},{\"tema\":\"Personagens femininas e coadjuvantes rasos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certas reviews reclamam que Pepper Potts e outras mulheres são reduzidas a papéis planos e funcionais, e que o vilão soa genérico e sem carisma.\"}],\"observacao_geral\":\"As reviews medianas veem o filme como um entretenimento competente e simpático, mas irregular: reconhecem o carisma de Robert Downey Jr. e o marco que ele representa, ao mesmo tempo que apontam ritmo arrastado, ação pouco inspirada e um viés político propagandístico incômodo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5303,
+    "completion_tokens": 624
+   },
+   "ts": "2027-01-01T09:21:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

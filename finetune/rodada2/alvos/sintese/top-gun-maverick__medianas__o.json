@@ -1,0 +1,131 @@
+{
+ "id": "top-gun-maverick__medianas__o",
+ "slug": "top-gun-maverick",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f06254de2208d84d820bdb42ca38cae2b458632b36edb9e6da55c54695b3f38d",
+ "entrada_sha256": "f8e82e62b52ec27e3c3888a4d7883663335fb61751ca65fc872986df367fe5cf",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Efeitos e cenas de voo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As sequências aéreas e os efeitos práticos são apontados como o grande destaque, com sensação de realismo por não dependerem apenas de telas verdes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e continuação",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo veem o filme como uma continuação que aposta na nostalgia e repete fórmulas do original, sem trazer algo realmente novo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo vê o filme como uma continuação que aposta na nostalgia e repete fórmulas do original, sem trazer algo realmente novo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e clichê",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como convencional e fácil de antecipar, com arcos emocionais que soam calculados e falas pouco elaboradas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Propaganda militar",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas criticam o caráter de propaganda militar e de recrutamento, questionando o retrato simplista de um inimigo não nomeado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e elenco",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo comenta que os personagens secundários são pouco desenvolvidos e que a atuação varia, com algum destaque para os jovens do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há a percepção de que a primeira parte arrasta e importa pouco, enquanto o trecho final de ação concentra o que o filme tem de melhor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente nas cenas aéreas, mas que se apoia demais na nostalgia e num roteiro previsível. Este grupo também destaca críticas ao caráter de propaganda militar e ao desenvolvimento raso dos personagens secundários.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "f06254de2208d84d820bdb42ca38cae2b458632b36edb9e6da55c54695b3f38d",
+   "texto": "{\"bucket\":true,\"observacao_geral\":\"Este grupo de reviews medianas destaca um forte contraste entre a competência técnica das cenas aéreas e a fragilidade percebida no roteiro, nos diálogos e no desenvolvimento dos personagens. A nostalgia e o caráter de continuação dividem opiniões: para parte deste grupo funciona como entretenimento eficaz, enquanto para outra é visto como apelo fácil e repetitivo.\",\"temas\":[{\"tema\":\"cenas de voo e ação\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências aéreas são o grande destaque, com efeitos e manobras impressionantes que seguram o filme.\"},{\"tema\":\"roteiro previsível e genérico\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A história segue fórmulas conhecidas e os arcos emocionais são fáceis de antecipar.\"},{\"tema\":\"propaganda militar\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o tom de recrutamento militar e a política externa simplista como incômodos.\"},{\"tema\":\"diálogos fracos e clichês\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As falas soam artificiais e repetem bordões do filme original sem acrescentar novidade.\"},{\"tema\":\"nostalgia e continuação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme se apoia na memória do original, o que agrada parte do grupo e soa apelativo para outra.\"},{\"tema\":\"personagens subdesenvolvidos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os coadjuvantes, incluindo os jovens pilotos, têm pouco espaço e personalidade rasa.\"}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6010,
+    "completion_tokens": 494
+   },
+   "ts": "2027-01-01T09:26:45+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "f06254de2208d84d820bdb42ca38cae2b458632b36edb9e6da55c54695b3f38d",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Efeitos e cenas de voo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências aéreas e os efeitos práticos são apontados como o grande destaque, com sensação de realismo por não dependerem apenas de telas verdes.\"},{\"tema\":\"Nostalgia e continuação\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo vê o filme como uma continuação que aposta na nostalgia e repete fórmulas do original, sem trazer algo realmente novo.\"},{\"tema\":\"Roteiro previsível e clichê\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como convencional e fácil de antecipar, com arcos emocionais que soam calculados e falas pouco elaboradas.\"},{\"tema\":\"Propaganda militar\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas criticam o caráter de propaganda militar e de recrutamento, questionando o retrato simplista de um inimigo não nomeado.\"},{\"tema\":\"Personagens e elenco\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo comenta que os personagens secundários são pouco desenvolvidos e que a atuação varia, com algum destaque para os jovens do elenco.\"},{\"tema\":\"Ritmo e estrutura\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há a percepção de que a primeira parte arrasta e importa pouco, enquanto o trecho final de ação concentra o que o filme tem de melhor.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente nas cenas aéreas, mas que se apoia demais na nostalgia e num roteiro previsível. Este grupo também destaca críticas ao caráter de propaganda militar e ao desenvolvimento raso dos personagens secundários.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6137,
+    "completion_tokens": 534
+   },
+   "ts": "2027-01-01T09:26:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

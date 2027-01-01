@@ -1,0 +1,131 @@
+{
+ "id": "joker-folie-a-deux__medianas__o",
+ "slug": "joker-folie-a-deux",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4358a774eb736985319ce10cf81c7a7f3eaba721fbd442c4e97c9a7f87e52bc0",
+ "entrada_sha256": "0ed7deed115f0efa325d4a66cc682f5fc2f9aaefcd2296777ce9ad930b6dc1ff",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Formato musical e canções",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam que a escolha de transformar a continuação em musical é um dos pontos mais discutidos: para espectadores do grupo, os números musicais não impulsionam a narrativa e apenas alongam a duração, enquanto outras pessoas defendem que a abordagem faz sentido para retratar a mente do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas apontam que a escolha de transformar a continuação em musical é um dos pontos mais discutidos: para parte do grupo, os números musicais não impulsionam a narrativa e apenas alongam a duração, enquanto outras pessoas defendem que a abordagem faz sentido para retratar a mente do protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A continuação é medida o tempo todo contra o original: este grupo considera que falta o mesmo vigor, a mesma coerência ou o mesmo impacto do primeiro, e que a sequência parece uma queda de qualidade em relação ao que veio antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a história como lenta e arrastada, com passagens que parecem não levar a lugar nenhum e uma sensação de que o roteiro não consegue amarrar as ideias que propõe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações são elogiadas de forma consistente, com destaque para o desempenho do protagonista e para a química entre os dois intérpretes principais, mesmo quando o restante do filme é criticado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a atmosfera visual são tratadas como um dos pontos mais fortes, com menções à cidade suja, à paleta de cores e a planos que chamam a atenção pela composição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho e desconstrução do personagem",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho divide este grupo: parte o considera coerente com a proposta de desconstruir o protagonista, enquanto outra parte o avalia como abrupto, decepcionante ou pobre em relação ao que o filme vinha construindo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam a continuação como uma proposta ambiciosa, mas de execução irregular: este grupo reconhece méritos na atuação e no visual, ao mesmo tempo que critica o formato musical, o ritmo e a comparação desfavorável com o primeiro filme. O desfecho e a desconstrução do protagonista aparecem como pontos que dividem as opiniões dentro desta faixa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "4358a774eb736985319ce10cf81c7a7f3eaba721fbd442c4e97c9a7f87e52bc0",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Formato musical e canções\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a escolha do musical não funciona: os números não fazem a história avançar, interrompem o ritmo e se tornam repetitivos, mesmo quando a execução vocal ou a escolha das músicas agrada.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera a sequência bem inferior ao original, vista como uma queda em criatividade, ritmo e força narrativa, e muitos acham que o primeiro filme não precisava de continuação.\"},{\"tema\":\"Atuações e química do elenco\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam Joaquin Phoenix e Lady Gaga, destacando atuações impecáveis e boa química entre os dois, ainda que parte do grupo sinta que o material dado a Gaga não permite que ela se destaque.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia, a atmosfera suja da cidade e o cuidado visual aparecem como os pontos mais consistentemente elogiados, mesmo entre quem não gostou do conjunto.\"},{\"tema\":\"Ritmo lento e roteiro confuso\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem a narrativa como arrastada, pouco envolvente e por vezes confusa, com cenas que parecem não levar a lugar nenhum e motivações pouco claras.\"},{\"tema\":\"Desenvolvimento de Harley Quinn\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica a personagem de Gaga por parecer definida apenas em função do protagonista, sem desenvolvimento próprio, e considera sua trajetória pouco convincente.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma sequência tecnicamente caprichada, com atuações elogiadas e visual marcante, mas que tropeça na proposta musical e na comparação com o primeiro filme. Este grupo destaca sobretudo o ritmo arrastado, o roteiro confuso e a sensação de potencial desperdiçado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6401,
+    "completion_tokens": 618
+   },
+   "ts": "2027-01-01T09:21:31+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "4358a774eb736985319ce10cf81c7a7f3eaba721fbd442c4e97c9a7f87e52bc0",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Formato musical e canções\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que a escolha de transformar a continuação em musical é um dos pontos mais discutidos: para parte do grupo, os números musicais não impulsionam a narrativa e apenas alongam a duração, enquanto outras pessoas defendem que a abordagem faz sentido para retratar a mente do protagonista.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A continuação é medida o tempo todo contra o original: este grupo considera que falta o mesmo vigor, a mesma coerência ou o mesmo impacto do primeiro, e que a sequência parece uma queda de qualidade em relação ao que veio antes.\"},{\"tema\":\"Ritmo e desenvolvimento da trama\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a história como lenta e arrastada, com passagens que parecem não levar a lugar nenhum e uma sensação de que o roteiro não consegue amarrar as ideias que propõe.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são elogiadas de forma consistente, com destaque para o desempenho do protagonista e para a química entre os dois intérpretes principais, mesmo quando o restante do filme é criticado.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a atmosfera visual são tratadas como um dos pontos mais fortes, com menções à cidade suja, à paleta de cores e a planos que chamam a atenção pela composição.\"},{\"tema\":\"Desfecho e desconstrução do personagem\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide este grupo: parte o considera coerente com a proposta de desconstruir o protagonista, enquanto outra parte o avalia como abrupto, decepcionante ou pobre em relação ao que o filme vinha construindo.\"}],\"observacao_geral\":\"As reviews medianas tratam a continuação como uma proposta ambiciosa, mas de execução irregular: este grupo reconhece méritos na atuação e no visual, ao mesmo tempo que critica o formato musical, o ritmo e a comparação desfavorável com o primeiro filme. O desfecho e a desconstrução do protagonista aparecem como pontos que dividem as opiniões dentro desta faixa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6528,
+    "completion_tokens": 670
+   },
+   "ts": "2027-01-01T09:21:37+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,131 @@
+{
+ "id": "the-avengers-2012__negativas__o",
+ "slug": "the-avengers-2012",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "214e3b162e111172f4090b0709c9895541551b868ebbd09968935afec0372b7d",
+ "entrada_sha256": "a39fa247e403f9bd21dc36c462e1bf455ef9331d6403683a7e97e4f3579615da",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:36+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro fraco e sem substância",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "As reviews negativas apontam um roteiro raso, previsível e cheio de conveniências, comparado a fanfic, com diálogos pobres e piadas que não funcionam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e cenas de exposição",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Este grupo destaca que o filme demora a engatar, com trechos parados dedicados a conversas e exposição, e uma reta final de destruição que cansa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e fotografia sem personalidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "As reviews negativas descrevem uma aparência de série de TV, iluminação chapada, efeitos que parecem de videogame e uma paleta cinzenta sem imagens marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom de piadas e humor desgastado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Este grupo critica o excesso de tiradas e piadas, sentindo que o humor soa forçado e tira a seriedade das situações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações mal aproveitados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "As reviews negativas comentam que os personagens soam simplificados, com atuações apáticas e figuras como o Gavião Arqueiro e o Capitão América vistos como sem função.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de alma, profundidade e stakes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Este grupo considera o filme vazio e sem emoção, com uma trama superficial em que nada parece realmente ter peso ou consequência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem o filme como um produto sem alma, sustentado por roteiro raso, visual desleixado e humor desgastado. Este recorte destaca sobretudo a falta de impacto emocional e de construção de personagens.",
+  "n_validas": 29,
+  "n_analisadas": 29,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "214e3b162e111172f4090b0709c9895541551b868ebbd09968935afec0372b7d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"roteiro fraco e sem profundidade\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Várias reviews apontam que a história é previsível e superficial, servindo apenas de desculpa para reunir os heróis, sem conflito real ou desenvolvimento significativo.\"},{\"tema\":\"vilão e ameaças pouco convincentes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Críticas afirmam que o antagonista não tem motivação clara e as criaturas inimigas são genéricas e sem presença, tornando o confronto esvaziado.\"},{\"tema\":\"fotografia e visual sem personalidade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O filme é descrito como visualmente feio, com iluminação que parece de TV e efeitos que remetem a cutscenes de videogame, sem composições marcantes.\"},{\"tema\":\"ritmo arrastado e expositivo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Reclama-se que grande parte da projeção é gasta em conversas e exposição, com pouco acontecendo e uma sensação de tédio até o terceiro ato.\"},{\"tema\":\"personagens mal caracterizados e elenco irregular\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Algumas reviews consideram que os heróis foram simplificados a estereótipos e que parte das atuações soa desinteressada ou fora de tom.\"},{\"tema\":\"humor e bordões datados\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O uso constante de piadas e frases de efeito é visto como cansativo e já envelhecido, minando o impacto dramático das cenas.\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo a falta de profundidade do roteiro, o visual sem personalidade e um ritmo arrastado e expositivo. Para essas pessoas, o filme parece existir apenas como reunião de personagens, sem conflito ou emoção que sustente a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7263,
+    "completion_tokens": 579
+   },
+   "ts": "2027-01-01T09:24:40+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "214e3b162e111172f4090b0709c9895541551b868ebbd09968935afec0372b7d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Roteiro fraco e sem substância\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"As reviews negativas apontam um roteiro raso, previsível e cheio de conveniências, comparado a fanfic, com diálogos pobres e piadas que não funcionam.\"},{\"tema\":\"Ritmo arrastado e cenas de exposição\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Este grupo destaca que o filme demora a engatar, com trechos parados dedicados a conversas e exposição, e uma reta final de destruição que cansa.\"},{\"tema\":\"Visual e fotografia sem personalidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"As reviews negativas descrevem uma aparência de série de TV, iluminação chapada, efeitos que parecem de videogame e uma paleta cinzenta sem imagens marcantes.\"},{\"tema\":\"Tom de piadas e humor desgastado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Este grupo critica o excesso de tiradas e piadas, sentindo que o humor soa forçado e tira a seriedade das situações.\"},{\"tema\":\"Personagens e atuações mal aproveitados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"As reviews negativas comentam que os personagens soam simplificados, com atuações apáticas e figuras como o Gavião Arqueiro e o Capitão América vistos como sem função.\"},{\"tema\":\"Falta de alma, profundidade e stakes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Este grupo considera o filme vazio e sem emoção, com uma trama superficial em que nada parece realmente ter peso ou consequência.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem o filme como um produto sem alma, sustentado por roteiro raso, visual desleixado e humor desgastado. Este recorte destaca sobretudo a falta de impacto emocional e de construção de personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7390,
+    "completion_tokens": 573
+   },
+   "ts": "2027-01-01T09:24:44+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

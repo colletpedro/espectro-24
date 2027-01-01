@@ -1,0 +1,116 @@
+{
+ "id": "cats-2019__medianas__o",
+ "slug": "cats-2019",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "10428798d0e45286093c416f46906fbc1867e034585261a4b917ef3e78ca5ea4",
+ "entrada_sha256": "e1836021ae944ab32d7b30d1bbaad1d192b27c00164c6019f2736792daf79bb5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:00+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "CGI e design dos gatos",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o visual híbrido de humano e felino feio ou perturbador, com corpos bípedes e closes que incomodam, embora reviews admitam que dá para se acostumar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas consideram o visual híbrido de humano e felino feio ou perturbador, com corpos bípedes e closes que incomodam, embora algumas admitam que dá para se acostumar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco estelar mal aproveitado",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo estranha como um elenco tão famoso e premiado foi reunido para papéis que parecem não combinar com os atores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha e números musicais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam as canções clássicas e a potência vocal de certas performances, mas reviews acham a música excessiva ou diluída em versões mais pop.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas elogiam as canções clássicas e a potência vocal de algumas performances, mas algumas acham a música excessiva ou diluída em versões mais pop.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filme tão ruim que diverte",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo descrevem a experiência como fascinante justamente pelos erros, assistindo como diversão culposa ou espetáculo bizarro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo descreve a experiência como fascinante justamente pelos erros, assistindo como diversão culposa ou espetáculo bizarro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de trama e roteiro confuso",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que a história é fraca, sem conflito real, e que a adaptação não resolve a ausência de enredo da obra original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que a história é fraca, sem conflito real, e que a adaptação não resolve a ausência de enredo da obra original.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de teatralidade e adaptação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews discutem como o filme oscila entre imitar o palco e usar recursos cinematográficos, com opiniões divididas sobre qual abordagem funcionaria melhor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews discutem como o filme oscila entre imitar o palco e usar recursos cinematográficos, com opiniões divididas sobre qual abordagem funcionaria melhor.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como um desastre fascinante: o visual CGI e a caracterização dos gatos concentram as críticas mais duras, enquanto a trilha e algumas atuações vocais recebem elogios. Este grupo se divide entre quem se diverte com o resultado caótico e quem lamenta o potencial desperdiçado diante de um elenco tão forte.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "10428798d0e45286093c416f46906fbc1867e034585261a4b917ef3e78ca5ea4",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"CGI e design dos gatos\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram o visual híbrido de humano e felino feio ou perturbador, com corpos bípedes e closes que incomodam, embora algumas admitam que dá para se acostumar.\"},{\"tema\":\"Elenco estelar mal aproveitado\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo estranha como um elenco tão famoso e premiado foi reunido para papéis que parecem não combinar com os atores.\"},{\"tema\":\"Trilha e números musicais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam as canções clássicas e a potência vocal de algumas performances, mas algumas acham a música excessiva ou diluída em versões mais pop.\"},{\"tema\":\"Filme tão ruim que diverte\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo descreve a experiência como fascinante justamente pelos erros, assistindo como diversão culposa ou espetáculo bizarro.\"},{\"tema\":\"Falta de trama e roteiro confuso\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas apontam que a história é fraca, sem conflito real, e que a adaptação não resolve a ausência de enredo da obra original.\"},{\"tema\":\"Sensação de teatralidade e adaptação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews discutem como o filme oscila entre imitar o palco e usar recursos cinematográficos, com opiniões divididas sobre qual abordagem funcionaria melhor.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como um desastre fascinante: o visual CGI e a caracterização dos gatos concentram as críticas mais duras, enquanto a trilha e algumas atuações vocais recebem elogios. Este grupo se divide entre quem se diverte com o resultado caótico e quem lamenta o potencial desperdiçado diante de um elenco tão forte.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6487,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:18:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

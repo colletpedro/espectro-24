@@ -1,0 +1,116 @@
+{
+ "id": "finding-nemo__positivas__o",
+ "slug": "finding-nemo",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9591ef55019857689f36809464daa2eb1e4d55aa201b3f12894b692d44f7ac09",
+ "entrada_sha256": "4977ae825d174b528d00516f68d90a4ed1fbcfe99c00a243951da7a93ab96e22",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:44+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "A jornada e a persistência de Marlin",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews positivas destacam a determinação do pai que atravessa o oceano movido pelo medo de perder o filho, tratando essa perseverança como o coração emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a determinação do pai que atravessa o oceano movido pelo medo de perder o filho, tratando essa perseverança como o coração emocional do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Paternidade e deixar crescer",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Este grupo enxerga uma mensagem sobre pais superprotetores e a difícil lição de permitir que os filhos enfrentem o mundo, algo que ressoa de forma diferente em quem já é pai ou mãe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade visual e ambientação marinha",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews elogiam a riqueza visual do fundo do mar e a forma como a animação ainda impressiona, com cenários noturnos e marítimos considerados especialmente bonitos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e senso de maravilhamento",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A pontuação musical e a sensação de encanto e aventura são apontadas como um dos pontos mais marcantes, ampliando o impacto das cenas oceânicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens carismáticos e mundo construído",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O grupo cita o carisma dos coadjuvantes e a construção coerente do universo submarino como elementos que dão charme e humor à história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e temas profundos para todas as idades",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews falam de uma história com camadas emocionais que funcionam tanto para crianças quanto para adultos, misturando aventura vibrante com reflexões sobre perda e afeto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam de uma história com camadas emocionais que funcionam tanto para crianças quanto para adultos, misturando aventura vibrante com reflexões sobre perda e afeto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a jornada de perseverança do protagonista, a mensagem sobre paternidade e a força visual e emocional do filme, muitas vezes ressignificada por quem o reassiste na vida adulta. Este grupo trata a obra como uma das grandes realizações da animação, ainda que algumas ressalvas pontuais apareçam sobre humor e ritmo.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9591ef55019857689f36809464daa2eb1e4d55aa201b3f12894b692d44f7ac09",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"A jornada e a persistência de Marlin\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a determinação do pai que atravessa o oceano movido pelo medo de perder o filho, tratando essa perseverança como o coração emocional do filme.\"},{\"tema\":\"Paternidade e deixar crescer\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Este grupo enxerga uma mensagem sobre pais superprotetores e a difícil lição de permitir que os filhos enfrentem o mundo, algo que ressoa de forma diferente em quem já é pai ou mãe.\"},{\"tema\":\"Qualidade visual e ambientação marinha\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"As reviews elogiam a riqueza visual do fundo do mar e a forma como a animação ainda impressiona, com cenários noturnos e marítimos considerados especialmente bonitos.\"},{\"tema\":\"Trilha sonora e senso de maravilhamento\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A pontuação musical e a sensação de encanto e aventura são apontadas como um dos pontos mais marcantes, ampliando o impacto das cenas oceânicas.\"},{\"tema\":\"Personagens carismáticos e mundo construído\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O grupo cita o carisma dos coadjuvantes e a construção coerente do universo submarino como elementos que dão charme e humor à história.\"},{\"tema\":\"Emoção e temas profundos para todas as idades\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Várias reviews falam de uma história com camadas emocionais que funcionam tanto para crianças quanto para adultos, misturando aventura vibrante com reflexões sobre perda e afeto.\"}],\"observacao_geral\":\"As reviews positivas destacam a jornada de perseverança do protagonista, a mensagem sobre paternidade e a força visual e emocional do filme, muitas vezes ressignificada por quem o reassiste na vida adulta. Este grupo trata a obra como uma das grandes realizações da animação, ainda que algumas ressalvas pontuais apareçam sobre humor e ritmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4337,
+    "completion_tokens": 608
+   },
+   "ts": "2027-01-01T09:19:49+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

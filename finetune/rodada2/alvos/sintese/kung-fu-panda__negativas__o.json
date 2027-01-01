@@ -1,0 +1,131 @@
+{
+ "id": "kung-fu-panda__negativas__o",
+ "slug": "kung-fu-panda",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3f0184ccc6b0e023f0366b336e1dd5d036bc1d9cdc0a0644d5807f3a3f25ca57",
+ "entrada_sha256": "4616c17df9db20ee61c96870799497b6bbed17069803769a34f386b9ea69ff2f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista vence sem mérito ou treino suficiente",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews reclamam que o panda protagonista supera oponentes muito mais experientes sem ter passado pelo mesmo tempo de preparação, tornando a vitória implausível e enfraquecendo a lógica da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o panda protagonista supera oponentes muito mais experientes sem ter passado pelo mesmo tempo de preparação, tornando a vitória implausível e enfraquecendo a lógica da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Este grupo considera o roteiro raso, óbvio e cheio de clichês, com piadas repetitivas e desenvolvimento raso dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem moral contraditória ou vazia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "As reviews negativas apontam incoerência entre a lição de esforço e merecimento pregada e o desfecho da trama, que recompensaria o protagonista de forma arbitrária ou ligada ao destino.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão mais interessante que o protagonista",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Espectadores do grupo defendem que o antagonista é mais bem construído e tem motivações compreensíveis, enquanto o herói soa apático ou injustiçado pela narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo defende que o antagonista é mais bem construído e tem motivações compreensíveis, enquanto o herói soa apático ou injustiçado pela narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e humor bobo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews criticam o humor pastelão baseado em comida e quedas, considerado cansativo e adequado apenas a crianças pequenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o humor pastelão baseado em comida e quedas, considerado cansativo e adequado apenas a crianças pequenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e vozes sem carisma",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Comentários consideram os personagens coadjuvantes desinteressantes e as atuações de voz pouco inspiradas, com exceção do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certos comentários consideram os personagens coadjuvantes desinteressantes e as atuações de voz pouco inspiradas, com exceção do protagonista.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na sensação de que o protagonista vence sem o devido preparo, na previsibilidade do roteiro e na incoerência da mensagem moral. Também aparecem críticas ao humor infantil, ao desenvolvimento raso dos personagens e à preferência pelo antagonista.",
+  "n_validas": 29,
+  "n_analisadas": 29,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3f0184ccc6b0e023f0366b336e1dd5d036bc1d9cdc0a0644d5807f3a3f25ca57",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5072,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:21:34+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3f0184ccc6b0e023f0366b336e1dd5d036bc1d9cdc0a0644d5807f3a3f25ca57",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Protagonista vence sem mérito ou treino suficiente\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Várias reviews reclamam que o panda protagonista supera oponentes muito mais experientes sem ter passado pelo mesmo tempo de preparação, tornando a vitória implausível e enfraquecendo a lógica da história.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Este grupo considera o roteiro raso, óbvio e cheio de clichês, com piadas repetitivas e desenvolvimento raso dos personagens.\"},{\"tema\":\"Mensagem moral contraditória ou vazia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"As reviews negativas apontam incoerência entre a lição de esforço e merecimento pregada e o desfecho da trama, que recompensaria o protagonista de forma arbitrária ou ligada ao destino.\"},{\"tema\":\"Vilão mais interessante que o protagonista\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Parte do grupo defende que o antagonista é mais bem construído e tem motivações compreensíveis, enquanto o herói soa apático ou injustiçado pela narrativa.\"},{\"tema\":\"Tom infantil e humor bobo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Algumas reviews criticam o humor pastelão baseado em comida e quedas, considerado cansativo e adequado apenas a crianças pequenas.\"},{\"tema\":\"Personagens e vozes sem carisma\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Certos comentários consideram os personagens coadjuvantes desinteressantes e as atuações de voz pouco inspiradas, com exceção do protagonista.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na sensação de que o protagonista vence sem o devido preparo, na previsibilidade do roteiro e na incoerência da mensagem moral. Também aparecem críticas ao humor infantil, ao desenvolvimento raso dos personagens e à preferência pelo antagonista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5072,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:21:38+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

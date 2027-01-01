@@ -1,0 +1,130 @@
+{
+ "id": "tenet__positivas__o",
+ "slug": "tenet",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2bbcfd824626e61b46847f7338e3b6146ab59ffad683f056a9fb3f79edfe0ba7",
+ "entrada_sha256": "47406a218e4fd0fcf6514f884cd42d79235efe3ddc25086b614e9a0a25431649",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/tenet__positivas.json",
+ "origem_sha256": "7f1d6d4c324a948ed566953bd5994d83fa1c2bced694673ba31a8bb3775159b0",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trama confusa e difícil de acompanhar",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores relatam que precisaram pausar ou rever o filme para acompanhar a lógica da história, e que a explicação sobre o funcionamento do tempo é acelerada demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de ação e efeitos práticos",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As sequências de ação são elogiadas pela inventividade, sobretudo as filmadas de forma prática, sem depender de efeitos digitais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conceito ambicioso de tempo e inversão",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo valoriza a originalidade da premissa sobre o tempo, considerando a ideia arrojada e um dos maiores riscos criativos do diretor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é descrita como marcante e capaz de transmitir urgência, embora a mistura de som seja criticada por abafar os diálogos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As performances são elogiadas, com destaque para o carisma de Robert Pattinson e a presença ameaçadora de Kenneth Branagh.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Potencial de rever o filme",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A experiência é descrita como mais recompensadora a cada reassistida, com o espectador encontrando novos detalhes nas revisões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o conceito ambicioso de tempo, a inventividade das cenas de ação práticas e a trilha sonora marcante, ao mesmo tempo que reconhecem uma trama confusa que exige muita atenção e convida à reassistida. Este grupo vê o filme como uma experiência visual e cerebral impactante, ainda que de compreensão difícil.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "2bbcfd824626e61b46847f7338e3b6146ab59ffad683f056a9fb3f79edfe0ba7",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Trama confusa e difícil de acompanhar\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam que precisaram de mais de uma assistida, pausas ou até vídeos explicativos para compreender minimamente o enredo, embora muitas considerem essa complexidade parte do charme.\"},{\"tema\":\"Cenas de ação e efeitos práticos impressionantes\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia bastante as sequências de ação, especialmente as filmadas de verdade sem depender de efeitos digitais, tratando-as como o ponto alto do filme.\"},{\"tema\":\"Conceito ambicioso de inversão temporal\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ideia de tempo que corre em duas direções é vista como original e instigante, mesmo quando a execução deixa dúvidas sobre como tudo se encaixa.\"},{\"tema\":\"Trilha sonora e som marcantes\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é bastante elogiada pela grandiosidade e pela forma como acompanha a urgência do tempo, ainda que alguns reclame da mixagem que abafa os diálogos.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios ao carisma de Robert Pattinson e à presença de Kenneth Branagh como vilão, enquanto outros acham o protagonista frio e pouco carismático.\"},{\"tema\":\"Falta de profundidade emocional e personagens\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo sente que o filme é cerebral demais e deixa de lado o envolvimento emocional, com personagens pouco desenvolvidos.\"}],\"observacao_geral\":\"As reviews positivas destacam o conceito ambicioso de tempo invertido, as cenas de ação práticas e a trilha sonora grandiosa, mesmo reconhecendo que a trama é confusa e exige mais de uma assistida. Este grupo vê o filme como uma experiência visual e sonora empolgante, ainda que carente de profundidade emocional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7679,
+    "completion_tokens": 587
+   },
+   "recusada": null
+  },
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "2bbcfd824626e61b46847f7338e3b6146ab59ffad683f056a9fb3f79edfe0ba7",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Trama confusa e difícil de acompanhar\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores relatam que precisaram pausar ou rever o filme para acompanhar a lógica da história, e que a explicação sobre o funcionamento do tempo é acelerada demais.\"},{\"tema\":\"Cenas de ação e efeitos práticos\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências de ação são elogiadas pela inventividade, sobretudo as filmadas de forma prática, sem depender de efeitos digitais.\"},{\"tema\":\"Conceito ambicioso de tempo e inversão\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo valoriza a originalidade da premissa sobre o tempo, considerando a ideia arrojada e um dos maiores riscos criativos do diretor.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é descrita como marcante e capaz de transmitir urgência, embora a mistura de som seja criticada por abafar os diálogos.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As performances são elogiadas, com destaque para o carisma de Robert Pattinson e a presença ameaçadora de Kenneth Branagh.\"},{\"tema\":\"Potencial de rever o filme\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A experiência é descrita como mais recompensadora a cada reassistida, com o espectador encontrando novos detalhes nas revisões.\"}],\"observacao_geral\":\"As reviews positivas destacam o conceito ambicioso de tempo, a inventividade das cenas de ação práticas e a trilha sonora marcante, ao mesmo tempo que reconhecem uma trama confusa que exige muita atenção e convida à reassistida. Este grupo vê o filme como uma experiência visual e cerebral impactante, ainda que de compreensão difícil.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7806,
+    "completion_tokens": 552
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

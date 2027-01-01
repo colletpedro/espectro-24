@@ -1,0 +1,131 @@
+{
+ "id": "bones-and-all__medianas__o",
+ "slug": "bones-and-all",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ef6dabcb441d92da793e442fe07516ee2bbf0917cee043ef77344660e1d9ad25",
+ "entrada_sha256": "75c8d22cfac60548b8a52332528ea9b3eb96d28789731d808ebf9a8991994532",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:30+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desconforto e repulsa visceral",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Relatos de que o filme provocou enjoo e náusea, com espectadores desviando o olhar ou precisando pausar a exibição diante das cenas mais gráficas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações elogiadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destaque para a qualidade das interpretações, em especial a de Taylor Russell e a de Mark Rylance, vistos como capazes de elevar o material.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Metáfora e mensagem de autodescoberta",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Leituras que enxergam no canibalismo uma metáfora sobre aceitar a si mesmo, sobre a necessidade de encontrar alguém que compreenda e sobre o amor como espaço de ser quem se é.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e roteiro vago",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas a uma narrativa que se alonga em cenas contemplativas com diálogos considerados fracos, deixando a sensação de que falta desenvolvimento e profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Timothée Chalamet e a química do casal",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Opiniões divididas sobre o ator, ora elogiado pelo carisma, ora visto como mal escalado, enquanto a conexão entre os protagonistas é tanto apontada como ponto forte quanto considerada pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom perturbador e atmosfera de horror",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários sobre a carga angustiante do filme, com a figura de Sully e o clima ameaçador sendo citados como o que mais incomoda e ao mesmo tempo prende a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma experiência dividida entre o incômodo físico causado pelas cenas explícitas e o reconhecimento de um trabalho cuidadoso de atuação e atmosfera. Este grupo destaca a metáfora sobre aceitação e vínculo afetivo, ao mesmo tempo em que aponta ritmo irregular e desenvolvimento aquém do potencial.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "ef6dabcb441d92da793e442fe07516ee2bbf0917cee043ef77344660e1d9ad25",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Desconforto e repulsa visceral\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam enjoo e desconforto diante das cenas explícitas, com espectadores precisando pausar ou desviar o olhar.\"},{\"tema\":\"Atuações elogiadas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é bastante destacado, sobretudo a dupla protagonista e o intérprete do personagem mais velho e ameaçador, vistos como o ponto alto do filme.\"},{\"tema\":\"Metáfora e mensagem de autodescoberta\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo enxerga a obra como uma alegoria sobre aceitação de si, identidade e a necessidade de encontrar alguém que compreenda o outro.\"},{\"tema\":\"Ritmo lento e roteiro vago\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas a uma narrativa arrastada e pouco substancial, com diálogos considerados fracos e trechos que parecem se repetir sem avançar.\"},{\"tema\":\"Mistura de romance e terror\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam um equilíbrio instável entre a história de amor e o horror, com uma das partes nem sempre funcionando bem.\"},{\"tema\":\"Estranheza da premissa canibal\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A premissa canibal divide opiniões: alguns a acham original e intrigante, outros a consideram bizarra ou de mau gosto demais para se envolver.\"}],\"observacao_geral\":\"As reviews medianas se dividem entre o reconhecimento de atuações fortes e uma mensagem emocional sobre identidade, e o incômodo causado pelas cenas explícitas e pelo ritmo arrastado. Este grupo destaca com frequência a estranheza da premissa e a dificuldade de se conectar plenamente com a história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6074,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:17:34+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "ef6dabcb441d92da793e442fe07516ee2bbf0917cee043ef77344660e1d9ad25",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Desconforto e repulsa visceral\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Relatos de que o filme provocou enjoo e náusea, com espectadores desviando o olhar ou precisando pausar a exibição diante das cenas mais gráficas.\"},{\"tema\":\"Atuações elogiadas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destaque para a qualidade das interpretações, em especial a de Taylor Russell e a de Mark Rylance, vistos como capazes de elevar o material.\"},{\"tema\":\"Metáfora e mensagem de autodescoberta\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Leituras que enxergam no canibalismo uma metáfora sobre aceitar a si mesmo, sobre a necessidade de encontrar alguém que compreenda e sobre o amor como espaço de ser quem se é.\"},{\"tema\":\"Ritmo arrastado e roteiro vago\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas a uma narrativa que se alonga em cenas contemplativas com diálogos considerados fracos, deixando a sensação de que falta desenvolvimento e profundidade.\"},{\"tema\":\"Timothée Chalamet e a química do casal\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Opiniões divididas sobre o ator, ora elogiado pelo carisma, ora visto como mal escalado, enquanto a conexão entre os protagonistas é tanto apontada como ponto forte quanto considerada pouco envolvente.\"},{\"tema\":\"Tom perturbador e atmosfera de horror\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários sobre a carga angustiante do filme, com a figura de Sully e o clima ameaçador sendo citados como o que mais incomoda e ao mesmo tempo prende a atenção.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida entre o incômodo físico causado pelas cenas explícitas e o reconhecimento de um trabalho cuidadoso de atuação e atmosfera. Este grupo destaca a metáfora sobre aceitação e vínculo afetivo, ao mesmo tempo em que aponta ritmo irregular e desenvolvimento aquém do potencial.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6201,
+    "completion_tokens": 614
+   },
+   "ts": "2027-01-01T09:17:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

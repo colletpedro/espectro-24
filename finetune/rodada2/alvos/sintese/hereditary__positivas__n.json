@@ -1,0 +1,116 @@
+{
+ "id": "hereditary__positivas__n",
+ "slug": "hereditary",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "923b84ef909c6216f15a32a680c29e2bdb80c9f300c80f41e6be63f956d89df1",
+ "entrada_sha256": "436807bcdd79e8366dbdaecafc3d100318f9b3f23c03ca68bfadc0c838789f5b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Toni Collette",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a entrega intensa e visceral da protagonista, considerada por pessoas do grupo como um dos pontos mais altos do filme e digna de reconhecimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a entrega intensa e visceral da protagonista, considerada por várias pessoas do grupo como um dos pontos mais altos do filme e digna de reconhecimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera de tensão e desconforto",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem uma sensação de angústia constante, com clima opressivo que gruda no espectador e provoca arrepios mesmo sem sustos fáceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem uma sensação de angústia constante, com clima opressivo que gruda no espectador e provoca arrepios mesmo sem sustos fáceis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Terror psicológico e imagens perturbadoras",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia as imagens marcantes e a construção de um medo que mexe com o psicológico, criando cenas que permanecem na memória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Design de som e uso do silêncio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de som é citado como fundamental para criar o clima de apreensão, com pequenos ruídos ganhando peso ameaçador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O trabalho de som é frequentemente citado como fundamental para criar o clima de apreensão, com pequenos ruídos ganhando peso ameaçador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fusão de drama familiar com terror",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas valorizam a forma como o filme trata o luto e as relações familiares, fazendo o horror nascer de conflitos humanos reais antes de se tornar sobrenatural.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia de Ari Aster",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estreia do diretor é bastante elogiada pela habilidade em enquadrar cenas inquietantes e pela atenção a detalhes que tornam a experiência mais imersiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca a intensidade da atuação principal, a atmosfera opressiva e o uso sofisticado de som e fotografia para gerar desconforto. A fusão entre drama familiar e horror é vista como um dos grandes trunfos do filme por quem o avaliou bem.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "923b84ef909c6216f15a32a680c29e2bdb80c9f300c80f41e6be63f956d89df1",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Toni Collette\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a entrega intensa e visceral da protagonista, considerada por várias pessoas do grupo como um dos pontos mais altos do filme e digna de reconhecimento.\"},{\"tema\":\"Atmosfera de tensão e desconforto\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem uma sensação de angústia constante, com clima opressivo que gruda no espectador e provoca arrepios mesmo sem sustos fáceis.\"},{\"tema\":\"Terror psicológico e imagens perturbadoras\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia as imagens marcantes e a construção de um medo que mexe com o psicológico, criando cenas que permanecem na memória.\"},{\"tema\":\"Design de som e uso do silêncio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de som é frequentemente citado como fundamental para criar o clima de apreensão, com pequenos ruídos ganhando peso ameaçador.\"},{\"tema\":\"Fusão de drama familiar com terror\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas valorizam a forma como o filme trata o luto e as relações familiares, fazendo o horror nascer de conflitos humanos reais antes de se tornar sobrenatural.\"},{\"tema\":\"Direção e fotografia de Ari Aster\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estreia do diretor é bastante elogiada pela habilidade em enquadrar cenas inquietantes e pela atenção a detalhes que tornam a experiência mais imersiva.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca a intensidade da atuação principal, a atmosfera opressiva e o uso sofisticado de som e fotografia para gerar desconforto. A fusão entre drama familiar e horror é vista como um dos grandes trunfos do filme por quem o avaliou bem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5882,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:28:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

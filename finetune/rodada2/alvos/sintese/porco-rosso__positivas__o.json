@@ -1,0 +1,116 @@
+{
+ "id": "porco-rosso__positivas__o",
+ "slug": "porco-rosso",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "411ec0cc5b3bfde098895e3a8990f12680598896cf9d689dacd0fa4f1b5a956b",
+ "entrada_sha256": "d1e8d375626b65fd1bb566f4dc752c1d5fee2ccb005037130bdd99bc25d7a6ad",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:17+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tratamento das personagens femininas e relação Porco-Fio",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a força e o protagonismo de Fio e a representação feminina típica do estúdio, mas outras manifestam desconforto com a dinâmica entre ela e Porco, vista como ambígua demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a força e o protagonismo de Fio e a representação feminina típica do estúdio, mas outras manifestam desconforto com a dinâmica entre ela e Porco, vista como ambígua demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom melancólico, adulto e temas de guerra e culpa",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca que o filme mistura leveza e tristeza ao tratar de sobrevivência, culpa e desilusão, com um tom mais maduro que o habitual do estúdio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação, visual e cenas de voo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A beleza da animação, das paisagens do Adriático e das sequências aéreas é apontada como um dos grandes atrativos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem antifascista e sátira política",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica ao fascismo e à guerra é elogiada como atual e bem integrada à história, aparecendo em frases marcantes do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo leve, humor e entretenimento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como divertida e envolvente, com humor que agrada tanto crianças quanto adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista carismático e arco ambíguo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Porco é visto como um personagem fascinante e contido, e a ambiguidade em torno de sua condição é elogiada por uns e apontada como pouco explorada por outros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a beleza visual, o tom melancólico e a mensagem antifascista como pontos fortes, além do carisma do protagonista. Este grupo também registra ressalvas recorrentes quanto à dinâmica entre Porco e Fio e à resolução deixada em aberto.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "411ec0cc5b3bfde098895e3a8990f12680598896cf9d689dacd0fa4f1b5a956b",
+   "texto": "{\"bucket\":\". positivas\",\"temas\":[{\"tema\":\"Tratamento das personagens femininas e relação Porco-Fio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a força e o protagonismo de Fio e a representação feminina típica do estúdio, mas outras manifestam desconforto com a dinâmica entre ela e Porco, vista como ambígua demais.\"},{\"tema\":\"Tom melancólico, adulto e temas de guerra e culpa\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca que o filme mistura leveza e tristeza ao tratar de sobrevivência, culpa e desilusão, com um tom mais maduro que o habitual do estúdio.\"},{\"tema\":\"Animação, visual e cenas de voo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A beleza da animação, das paisagens do Adriático e das sequências aéreas é apontada como um dos grandes atrativos.\"},{\"tema\":\"Mensagem antifascista e sátira política\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica ao fascismo e à guerra é elogiada como atual e bem integrada à história, aparecendo em frases marcantes do protagonista.\"},{\"tema\":\"Ritmo leve, humor e entretenimento\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews descrevem a obra como divertida e envolvente, com humor que agrada tanto crianças quanto adultos.\"},{\"tema\":\"Protagonista carismático e arco ambíguo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Porco é visto como um personagem fascinante e contido, e a ambiguidade em torno de sua condição é elogiada por uns e apontada como pouco explorada por outros.\"}],\"observacao_geral\":\"As reviews positivas destacam a beleza visual, o tom melancólico e a mensagem antifascista como pontos fortes, além do carisma do protagonista. Este grupo também registra ressalvas recorrentes quanto à dinâmica entre Porco e Fio e à resolução deixada em aberto.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7429,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:23:21+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

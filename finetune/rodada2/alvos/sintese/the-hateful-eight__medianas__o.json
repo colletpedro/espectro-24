@@ -1,0 +1,116 @@
+{
+ "id": "the-hateful-eight__medianas__o",
+ "slug": "the-hateful-eight",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ac5bf10349704e394ab0e2bae88bd0fd1dee79ca1a836e4d4c43985b778b8e5d",
+ "entrada_sha256": "5dc65e976ad33107af61157d2113a7cf1f722e61f2c11a870e40d38a4b6ab35c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:27+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam que o filme se arrasta e que a longa duração torna difícil manter o interesse, com reviews dizendo que dormiram ou quase desistiram.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas relatam que o filme se arrasta e que a longa duração torna difícil manter o interesse, com algumas dizendo que dormiram ou quase desistiram.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e ambientação elogiadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A paisagem nevada, os enquadramentos e a direção de arte são vistos como pontos fortes, com o visual sendo descrito como impressionante mesmo por quem não gostou do todo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora de Morricone",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de Ennio Morricone é apontada como um dos melhores elementos, às vezes como o único destaque real do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "excesso de violência e gordura",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram a violência exagerada e sem propósito, sentindo que ela atrapalha em vez de fortalecer a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera a violência exagerada e sem propósito, sentindo que ela atrapalha em vez de fortalecer a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estilo repetitivo de Tarantino",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores veem o filme como uma caricatura do próprio diretor, repetindo fórmulas de obras anteriores e soando autocomplacente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem veja o filme como uma caricatura do próprio diretor, repetindo fórmulas de obras anteriores e soando autocomplacente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e diálogos divididos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é ora elogiado pela construção de tensão e pelas conversas, ora criticado por ser arrastado e por não levar a lugar algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a fotografia, a trilha de Morricone e o elenco como pontos fortes, mas criticam sobretudo a duração longa, o ritmo lento e o excesso de violência. Este grupo também demonstra cansaço com o estilo repetitivo de Tarantino, sentindo que o filme não justifica seus excessos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "ac5bf10349704e394ab0e2bae88bd0fd1dee79ca1a836e4d4c43985b778b8e5d",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"duração excessiva e ritmo lento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam que o filme se arrasta e que a longa duração torna difícil manter o interesse, com algumas dizendo que dormiram ou quase desistiram.\"},{\"tema\":\"fotografia e ambientação elogiadas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A paisagem nevada, os enquadramentos e a direção de arte são vistos como pontos fortes, com o visual sendo descrito como impressionante mesmo por quem não gostou do todo.\"},{\"tema\":\"trilha sonora de Morricone\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música de Ennio Morricone é apontada como um dos melhores elementos, às vezes como o único destaque real do filme.\"},{\"tema\":\"excesso de violência e gordura\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a violência exagerada e sem propósito, sentindo que ela atrapalha em vez de fortalecer a narrativa.\"},{\"tema\":\"estilo repetitivo de Tarantino\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem veja o filme como uma caricatura do próprio diretor, repetindo fórmulas de obras anteriores e soando autocomplacente.\"},{\"tema\":\"roteiro e diálogos divididos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é ora elogiado pela construção de tensão e pelas conversas, ora criticado por ser arrastado e por não levar a lugar algum.\"}],\"observacao_geral\":\"As reviews medianas destacam a fotografia, a trilha de Morricone e o elenco como pontos fortes, mas criticam sobretudo a duração longa, o ritmo lento e o excesso de violência. Este grupo também demonstra cansaço com o estilo repetitivo de Tarantino, sentindo que o filme não justifica seus excessos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6139,
+    "completion_tokens": 562
+   },
+   "ts": "2027-01-01T09:25:31+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "cinema-paradiso__medianas__o",
+ "slug": "cinema-paradiso",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "216a07a1814a3aa7484208bde77a8a6afa77f0d77fa57b231a87d81cea563168",
+ "entrada_sha256": "1399382ecc526b893eb7ea550bcdc80be987865309e54ddc6cf0d4aca53fb41b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Sentimentalismo excessivo e manipulação emocional",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram que o filme força a emoção de forma calculada, com uma trilha sonora que insiste no mesmo registro afetivo e cenas desenhadas para arrancar lágrimas, o que soa artificial para espectadores deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que o filme força a emoção de forma calculada, com uma trilha sonora que insiste no mesmo registro afetivo e cenas desenhadas para arrancar lágrimas, o que soa artificial para parte deste grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade de conexão emocional",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Boa parte deste grupo relata não ter se envolvido com a história apesar de reconhecer seus méritos, descrevendo uma apreciação mais intelectual do que sentida, como se o filme fosse bonito mas distante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ritmo lento e duração longa",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam um ritmo arrastado e uma extensão que se faz sentir, com trechos que parecem se alongar sem necessidade e uma sensação de que a projeção demora a terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora de Morricone",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de Ennio Morricone é citada como um dos pontos mais fortes, descrita como responsável por carregar boa parte do peso emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música de Ennio Morricone é citada como um dos pontos mais fortes, frequentemente descrita como responsável por carregar boa parte do peso emocional do filme.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Nostalgia e a carta de amor ao cinema",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo discute a proposta de homenagem ao cinema e à nostalgia, com espectadores a considerarem a ideia bem executada e outros a vê-la como um recurso previsível que não se aprofunda além do óbvio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo discute a proposta de homenagem ao cinema e à nostalgia, com alguns a considerarem a ideia bem executada e outros a vê-la como um recurso previsível que não se aprofunda além do óbvio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação entre Totò e Alfredo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A amizade entre o menino e o projecionista é destacada como a parte mais tocante, com a figura paterna e o aprendizado compartilhado sendo apontados como o que há de mais genuíno no filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem um filme tecnicamente cuidado, com trilha sonora marcante e momentos finais eficazes, mas que não consegue envolver emocionalmente parte deste grupo. Este recorte destaca sobretudo o sentimentalismo percebido como calculado, o ritmo lento e a dificuldade de conexão com personagens e história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "216a07a1814a3aa7484208bde77a8a6afa77f0d77fa57b231a87d81cea563168",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Sentimentalismo excessivo e manipulação emocional\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que o filme força a emoção de forma calculada, com uma trilha sonora que insiste no mesmo registro afetivo e cenas desenhadas para arrancar lágrimas, o que soa artificial para parte deste grupo.\"},{\"tema\":\"Dificuldade de conexão emocional\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte deste grupo relata não ter se envolvido com a história apesar de reconhecer seus méritos, descrevendo uma apreciação mais intelectual do que sentida, como se o filme fosse bonito mas distante.\"},{\"tema\":\"Ritmo lento e duração longa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews medianas apontam um ritmo arrastado e uma extensão que se faz sentir, com trechos que parecem se alongar sem necessidade e uma sensação de que a projeção demora a terminar.\"},{\"tema\":\"Trilha sonora de Morricone\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música de Ennio Morricone é citada como um dos pontos mais fortes, frequentemente descrita como responsável por carregar boa parte do peso emocional do filme.\"},{\"tema\":\"Nostalgia e a carta de amor ao cinema\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo discute a proposta de homenagem ao cinema e à nostalgia, com alguns a considerarem a ideia bem executada e outros a vê-la como um recurso previsível que não se aprofunda além do óbvio.\"},{\"tema\":\"Relação entre Totò e Alfredo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A amizade entre o menino e o projecionista é destacada como a parte mais tocante, com a figura paterna e o aprendizado compartilhado sendo apontados como o que há de mais genuíno no filme.\"}],\"observacao_geral\":\"As reviews medianas descrevem um filme tecnicamente cuidado, com trilha sonora marcante e momentos finais eficazes, mas que não consegue envolver emocionalmente parte deste grupo. Este recorte destaca sobretudo o sentimentalismo percebido como calculado, o ritmo lento e a dificuldade de conexão com personagens e história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7182,
+    "completion_tokens": 663
+   },
+   "ts": "2027-01-01T09:18:18+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "216a07a1814a3aa7484208bde77a8a6afa77f0d77fa57b231a87d81cea563168",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Sentimentalismo excessivo e manipulação emocional\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo consideram que o filme força a emoção de forma calculada, com uma abordagem açucarada que soa artificial em vez de genuína.\"},{\"tema\":\"Dificuldade de conexão emocional\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores relatam que, apesar de reconhecerem os méritos da obra, não conseguiram se envolver afetivamente com a história ou com os personagens.\"},{\"tema\":\"Trilha sonora de Ennio Morricone\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é apontada como o ponto mais forte do filme, sendo creditada por carregar boa parte do peso emocional da obra.\"},{\"tema\":\"Ritmo lento e duração longa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensão do filme e o ritmo arrastado são vistos como obstáculos, com trechos avaliados como desnecessariamente demorados.\"},{\"tema\":\"Relação entre Totó e Alfredo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo de amizade e aprendizado entre o menino e o projecionista é destacado como a parte mais bonita e tocante da obra.\"},{\"tema\":\"Nostalgia e a carta de amor ao cinema\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A homenagem ao cinema e à nostalgia é reconhecida, mas parte do grupo a considera óbvia demais ou reduzida a um exercício de apelo sentimental.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a beleza da homenagem ao cinema e o valor da trilha sonora, mas apontam um sentimentalismo que soa forçado e uma dificuldade de conexão emocional com a história. Este grupo também critica o ritmo arrastado e a duração, embora destaque o vínculo entre Totó e Alfredo como o elemento mais tocante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7309,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:18:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

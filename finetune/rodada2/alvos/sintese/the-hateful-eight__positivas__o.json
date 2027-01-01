@@ -1,0 +1,131 @@
+{
+ "id": "the-hateful-eight__positivas__o",
+ "slug": "the-hateful-eight",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9c6c0e29e7d0840aaf7651349e086e447c904f88b98306d64b5edea079963c30",
+ "entrada_sha256": "ca6f7ed6b91dd29d5acf15f723c936909ebbffd79df53593d5a631933668140c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Diálogos e conversas envolventes",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a força dos diálogos, dizendo que mesmo cenas de pessoas apenas conversando conseguem ser tensas e interessantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os espectadores destacam o desempenho do elenco, citando a atuação de Samuel L. Jackson e a química entre os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Suspense e mistério",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza a tensão crescente e o clima de desconfiança, em que nunca se sabe em quem confiar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e ambientação nevada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a beleza visual do filme, com a neve e a cabana isolada criando uma atmosfera claustrofóbica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento no início",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam que a primeira parte é arrastada, mas que o filme compensa depois, prendendo a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo característico de Tarantino",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os espectadores comentam a marca do diretor, com violência exagerada, humor e uma estrutura narrativa em capítulos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam os diálogos afiados, o elenco forte e a atmosfera de suspense construída em ambiente isolado, ainda que apontem um começo vagaroso. Este grupo enxerga o filme como uma obra típica do diretor, com estilo visual marcante e humor peculiar.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9c6c0e29e7d0840aaf7651349e086e447c904f88b98306d64b5edea079963c30",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Diálogos e conversas envolventes\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a força dos diálogos, capazes de tornar cenas de simples conversa tão tensas e interessantes quanto sequências de ação.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enaltece o desempenho do conjunto, com destaque recorrente para Samuel L. Jackson e Walton Goggins e ainda para a atriz que interpreta a prisioneira.\"},{\"tema\":\"Suspense e clima de mistério\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam a tensão crescente e a desconfiança entre os personagens, com reviravoltas que mantêm o espectador questionando em quem confiar.\"},{\"tema\":\"Fotografia e ambientação nevada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A beleza visual do inverno e o isolamento da cabana são muito elogiados, com comentários sobre a direção de fotografia e o estilo de faroeste.\"},{\"tema\":\"Ritmo lento no início\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam uma primeira parte mais arrastada, mas avaliam que a paciência compensa quando a história engata.\"},{\"tema\":\"Comparações e lugar na filmografia de Tarantino\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"É comum comparar a obra a outros filmes do diretor e a discutir seu lugar entre os favoritos, variando entre quem o considera um dos melhores e quem o vê como menos marcante.\"}],\"observacao_geral\":\"As reviews positivas destacam os diálogos afiados, o elenco forte e o suspense crescente, com a fotografia nevada e a ambientação claustrofóbica recebendo muitos elogios. Este grupo costuma relevar o ritmo lento do começo e frequentemente compara o filme a outras obras do diretor.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7305,
+    "completion_tokens": 573
+   },
+   "ts": "2027-01-01T09:25:34+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "9c6c0e29e7d0840aaf7651349e086e447c904f88b98306d64b5edea079963c30",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Diálogos e conversas envolventes\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a força dos diálogos, dizendo que mesmo cenas de pessoas apenas conversando conseguem ser tensas e interessantes.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os espectadores destacam o desempenho do elenco, citando a atuação de Samuel L. Jackson e a química entre os personagens.\"},{\"tema\":\"Suspense e mistério\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a tensão crescente e o clima de desconfiança, em que nunca se sabe em quem confiar.\"},{\"tema\":\"Fotografia e ambientação nevada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam a beleza visual do filme, com a neve e a cabana isolada criando uma atmosfera claustrofóbica.\"},{\"tema\":\"Ritmo lento no início\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam que a primeira parte é arrastada, mas que o filme compensa depois, prendendo a atenção.\"},{\"tema\":\"Estilo característico de Tarantino\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os espectadores comentam a marca do diretor, com violência exagerada, humor e uma estrutura narrativa em capítulos.\"}],\"observacao_geral\":\"As reviews positivas destacam os diálogos afiados, o elenco forte e a atmosfera de suspense construída em ambiente isolado, ainda que apontem um começo vagaroso. Este grupo enxerga o filme como uma obra típica do diretor, com estilo visual marcante e humor peculiar.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7432,
+    "completion_tokens": 519
+   },
+   "ts": "2027-01-01T09:25:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

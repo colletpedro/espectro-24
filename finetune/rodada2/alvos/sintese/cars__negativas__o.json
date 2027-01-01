@@ -1,0 +1,116 @@
+{
+ "id": "cars__negativas__o",
+ "slug": "cars",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "89a60e7d09f73ada931735703fd2ba43de8b80d7b511fb592762a0789ee41bbd",
+ "entrada_sha256": "606d220d9b8825dce778aabb0a04685fd299e0525483db3278ce92e4f6b9a763",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Lógica interna confusa do universo de carros",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam inconsistências do mundo habitado só por veículos, questionando como funcionam hábitos, relações e até o próprio corpo dos carros, o que torna a premissa difícil de aceitar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews apontam inconsistências do mundo habitado só por veículos, questionando como funcionam hábitos, relações e até o próprio corpo dos carros, o que torna a premissa difícil de aceitar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o filme lento e prolongado demais, com longas sequências de conversa que fazem a quase duas horas de duração parecerem uma eternidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente e piadas infantis",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas descrevem o humor como fraco e previsível, com piadas de veículos e trocadilhos óbvios que não provocam riso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista arrogante e redenção pouco convincente",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o protagonista por começar egoísta e vaidoso e por ter um arco de transformação que soa mecânico e não merecido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam o protagonista por começar egoísta e vaidoso e por ter um arco de transformação que soa mecânico e não merecido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fórmula comercial e foco em merchandising",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga o filme como um produto corporativo feito para vender brinquedos, com estrutura de jornada do herói burocrática e previsível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de alívio cômico irritante",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam o personagem secundário de sotaque caipira como um dos mais incômodos, com atuação vocal considerada insuportável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a lógica confusa do universo de carros, o ritmo arrastado e o humor fraco, além de uma visão comercial e pouco inspirada do filme. Este recorte reúne apenas as notas mais baixas e não representa a recepção geral da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "89a60e7d09f73ada931735703fd2ba43de8b80d7b511fb592762a0789ee41bbd",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Lógica interna confusa do universo de carros\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews apontam inconsistências do mundo habitado só por veículos, questionando como funcionam hábitos, relações e até o próprio corpo dos carros, o que torna a premissa difícil de aceitar.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o filme lento e prolongado demais, com longas sequências de conversa que fazem a quase duas horas de duração parecerem uma eternidade.\"},{\"tema\":\"Humor deficiente e piadas infantis\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem o humor como fraco e previsível, com piadas de veículos e trocadilhos óbvios que não provocam riso.\"},{\"tema\":\"Protagonista arrogante e redenção pouco convincente\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews criticam o protagonista por começar egoísta e vaidoso e por ter um arco de transformação que soa mecânico e não merecido.\"},{\"tema\":\"Fórmula comercial e foco em merchandising\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga o filme como um produto corporativo feito para vender brinquedos, com estrutura de jornada do herói burocrática e previsível.\"},{\"tema\":\"Personagem de alívio cômico irritante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews destacam o personagem secundário de sotaque caipira como um dos mais incômodos, com atuação vocal considerada insuportável.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a lógica confusa do universo de carros, o ritmo arrastado e o humor fraco, além de uma visão comercial e pouco inspirada do filme. Este recorte reúne apenas as notas mais baixas e não representa a recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7193,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:17:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

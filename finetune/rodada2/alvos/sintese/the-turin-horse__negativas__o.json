@@ -1,0 +1,147 @@
+{
+ "id": "the-turin-horse__negativas__o",
+ "slug": "the-turin-horse",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f5bd51d0c2a3a5ecfe79d85a12a282594984c14889fc93c4fa08723a54d1af5f",
+ "entrada_sha256": "01fe0777acd53f5e9bfd1e8f81f46581d18349c2de068e90aa32bdb225f23556",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:16+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como arrastada e repetitiva, com planos longos que transformam tarefas cotidianas em sequências exaustivas, fazendo o espectador sentir o tempo passar de forma penosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a obra como arrastada e repetitiva, com planos longos que transformam tarefas cotidianas em sequências exaustivas, fazendo o espectador sentir o tempo passar de forma penosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e falta de envolvimento",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas afirmam que o filme não consegue prender a atenção, levando ao tédio e à vontade de desviar o olhar, mesmo reconhecendo a intenção meditativa da proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas afirmam que o filme não consegue prender a atenção, levando ao tédio e à vontade de desviar o olhar, mesmo reconhecendo a intenção meditativa da proposta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que os personagens são opacos e sem interioridade, reduzidos a corpos que executam rituais, o que impede qualquer vínculo emocional ou interesse por suas trajetórias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera elogiadas apesar da rejeição",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews admitem que a fotografia em preto e branco e a construção atmosférica são impressionantes, mas consideram que esse mérito técnico não sustenta a experiência global.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews admitem que a fotografia em preto e branco e a construção atmosférica são impressionantes, mas consideram que esse mérito técnico não sustenta a experiência global.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pretensão e autoindulgência",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas acusam o filme de se levar excessivamente a sério, confundindo dificuldade e tédio com profundidade, e sugerem que parte do público finge admiração por elitismo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ausência de narrativa e sentido",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a obra abre mão de enredo e desenvolvimento, deixando a impressão de vazio temático e de que a abordagem formal não comunica nada além de niilismo repetido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem a obra como um exercício formal exaustivo, marcado por ritmo arrastado, repetição e personagens sem interioridade, ainda que várias reconheçam a qualidade da fotografia e da atmosfera. Este conjunto rejeita a proposta por considerá-la pretensiosa e desprovida de narrativa envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_erro_chamada",
+ "chamada_extra": "resposta_quebrada_duas_vezes",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "f5bd51d0c2a3a5ecfe79d85a12a282594984c14889fc93c4fa08723a54d1af5f",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como arrastada e repetitiva, com planos longos que transformam tarefas cotidianas em sequências exaustivas, fazendo o espectador sentir o tempo passar de forma penosa.\"},{\"tema\":\"Tédio e falta de envolvimento\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas afirmam que o filme não consegue prender a atenção, levando ao tédio e à vontade de desviar o olhar, mesmo reconhecendo a intenção meditativa da proposta.\"},{\"tema\":\"Personagens sem profundidade\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que os personagens são opacos e sem interioridade, reduzidos a corpos que executam rituais, o que impede qualquer vínculo emocional ou interesse por suas trajetórias.\"},{\"tema\":\"Fotografia e atmosfera elogiadas apesar da rejeição\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews admitem que a fotografia em preto e branco e a construção atmosférica são impressionantes, mas consideram que esse mérito técnico não sustenta a experiência global.\"},{\"tema\":\"Pretensão e autoindulgência\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas acusam o filme de se levar excessivamente a sério, confundindo dificuldade e tédio com profundidade, e sugerem que parte do público finge admiração por elitismo.\"},{\"tema\":\"Ausência de narrativa e sentido\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que a obra abre mão de enredo e desenvolvimento, deixando a impressão de vazio temático e de que a abordagem formal não comunica nada além de niilismo repetido.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem a obra como um exercício formal exaustivo, marcado por ritmo arrastado, repetição e personagens sem interioridade, ainda que várias reconheçam a qualidade da fotografia e da atmosfera. Este conjunto rejeita a proposta por considerá-la pretensiosa e desprovida de narrativa envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11480,
+    "completion_tokens": 632
+   },
+   "ts": "2027-01-01T09:26:22+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "f5bd51d0c2a3a5ecfe79d85a12a282594984c14889fc93c4fa08723a54d1af5f",
+   "texto": "{\"bucket\":\".\",\"temas\":[],\"observacao_geral\":\".\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11607,
+    "completion_tokens": 19
+   },
+   "ts": "2027-01-01T09:26:24+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "f5bd51d0c2a3a5ecfe79d85a12a282594984c14889fc93c4fa08723a54d1af5f",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\":Ritmo:lento:e:repetitivo\",\":mencoes_aproximadas\":28,\":n_reviews_analisadas\":40,\":exemplo_parafraseado\":\":As:críticas:reclamam:que:a:cadência:arrastada:e:a:repetição:de:gestos:cotidianos:tornam:a:experiência:exaustiva,:com:longos:planos:que:parecem:esticar:tarefas:simples:sem:variação\"},{\"tema\":\":Roteiro:escasso:e:falta:de:enredo\",\":mencoes_aproximadas\":18,\":n_reviews_analisadas\":40,\":exemplo_parafraseado\":\":Aponta:se:que:a:trama:é:reduzida:a:quase:nada,:sem:arco:dramático:ou:desenvolvimento:de:situações,:o:que:deixa:a:obra:sem:gancho:narrativo\"},{\"tema\":\":Personagens:sem:profundidade\",\":mencoes_aproximadas\":14,\":n_reviews_analisadas\":40,\":exemplo_parafraseado\":\":Diz:se:que:os:protagonistas:parecem:corpos:em:movimento,:sem:interioridade:ou:história:pessoal,:o:que:impede:qualquer:envolvimento:emocional\"},{\"tema\":\":Pretensão:e:elitismo:percebido\",\":mencoes_aproximadas\":13,\":n_reviews_analisadas\":40,\":exemplo_parafraseado\":\":Afirma:se:que:o:filme:se:apoia:em:uma:aura:de:superioridade_intelectual,:e:que:parte:do:público:valoriza:a:obra:mais:por:postura:do:que:por:prazer:real\"},{\"tema\":\":Fotografia:e:atmosfera:elogiadas:apesar:da:crítica\",\":mencoes_aproximadas\":12,\":n_reviews_analisadas\":40,\":exemplo_parafraseado\":\":Reconhece:se:a:qualidade:visual:e:a:força:da:atmosfera:sombria,:mas:considera:se:que:isso:não:compensa:a:monotonia:do:conjunto\"},{\"tema\":\":Vazio:filosófico:e:falta:de:reflexão\",\":mencoes_aproximadas\":10,\":n_reviews_analisadas\":40,\":exemplo_parafraseado\":\":Argumenta:se:que:a:proposta:metafísica:soa:oca:e:que:o:filme:repetiria:uma:ideia:de:decadência:sem:oferecer:material:real:para:pensar\"}],\":observacao_geral:\":\":As:reviews:negativas:destacam:sobretudo:o:ritmo:arrastado,:a:repetição:dos:gestos:cotidianos:e:a:escassez:de:enredo:e:de:personagens:desenvolvidos,:tratando:a:obra:como:exaustiva:e:pretensiosa_apesar:do:reconhecimento:da:fotografia:e:da:atmosfera\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11607,
+    "completion_tokens": 809
+   },
+   "ts": "2027-01-01T09:26:30+00:00",
+   "recusada": "campo de tema que não é texto"
+  }
+ ],
+ "n_chamadas": 3
+}

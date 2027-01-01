@@ -1,0 +1,116 @@
+{
+ "id": "wonka__medianas__o",
+ "slug": "wonka",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "db62fb0c8053ada2e4720cbdf2011e1fb15b8841d600e9039dff819e2c18eae9",
+ "entrada_sha256": "47f8c5427b851ee3c8e5319be064780f9f5cdfcd4a0ead30847c5d55533a0704",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trilha sonora e números musicais",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews medianas consideram as canções fracas e pouco memoráveis, com letras vistas como preguiçosas, embora espectadores reconheçam que a parte musical é ao menos aceitável ou divertida em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram as canções fracas e pouco memoráveis, com letras vistas como preguiçosas, embora alguns reconheçam que a parte musical é ao menos aceitável ou divertida em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Timothée Chalamet",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Espectadores deste grupo elogiam o carisma do protagonista, enquanto outra parte critica um exagero na atuação ou a falta de vocais mais potentes para sustentar o formato musical.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo elogia o carisma do protagonista, enquanto outra parte critica um exagero na atuação ou a falta de vocais mais potentes para sustentar o formato musical.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e leveza",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As reviews medianas descrevem a obra como uma diversão familiar e aconchegante, mas reviews sentem que ela soa excessivamente infantilizada e sem o lado excêntrico do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas descrevem a obra como uma diversão familiar e aconchegante, mas algumas sentem que ela soa excessivamente infantilizada e sem o lado excêntrico do personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e fotografia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O visual colorido e os cenários são vistos como bonitos e até mágicos, embora haja queixas sobre efeitos digitais irregulares em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e esquecível",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Este grupo aponta uma história pouco elaborada e previsível, com sensação de filme simpático porém sem grande marca ou profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com versões anteriores de Wonka",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews medianas contrastam esta versão com as anteriores, sentindo falta da ambiguidade e do lado mais sombrio e excêntrico do personagem original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas contrastam esta versão com as anteriores, sentindo falta da ambiguidade e do lado mais sombrio e excêntrico do personagem original.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme simpático e visualmente bonito, mas frequentemente descrito como morno, previsível e com canções pouco marcantes. Este grupo destaca carisma do elenco e clima aconchegante, ao mesmo tempo que lamenta a ausência do lado mais excêntrico e memorável do personagem.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "db62fb0c8053ada2e4720cbdf2011e1fb15b8841d600e9039dff819e2c18eae9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Trilha sonora e números musicais\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Várias reviews medianas consideram as canções fracas e pouco memoráveis, com letras vistas como preguiçosas, embora alguns reconheçam que a parte musical é ao menos aceitável ou divertida em certos momentos.\"},{\"tema\":\"Atuação de Timothée Chalamet\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Parte deste grupo elogia o carisma do protagonista, enquanto outra parte critica um exagero na atuação ou a falta de vocais mais potentes para sustentar o formato musical.\"},{\"tema\":\"Tom infantil e leveza\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As reviews medianas descrevem a obra como uma diversão familiar e aconchegante, mas algumas sentem que ela soa excessivamente infantilizada e sem o lado excêntrico do personagem.\"},{\"tema\":\"Visual e fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O visual colorido e os cenários são vistos como bonitos e até mágicos, embora haja queixas sobre efeitos digitais irregulares em certos momentos.\"},{\"tema\":\"Roteiro previsível e esquecível\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Este grupo aponta uma história pouco elaborada e previsível, com sensação de filme simpático porém sem grande marca ou profundidade.\"},{\"tema\":\"Comparação com versões anteriores de Wonka\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Várias reviews medianas contrastam esta versão com as anteriores, sentindo falta da ambiguidade e do lado mais sombrio e excêntrico do personagem original.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme simpático e visualmente bonito, mas frequentemente descrito como morno, previsível e com canções pouco marcantes. Este grupo destaca carisma do elenco e clima aconchegante, ao mesmo tempo que lamenta a ausência do lado mais excêntrico e memorável do personagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4514,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:27:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

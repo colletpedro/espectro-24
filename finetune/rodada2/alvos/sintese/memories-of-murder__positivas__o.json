@@ -1,0 +1,116 @@
+{
+ "id": "memories-of-murder__positivas__o",
+ "slug": "memories-of-murder",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8701f51eaddf177681a79083576b140a8b333891a377f6bffdcf03f9c985963a",
+ "entrada_sha256": "b9c3a1738610839a0d236fd93508fb43aba639a2bdc141285b66e12fa449ed23",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera tensa e climática",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a construção de tensão crescente, o clima sombrio e a sensação de desconforto que o filme mantém do começo ao fim, com cenas de crime filmadas de forma a chocar sem apelar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários destacam a qualidade visual, a paleta de cores controlada e a direção precisa de Bong Joon-ho, com planos considerados marcantes e uma reta final tecnicamente impecável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários destacam a qualidade visual, a paleta de cores controlada e a direção precisa de Bong Joon-ho, com planos considerados marcantes e uma reta final tecnicamente impecável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento dos detetives e seus dilemas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza os arcos dos policiais, mostrando suas falhas, frustrações e a deterioração de seus métodos conforme a investigação avança, em personagens com nuances em vez de heróis ou vilões claros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à incompetência policial",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam o retrato da polícia como despreparada, egoísta e propensa a métodos violentos, o que é lido como um dos pontos mais interessantes e realistas do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Base em caso real e impacto posterior",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam que pesquisar sobre o caso verdadeiro que inspirou a obra ampliou o impacto da experiência, tornando o filme mais assustador e significativo em uma segunda reflexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas relatam que pesquisar sobre o caso verdadeiro que inspirou a obra ampliou o impacto da experiência, tornando o filme mais assustador e significativo em uma segunda reflexão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final marcante e desassossegador",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é descrito como icônico e perturbador, capaz de deixar o espectador com perguntas sem resposta e uma sensação incômoda que permanece após os créditos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a atmosfera de tensão, a direção e a fotografia, além do retrato complexo dos detetives e da crítica à atuação policial. Este grupo também valoriza o peso do caso real e considera o desfecho impactante, ainda que parte das pessoas mencione um início mais lento.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8701f51eaddf177681a79083576b140a8b333891a377f6bffdcf03f9c985963a",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera tensa e climática\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de tensão crescente, o clima sombrio e a sensação de desconforto que o filme mantém do começo ao fim, com cenas de crime filmadas de forma a chocar sem apelar.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Vários comentários destacam a qualidade visual, a paleta de cores controlada e a direção precisa de Bong Joon-ho, com planos considerados marcantes e uma reta final tecnicamente impecável.\"},{\"tema\":\"Desenvolvimento dos detetives e seus dilemas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza os arcos dos policiais, mostrando suas falhas, frustrações e a deterioração de seus métodos conforme a investigação avança, em personagens com nuances em vez de heróis ou vilões claros.\"},{\"tema\":\"Crítica à incompetência policial\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam o retrato da polícia como despreparada, egoísta e propensa a métodos violentos, o que é lido como um dos pontos mais interessantes e realistas do filme.\"},{\"tema\":\"Base em caso real e impacto posterior\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas relatam que pesquisar sobre o caso verdadeiro que inspirou a obra ampliou o impacto da experiência, tornando o filme mais assustador e significativo em uma segunda reflexão.\"},{\"tema\":\"Final marcante e desassossegador\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é descrito como icônico e perturbador, capaz de deixar o espectador com perguntas sem resposta e uma sensação incômoda que permanece após os créditos.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a atmosfera de tensão, a direção e a fotografia, além do retrato complexo dos detetives e da crítica à atuação policial. Este grupo também valoriza o peso do caso real e considera o desfecho impactante, ainda que parte das pessoas mencione um início mais lento.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6589,
+    "completion_tokens": 628
+   },
+   "ts": "2027-01-01T09:22:24+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

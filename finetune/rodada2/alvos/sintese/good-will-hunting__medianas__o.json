@@ -1,0 +1,116 @@
+{
+ "id": "good-will-hunting__medianas__o",
+ "slug": "good-will-hunting",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f5d0367ac2cfc5f9e395e98366f68e81bcbcc132d35f655f3357c99f07829d78",
+ "entrada_sha256": "9f44a786424e426ef8faf0bebead6a98edebb31d90f56ef457625b2928582faa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Robin Williams",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o intérprete do terapeuta como o grande destaque, descrevendo sua atuação como sincera e cheia de ternura, sendo o principal motivo para assistir ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam o intérprete do terapeuta como o grande destaque, descrevendo sua atuação como sincera e cheia de ternura, sendo o principal motivo para assistir ao filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento do protagonista",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona a evolução do personagem principal, considerando a mudança abrupta e pouco convincente, com espectadores elogiando o arco emocional enquanto outros o acham inconsistente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo questiona a evolução do personagem principal, considerando a mudança abrupta e pouco convincente, com alguns elogiando o arco emocional enquanto outros o acham inconsistente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e diálogos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas dividem-se entre quem valoriza os diálogos do terapeuta e quem considera o texto piegas, previsível ou superficial em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas dividem-se entre quem valoriza os diálogos do terapeuta e quem considera o texto piegas, previsível ou superficial em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e tédio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo descrevem o filme como arrastado e entediante, enquanto outros dizem que a projeção passou rápido e sem perda de interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo descreve o filme como arrastado e entediante, enquanto outros dizem que a projeção passou rápido e sem perda de interesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e expectativas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que a obra é superestimada ou que o excesso de hype prejudicou a experiência, deixando uma sensação de decepção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews mencionam que a obra é superestimada ou que o excesso de hype prejudicou a experiência, deixando uma sensação de decepção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal antipático",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam irritação com o comportamento do protagonista, achando difícil simpatizar com ele apesar do histórico difícil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas relatam irritação com o comportamento do protagonista, achando difícil simpatizar com ele apesar do histórico difícil.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência morna: este grupo reconhece qualidades na atuação de Robin Williams e em certos diálogos, mas critica o roteiro, o ritmo e o desenvolvimento do protagonista, além de sentir que a obra não corresponde ao hype. A recepção aqui é dividida e contida, sem entusiasmo unânime.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "f5d0367ac2cfc5f9e395e98366f68e81bcbcc132d35f655f3357c99f07829d78",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Atuação de Robin Williams\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o intérprete do terapeuta como o grande destaque, descrevendo sua atuação como sincera e cheia de ternura, sendo o principal motivo para assistir ao filme.\"},{\"tema\":\"Desenvolvimento do protagonista\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona a evolução do personagem principal, considerando a mudança abrupta e pouco convincente, com alguns elogiando o arco emocional enquanto outros o acham inconsistente.\"},{\"tema\":\"Roteiro e diálogos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas dividem-se entre quem valoriza os diálogos do terapeuta e quem considera o texto piegas, previsível ou superficial em vários momentos.\"},{\"tema\":\"Ritmo e tédio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo descreve o filme como arrastado e entediante, enquanto outros dizem que a projeção passou rápido e sem perda de interesse.\"},{\"tema\":\"Superestimado e expectativas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews mencionam que a obra é superestimada ou que o excesso de hype prejudicou a experiência, deixando uma sensação de decepção.\"},{\"tema\":\"Personagem principal antipático\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas relatam irritação com o comportamento do protagonista, achando difícil simpatizar com ele apesar do histórico difícil.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência morna: este grupo reconhece qualidades na atuação de Robin Williams e em certos diálogos, mas critica o roteiro, o ritmo e o desenvolvimento do protagonista, além de sentir que a obra não corresponde ao hype. A recepção aqui é dividida e contida, sem entusiasmo unânime.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7360,
+    "completion_tokens": 567
+   },
+   "ts": "2027-01-01T09:20:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

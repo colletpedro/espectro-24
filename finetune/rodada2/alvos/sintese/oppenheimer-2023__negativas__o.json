@@ -1,0 +1,131 @@
+{
+ "id": "oppenheimer-2023__negativas__o",
+ "slug": "oppenheimer-2023",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "39c905beb37bd8ab3698daec2e4d3fe3ac81badb0131fa394c199ffefd07bb0b",
+ "entrada_sha256": "0945cc7d25815c749927c79cdddaad5d7d8a577e8595ff97db43eabfe98cce3d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme se arrasta por três horas, com longos trechos de conversa e pouca ação, levando espectadores a cochilar ou a abandonar a sessão antes do fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e excesso de informação",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a mistura constante de linhas temporais e o volume de nomes e discussões científicas tornam a história difícil de acompanhar e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pretensão e falta de profundidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma tentativa de parecer intelectual e grandioso que, na avaliação delas, não sustenta as próprias questões morais e soa vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora como único destaque",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas afirmam que a música é o único elemento realmente forte e que o restante do filme não compensa o tempo investido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e excesso de hype",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata decepção diante da repercussão e das comparações com outros lançamentos, sentindo que a obra não corresponde ao entusiasmo que a cercou.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens femininas mal escritas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas negativas consideram que as poucas figuras femininas são rasas e servem sobretudo a cenas de nudez ou a estereótipos, sem função real na narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam sobretudo a longa duração e o ritmo arrastado, além do roteiro considerado confuso e pretensioso. Este grupo também critica o tratamento das personagens femininas e vê na trilha sonora o principal ponto positivo de um filme que considera aquém da expectativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "39c905beb37bd8ab3698daec2e4d3fe3ac81badb0131fa394c199ffefd07bb0b",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme se arrasta por três horas, com longos trechos de conversa e pouca ação, tornando a experiência cansativa e entediante.\"},{\"tema\":\"Roteiro confuso e excesso de diálogo expositivo\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas apontam que o filme passa a maior parte do tempo explicando coisas por meio de diálogos densos e saltos temporais que dificultam o acompanhamento da história.\"},{\"tema\":\"Personagens femininas mal escritas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que as poucas figuras femininas são rasas e servem apenas como apoio ou em cenas de nudez gratuita, sem função narrativa clara.\"},{\"tema\":\"Tratamento superficial das consequências da bomba\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certos espectadores consideram que o filme foca na culpa individual de um homem e deixa de lado o custo humano real do armamento, tratando o tema de forma limitada.\"},{\"tema\":\"Sensação de superestimação e autopreensão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo vê o filme como supervalorizado e pretensioso, com uma abordagem que parece tentar ser mais profunda do que realmente é.\"},{\"tema\":\"Fotografia e encenação consideradas sem expressão\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas críticas questionam a escolha de enquadramentos repetitivos e uma direção visual que, para esses espectadores, não sustenta o peso do tema.\"}],\"observacao_geral\":\"As reviews negativas aqui reunidas destacam sobretudo a duração arrastada, o roteiro excessivamente falado e de difícil acompanhamento, além de reparos ao desenvolvimento das personagens femininas e ao modo como o filme aborda as consequências do armamento. Este grupo também expressa ceticismo quanto ao prestígio da obra, classificando-a como superestimada e pretensiosa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9471,
+    "completion_tokens": 611
+   },
+   "ts": "2027-01-01T09:22:51+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "39c905beb37bd8ab3698daec2e4d3fe3ac81badb0131fa394c199ffefd07bb0b",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme se arrasta por três horas, com longos trechos de conversa e pouca ação, levando espectadores a cochilar ou a abandonar a sessão antes do fim.\"},{\"tema\":\"Roteiro confuso e excesso de informação\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a mistura constante de linhas temporais e o volume de nomes e discussões científicas tornam a história difícil de acompanhar e pouco envolvente.\"},{\"tema\":\"Personagens femininas mal escritas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas negativas consideram que as poucas figuras femininas são rasas e servem sobretudo a cenas de nudez ou a estereótipos, sem função real na narrativa.\"},{\"tema\":\"Pretensão e falta de profundidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma tentativa de parecer intelectual e grandioso que, na avaliação delas, não sustenta as próprias questões morais e soa vazio.\"},{\"tema\":\"Trilha sonora como único destaque\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas afirmam que a música é o único elemento realmente forte e que o restante do filme não compensa o tempo investido.\"},{\"tema\":\"Expectativa frustrada e excesso de hype\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata decepção diante da repercussão e das comparações com outros lançamentos, sentindo que a obra não corresponde ao entusiasmo que a cercou.\"}],\"observacao_geral\":\"As reviews negativas destacam sobretudo a longa duração e o ritmo arrastado, além do roteiro considerado confuso e pretensioso. Este grupo também critica o tratamento das personagens femininas e vê na trilha sonora o principal ponto positivo de um filme que considera aquém da expectativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9598,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:22:56+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

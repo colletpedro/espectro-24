@@ -1,0 +1,116 @@
+{
+ "id": "catch-me-if-you-can-2002__positivas__o",
+ "slug": "catch-me-if-you-can-2002",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a082810feddde5d0377dab1454be495717cef5115275d0754860fcbbfbd2a936",
+ "entrada_sha256": "3ae11a81527ea124430cfa75862bfe3702baec82537e1ed907e1275124f1423d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:56+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Química e atuações de DiCaprio e Hanks",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a dupla central, destacando o carisma de DiCaprio e a contenção cômica de Hanks, com a dinâmica entre os dois descrita como o grande motor do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo ágil e entretenimento leve",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme prende a atenção do início ao fim, com uma condução rápida e divertida que faz a duração parecer curta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme prende a atenção do início ao fim, com uma condução rápida e divertida que faz a duração parecer curta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Spielberg",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de Spielberg é exaltado como uma aula de narrativa popular, combinando fluidez visual e tom de grande espetáculo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História real e suas reviravoltas inacreditáveis",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo se impressiona com o fato de a trama ser baseada em eventos reais, comentando o quanto a história soa absurda justamente por ter acontecido de verdade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História de família e identidade por trás da comédia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo rindo das artimanhas, as reviews notam uma camada melancólica sobre um filho tentando lidar com a separação dos pais e com a própria identidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e identidade de época",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música de John Williams e o visual sessentista são lembrados como elementos que dão charme e personalidade ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o entretenimento leve, a química das atuações e a direção de Spielberg, valorizando também a mistura de comédia com uma história familiar melancólica. Este grupo trata o filme como uma diversão eficiente e carismática, ainda que alguns apontem que ele não surpreende.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a082810feddde5d0377dab1454be495717cef5115275d0754860fcbbfbd2a936",
+   "texto": "{\"bucket\":\". positivas\",\"temas\":[{\"tema\":\"Química e atuações de DiCaprio e Hanks\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a dupla central, destacando o carisma de DiCaprio e a contenção cômica de Hanks, com a dinâmica entre os dois descrita como o grande motor do filme.\"},{\"tema\":\"Ritmo ágil e entretenimento leve\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme prende a atenção do início ao fim, com uma condução rápida e divertida que faz a duração parecer curta.\"},{\"tema\":\"Direção de Spielberg\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de Spielberg é exaltado como uma aula de narrativa popular, combinando fluidez visual e tom de grande espetáculo.\"},{\"tema\":\"História real e suas reviravoltas inacreditáveis\",\"mencoes_aproximadas\":10,\"n_review_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo se impressiona com o fato de a trama ser baseada em eventos reais, comentando o quanto a história soa absurda justamente por ter acontecido de verdade.\"},{\"tema\":\"História de família e identidade por trás da comédia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo rindo das artimanhas, as reviews notam uma camada melancólica sobre um filho tentando lidar com a separação dos pais e com a própria identidade.\"},{\"tema\":\"Trilha sonora e identidade de época\",\"mencoes_aproximadas\":5,\"n_views_analisadas\":40,\"exemplo_parafraseado\":\"A música de John Williams e o visual sessentista são lembrados como elementos que dão charme e personalidade ao filme.\"}],\"observacao_geral\":\"As reviews positivas destacam o entretenimento leve, a química das atuações e a direção de Spielberg, valorizando também a mistura de comédia com uma história familiar melancólica. Este grupo trata o filme como uma diversão eficiente e carismática, ainda que alguns apontem que ele não surpreende.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6185,
+    "completion_tokens": 582
+   },
+   "ts": "2027-01-01T09:18:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "the-cloud-capped-star__negativas__o",
+ "slug": "the-cloud-capped-star",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cdabb5939ae662264759657acaaee86bb0459332aafa9279a710646a0672ce1a",
+ "entrada_sha256": "c714db18f4ba0ef23625d58c0f662bb7fcc52a6135c438bbb123ee1e385b514f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso de melodrama e sofrimento acumulado",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews reclamam que o filme empilha desgraça sobre desgraça na protagonista de forma repetitiva e previsível, transformando o drama em monotonia arrastada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme empilha desgraça sobre desgraça na protagonista de forma repetitiva e previsível, transformando o drama em monotonia arrastada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O ritmo é descrito como arrastado e monótono ao longo das mais de duas horas, fazendo com que a experiência se torne cansativa e difícil de sustentar em uma só sessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens rasos e caricaturais",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As reviews apontam que os personagens soam unidimensionais e caricatos, com a família retratada como cruel de maneira simplista e sem nuances.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações exageradas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O elenco é criticado por uma atuação teatral e exagerada, que distancia o espectador em vez de envolvê-lo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e desenho de som irritantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A música e os efeitos sonoros são vistos como intrusivos e mal inseridos, com interlúdios musicais citados como um dos pontos mais incômodos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e retrato da protagonista sofredora",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews questionam a romantização do sacrifício feminino, considerando que o filme reforça clichês em vez de criticá-los.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews questionam a romantização do sacrifício feminino, considerando que o filme reforça clichês em vez de criticá-los.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra suas críticas no melodrama excessivo, no ritmo arrastado e na construção simplista dos personagens, com incômodo frequente quanto à trilha sonora. A maioria reconhece qualidades visuais, mas considera que elas não sustentam a experiência.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "cdabb5939ae662264759657acaaee86bb0459332aafa9279a710646a0672ce1a",
+   "texto": "{\"bucket\":\",negativas\",\"temas\":[{\"tema\":\"Excesso de melodrama e sofrimento acumulado\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme empilha desgraça sobre desgraça na protagonista de forma repetitiva e previsível, transformando o drama em monotonia arrastada.\"},{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O ritmo é descrito como arrastado e monótono ao longo das mais de duas horas, fazendo com que a experiência se torne cansativa e difícil de sustentar em uma só sessão.\"},{\"tema\":\"Personagens rasos e caricaturais\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"As reviews apontam que os personagens soam unidimensionais e caricatos, com a família retratada como cruel de maneira simplista e sem nuances.\"},{\"tema\":\"Atuações exageradas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O elenco é criticado por uma atuação teatral e exagerada, que distancia o espectador em vez de envolvê-lo.\"},{\"tema\":\"Trilha sonora e desenho de som irritantes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A música e os efeitos sonoros são vistos como intrusivos e mal inseridos, com interlúdios musicais citados como um dos pontos mais incômodos.\"},{\"tema\":\"Mensagem e retrato da protagonista sofredora\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Algumas reviews questionam a romantização do sacrifício feminino, considerando que o filme reforça clichês em vez de criticá-los.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra suas críticas no melodrama excessivo, no ritmo arrastado e na construção simplista dos personagens, com incômodo frequente quanto à trilha sonora. A maioria reconhece qualidades visuais, mas considera que elas não sustentam a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5841,
+    "completion_tokens": 571
+   },
+   "ts": "2027-01-01T09:24:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

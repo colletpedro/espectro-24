@@ -1,0 +1,116 @@
+{
+ "id": "the-departed__positivas__o",
+ "slug": "the-departed",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ebcf04ec0b7962783d47e748e2f51e5789a0195591db4f28f4a6826fb809ec88",
+ "entrada_sha256": "7b9c80c38e73377878e16502a26bba859d797d29d7a58428703b8be7ce4fed91",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "elenco e atuações",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enaltece o elenco estelar, destacando as performances de DiCaprio, Damon, Nicholson e Wahlberg como um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tensão e suspense",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas descrevem o filme como um jogo de gato e rato que mantém o espectador na beira do assento do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "direção de Scorsese",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Martín Scorsese é exaltado como um mestre na condução da narrativa e na criação de atmosfera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "reviravoltas e desfecho",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo comenta que as reviravoltas surpreendem e que o desfecho, embora divisivo, deixa uma impressão forte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e história de infiltração",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O conceito de agentes infiltrados em lados opostos é apontado como criativo e bem executado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e fotografia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música marcante e a boa fotografia são citadas como elementos que elevam a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte destacam sobretudo o elenco poderoso, a tensão constante e a direção de Scorsese como os grandes atrativos do filme. Este grupo também valoriza as reviravoltas e a trilha sonora, ainda que alguns apontem pequenos problemas de ritmo e duração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "ebcf04ec0b7962783d47e748e2f51e5789a0195591db4f28f4a6826fb809ec88",
+   "texto": "{\"bucket\":845,\"temas\":[{\"tema\":\"elenco e atuações\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enaltece o elenco estelar, destacando as performances de DiCaprio, Damon, Nicholson e Wahlberg como um dos grandes trunfos do filme.\"},{\"tema\":\"tensão e suspense\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas descrevem o filme como um jogo de gato e rato que mantém o espectador na beira do assento do início ao fim.\"},{\"tema\":\"direção de Scorsese\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Martín Scorsese é exaltado como um mestre na condução da narrativa e na criação de atmosfera.\"},{\"tema\":\"reviravoltas e desfecho\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo comenta que as reviravoltas surpreendem e que o desfecho, embora divisivo, deixa uma impressão forte.\"},{\"tema\":\"roteiro e história de infiltração\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O conceito de agentes infiltrados em lados opostos é apontado como criativo e bem executado.\"},{\"tema\":\"trilha sonora e fotografia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música marcante e a boa fotografia são citadas como elementos que elevam a experiência.\"}],\"observacao_geral\":\"As reviews positivas deste recorte destacam sobretudo o elenco poderoso, a tensão constante e a direção de Scorsese como os grandes atrativos do filme. Este grupo também valoriza as reviravoltas e a trilha sonora, ainda que alguns apontem pequenos problemas de ritmo e duração.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6089,
+    "completion_tokens": 515
+   },
+   "ts": "2027-01-01T09:25:07+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

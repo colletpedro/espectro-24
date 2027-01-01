@@ -1,0 +1,131 @@
+{
+ "id": "despicable-me__medianas__o",
+ "slug": "despicable-me",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7ef0a445e1de8364006565b53713b784f2a6f1e9f262330d5e2f71aeb20e0a9d",
+ "entrada_sha256": "c976a8be688179ef7da716d011a29e9d3806fe9c2254d5860e542438ff5e8a28",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:41+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e infância",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews medianas revisitam o filme por apego à infância e notam que, hoje, ele agrada menos do que na memória, embora ainda funcione como comforto nostálgico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas revisitam o filme por apego à infância e notam que, hoje, ele agrada menos do que na memória, embora ainda funcione como comforto nostálgico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom infantojuvenil",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Este grupo considera as piadas irregulares e o humor bastante voltado ao público infantil, com momentos divertidos mas também constrangedores, que fazem adultos revirarem os olhos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura do roteiro",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As reviews medianas apontam um roteiro ao mesmo tempo formulaico e desconexo, com subtramas que parecem forçadas e motivações pouco desenvolvidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e animação datada",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A animação é descrita como pouco polida e envelhecida, com designs de personagens feios ou desagradáveis, embora a paleta colorida e certas ideias de cenário agradem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é descrita como pouco polida e envelhecida, com designs de personagens feios ou desagradáveis, embora a paleta colorida e algumas ideias de cenário agradem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e canções",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "A música divide opiniões neste grupo: parte elogia a trilha como marcante, enquanto outra parte considera a canção mais famosa insuportável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Originalidade e comparações",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews medianas veem o filme como uma colagem transparente de outras obras animadas, sentindo falta de originalidade e de polimento nas escolhas narrativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas veem o filme como uma colagem transparente de outras obras animadas, sentindo falta de originalidade e de polimento nas escolhas narrativas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem o filme como um entretenimento infantil competente mas irregular, que diverte sem empolgar e raramente supera a nostalgia de quem o assistiu na infância. Este grupo destaca humor desigual, roteiro formulaico e visual datado como os principais pontos fracos.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "7ef0a445e1de8364006565b53713b784f2a6f1e9f262330d5e2f71aeb20e0a9d",
+   "texto": "{\"bucket\":\":\",\"medianas\":\",\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4711,
+    "completion_tokens": 11
+   },
+   "ts": "2027-01-01T09:18:43+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "7ef0a445e1de8364006565b53713b784f2a6f1e9f262330d5e2f71aeb20e0a9d",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Nostalgia e infância\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Várias reviews medianas revisitam o filme por apego à infância e notam que, hoje, ele agrada menos do que na memória, embora ainda funcione como comforto nostálgico.\"},{\"tema\":\"Humor e tom infantojuvenil\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Este grupo considera as piadas irregulares e o humor bastante voltado ao público infantil, com momentos divertidos mas também constrangedores, que fazem adultos revirarem os olhos.\"},{\"tema\":\"Ritmo e estrutura do roteiro\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"As reviews medianas apontam um roteiro ao mesmo tempo formulaico e desconexo, com subtramas que parecem forçadas e motivações pouco desenvolvidas.\"},{\"tema\":\"Visual e animação datada\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A animação é descrita como pouco polida e envelhecida, com designs de personagens feios ou desagradáveis, embora a paleta colorida e algumas ideias de cenário agradem.\"},{\"tema\":\"Trilha sonora e canções\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"A música divide opiniões neste grupo: parte elogia a trilha como marcante, enquanto outra parte considera a canção mais famosa insuportável.\"},{\"tema\":\"Originalidade e comparações\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Algumas reviews medianas veem o filme como uma colagem transparente de outras obras animadas, sentindo falta de originalidade e de polimento nas escolhas narrativas.\"}],\"observacao_geral\":\"As reviews medianas descrevem o filme como um entretenimento infantil competente mas irregular, que diverte sem empolgar e raramente supera a nostalgia de quem o assistiu na infância. Este grupo destaca humor desigual, roteiro formulaico e visual datado como os principais pontos fracos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4711,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:18:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

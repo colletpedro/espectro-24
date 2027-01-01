@@ -1,0 +1,116 @@
+{
+ "id": "monsters-inc__positivas__o",
+ "slug": "monsters-inc",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d12003c483a1e58b2e83ca572cd911257aa2f185b2f302c8aeeefeb55b25ce15",
+ "entrada_sha256": "ae3db3a8b9df8e99601268223256efbfe03b3b6930922ecae9ff1f87e536b68d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:34+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Relação afetiva entre Sully e Boo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Reviews positivas destacam o vínculo emocional que se forma entre o protagonista e a criança, tratado como algo terno e comovente, que costuma emocionar o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam o vínculo emocional que se forma entre o protagonista e a criança, tratado como algo terno e comovente, que costuma emocionar o espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Criatividade e originalidade da premissa",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Este grupo elogia a ideia de inverter a perspectiva habitual e humanizar os monstros, o que torna a história mais fresca e inventiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e nostalgia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "As reviews positivas apontam que o filme diverte constantemente e desperta memórias de infância, sendo lembrado com carinho por quem cresceu assistindo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade da animação e do design dos personagens",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Comentários destacam o visual inventivo das criaturas, com texturas e formas marcantes, e a impressão de que esse tipo de animação peculiar se perdeu.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilões marcantes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "O grupo considera os antagonistas fascinantes e, em certos casos, mais sombrios do que o habitual nos filmes da Pixar, o que agrega tensão à história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo considera os antagonistas fascinantes e, em alguns casos, mais sombrios do que o habitual nos filmes da Pixar, o que agrega tensão à história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e desfecho comovente",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Reviews mencionam que o arco final é emocionante e capaz de levar às lágrimas, funcionando como um ponto alto da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam que o arco final é emocionante e capaz de levar às lágrimas, funcionando como um ponto alto da experiência.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas enaltecem a combinação de criatividade, humor nostálgico e emoção sincera, com destaque para a relação afetiva entre os protagonistas. Este grupo trata o filme como um clássico querido da Pixar, valorizando tanto o design das criaturas quanto a força de seus antagonistas e de seu desfecho comovente.",
+  "n_validas": 20,
+  "n_analisadas": 20,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d12003c483a1e58b2e83ca572cd911257aa2f185b2f302c8aeeefeb55b25ce15",
+   "texto": "{\"bucket\":[\"positivas\"],\"temas\":[{\"tema\":\"Relação afetiva entre Sully e Boo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam o vínculo emocional que se forma entre o protagonista e a criança, tratado como algo terno e comovente, que costuma emocionar o espectador.\"},{\"tema\":\"Criatividade e originalidade da premissa\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Este grupo elogia a ideia de inverter a perspectiva habitual e humanizar os monstros, o que torna a história mais fresca e inventiva.\"},{\"tema\":\"Humor e nostalgia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"As reviews positivas apontam que o filme diverte constantemente e desperta memórias de infância, sendo lembrado com carinho por quem cresceu assistindo.\"},{\"tema\":\"Qualidade da animação e do design dos personagens\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Comentários destacam o visual inventivo das criaturas, com texturas e formas marcantes, e a impressão de que esse tipo de animação peculiar se perdeu.\"},{\"tema\":\"Vilões marcantes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"O grupo considera os antagonistas fascinantes e, em alguns casos, mais sombrios do que o habitual nos filmes da Pixar, o que agrega tensão à história.\"},{\"tema\":\"Emoção e desfecho comovente\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Várias reviews mencionam que o arco final é emocionante e capaz de levar às lágrimas, funcionando como um ponto alto da experiência.\"}],\"observacao_geral\":\"As reviews positivas enaltecem a combinação de criatividade, humor nostálgico e emoção sincera, com destaque para a relação afetiva entre os protagonistas. Este grupo trata o filme como um clássico querido da Pixar, valorizando tanto o design das criaturas quanto a força de seus antagonistas e de seu desfecho comovente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3436,
+    "completion_tokens": 585
+   },
+   "ts": "2027-01-01T09:22:38+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

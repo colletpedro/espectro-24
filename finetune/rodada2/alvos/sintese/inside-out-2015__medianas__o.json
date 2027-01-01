@@ -1,0 +1,116 @@
+{
+ "id": "inside-out-2015__medianas__o",
+ "slug": "inside-out-2015",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "fa07b36cc8144f176e510c982a8a764db0a20cbafab25d884255b9a2708f35bd",
+ "entrada_sha256": "3f1f0164481c3f04a91f6059c93aa04686ee0f011610383a49e817bb78b6efef",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de conexão emocional",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Pessoas relatam que, apesar de reconhecerem a proposta do filme, não se sentiram tocadas e não se identificaram com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas relatam que, apesar de reconhecerem a proposta do filme, não se sentiram tocadas e não se identificaram com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo irregular",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Espectadores consideram que certas passagens se alongam e se tornam repetitivas, o que compromete o andamento da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere que certas passagens se alongam e se tornam repetitivas, o que compromete o andamento da narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Concepção visual datada",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Comentários apontam que o estilo gráfico, especialmente o das emoções, parece desatualizado mesmo para a época de lançamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal antipática",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Críticas consideram a protagonista egoísta e mandona, o que dificulta a empatia com ela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas consideram a protagonista egoísta e mandona, o que dificulta a empatia com ela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Público infantil restrito",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Há a percepção de que o filme foi feito sob medida para crianças, deixando os adultos e as figuras parentais pouco desenvolvidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com a sequência",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 18,
+    "exemplo_parafraseado": "Espectadores do grupo preferem o segundo filme, por considerá-lo mais envolvente do que este.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo prefere o segundo filme, por considerá-lo mais envolvente do que este.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência morna: este grupo reconhece a originalidade da premissa, mas frequentemente relata falta de conexão emocional, ritmo irregular e personagens pouco cativantes. É um recorte de opiniões que celebra a intenção do filme sem se deixar conquistar por ele.",
+  "n_validas": 18,
+  "n_analisadas": 18,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "fa07b36cc8144f176e510c982a8a764db0a20cbafab25d884255b9a2708f35bd",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Falta de conexão emocional\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Algumas pessoas relatam que, apesar de reconhecerem a proposta do filme, não se sentiram tocadas e não se identificaram com a história.\"},{\"tema\":\"Ritmo irregular\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Há quem considere que certas passagens se alongam e se tornam repetitivas, o que compromete o andamento da narrativa.\"},{\"tema\":\"Concepção visual datada\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Comentários apontam que o estilo gráfico, especialmente o das emoções, parece desatualizado mesmo para a época de lançamento.\"},{\"tema\":\"Personagem principal antipática\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Algumas críticas consideram a protagonista egoísta e mandona, o que dificulta a empatia com ela.\"},{\"tema\":\"Público infantil restrito\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Há a percepção de que o filme foi feito sob medida para crianças, deixando os adultos e as figuras parentais pouco desenvolvidos.\"},{\"tema\":\"Comparação desfavorável com a sequência\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":18,\"exemplo_parafraseado\":\"Parte do grupo prefere o segundo filme, por considerá-lo mais envolvente do que este.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência morna: este grupo reconhece a originalidade da premissa, mas frequentemente relata falta de conexão emocional, ritmo irregular e personagens pouco cativantes. É um recorte de opiniões que celebra a intenção do filme sem se deixar conquistar por ele.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2613,
+    "completion_tokens": 513
+   },
+   "ts": "2027-01-01T09:21:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

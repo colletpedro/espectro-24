@@ -1,0 +1,116 @@
+{
+ "id": "goodfellas__negativas__o",
+ "slug": "goodfellas",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "7a0f9f4cc67f365c4a066703a8448e0c8dd6595c708727da49316ac106292e4c",
+ "entrada_sha256": "7b538a07353a2f2095dc5bda2d0e74fb38de2a6e00949aba407644b1896a9be4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme parece durar muito mais do que realmente dura, com trechos monótonos e uma sensação de tortura para chegar ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme parece durar muito mais do que realmente dura, com trechos monótonos e uma sensação de tortura para chegar ao fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens pouco cativantes e unidimensionais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comentam que não conseguiram se importar com os personagens, considerados rasos e sem profundidade, o que dificultou o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas comentam que não conseguiram se importar com os personagens, considerados rasos e sem profundidade, o que dificultou o envolvimento com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de trama e conflito",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme carece de uma estrutura narrativa clara, parecendo apenas uma sequência de eventos sem conflito ou resolução.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que o filme carece de uma estrutura narrativa clara, parecendo apenas uma sequência de eventos sem conflito ou resolução.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de diálogos e cenas paradas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas sobre a quantidade de conversas longas e cenas sem ação, que tornam a experiência entediante para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas sobre a quantidade de conversas longas e cenas sem ação, que tornam a experiência entediante para parte do público.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aversão ao universo mafioso",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores simplesmente não se identificam com o mundo dos gângsteres retratado, achando-o desinteressante ou distante de seus gostos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns espectadores simplesmente não se identificam com o mundo dos gângsteres retratado, achando-o desinteressante ou distante de seus gostos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de superestimação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews questionam a alta nota do filme, considerando-o superestimado e sem os méritos que lhe são atribuídos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews questionam a alta nota do filme, considerando-o superestimado e sem os méritos que lhe são atribuídos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam principalmente o ritmo arrastado, a falta de conexão com os personagens e a ausência de uma trama envolvente. Muitos também expressam desinteresse pelo gênero de máfia e consideram o filme superestimado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "7a0f9f4cc67f365c4a066703a8448e0c8dd6595c708727da49316ac106292e4c",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme parece durar muito mais do que realmente dura, com trechos monótonos e uma sensação de tortura para chegar ao fim.\"},{\"tema\":\"Personagens pouco cativantes e unidimensionais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas comentam que não conseguiram se importar com os personagens, considerados rasos e sem profundidade, o que dificultou o envolvimento com a história.\"},{\"tema\":\"Falta de trama e conflito\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que o filme carece de uma estrutura narrativa clara, parecendo apenas uma sequência de eventos sem conflito ou resolução.\"},{\"tema\":\"Excesso de diálogos e cenas paradas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas sobre a quantidade de conversas longas e cenas sem ação, que tornam a experiência entediante para parte do público.\"},{\"tema\":\"Aversão ao universo mafioso\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Alguns espectadores simplesmente não se identificam com o mundo dos gângsteres retratado, achando-o desinteressante ou distante de seus gostos.\"},{\"tema\":\"Sensação de superestimação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certas reviews questionam a alta nota do filme, considerando-o superestimado e sem os méritos que lhe são atribuídos.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam principalmente o ritmo arrastado, a falta de conexão com os personagens e a ausência de uma trama envolvente. Muitos também expressam desinteresse pelo gênero de máfia e consideram o filme superestimado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6147,
+    "completion_tokens": 551
+   },
+   "ts": "2027-01-01T09:15:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

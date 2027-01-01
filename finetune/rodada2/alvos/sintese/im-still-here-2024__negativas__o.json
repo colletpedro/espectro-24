@@ -1,0 +1,116 @@
+{
+ "id": "im-still-here-2024__negativas__o",
+ "slug": "im-still-here-2024",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a000a55c9c6b746ed9693fd53f437d6bf8ba86f43d5312b0d6a4442987aeeba5",
+ "entrada_sha256": "14141c37c86d4a883c5f3e3416c3a5645b3f0fc60bdcddb93cf677727106f049",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:27+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas apontam que o filme se arrasta, com cenas que duram demais e um ritmo que beira o letárgico, fazendo a experiência parecer entediante e repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews negativas apontam que o filme se arrasta, com cenas que duram demais e um ritmo que beira o letárgico, fazendo a experiência parecer entediante e repetitiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética de novela televisiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a abordagem que lembra dramaturgia de TV, com diálogos explicativos, emoções exageradas e uso de música para induzir sentimento, afastando-se de uma linguagem cinematográfica mais inventiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superfície política e despolitização",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram que o filme trata o contexto político de forma vaga e maniqueísta, evitando um debate real sobre o regime e sobre outros recortes sociais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Previsibilidade e falta de originalidade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que a narrativa segue uma linha reta e previsível, sem arriscar formalmente, parecendo mais do mesmo em relação a outros dramas sobre o tema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção forçada e cálculo afetivo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme pisca para o espectador e força a comoção com momentos calculados, em vez de construir o sentimento de forma orgânica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que o filme pisca para o espectador e força a comoção com momentos calculados, em vez de construir o sentimento de forma orgânica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cinema nacional e padrão internacional",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas que enxergam o filme como ajustado a um padrão internacional e mercadológico, abandonando a inventividade formal associada ao cinema brasileiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a estética de novela televisiva e a percepção de uma abordagem política superficial e emocionalmente calculada. Mesmo reconhecendo méritos técnicos e de atuação, este recorte considera a obra previsível e distante de uma linguagem cinematográfica mais inventiva.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "a000a55c9c6b746ed9693fd53f437d6bf8ba86f43d5312b0d6a4442987aeeba5",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews negativas apontam que o filme se arrasta, com cenas que duram demais e um ritmo que beira o letárgico, fazendo a experiência parecer entediante e repetitiva.\"},{\"tema\":\"Estética de novela televisiva\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a abordagem que lembra dramaturgia de TV, com diálogos explicativos, emoções exageradas e uso de música para induzir sentimento, afastando-se de uma linguagem cinematográfica mais inventiva.\"},{\"tema\":\"Superfície política e despolitização\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram que o filme trata o contexto político de forma vaga e maniqueísta, evitando um debate real sobre o regime e sobre outros recortes sociais.\"},{\"tema\":\"Previsibilidade e falta de originalidade\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que a narrativa segue uma linha reta e previsível, sem arriscar formalmente, parecendo mais do mesmo em relação a outros dramas sobre o tema.\"},{\"tema\":\"Emoção forçada e cálculo afetivo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que o filme pisca para o espectador e força a comoção com momentos calculados, em vez de construir o sentimento de forma orgânica.\"},{\"tema\":\"Cinema nacional e padrão internacional\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas que enxergam o filme como ajustado a um padrão internacional e mercadológico, abandonando a inventividade formal associada ao cinema brasileiro.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a estética de novela televisiva e a percepção de uma abordagem política superficial e emocionalmente calculada. Mesmo reconhecendo méritos técnicos e de atuação, este recorte considera a obra previsível e distante de uma linguagem cinematográfica mais inventiva.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7986,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:20:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

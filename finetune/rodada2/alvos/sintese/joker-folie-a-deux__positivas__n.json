@@ -1,0 +1,131 @@
+{
+ "id": "joker-folie-a-deux__positivas__n",
+ "slug": "joker-folie-a-deux",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "0aec4deea1e983ccb2f3a9ff79c8a56417088128c5f7dfe85d27dcefdc0c3c5b",
+ "entrada_sha256": "f523d73bfa231f489af08019e51fd5c238c69e679fa0e23bd10bc11799aa007c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:08+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Filme subestimado e melhor do que a recepção negativa sugere",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews defendem que a obra foi julgada de forma injusta e que está longe de ser o desastre que muitos fizeram parecer, sendo possível aproveitá-la bastante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews defendem que a obra foi julgada de forma injusta e que está longe de ser o desastre que muitos fizeram parecer, sendo possível aproveitá-la bastante.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Fotografia, direção e visual elogiados",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade técnica é exaltada, com destaque para a fotografia, a iluminação, os enquadramentos e a direção de arte, considerados impecáveis e imersivos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade técnica é frequentemente exaltada, com destaque para a fotografia, a iluminação, os enquadramentos e a direção de arte, considerados impecáveis e imersivos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Joaquin Phoenix",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é apontada como excelente e intensa, sendo um dos principais pontos fortes destacados por este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso do musical na narrativa",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews dividem-se sobre o elemento musical: parte o considera coerente com a psicose do personagem e bem executado, enquanto outra parte critica o excesso de números e a falta de integração com a trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem de Lady Gaga mal aproveitada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas de que a personagem interpretada por Lady Gaga tem pouco peso na história e poderia ter sido mais explorada, apesar de elogios pontuais à atuação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há críticas recorrentes de que a personagem interpretada por Lady Gaga tem pouco peso na história e poderia ter sido mais explorada, apesar de elogios pontuais à atuação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e narrativa arrastada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem gostou, reviews mencionam que o filme é arrastado em certos momentos e que a trama demora a engatar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre quem gostou, várias reviews mencionam que o filme é arrastado em alguns momentos e que a trama demora a engatar.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força técnica do filme, com fotografia e atuações elogiadas, e defendem que a obra é melhor do que a recepção negativa sugere. Ao mesmo tempo, este grupo reconhece limitações no ritmo, no aproveitamento da personagem de Lady Gaga e no equilíbrio do elemento musical.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "0aec4deea1e983ccb2f3a9ff79c8a56417088128c5f7dfe85d27dcefdc0c3c5b",
+   "texto": "{\"bucket\":2,\"temas\":[{\"tema\":\"Filme subestimado e melhor do que a recepção negativa sugere\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews defendem que a obra foi julgada de forma injusta e que está longe de ser o desastre que muitos fizeram parecer, sendo possível aproveitá-la bastante.\"},{\"tema\":\"Fotografia, direção e visual elogiados\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade técnica é frequentemente exaltada, com destaque para a fotografia, a iluminação, os enquadramentos e a direção de arte, considerados impecáveis e imersivos.\"},{\"tema\":\"Atuação de Joaquin Phoenix\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é apontada como excelente e intensa, sendo um dos principais pontos fortes destacados por este grupo.\"},{\"tema\":\"Uso do musical na narrativa\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews dividem-se sobre o elemento musical: parte o considera coerente com a psicose do personagem e bem executado, enquanto outra parte critica o excesso de números e a falta de integração com a trama.\"},{\"tema\":\"Personagem de Lady Gaga mal aproveitada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas recorrentes de que a personagem interpretada por Lady Gaga tem pouco peso na história e poderia ter sido mais explorada, apesar de elogios pontuais à atuação.\"},{\"tema\":\"Ritmo lento e narrativa arrastada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem gostou, várias reviews mencionam que o filme é arrastado em alguns momentos e que a trama demora a engatar.\"}],\"observacao_geral\":\"As reviews positivas destacam a força técnica do filme, com fotografia e atuações elogiadas, e defendem que a obra é melhor do que a recepção negativa sugere. Ao mesmo tempo, este grupo reconhece limitações no ritmo, no aproveitamento da personagem de Lady Gaga e no equilíbrio do elemento musical.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9150,
+    "completion_tokens": 602
+   },
+   "ts": "2027-01-01T09:29:13+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "0aec4deea1e983ccb2f3a9ff79c8a56417088128c5f7dfe85d27dcefdc0c3c5b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Recepção injustiçada / hate exagerado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo consideram que a obra foi julgada com severidade desproporcional e que boa parte da rejeição veio de expectativas equivocadas sobre o que o filme seria.\"},{\"tema\":\"Atuações (Phoenix e Gaga)\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho do protagonista é tratado como excelente e totalmente entregue ao papel, enquanto a atriz coadjuvante divide opiniões: parte do grupo elogia sua presença, parte sente que seu potencial foi pouco explorado.\"},{\"tema\":\"Fotografia e direção visual\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade das imagens, o trabalho de câmera e a construção visual são vistos como pontos altos, com elogios à forma como a fotografia dialoga com o mundo interno dos personagens.\"},{\"tema\":\"Uso do musical\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso musical é defendido como expressão da mente do protagonista, embora o grupo aponte excesso de números e transições pouco harmônicas com a narrativa.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews mencionam trechos arrastados, sensação de alongamento e um ritmo que perde fôlego em determinados momentos.\"},{\"tema\":\"Roteiro e rumo da história\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aponta que a narrativa carece de direção clara e que o roteiro não sustenta todas as ideias propostas, com ressalvas à sensação de que a trama não leva a lugar algum.\"}],\"observacao_geral\":\"As reviews positivas destacam o esmero técnico, as atuações e a ousadia da proposta musical, tratando o filme como uma experiência mais interessante do que a má fama sugere. Ao mesmo tempo, este grupo reconhece limitações de ritmo, roteiro e equilíbrio entre música e narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9277,
+    "completion_tokens": 599
+   },
+   "ts": "2027-01-01T09:29:18+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

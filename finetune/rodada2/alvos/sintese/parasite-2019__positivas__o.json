@@ -1,0 +1,131 @@
+{
+ "id": "parasite-2019__positivas__o",
+ "slug": "parasite-2019",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e70e62b9b9c52fe4d3a1b795c59920ff97c01efe1188e9884c2bff9173759074",
+ "entrada_sha256": "6063b5cca26a8ba2f2e3f83e05e264c2c8181018c47cf51900c913319d6bf64d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desigualdade social e luta de classes",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam como o filme expõe o abismo entre ricos e pobres, mostrando que o mesmo acontecimento pode significar coisas opostas dependendo do lugar social de cada um.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e simbolismo visual",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários destacam a composição dos planos, o uso de elementos verticais e a geometria das imagens como forma de traduzir visualmente as hierarquias sociais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e reviravoltas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como preciso e engenhoso, capaz de surpreender o espectador e conduzir a narrativa por caminhos inesperados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mudança de tom entre comédia e suspense",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo observa como o filme transita do humor para o thriller de forma marcante, gerando tensão crescente ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As interpretações são elogiadas pela força do conjunto e pela capacidade de transmitir emoções complexas, inclusive com poucos recursos expressivos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Direção de Bong Joon-ho",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A realização é descrita como cirúrgica e inventiva, com domínio de ritmo e construção de imagens que dialogam entre si.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a forma como o filme articula crítica social e recurso visual, com elogios recorrentes à fotografia, ao roteiro e às atuações. Este grupo também valoriza as mudanças de tom e a condução da tensão, ainda que parte das avaliações registre ressalvas pontuais sobre o ritmo ou o desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e70e62b9b9c52fe4d3a1b795c59920ff97c01efe1188e9884c2bff9173759074",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Desigualdade social e luta de classes\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam como o filme expõe o abismo entre ricos e pobres, mostrando que o mesmo acontecimento pode significar coisas opostas dependendo do lugar social de cada um.\"},{\"tema\":\"Fotografia e simbolismo visual\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam a composição dos planos, o uso de elementos verticais e a geometria das imagens como forma de traduzir visualmente as hierarquias sociais.\"},{\"tema\":\"Roteiro e reviravoltas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como preciso e engenhoso, capaz de surpreender o espectador e conduzir a narrativa por caminhos inesperados.\"},{\"tema\":\"Mudança de tom entre comédia e suspense\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo observa como o filme transita do humor para o thriller de forma marcante, gerando tensão crescente ao longo da projeção.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As interpretações são elogiadas pela força do conjunto e pela capacidade de transmitir emoções complexas, inclusive com poucos recursos expressivos.\"},{\"tema\":\"Direção de Bong Joon-ho\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A realização é descrita como cirúrgica e inventiva, com domínio de ritmo e construção de imagens que dialogam entre si.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a forma como o filme articula crítica social e recurso visual, com elogios recorrentes à fotografia, ao roteiro e às atuações. Este grupo também valoriza as mudanças de tom e a condução da tensão, ainda que parte das avaliações registre ressalvas pontuais sobre o ritmo ou o desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7552,
+    "completion_tokens": 568
+   },
+   "ts": "2027-01-01T09:23:05+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "e70e62b9b9c52fe4d3a1b795c59920ff97c01efe1188e9884c2bff9173759074",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Desigualdade social e luta de classes\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o filme retrata o abismo entre ricos e pobres, mostrando que o mesmo mundo pode parecer completamente diferente dependendo do lugar que se ocupa nele.\"},{\"tema\":\"Fotografia e simbolismo visual\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção e a fotografia são descritas como cirúrgicas e cheias de metáforas visuais, com destaque para o uso de elementos verticais e enquadramentos que reforçam os temas do filme.\"},{\"tema\":\"Roteiro, ritmo e construção de tensão\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é elogiado como bem estruturado e paciente, conduzindo a narrativa de forma a preparar a tensão crescente até os momentos de maior impacto.\"},{\"tema\":\"Mudança de tom entre comédia e suspense\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a transição do humor para o thriller, vista como gradual e eficaz por parte do público, ainda que haja quem a considere brusca.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é descrito como preciso e expressivo, com menções à atuação contida e ao trabalho de conjunto que sustenta os personagens.\"},{\"tema\":\"Impacto emocional e identificação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como emocionante e capaz de provocar reflexão, com espectadores relatando identificação pessoal com as questões de classe e imigração retratadas.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como uma obra tecnicamente impecável, com fotografia simbólica, roteiro paciente e uma abordagem da desigualdade social que provoca reflexão. Este grupo valoriza especialmente a construção da tensão e a transição de tom, mesmo quando aponta pequenas ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7679,
+    "completion_tokens": 588
+   },
+   "ts": "2027-01-01T09:23:09+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

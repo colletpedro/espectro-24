@@ -1,0 +1,116 @@
+{
+ "id": "the-brutalist__negativas__o",
+ "slug": "the-brutalist",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cd25bf521dbde34fa4709b2c307ae7b7eb75c0df3afe07e2ff0aadcd08a163b9",
+ "entrada_sha256": "1c3c9a89736bc81fb398167daefdb4b3b51945056263ff3bf0261dbd4137dad4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:44+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende por mais de três horas sem que isso se justifique, com trechos que parecem se arrastar e uma sensação de que a história simples não precisava de tanto tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se estende por mais de três horas sem que isso se justifique, com trechos que parecem se arrastar e uma sensação de que a história simples não precisava de tanto tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro vazio e superficial",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que a obra tenta abarcar assuntos mas não aprofunda nenhum, resultando em algo raso, previsível e sem um núcleo emocional envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo considera que a obra tenta abarcar muitos assuntos mas não aprofunda nenhum, resultando em algo raso, previsível e sem um núcleo emocional envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Percepção de propaganda sionista",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas enxergam no filme uma mensagem política sionista embutida, criticando a forma como o tema da imigração judaica é tratado e associando a obra a propaganda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews negativas enxergam no filme uma mensagem política sionista embutida, criticando a forma como o tema da imigração judaica é tratado e associando a obra a propaganda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de sexo e violência consideradas gratuitas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam a presença de sequências sexuais explícitas e de violência que soariam desnecessárias ou exploratórias, sem que a narrativa justifique tais momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique a presença de sequências sexuais explícitas e de violência que soariam desnecessárias ou exploratórias, sem que a narrativa justifique tais momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ausência de identificação com o protagonista",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo afirmam não sentir empatia pelo protagonista nem interesse por sua trajetória, descrevendo o personagem como pouco carismático e suas motivações como distantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo afirma não sentir empatia pelo protagonista nem interesse por sua trajetória, descrevendo o personagem como pouco carismático e suas motivações como distantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso de inteligência artificial questionado",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews menosprezam o recurso à inteligência artificial em etapas da produção, tratando a escolha como preguiçosa ou como um defeito que pesa na avaliação final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews menosprezam o recurso à inteligência artificial em etapas da produção, tratando a escolha como preguiçosa ou como um defeito que pesa na avaliação final.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na duração excessiva, na percepção de um roteiro raso e na falta de envolvimento com o protagonista, somadas a críticas ao teor político e ao uso de recursos considerados gratuitos. Este recorte destaca ainda insatisfação com a abordagem de temas sensíveis e com escolhas técnicas da produção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "cd25bf521dbde34fa4709b2c307ae7b7eb75c0df3afe07e2ff0aadcd08a163b9",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":26,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se estende por mais de três horas sem que isso se justifique, com trechos que parecem se arrastar e uma sensação de que a história simples não precisava de tanto tempo.\"},{\"tema\":\"Roteiro vazio e superficial\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que a obra tenta abarcar muitos assuntos mas não aprofunda nenhum, resultando em algo raso, previsível e sem um núcleo emocional envolvente.\"},{\"tema\":\"Percepção de propaganda sionista\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews negativas enxergam no filme uma mensagem política sionista embutida, criticando a forma como o tema da imigração judaica é tratado e associando a obra a propaganda.\"},{\"tema\":\"Cenas de sexo e violência consideradas gratuitas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique a presença de sequências sexuais explícitas e de violência que soariam desnecessárias ou exploratórias, sem que a narrativa justifique tais momentos.\"},{\"tema\":\"Ausência de identificação com o protagonista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo afirma não sentir empatia pelo protagonista nem interesse por sua trajetória, descrevendo o personagem como pouco carismático e suas motivações como distantes.\"},{\"tema\":\"Uso de inteligência artificial questionado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews menosprezam o recurso à inteligência artificial em etapas da produção, tratando a escolha como preguiçosa ou como um defeito que pesa na avaliação final.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na duração excessiva, na percepção de um roteiro raso e na falta de envolvimento com o protagonista, somadas a críticas ao teor político e ao uso de recursos considerados gratuitos. Este recorte destaca ainda insatisfação com a abordagem de temas sensíveis e com escolhas técnicas da produção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6718,
+    "completion_tokens": 623
+   },
+   "ts": "2027-01-01T09:24:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "cinema-paradiso__negativas__o",
+ "slug": "cinema-paradiso",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "70031114a7d3b44d2f8c6543335698fec94f8e8488daefa3218aa48beffc3b82",
+ "entrada_sha256": "dcc3168de15954f04fb2670c22f2a4d1ccc819d7c1ffb5685bff86446bef5b9f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo reclamam que o filme se arrasta por horas, com trechos longos que poderiam ser encurtados sem prejuízo, e que a sensação é de estar preso a uma obra bem mais extensa do que o necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews deste grupo reclamam que o filme se arrasta por horas, com trechos longos que poderiam ser encurtados sem prejuízo, e que a sensação é de estar preso a uma obra bem mais extensa do que o necessário.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e sentimentalismo forçados",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a forma como o longa apela à nostalgia e ao sentimentalismo de maneira insistente, sentindo as emoções como impostas pela trilha e pelas cenas, em vez de surgirem naturalmente da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História de amor fraca e pouco convincente",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram o romance central superficial e mal desenvolvido, com os personagens se apaixonando sem praticamente se conhecerem, e apontam a trama amorosa como o ponto mais fraco do roteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Hype e reputação superestimados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas deste bucket dizem que esperavam muito mais por causa da fama do filme e se sentiram decepcionadas, achando a obra comum demais para tanta aclamação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas deste bucket dizem que esperavam muito mais por causa da fama do filme e se sentiram decepcionadas, achando a obra comum demais para tanta aclamação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e personagens sem profundidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a narrativa carece de profundidade, com personagens pouco marcantes e desenvolvimento insuficiente, o que impede uma conexão emocional real com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal visto como egoísta ou antipático",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o protagonista por ser egocêntrico e por tratar mal as mulheres ao longo da vida, o que torna difícil torcer por ele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam o protagonista por ser egocêntrico e por tratar mal as mulheres ao longo da vida, o que torna difícil torcer por ele.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a duração excessiva e o sentimentalismo visto como forçado, além de uma trama amorosa considerada fraca. Este recorte também questiona a fama do filme, achando-o superestimado e com pouco desenvolvimento de personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "70031114a7d3b44d2f8c6543335698fec94f8e8488daefa3218aa48beffc3b82",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews deste grupo reclamam que o filme se arrasta por horas, com trechos longos que poderiam ser encurtados sem prejuízo, e que a sensação é de estar preso a uma obra bem mais extensa do que o necessário.\"},{\"tema\":\"Nostalgia e sentimentalismo forçados\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a forma como o longa apela à nostalgia e ao sentimentalismo de maneira insistente, sentindo as emoções como impostas pela trilha e pelas cenas, em vez de surgirem naturalmente da história.\"},{\"tema\":\"História de amor fraca e pouco convincente\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram o romance central superficial e mal desenvolvido, com os personagens se apaixonando sem praticamente se conhecerem, e apontam a trama amorosa como o ponto mais fraco do roteiro.\"},{\"tema\":\"Hype e reputação superestimados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas deste bucket dizem que esperavam muito mais por causa da fama do filme e se sentiram decepcionadas, achando a obra comum demais para tanta aclamação.\"},{\"tema\":\"Roteiro raso e personagens sem profundidade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a narrativa carece de profundidade, com personagens pouco marcantes e desenvolvimento insuficiente, o que impede uma conexão emocional real com a história.\"},{\"tema\":\"Personagem principal visto como egoísta ou antipático\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam o protagonista por ser egocêntrico e por tratar mal as mulheres ao longo da vida, o que torna difícil torcer por ele.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a duração excessiva e o sentimentalismo visto como forçado, além de uma trama amorosa considerada fraca. Este recorte também questiona a fama do filme, achando-o superestimado e com pouco desenvolvimento de personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6496,
+    "completion_tokens": 632
+   },
+   "ts": "2027-01-01T09:18:16+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

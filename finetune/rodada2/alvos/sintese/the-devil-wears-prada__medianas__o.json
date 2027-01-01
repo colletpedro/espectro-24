@@ -1,0 +1,116 @@
+{
+ "id": "the-devil-wears-prada__medianas__o",
+ "slug": "the-devil-wears-prada",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "766b110f27131ad85be1606d93dd7193cb39ea8a465933b83f4679e4bd92c419",
+ "entrada_sha256": "ebc6564e59aacb4d6c08a97067cb5c94f4058ba20251449eaf5bb4a6d7eadb69",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro previsível e genérico",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a história previsível e cheia de clichês do gênero, com pouco desenvolvimento e uma sensação de que o filme não vai muito a fundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram a história previsível e cheia de clichês do gênero, com pouco desenvolvimento e uma sensação de que o filme não vai muito a fundo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações e elenco",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia o trabalho de Meryl Streep e Anne Hathaway, mas diz que o talento do elenco não basta para sustentar o interesse no restante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "relação com o hype e expectativa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que ouviram tantos elogios que a experiência ficou abaixo do esperado, classificando o filme como superestimado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem que ouviram tantos elogios que a experiência ficou abaixo do esperado, classificando o filme como superestimado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "figurino e moda",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual e os looks são apontados como o ponto mais divertido do filme, embora reviews considerem a estética datada ou problemática em certos aspectos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O visual e os looks são apontados como o ponto mais divertido do filme, embora algumas reviews considerem a estética datada ou problemática em certos aspectos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens difíceis de torcer",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo acharam os personagens pouco simpáticos ou rasos, sem humor, drama ou romance suficientes para compensar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo achou os personagens pouco simpáticos ou rasos, sem humor, drama ou romance suficientes para compensar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica ao ambiente de trabalho tóxico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam a retratação de um ambiente profissional abusivo e exigente, mas questionam a mensagem que o filme tira disso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews destacam a retratação de um ambiente profissional abusivo e exigente, mas questionam a mensagem que o filme tira disso.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme que diverte pela moda e pelo elenco, mas que soa previsível e abaixo do hype; este grupo destaca personagens pouco cativantes e uma mensagem vista como rasa ou contraditória.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "766b110f27131ad85be1606d93dd7193cb39ea8a465933b83f4679e4bd92c419",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"roteiro previsível e genérico\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a história previsível e cheia de clichês do gênero, com pouco desenvolvimento e uma sensação de que o filme não vai muito a fundo.\"},{\"tema\":\"atuações e elenco\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia o trabalho de Meryl Streep e Anne Hathaway, mas diz que o talento do elenco não basta para sustentar o interesse no restante.\"},{\"tema\":\"relação com o hype e expectativa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que ouviram tantos elogios que a experiência ficou abaixo do esperado, classificando o filme como superestimado.\"},{\"tema\":\"figurino e moda\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual e os looks são apontados como o ponto mais divertido do filme, embora algumas reviews considerem a estética datada ou problemática em certos aspectos.\"},{\"tema\":\"personagens difíceis de torcer\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo achou os personagens pouco simpáticos ou rasos, sem humor, drama ou romance suficientes para compensar.\"},{\"tema\":\"crítica ao ambiente de trabalho tóxico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews destacam a retratação de um ambiente profissional abusivo e exigente, mas questionam a mensagem que o filme tira disso.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme que diverte pela moda e pelo elenco, mas que soa previsível e abaixo do hype; este grupo destaca personagens pouco cativantes e uma mensagem vista como rasa ou contraditória.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5675,
+    "completion_tokens": 539
+   },
+   "ts": "2027-01-01T09:25:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

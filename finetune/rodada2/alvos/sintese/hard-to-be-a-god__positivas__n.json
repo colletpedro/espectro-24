@@ -1,0 +1,116 @@
+{
+ "id": "hard-to-be-a-god__positivas__n",
+ "slug": "hard-to-be-a-god",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "5777a93be312f34b1adfec05d2e59220498c91b47340c582fb50f4cbf104de12",
+ "entrada_sha256": "e873518b0b9daa97fb9c50b5eefe94782d015f606e8187a543397d174e181740",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Imersão sensorial e atmosfera sufocante",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem uma experiência quase tátil, em que a sujeira e a umidade parecem atravessar a tela e o espectador sente como se estivesse dentro daquele mundo, precisando de um banho depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e mise-en-scène impressionantes",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a composição dos quadros, o preto e branco e os planos longos que criam um mundo visualmente denso e detalhado, comparado a pinturas grotescas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa confusa e de difícil acompanhamento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que é difícil acompanhar o fio narrativo sem conhecer o livro, e que a trama se dissolve em meio ao caos visual e sonoro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que é difícil acompanhar o fio narrativo sem conhecer o livro, e que a trama se dissolve em meio ao caos visual e sonoro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo exaustivos",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews falam de um teste de resistência de quase três horas, que cansa e por vezes parece longa demais, embora pessoas tenham se envolvido ao longo do caminho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews falam de um teste de resistência de quase três horas, que cansa e por vezes parece longa demais, embora algumas pessoas tenham se envolvido ao longo do caminho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sujeira e abjeção como proposta estética",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme abraça lama, excrementos e fluidos corporais de forma deliberada, tornando o nojo parte central da experiência em vez de um efeito acidental.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Alegoria política e pessimismo sobre o progresso",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews leem a obra como uma reflexão sobre decadência social, rejeição do conhecimento e estagnação, associando-a a um comentário sobre a Rússia e o fracasso das utopias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem uma experiência avassaladora e sensorial, em que a imersão no nojo e na decadência é tanto o principal atrativo quanto o maior desafio. Este grupo reconhece a densidade visual e a ambição temática do filme, ainda que muitas vezes admita dificuldade em acompanhar a narrativa e cansaço diante da duração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "5777a93be312f34b1adfec05d2e59220498c91b47340c582fb50f4cbf104de12",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Imersão sensorial e atmosfera sufocante\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem uma experiência quase tátil, em que a sujeira e a umidade parecem atravessar a tela e o espectador sente como se estivesse dentro daquele mundo, precisando de um banho depois.\"},{\"tema\":\"Fotografia e mise-en-scène impressionantes\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a composição dos quadros, o preto e branco e os planos longos que criam um mundo visualmente denso e detalhado, comparado a pinturas grotescas.\"},{\"tema\":\"Narrativa confusa e de difícil acompanhamento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que é difícil acompanhar o fio narrativo sem conhecer o livro, e que a trama se dissolve em meio ao caos visual e sonoro.\"},{\"tema\":\"Duração e ritmo exaustivos\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews falam de um teste de resistência de quase três horas, que cansa e por vezes parece longa demais, embora algumas pessoas tenham se envolvido ao longo do caminho.\"},{\"tema\":\"Sujeira e abjeção como proposta estética\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o filme abraça lama, excrementos e fluidos corporais de forma deliberada, tornando o nojo parte central da experiência em vez de um efeito acidental.\"},{\"tema\":\"Alegoria política e pessimismo sobre o progresso\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews leem a obra como uma reflexão sobre decadência social, rejeição do conhecimento e estagnação, associando-a a um comentário sobre a Rússia e o fracasso das utopias.\"}],\"observacao_geral\":\"As reviews positivas descrevem uma experiência avassaladora e sensorial, em que a imersão no nojo e na decadência é tanto o principal atrativo quanto o maior desafio. Este grupo reconhece a densidade visual e a ambição temática do filme, ainda que muitas vezes admita dificuldade em acompanhar a narrativa e cansaço diante da duração.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9748,
+    "completion_tokens": 640
+   },
+   "ts": "2027-01-01T09:28:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

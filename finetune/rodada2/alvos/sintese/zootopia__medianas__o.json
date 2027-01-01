@@ -1,0 +1,116 @@
+{
+ "id": "zootopia__medianas__o",
+ "slug": "zootopia",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "24ed05dcc92cfc9b29ac12ec6bd1c9119fefdca70e0e87ebd9fdcb696187ec84",
+ "entrada_sha256": "453850929731afa9acbd31513080835cf8c68405d956ecc01cd844c5440670e7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Alegoria racial problemática",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews apontam que usar animais carnívoros como metáfora de minorias raciais não funciona, pois cria diferenças biológicas reais que enfraquecem a mensagem antirracista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que usar animais carnívoros como metáfora de minorias raciais não funciona, pois cria diferenças biológicas reais que enfraquecem a mensagem antirracista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem política pesada e pouco sutil",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "O grupo considera que o filme repete suas lições morais de forma óbvia e forçada, tratando temas como racismo e convivência de maneira superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à visão policial e à copaganda",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews questionam a abordagem de explorar preconceito sob a ótica de uma policial, classificando o filme como propaganda policial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews questionam a abordagem de explorar preconceito sob a ótica de uma policial, classificando o filme como propaganda policial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão e reviravolta pouco convincentes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A reviravolta do antagonista é vista como forçada e incoerente com o restante da história, enfraquecendo o mistério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e elenco de dublagem elogiados",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A qualidade técnica da animação, o elenco de voz e os detalhes visuais são destacados como pontos fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e referências culturais",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As piadas e as referências a outras obras são citadas como o que torna a experiência divertida, mesmo para quem vê ressalvas no conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre diversão técnica e ressalvas temáticas: este grupo reconhece a qualidade da animação e do elenco, mas critica a alegoria racial mal construída, a mensagem pouco sutil e a abordagem policial. Para estas reviews, o filme diverte, porém deixa a sensação de potencial desperdiçado.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "24ed05dcc92cfc9b29ac12ec6bd1c9119fefdca70e0e87ebd9fdcb696187ec84",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Alegoria racial problemática\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Várias reviews apontam que usar animais carnívoros como metáfora de minorias raciais não funciona, pois cria diferenças biológicas reais que enfraquecem a mensagem antirracista.\"},{\"tema\":\"Mensagem política pesada e pouco sutil\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O grupo considera que o filme repete suas lições morais de forma óbvia e forçada, tratando temas como racismo e convivência de maneira superficial.\"},{\"tema\":\"Crítica à visão policial e à copaganda\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Algumas reviews questionam a abordagem de explorar preconceito sob a ótica de uma policial, classificando o filme como propaganda policial.\"},{\"tema\":\"Vilão e reviravolta pouco convincentes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A reviravolta do antagonista é vista como forçada e incoerente com o restante da história, enfraquecendo o mistério.\"},{\"tema\":\"Animação e elenco de dublagem elogiados\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A qualidade técnica da animação, o elenco de voz e os detalhes visuais são destacados como pontos fortes do filme.\"},{\"tema\":\"Humor e referências culturais\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As piadas e as referências a outras obras são citadas como o que torna a experiência divertida, mesmo para quem vê ressalvas no conjunto.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre diversão técnica e ressalvas temáticas: este grupo reconhece a qualidade da animação e do elenco, mas critica a alegoria racial mal construída, a mensagem pouco sutil e a abordagem policial. Para estas reviews, o filme diverte, porém deixa a sensação de potencial desperdiçado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3715,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:27:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

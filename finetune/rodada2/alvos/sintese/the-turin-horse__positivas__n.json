@@ -1,0 +1,116 @@
+{
+ "id": "the-turin-horse__positivas__n",
+ "slug": "the-turin-horse",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "a5fde8c53227e97f758774f6346140e7eb5865fea6f8ccb74cb7912f552bd017",
+ "entrada_sha256": "2a640a72e603115dd12189a93ffa6a4204d49ef6ce3e7aaaf682a960f6dcbd48",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:30:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e hipnótico",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o ritmo arrastado como um recurso que prende a atenção em vez de entediar, criando uma sensação hipnótica de ciclo repetitivo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem o ritmo arrastado como um recurso que prende a atenção em vez de entediar, criando uma sensação hipnótica de ciclo repetitivo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e niilista",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca o clima de desolação e vazio existencial, com uma sensação de fatalidade que domina toda a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia em preto e branco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A imagem monocromática é elogiada pela beleza e pela capacidade de reforçar o cenário árido e minimalista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som do vento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música constante e o som ininterrupto da ventania são apontados como elementos que amplificam a tensão e o desconforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Existencialismo e referências a Nietzsche",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relacionam o filme a questões filosóficas sobre o sentido da vida e à figura de Nietzsche, tratando a obra como reflexão sobre o vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relacionam o filme a questões filosóficas sobre o sentido da vida e à figura de Nietzsche, tratando a obra como reflexão sobre o vazio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Rotina e repetição",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A repetição dos afazeres cotidianos é vista como recurso central, comparada a um ciclo que estrutura a experiência do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o ritmo lento e a atmosfera niilista como os pontos mais marcantes, elogiando a fotografia e o som como reforços dessa experiência imersiva. Este grupo valoriza a abordagem contemplativa e existencial, ainda que reconheça o caráter exigente e desconfortável da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a5fde8c53227e97f758774f6346140e7eb5865fea6f8ccb74cb7912f552bd017",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Ritmo lento e hipnótico\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem o ritmo arrastado como um recurso que prende a atenção em vez de entediar, criando uma sensação hipnótica de ciclo repetitivo.\"},{\"tema\":\"Atmosfera sombria e niilista\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca o clima de desolação e vazio existencial, com uma sensação de fatalidade que domina toda a experiência.\"},{\"tema\":\"Fotografia em preto e branco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A imagem monocromática é elogiada pela beleza e pela capacidade de reforçar o cenário árido e minimalista.\"},{\"tema\":\"Trilha sonora e som do vento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música constante e o som ininterrupto da ventania são apontados como elementos que amplificam a tensão e o desconforto.\"},{\"tema\":\"Existencialismo e referências a Nietzsche\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relacionam o filme a questões filosóficas sobre o sentido da vida e à figura de Nietzsche, tratando a obra como reflexão sobre o vazio.\"},{\"tema\":\"Rotina e repetição\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A repetição dos afazeres cotidianos é vista como recurso central, comparada a um ciclo que estrutura a experiência do espectador.\"}],\"observacao_geral\":\"As reviews positivas destacam o ritmo lento e a atmosfera niilista como os pontos mais marcantes, elogiando a fotografia e o som como reforços dessa experiência imersiva. Este grupo valoriza a abordagem contemplativa e existencial, ainda que reconheça o caráter exigente e desconfortável da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8484,
+    "completion_tokens": 543
+   },
+   "ts": "2027-01-01T09:30:09+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

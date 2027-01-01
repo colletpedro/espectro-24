@@ -1,0 +1,116 @@
+{
+ "id": "tenet__negativas__o",
+ "slug": "tenet",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8f698b9f9b96b9fde01aaf76fa1cab2734b23183120e8de08cfdc27bd32b9951",
+ "entrada_sha256": "60992ac738ad08715687e2c179659ebf5d637930752b6b5fb4c3ec70f9d350dc",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/tenet__negativas.json",
+ "origem_sha256": "76dc89ba58eb92b967d498b3ba4a2133405096eb8fa4e495d255cd01e046c5e2",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro confuso e convoluto",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Reviews descrevem a trama como confusa e difícil de acompanhar, sentindo que o filme exige atenção excessiva sem recompensar a compreensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a trama como confusa e difícil de acompanhar, sentindo que o filme exige atenção excessiva sem recompensar a compreensão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens sem profundidade emocional",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Pessoas criticam a falta de carisma e emoção nos personagens, que parecem existir apenas para avançar a trama em vez de despertar envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas criticam a falta de carisma e emoção nos personagens, que parecem existir apenas para avançar a trama em vez de despertar envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo acelerado e exaustivo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O ritmo é descrito como frenético e cansativo, com cenas que se sucedem rápido demais sem dar tempo para o espectador absorver o que acontece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mixagem de som problemática",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A mixagem de áudio é criticada por deixar os diálogos inaudíveis em certos momentos enquanto a trilha sonora soa alta demais, gerando desconforto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A mixagem de áudio é criticada por deixar os diálogos inaudíveis em vários momentos enquanto a trilha sonora soa alta demais, gerando desconforto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "diálogos expositivos e sem inspiração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "As falas são vistas como meras explicações da mecânica do filme, soando artificiais e sem vida em vez de naturais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "execução aquém do conceito",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Pessoas reconhecem uma premissa interessante, mas consideram que ela é desperdiçada por uma execução fraca e pouco envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas reconhecem uma premissa interessante, mas consideram que ela é desperdiçada por uma execução fraca e pouco envolvente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a confusão do roteiro, a falta de profundidade dos personagens e problemas de ritmo e som. Para estas pessoas, o potencial da premissa não se converte em uma experiência envolvente ou emocionalmente significativa.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "8f698b9f9b96b9fde01aaf76fa1cab2734b23183120e8de08cfdc27bd32b9951",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\"bucket\":\"> negativas\",\"temas\":[{\"tema\":\"roteiro confuso e convoluto\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Diversas reviews descrevem a trama como confusa e difícil de acompanhar, sentindo que o filme exige atenção excessiva sem recompensar a compreensão.\"},{\"tema\":\"personagens sem profundidade emocional\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Várias pessoas criticam a falta de carisma e emoção nos personagens, que parecem existir apenas para avançar a trama em vez de despertar envolvimento.\"},{\"tema\":\"ritmo acelerado e exaustivo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O ritmo é descrito como frenético e cansativo, com cenas que se sucedem rápido demais sem dar tempo para o espectador absorver o que acontece.\"},{\"tema\":\"mixagem de som problemática\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A mixagem de áudio é criticada por deixar os diálogos inaudíveis em vários momentos enquanto a trilha sonora soa alta demais, gerando desconforto.\"},{\"tema\":\"diálogos expositivos e sem inspiração\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"As falas são vistas como meras explicações da mecânica do filme, soando artificiais e sem vida em vez de naturais.\"},{\"tema\":\"execução aquém do conceito\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Várias pessoas reconhecem uma premissa interessante, mas consideram que ela é desperdiçada por uma execução fraca e pouco envolvente.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a confusão do roteiro, a falta de profundidade dos personagens e problemas de ritmo e som. Para estas pessoas, o potencial da premissa não se converte em uma experiência envolvente ou emocionalmente significativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5251,
+    "completion_tokens": 548
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

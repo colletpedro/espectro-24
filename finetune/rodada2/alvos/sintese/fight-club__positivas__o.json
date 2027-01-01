@@ -1,0 +1,49 @@
+{
+ "id": "fight-club__positivas__o",
+ "slug": "fight-club",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cf8cf9a84f161d6642d6cd21233e04d47c3d082e9ce4ead7eb339f855a8ee755",
+ "entrada_sha256": "2b286969de1ab24e63e4d45e1391c29d987c495096c6f920a364bf29fc8d5c2c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:39+00:00",
+ "estado": "sem_alvo",
+ "erros_anteriores": [],
+ "motivo": "resposta_quebrada",
+ "detalhe": "resposta quebrada duas vezes: menos de 6 temas",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "cf8cf9a84f161d6642d6cd21233e04d47c3d082e9ce4ead7eb339f855a8ee755",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6089,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:19:41+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "cf8cf9a84f161d6642d6cd21233e04d47c3d082e9ce4ead7eb339f855a8ee755",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"Clube da Luta\",\"mencoes_aproximadas\":0,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\".\"}],\"observacao_geral\":\".\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6089,
+    "completion_tokens": 60
+   },
+   "ts": "2027-01-01T09:19:44+00:00",
+   "recusada": "menos de 6 temas"
+  }
+ ],
+ "n_chamadas": 2
+}

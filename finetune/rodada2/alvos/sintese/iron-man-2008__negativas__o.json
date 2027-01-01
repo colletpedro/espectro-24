@@ -1,0 +1,116 @@
+{
+ "id": "iron-man-2008__negativas__o",
+ "slug": "iron-man-2008",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4aeb603093665e19d9e914b7d76d415215421127d16a4896faf5afc4e3f69d49",
+ "entrada_sha256": "fb2d54eaa9cd402f3cca69b2596dd9a47e5eaaab87329a7736f7ae9f5b193091",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Propaganda militarista e imperialismo dos EUA",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "As reviews descrevem o filme como peça de propaganda das forças armadas americanas, que celebra um herói bilionário e trata a indústria bélica dos EUA como heroica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao arco de redenção de Tony Stark",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Reviews consideram a mudança de postura do protagonista rasa e pouco convincente, já que ele só se incomoda com o próprio negócio quando é afetado pessoalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews consideram a mudança de postura do protagonista rasa e pouco convincente, já que ele só se incomoda com o próprio negócio quando é afetado pessoalmente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Esteriotipação e racismo contra povos do Oriente Médio",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "O grupo aponta que o filme retrata povos e culturas de forma caricata e unificada, associando os personagens não americanos a terroristas e vilões genéricos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Misoginia e tratamento das personagens femininas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "As reviews criticam o modo como as mulheres são retratadas, servindo apenas como interesse romântico ou como alvo de assédio do protagonista, sem dignidade própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e roteiro previsível",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Espectadores do grupo descrevem a narrativa como entediante e sem rumo, com pouca ação, diálogos confusos e um desfecho fácil de prever.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo descreve a narrativa como entediante e sem rumo, com pouca ação, diálogos confusos e um desfecho fácil de prever.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao legado do MCU e à cultura de franquias",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Reviews tratam este filme como marco inicial de um modelo de entretenimento repetitivo e culturalmente empobrecedor que se espalhou por Hollywood.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews tratam este filme como marco inicial de um modelo de entretenimento repetitivo e culturalmente empobrecedor que se espalhou por Hollywood.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se em acusações de propaganda militar, estereótipos racistas e misoginia, além de rejeitarem abertamente o arco de redenção do protagonista. Este recorte também critica o roteiro arrastado e vê o filme como símbolo do que consideram o pior legado das grandes franquias de super-heróis.",
+  "n_validas": 37,
+  "n_analisadas": 37,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "4aeb603093665e19d9e914b7d76d415215421127d16a4896faf5afc4e3f69d49",
+   "texto": "{\"bucket\":\">negativas\",\"temas\":[{\"tema\":\"Propaganda militarista e imperialismo dos EUA\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As reviews descrevem o filme como peça de propaganda das forças armadas americanas, que celebra um herói bilionário e trata a indústria bélica dos EUA como heroica.\"},{\"tema\":\"Crítica ao arco de redenção de Tony Stark\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Várias reviews consideram a mudança de postura do protagonista rasa e pouco convincente, já que ele só se incomoda com o próprio negócio quando é afetado pessoalmente.\"},{\"tema\":\"Esteriotipação e racismo contra povos do Oriente Médio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"O grupo aponta que o filme retrata povos e culturas de forma caricata e unificada, associando os personagens não americanos a terroristas e vilões genéricos.\"},{\"tema\":\"Misoginia e tratamento das personagens femininas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As reviews criticam o modo como as mulheres são retratadas, servindo apenas como interesse romântico ou como alvo de assédio do protagonista, sem dignidade própria.\"},{\"tema\":\"Ritmo arrastado e roteiro previsível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Parte do grupo descreve a narrativa como entediante e sem rumo, com pouca ação, diálogos confusos e um desfecho fácil de prever.\"},{\"tema\":\"Crítica ao legado do MCU e à cultura de franquias\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Algumas reviews tratam este filme como marco inicial de um modelo de entretenimento repetitivo e culturalmente empobrecedor que se espalhou por Hollywood.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se em acusações de propaganda militar, estereótipos racistas e misoginia, além de rejeitarem abertamente o arco de redenção do protagonista. Este recorte também critica o roteiro arrastado e vê o filme como símbolo do que consideram o pior legado das grandes franquias de super-heróis.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6939,
+    "completion_tokens": 629
+   },
+   "ts": "2027-01-01T09:21:07+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

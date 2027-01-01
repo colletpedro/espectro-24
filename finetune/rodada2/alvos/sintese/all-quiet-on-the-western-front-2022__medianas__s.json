@@ -1,0 +1,146 @@
+{
+ "id": "all-quiet-on-the-western-front-2022__medianas__s",
+ "slug": "all-quiet-on-the-western-front-2022",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "2f892567c0cfb0a4349a9fa9668ecd136422bc60f6a1517eb3fd25e614efeb12",
+ "entrada_sha256": "8ece30872aa9f23a72c23ff2db66f35d37c7d5905771f178294106ce9ba75355",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de conexão emocional com personagens e história",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas relatam dificuldade em criar vínculo afetivo com os personagens e com o enredo, descrevendo a experiência como distante e pouco envolvente apesar dos méritos técnicos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à fotografia, som e qualidade técnica",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a força das imagens, o trabalho de câmera e a trilha sonora, reconhecendo um acabamento técnico cuidadoso mesmo quando a experiência geral não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam um ritmo lento e uma duração excessiva, mencionando trechos que se estendem sem necessidade e dificultam a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com o livro e adaptações anteriores",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que a adaptação deixa de lado temas centrais da obra original e perde força diante de versões anteriores, tratando a mensagem do material de base de forma simplificada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à mensagem anti-guerra vista como óbvia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas avaliam que a denúncia da guerra soa repetitiva e previsível, sem acrescentar reflexão nova ao que já se conhece sobre o tema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trama política em paralelo desvia o foco",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a subtrama das negociações e dos comandantes, vista como desvio que retira tempo e tensão da experiência dos soldados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente cuidadoso, mas que não consegue envolver emocionalmente parte do público. Este grupo destaca ritmo lento, personagens pouco desenvolvidos e uma mensagem anti-guerra percebida como óbvia, além de comparações desfavoráveis com o livro e adaptações anteriores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2f892567c0cfb0a4349a9fa9668ecd136422bc60f6a1517eb3fd25e614efeb12",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7117,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:27:31+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2f892567c0cfb0a4349a9fa9668ecd136422bc60f6a1517eb3fd25e614efeb12",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Falta de conexão emocional com personagens e história\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam dificuldade em se apegar aos protagonistas, descrevendo os personagens como rasos e a experiência como emocionalmente distante, apesar do espetáculo visual.\"},{\"tema\":\"Fidelidade ao livro e perda da mensagem original\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a adaptação por cortar passagens centrais do romance e por diluir a mensagem original em favor de escolhas narrativas consideradas menos sutis.\"},{\"tema\":\"Fotografia, som e aspectos técnicos elogiados\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas ressalvas, as reviews medianas reconhecem a qualidade da imagem, da trilha sonora e da direção, com destaque para sequências de batalha bem realizadas.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam que o filme se estende demais e alterna momentos de ação com longos trechos que favorecem a dispersão do espectador.\"},{\"tema\":\"Trama política paralela como distração\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A subtrama das negociações e dos comandantes é vista por parte do grupo como algo que desvia o foco da experiência dos soldados e enfraquece o impacto pretendido.\"},{\"tema\":\"Sensação de obra genérica ou pouco original\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews consideram o resultado apenas mais um filme de guerra competente, sem trazer reflexões novas sobre o conflito ou sobre a condição dos combatentes.\"}],\"observacao_geral\":\"As reviews medianas reconhecem o apuro técnico e o retrato brutal da guerra, mas destacam distanciamento emocional, ritmo irregular e prejuízo em relação ao material original. Este grupo enxerga a obra como bem executada porém pouco envolvente, sem despertar o impacto que esperava.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7117,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:27:36+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "2f892567c0cfb0a4349a9fa9668ecd136422bc60f6a1517eb3fd25e614efeb12",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Falta de conexão emocional com personagens e história\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas relatam dificuldade em criar vínculo afetivo com os personagens e com o enredo, descrevendo a experiência como distante e pouco envolvente apesar dos méritos técnicos.\"},{\"tema\":\"Elogio à fotografia, som e qualidade técnica\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca a força das imagens, o trabalho de câmera e a trilha sonora, reconhecendo um acabamento técnico cuidadoso mesmo quando a experiência geral não convence.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam um ritmo lento e uma duração excessiva, mencionando trechos que se estendem sem necessidade e dificultam a atenção.\"},{\"tema\":\"Comparação desfavorável com o livro e adaptações anteriores\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que a adaptação deixa de lado temas centrais da obra original e perde força diante de versões anteriores, tratando a mensagem do material de base de forma simplificada.\"},{\"tema\":\"Crítica à mensagem anti-guerra vista como óbvia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas avaliam que a denúncia da guerra soa repetitiva e previsível, sem acrescentar reflexão nova ao que já se conhece sobre o tema.\"},{\"tema\":\"Trama política em paralelo desvia o foco\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a subtrama das negociações e dos comandantes, vista como desvio que retira tempo e tensão da experiência dos soldados.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente cuidadoso, mas que não consegue envolver emocionalmente parte do público. Este grupo destaca ritmo lento, personagens pouco desenvolvidos e uma mensagem anti-guerra percebida como óbvia, além de comparações desfavoráveis com o livro e adaptações anteriores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7244,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:27:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

@@ -1,0 +1,116 @@
+{
+ "id": "hard-to-be-a-god__positivas__o",
+ "slug": "hard-to-be-a-god",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b2fc24bb41bb23808d02d68fe43da5410ca19d4021b928f9977b7cf4019f9174",
+ "entrada_sha256": "516421495d7ff8c87f18172c6f034fdc058197666a9566f1ef7fa08357064940",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mundo imersivo e sujo",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a capacidade do filme de submergir o espectador em um mundo medieval de lama, imundície e decadência, a ponto de sentir o desconforto físico do ambiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a ousadia da câmera em estilo documental, os enquadramentos claustrofóbicos e o trabalho visual que desafia as convenções do cinema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a ousadia da câmera em estilo documental, os enquadramentos claustrofóbicos e o trabalho visual que desafia as convenções do cinema.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa confusa e de difícil acompanhamento",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que a trama é fragmentada e pouco explicada, exigindo paciência ou pesquisa prévia para ser minimamente compreendida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Design de produção e figurinos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O cuidado extremo com cenários, objetos e caracterização é apontado como um dos pontos mais impressionantes, criando uma sensação de autenticidade quase palpável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e longa duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que as quase três horas de projeção e a ausência de uma progressão narrativa clara tornam a experiência cansativa, embora recompensadora para quem persiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que as quase três horas de projeção e a ausência de uma progressão narrativa clara tornam a experiência cansativa, embora recompensadora para quem persiste.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Leonid Yarmolnik",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é elogiada por sua intensidade e estranheza, contribuindo para a sensação de imersão e de deterioração do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força sensorial e visual do filme, elogiando a construção de um mundo imersivo e repulsivo, a fotografia ousada e o design de produção impressionante, ainda que muitas apontem dificuldade em acompanhar a narrativa e o ritmo arrastado. Este grupo trata a obra como uma experiência marcante e única, mesmo quando desconfortável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "b2fc24bb41bb23808d02d68fe43da5410ca19d4021b928f9977b7cf4019f9174",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Mundo imersivo e sujo\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a capacidade do filme de submergir o espectador em um mundo medieval de lama, imundície e decadência, a ponto de sentir o desconforto físico do ambiente.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews elogiam a ousadia da câmera em estilo documental, os enquadramentos claustrofóbicos e o trabalho visual que desafia as convenções do cinema.\"},{\"tema\":\"Design de produção e figurinos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O cuidado extremo com cenários, objetos e caracterização é apontado como um dos pontos mais impressionantes, criando uma sensação de autenticidade quase palpável.\"},{\"tema\":\"Narrativa confusa e de difícil acompanhamento\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam que a trama é fragmentada e pouco explicada, exigindo paciência ou pesquisa prévia para ser minimamente compreendida.\"},{\"tema\":\"Ritmo lento e longa duração\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que as quase três horas de projeção e a ausência de uma progressão narrativa clara tornam a experiência cansativa, embora recompensadora para quem persiste.\"},{\"tema\":\"Atuação de Leonid Yarmolnik\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é elogiada por sua intensidade e estranheza, contribuindo para a sensação de imersão e de deterioração do personagem.\"}],\"observacao_geral\":\"As reviews positivas destacam a força sensorial e visual do filme, elogiando a construção de um mundo imersivo e repulsivo, a fotografia ousada e o design de produção impressionante, ainda que muitas apontem dificuldade em acompanhar a narrativa e o ritmo arrastado. Este grupo trata a obra como uma experiência marcante e única, mesmo quando desconfortável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9571,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:20:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "pearl-2022__positivas__o",
+ "slug": "pearl-2022",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8a5cb36a76cd269e4a15c600b24dfa19bd10cca434b89a82a1be47799d5734e8",
+ "entrada_sha256": "0cb5677dbccf7f372a3c94102d0b57736635de9de019b33ba7720e1bd87b33fd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:09+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Mia Goth",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a atuação de Mia Goth como o grande pilar do filme, elogiando a intensidade emocional que ela imprime à personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a atuação de Mia Goth como o grande pilar do filme, elogiando a intensidade emocional que ela imprime à personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Monólogo final",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O longo monólogo é citado como um dos pontos mais marcantes, descrito como devastador e capaz de criar forte conexão emocional com a plateia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O longo monólogo é frequentemente citado como um dos pontos mais marcantes, descrito como devastador e capaz de criar forte conexão emocional com a plateia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética e fotografia",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estética nostálgica, com cores vibrantes e referências ao cinema clássico, é apontada como um dos grandes acertos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estudo de personagem e descida à loucura",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga o filme como um estudo psicológico sobre obsessão e deterioração mental, valorizando a forma gradual como a personagem é construída.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconforto e tensão",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a atmosfera opressiva e o desconforto crescente, vistos como qualidades que tornam a experiência intensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e créditos",
+    "mencoes_aproximadas": 0,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os créditos finais, com um sorriso prolongado sobre uma música leve, são mencionados como um encerramento marcante e coerente com a proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo concentram-se na atuação de Mia Goth, na estética cuidadosamente construída e no tom psicológico e perturbador do filme. Este recorte valoriza a construção da personagem e a experiência sensorial, sem representar a recepção geral da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8a5cb36a76cd269e4a15c600b24dfa19bd10cca434b89a82a1be47799d5734e8",
+   "texto": "{\"bucket\":\",positivas\",\"temas\":[{\"tema\":\"Atuação de Mia Goth\",\"mencoes_aproximadas\":\",26\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a atuação de Mia Goth como o grande pilar do filme, elogiando a intensidade emocional que ela imprime à personagem.\"},{\"tema\":\"Monólogo final\",\"mencoes_aproximadas\":\",13\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longo monólogo é frequentemente citado como um dos pontos mais marcantes, descrito como devastador e capaz de criar forte conexão emocional com a plateia.\"},{\"tema\":\"Estética e fotografia\",\"mencoes_aproximadas\":\",12\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estética nostálgica, com cores vibrantes e referências ao cinema clássico, é apontada como um dos grandes acertos do filme.\"},{\"tema\":\"Estudo de personagem e descida à loucura\",\"mencoes_aproximadas\":\",11\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga o filme como um estudo psicológico sobre obsessão e deterioração mental, valorizando a forma gradual como a personagem é construída.\"},{\"tema\":\"Desconforto e tensão\",\"mencoes_aproximadas\":\",9\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a atmosfera opressiva e o desconforto crescente, vistos como qualidades que tornam a experiência intensa.\"},{\"tema\":\"Final e créditos\",\"mencoes_aproximadas\":\",7\",\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os créditos finais, com um sorriso prolongado sobre uma música leve, são mencionados como um encerramento marcante e coerente com a proposta.\"}],\"observacao_geral\":\"As reviews positivas deste grupo concentram-se na atuação de Mia Goth, na estética cuidadosamente construída e no tom psicológico e perturbador do filme. Este recorte valoriza a construção da personagem e a experiência sensorial, sem representar a recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5161,
+    "completion_tokens": 539
+   },
+   "ts": "2027-01-01T09:23:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

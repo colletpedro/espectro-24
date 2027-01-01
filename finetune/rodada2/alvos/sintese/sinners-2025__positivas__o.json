@@ -1,0 +1,116 @@
+{
+ "id": "sinners-2025__positivas__o",
+ "slug": "sinners-2025",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "68f5207faa59c85a61328ea08873ff213c5d5098f90c3dc151a600b478e04360",
+ "entrada_sha256": "1577a015f522b3181f54c8f939378567cf14988d69bc4a21a5a6fcb2d5f9e6a0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:57+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Trilha sonora e música",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas enaltecem a trilha sonora, considerada um dos pontos altos do filme, com destaque para o blues e para a forma como a música conduz a narrativa e as emoções.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas enaltecem a trilha sonora, considerada um dos pontos altos do filme, com destaque para o blues e para a forma como a música conduz a narrativa e as emoções.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Michael B. Jordan",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ator é muito elogiado por este grupo, inclusive pela interpretação de dois personagens distintos sem que isso soe como artifício.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre racismo e cultura negra",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a forma como o filme aborda a segregação, a herança cultural negra e a apropriação cultural, vistas como o cerne da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e a construção visual do ambiente são descritas como belíssimas e imersivas, com elogios à atmosfera opressiva e ao figurino.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vampiros e mitologia do terror",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo valorizam a abordagem do horror e das regras tradicionais dos vampiros, tratadas como criativas e eficazes dentro do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo valoriza a abordagem do horror e das regras tradicionais dos vampiros, tratadas como criativas e eficazes dentro do gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o início é mais lento e que a segunda metade acelera, com críticas pontuais à previsibilidade e a momentos que se alongam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o início é mais lento e que a segunda metade acelera, com críticas pontuais à previsibilidade e a momentos que se alongam.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a trilha sonora, a atuação de Michael B. Jordan e a mensagem cultural e racial do filme. Este grupo também elogia a fotografia e a atmosfera, embora aponte ressalvas pontuais sobre ritmo e previsibilidade.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "68f5207faa59c85a61328ea08873ff213c5d5098f90c3dc151a600b478e04360",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Trilha sonora e música\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas enaltecem a trilha sonora, considerada um dos pontos altos do filme, com destaque para o blues e para a forma como a música conduz a narrativa e as emoções.\"},{\"tema\":\"Atuação de Michael B. Jordan\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ator é muito elogiado por este grupo, inclusive pela interpretação de dois personagens distintos sem que isso soe como artifício.\"},{\"tema\":\"Mensagem sobre racismo e cultura negra\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a forma como o filme aborda a segregação, a herança cultural negra e a apropriação cultural, vistas como o cerne da obra.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a construção visual do ambiente são descritas como belíssimas e imersivas, com elogios à atmosfera opressiva e ao figurino.\"},{\"tema\":\"Vampiros e mitologia do terror\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza a abordagem do horror e das regras tradicionais dos vampiros, tratadas como criativas e eficazes dentro do gênero.\"},{\"tema\":\"Ritmo e desenvolvimento da trama\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o início é mais lento e que a segunda metade acelera, com críticas pontuais à previsibilidade e a momentos que se alongam.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a trilha sonora, a atuação de Michael B. Jordan e a mensagem cultural e racial do filme. Este grupo também elogia a fotografia e a atmosfera, embora aponte ressalvas pontuais sobre ritmo e previsibilidade.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5256,
+    "completion_tokens": 563
+   },
+   "ts": "2027-01-01T09:16:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

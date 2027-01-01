@@ -1,0 +1,116 @@
+{
+ "id": "the-departed__medianas__o",
+ "slug": "the-departed",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b34defd46b1b0713f5c4f28bd754d2a87e02eee3ca9c707e999df17a16f36112",
+ "entrada_sha256": "db9dc1145dfeec70072988928d1512c9ead8e1e24a06b8d4822e7eef3b466c10",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ressalvas ao desfecho",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam insatisfação com o desfecho, considerado forçado, anticlimático ou pouco convincente na forma como resolve a tensão acumulada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam insatisfação com o desfecho, considerado forçado, anticlimático ou pouco convincente na forma como resolve a tensão acumulada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações irregulares",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo elogiam o elenco, mas critica o exagero de certos intérpretes e considera a atuação de certos protagonistas abaixo do esperado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo elogia o elenco, mas critica o exagero de alguns intérpretes e considera a atuação de certos protagonistas abaixo do esperado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "edição e montagem",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A montagem é vista como confusa por espectadores, com cortes acelerados e saltos temporais que dificultam o acompanhamento da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A montagem é vista como confusa por muitos, com cortes acelerados e saltos temporais que dificultam o acompanhamento da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e falta de envolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews relatam dificuldade em se engajar, achando o filme longo e demorado para encontrar seu ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das reviews relata dificuldade em se engajar, achando o filme longo e demorado para encontrar seu ritmo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora deslocada",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é descrita como mal encaixada nas cenas, com entradas abruptas que soam estranhas ou desconexas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "sensação de obra superestimada",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas consideram o prestígio do filme exagerado, classificando-o como uma produção mediana que não corresponde à fama que carrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram o prestígio do filme exagerado, classificando-o como uma produção mediana que não corresponde à fama que carrega.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme que desperta interesse pelo elenco e pela premissa, mas que decepciona na execução: edição confusa, ritmo arrastado e um desfecho considerado pouco convincente dividem este grupo. Este recorte destaca sobretudo ressalvas à montagem, às atuações e à forma como a história se resolve.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b34defd46b1b0713f5c4f28bd754d2a87e02eee3ca9c707e999df17a16f36112",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"ressalvas ao desfecho\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam insatisfação com o desfecho, considerado forçado, anticlimático ou pouco convincente na forma como resolve a tensão acumulada.\"},{\"tema\":\"atuações irregulares\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo elogia o elenco, mas critica o exagero de alguns intérpretes e considera a atuação de certos protagonistas abaixo do esperado.\"},{\"tema\":\"edição e montagem\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem é vista como confusa por muitos, com cortes acelerados e saltos temporais que dificultam o acompanhamento da história.\"},{\"tema\":\"ritmo arrastado e falta de envolvimento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das reviews relata dificuldade em se engajar, achando o filme longo e demorado para encontrar seu ritmo.\"},{\"tema\":\"trilha sonora deslocada\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é descrita como mal encaixada nas cenas, com entradas abruptas que soam estranhas ou desconexas.\"},{\"tema\":\"sensação de obra superestimada\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas consideram o prestígio do filme exagerado, classificando-o como uma produção mediana que não corresponde à fama que carrega.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme que desperta interesse pelo elenco e pela premissa, mas que decepciona na execução: edição confusa, ritmo arrastado e um desfecho considerado pouco convincente dividem este grupo. Este recorte destaca sobretudo ressalvas à montagem, às atuações e à forma como a história se resolve.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5916,
+    "completion_tokens": 553
+   },
+   "ts": "2027-01-01T09:25:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

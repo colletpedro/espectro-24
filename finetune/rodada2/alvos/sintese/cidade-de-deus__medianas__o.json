@@ -1,0 +1,131 @@
+{
+ "id": "cidade-de-deus__medianas__o",
+ "slug": "cidade-de-deus",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "52fbe70e0e391f9d369fb325736f6d69921778c555afaaf9abfde713112184f9",
+ "entrada_sha256": "36ca02edfb274534aea1213ba8f463257d21df4880e57b712e2cf00f4b3e5e3c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "excesso de violência",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram que a brutalidade é mostrada em quantidade excessiva e de forma repetitiva, chegando a banalizar o impacto das mortes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que a brutalidade é mostrada em quantidade excessiva e de forma repetitiva, chegando a banalizar o impacto das mortes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estilo visual e técnica",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a fotografia, a montagem e os planos elaborados, mas reviews sentem que o virtuosismo técnico se sobrepõe ao conteúdo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo elogia a fotografia, a montagem e os planos elaborados, mas parte das reviews sente que o virtuosismo técnico se sobrepõe ao conteúdo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo e duração",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas divergem sobre o ritmo: reviews acham a narrativa arrastada e longa demais, outras destacam a energia acelerada da edição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas divergem sobre o ritmo: algumas acham a narrativa arrastada e longa demais, outras destacam a energia acelerada da edição.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "narrativa fragmentada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estrutura episódica e os saltos temporais são apontados como difíceis de acompanhar, com personagens e fios narrativos que nem sempre se conectam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A estrutura episódica e os saltos temporais são apontados como difíceis de acompanhar, com muitos personagens e fios narrativos que nem sempre se conectam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "distanciamento emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Boa parte deste grupo relata não ter criado vínculo com os personagens, achando o protagonista apagado ou a história pouco envolvente apesar da competência técnica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "retrato social e realismo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem a força do retrato da pobreza e da falta de oportunidades, mas reviews questionam se a abordagem é profunda ou apenas superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas reconhecem a força do retrato da pobreza e da falta de oportunidades, mas algumas questionam se a abordagem é profunda ou apenas superficial.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a qualidade técnica e o retrato social do filme, mas apontam excesso de violência, ritmo arrastado e dificuldade de conexão emocional com os personagens. Este grupo destaca uma tensão entre o virtuosismo estilístico e a sensação de que falta substância por trás da superfície.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "52fbe70e0e391f9d369fb325736f6d69921778c555afaaf9abfde713112184f9",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"excesso de violência\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que a brutalidade é mostrada em quantidade excessiva e de forma repetitiva, chegando a banalizar o impacto das mortes.\"},{\"tema\":\"estilo visual e técnica\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a fotografia, a montagem e os planos elaborados, mas parte das reviews sente que o virtuosismo técnico se sobrepõe ao conteúdo.\"},{\"tema\":\"ritmo e duração\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas divergem sobre o ritmo: algumas acham a narrativa arrastada e longa demais, outras destacam a energia acelerada da edição.\"},{\"tema\":\"narrativa fragmentada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estrutura episódica e os saltos temporais são apontados como difíceis de acompanhar, com muitos personagens e fios narrativos que nem sempre se conectam.\"},{\"tema\":\"distanciamento emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte deste grupo relata não ter criado vínculo com os personagens, achando o protagonista apagado ou a história pouco envolvente apesar da competência técnica.\"},{\"tema\":\"retrato social e realismo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a força do retrato da pobreza e da falta de oportunidades, mas algumas questionam se a abordagem é profunda ou apenas superficial.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a qualidade técnica e o retrato social do filme, mas apontam excesso de violência, ritmo arrastado e dificuldade de conexão emocional com os personagens. Este grupo destaca uma tensão entre o virtuosismo estilístico e a sensação de que falta substância por trás da superfície.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8137,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:18:08+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "52fbe70e0e391f9d369fb325736f6d69921778c555afaaf9abfde713112184f9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"violência excessiva e repetitiva\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra retrata um ciclo interminável de brutalidade, com um número muito grande de mortes, e essa repetição acaba cansando ou anestesiando o espectador.\"},{\"tema\":\"técnica e estilo visual marcantes\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme chama atenção pela fotografia, pela montagem ágil e pelas transições elaboradas, mas esse excesso de estilo divide opiniões sobre sua real função.\"},{\"tema\":\"roteiro episódico e ritmo arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa em capítulos e o grande número de personagens tornam a trama fragmentada, e a duração parece longa demais para o que a história oferece.\"},{\"tema\":\"frieza e falta de conexão com personagens\",\"mencoes_aproximadas\":9,\"n_reviews_parafraseadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O espectador sente dificuldade de se envolver com os personagens, já que a maioria parece distante ou pouco desenvolvida emocionalmente.\"},{\"tema\":\"retrato social e autenticidade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O uso de atores não profissionais e a ambientação na favela conferem um tom realista e educativo, ainda que o filme seja visto por alguns como superficial nesse aspecto.\"},{\"tema\":\"expectativa frustrada e supervalorização\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é considerada boa, mas não corresponde ao prestígio que recebe, deixando a impressão de estar acima do que realmente entrega.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento técnico do filme, mas destacam reservas quanto ao excesso de violência, à narrativa fragmentada e à dificuldade de conexão emocional com os personagens. Este grupo enxerga uma obra bem realizada, porém aquém da reputação que a cerca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8264,
+    "completion_tokens": 567
+   },
+   "ts": "2027-01-01T09:18:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

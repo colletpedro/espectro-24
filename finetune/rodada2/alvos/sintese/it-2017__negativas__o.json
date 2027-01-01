@@ -1,0 +1,116 @@
+{
+ "id": "it-2017__negativas__o",
+ "slug": "it-2017",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1760342e8de0c5834bbd7e6c631fa000642e06ff49391823ce6a73bde6360310",
+ "entrada_sha256": "77441a394d9d06c241be0a57f6c7475fd04062ed81436487cab5399ad8a8a0a7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de terror / sustos previsíveis",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews reclamam que o filme não assusta, com jumpscares previsíveis e uma atmosfera que não gera tensão real, apostando mais em humor do que em medo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme não assusta, com jumpscares previsíveis e uma atmosfera que não gera tensão real, apostando mais em humor do que em medo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e ritmo arrastado",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "O texto é descrito como repetitivo e cansativo, com uma estructura que parece se estender demais e diálogos forçados, tornando a experiência entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Adaptação infiel ao livro de Stephen King",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Críticas apontam que o filme trai o material original, deixando de lado temas importantes do livro e simplificando a história de forma prejudicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações pouco envolventes",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews consideram os protagonistas infantis pouco cativantes ou reduzidos a arquétipos, com atuações que não compensam a falta de profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews consideram os protagonistas infantis pouco cativantes ou reduzidos a arquétipos, com atuações que não compensam a falta de profundidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pennywise pouco ameaçador",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "O vilão é descrito como carente de presença assustadora, ora patético, ora engraçado, sem transmitir a ameaça que o conceito prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Há incômodo com a forma como a única personagem feminina relevante é retratada, vista como vítima e definida por relações românticas, o que soa antiquado e problemático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra-se na ausência de tensão e de sustos eficazes, no roteiro repetitivo e na sensação de que a adaptação desperdiça o potencial do livro. As críticas também recaem sobre personagens pouco marcantes e um vilão que, para estas pessoas, não chega a ser assustador.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "1760342e8de0c5834bbd7e6c631fa000642e06ff49391823ce6a73bde6360310",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Falta de terror / sustos previsíveis\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme não assusta, com jumpscares previsíveis e uma atmosfera que não gera tensão real, apostando mais em humor do que em medo.\"},{\"tema\":\"Roteiro fraco e ritmo arrastado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O texto é descrito como repetitivo e cansativo, com uma estructura que parece se estender demais e diálogos forçados, tornando a experiência entediante.\"},{\"tema\":\"Adaptação infiel ao livro de Stephen King\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Críticas apontam que o filme trai o material original, deixando de lado temas importantes do livro e simplificando a história de forma prejudicial.\"},{\"tema\":\"Personagens e atuações pouco envolventes\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Algumas reviews consideram os protagonistas infantis pouco cativantes ou reduzidos a arquétipos, com atuações que não compensam a falta de profundidade.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Há incômodo com a forma como a única personagem feminina relevante é retratada, vista como vítima e definida por relações românticas, o que soa antiquado e problemático.\"},{\"tema\":\"Pennywise pouco ameaçador\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O vilão é descrito como carente de presença assustadora, ora patético, ora engraçado, sem transmitir a ameaça que o conceito prometia.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra-se na ausência de tensão e de sustos eficazes, no roteiro repetitivo e na sensação de que a adaptação desperdiça o potencial do livro. As críticas também recaem sobre personagens pouco marcantes e um vilão que, para estas pessoas, não chega a ser assustador.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4799,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:21:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

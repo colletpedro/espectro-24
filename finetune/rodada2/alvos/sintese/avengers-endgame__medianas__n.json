@@ -1,0 +1,131 @@
+{
+ "id": "avengers-endgame__medianas__n",
+ "slug": "avengers-endgame",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "2ac4f88781b0ff89df8f0dc5718c96c6c0e7049ec0127c7dc74e1b81a76532e2",
+ "entrada_sha256": "007bd4465c4969e7fc2d4b066d97abd935e1166d91c6a4f986cbdb540fcd4097",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:33+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso de fanservice e nostalgia",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas descrevem o filme como uma colagem de momentos feitos para agradar fãs, com participações e referências que parecem cumprir uma lista de expectativas em vez de construir uma narrativa coesa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas descrevem o filme como uma colagem de momentos feitos para agradar fãs, com participações e referências que parecem cumprir uma lista de expectativas em vez de construir uma narrativa coesa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo irregular e duração excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o longa alterna entre trechos arrastados e sequências apressadas, e que as quase três horas de projeção se tornam cansativas em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reclama que o longa alterna entre trechos arrastados e sequências apressadas, e que as quase três horas de projeção se tornam cansativas em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro conveniente e furos de lógica",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam soluções fáceis e explicações apressadas para os problemas da trama, com escolhas de roteiro que parecem improvisadas e pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com o filme anterior",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram esta continuação inferior ao capítulo anterior, lamentando que o tom e a tensão da primeira parte tenham se perdido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram esta continuação inferior ao capítulo anterior, lamentando que o tom e a tensão da primeira parte tenham se perdido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento decepcionante de personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a forma como certos arcos são tratados, com mudanças de tom que soam desrespeitosas com trajetórias construídas ao longo da saga e desfechos que deixam a desejar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Batalha final e efeitos visuais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sequência final divide opiniões: espectadores a acham visualmente impressionante e emocionante, enquanto outros a consideram um amontoado de CGI barulhento e cansativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A sequência final divide opiniões: alguns a acham visualmente impressionante e emocionante, enquanto outros a consideram um amontoado de CGI barulhento e cansativo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem um filme que funciona como experiência nostálgica e evento para fãs, mas que falha em coesão narrativa, ritmo e desenvolvimento de personagens. Este grupo destaca o peso do fanservice e da conveniência do roteiro, frequentemente em comparação desfavorável com o capítulo anterior da saga.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2ac4f88781b0ff89df8f0dc5718c96c6c0e7049ec0127c7dc74e1b81a76532e2",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":null,\"mencoes_aproximadas\":0,\"n_reviews_analisadas\":0,\"exemplo_parafraseado\":null}],\"observacao_geral\":null}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10228,
+    "completion_tokens": 54
+   },
+   "ts": "2027-01-01T09:27:36+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2ac4f88781b0ff89df8f0dc5718c96c6c0e7049ec0127c7dc74e1b81a76532e2",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Excesso de fanservice e nostalgia\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas descrevem o filme como uma colagem de momentos feitos para agradar fãs, com participações e referências que parecem cumprir uma lista de expectativas em vez de construir uma narrativa coesa.\"},{\"tema\":\"Ritmo irregular e duração excessiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o longa alterna entre trechos arrastados e sequências apressadas, e que as quase três horas de projeção se tornam cansativas em vários momentos.\"},{\"tema\":\"Roteiro conveniente e furos de lógica\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam soluções fáceis e explicações apressadas para os problemas da trama, com escolhas de roteiro que parecem improvisadas e pouco convincentes.\"},{\"tema\":\"Comparação desfavorável com o filme anterior\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas consideram esta continuação inferior ao capítulo anterior, lamentando que o tom e a tensão da primeira parte tenham se perdido.\"},{\"tema\":\"Desenvolvimento decepcionante de personagens\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a forma como certos arcos são tratados, com mudanças de tom que soam desrespeitosas com trajetórias construídas ao longo da saga e desfechos que deixam a desejar.\"},{\"tema\":\"Batalha final e efeitos visuais\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência final divide opiniões: alguns a acham visualmente impressionante e emocionante, enquanto outros a consideram um amontoado de CGI barulhento e cansativo.\"}],\"observacao_geral\":\"As reviews medianas descrevem um filme que funciona como experiência nostálgica e evento para fãs, mas que falha em coesão narrativa, ritmo e desenvolvimento de personagens. Este grupo destaca o peso do fanservice e da conveniência do roteiro, frequentemente em comparação desfavorável com o capítulo anterior da saga.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10228,
+    "completion_tokens": 622
+   },
+   "ts": "2027-01-01T09:27:41+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "inside-out-2015__positivas__o",
+ "slug": "inside-out-2015",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "58a27b83ad59b443f8f9c75086552576c2a421a844dc1e2c0e2bff1d31821290",
+ "entrada_sha256": "9618201a8948452c149fe7805a2e7083542c24d9447e3bb300e3c8ceae080d57",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "emoções e crescimento",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "As reviews destacam como o filme explica de forma simples e criativa o funcionamento das emoções, da memória e do amadurecimento, ressoando em crianças e adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tristeza com propósito",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Reviews apontam que a tristeza é apresentada como parte essencial da experiência humana, e que abraçar sentimentos difíceis ajuda a compreender a si mesmo e aos outros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a tristeza é apresentada como parte essencial da experiência humana, e que abraçar sentimentos difíceis ajuda a compreender a si mesmo e aos outros.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "criatividade e originalidade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "O grupo elogia a premissa inventiva de personificar as emoções e a forma como conceitos psicológicos complexos são tornados acessíveis e envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "emoção e impacto emocional",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Reviews relatam que o filme emociona profundamente e provoca choro, sendo descrito como devastador e reconfortante ao mesmo tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relatam que o filme emociona profundamente e provoca choro, sendo descrito como devastador e reconfortante ao mesmo tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "qualidade da animação e dos detalhes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "As reviews ressaltam o cuidado visual e a atenção aos detalhes, com cores e designs que tornam a experiência mágica e cativante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora marcante",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "A trilha sonora é lembrada como icônica por reviews, que a associam à carga emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A trilha sonora é lembrada como icônica por algumas reviews, que a associam à carga emocional do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma exploração criativa e emocionante das emoções e do amadurecimento, com elogios à originalidade, à animação e ao impacto afetivo. Este grupo considera a obra uma experiência marcante e comovente, especialmente por sua abordagem da tristeza e do crescimento.",
+  "n_validas": 20,
+  "n_analisadas": 20,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "58a27b83ad59b443f8f9c75086552576c2a421a844dc1e2c0e2bff1d31821290",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"emoções e crescimento\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"As reviews destacam como o filme explica de forma simples e criativa o funcionamento das emoções, da memória e do amadurecimento, ressoando em crianças e adultos.\"},{\"tema\":\"tristeza com propósito\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Várias reviews apontam que a tristeza é apresentada como parte essencial da experiência humana, e que abraçar sentimentos difíceis ajuda a compreender a si mesmo e aos outros.\"},{\"tema\":\"criatividade e originalidade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"O grupo elogia a premissa inventiva de personificar as emoções e a forma como conceitos psicológicos complexos são tornados acessíveis e envolventes.\"},{\"tema\":\"emoção e impacto emocional\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Muitas reviews relatam que o filme emociona profundamente e provoca choro, sendo descrito como devastador e reconfortante ao mesmo tempo.\"},{\"tema\":\"qualidade da animação e dos detalhes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"As reviews ressaltam o cuidado visual e a atenção aos detalhes, com cores e designs que tornam a experiência mágica e cativante.\"},{\"tema\":\"trilha sonora marcante\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"A trilha sonora é lembrada como icônica por algumas reviews, que a associam à carga emocional do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como uma exploração criativa e emocionante das emoções e do amadurecimento, com elogios à originalidade, à animação e ao impacto afetivo. Este grupo considera a obra uma experiência marcante e comovente, especialmente por sua abordagem da tristeza e do crescimento.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3029,
+    "completion_tokens": 551
+   },
+   "ts": "2027-01-01T09:21:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

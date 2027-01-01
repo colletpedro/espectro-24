@@ -1,0 +1,116 @@
+{
+ "id": "mad-max-fury-road__positivas__o",
+ "slug": "mad-max-fury-road",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d595a204296e5e9327e280beeafdff8502815b0a3d96c8fbd8c1433a58308ef5",
+ "entrada_sha256": "5b174c8b33d750343786488eefc167ba0c1e92de6f1acd8550c54d0529aa1791",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:54+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ação e sequências de perseguição",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a intensidade das cenas de perseguição e das lutas, considerando a ação non-stop e as acrobacias práticas como um dos pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a intensidade das cenas de perseguição e das lutas, considerando a ação non-stop e as acrobacias práticas como um dos pontos mais fortes do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "visuais e fotografia",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca imagens deslumbrantes, uso marcante de cores e uma fotografia impressionante que torna cada quadro digno de admiração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "design de produção, veículos e figurinos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews enaltecem a criatividade dos veículos, os figurinos e a construção visual do mundo, com detalhes que facilitam até distinguir a hierarquia entre os grupos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews enaltecem a criatividade dos veículos, os figurinos e a construção visual do mundo, com detalhes que facilitam até distinguir a hierarquia entre os grupos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e som",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e o desenho de som são citados como elementos que amplificam a excitação das cenas, inclusive com elogios ao personagem que toca guitarra durante a ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo e edição",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo acelerado e a montagem mantêm a atenção do início ao fim, com comentários sobre a eficiência de uma narrativa que não perde tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens e atuações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações de Tom Hardy e Charlize Theron são elogiadas, enquanto espectadores apontam que certos personagens poderiam ser mais desenvolvidos, mas o carisma do elenco compensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações de Tom Hardy e Charlize Theron são elogiadas, enquanto alguns apontam que certos personagens poderiam ser mais desenvolvidos, mas o carisma do elenco compensa.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a força da ação, dos visuais e do design de produção, tratando o filme como uma experiência intensa e visualmente marcante. Este grupo também reconhece limitações no roteiro e no desenvolvimento de personagens, mas considera que os elementos técnicos e a energia das cenas superam essas falhas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d595a204296e5e9327e280beeafdff8502815b0a3d96c8fbd8c1433a58308ef5",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"ação e sequências de perseguição\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a intensidade das cenas de perseguição e das lutas, considerando a ação non-stop e as acrobacias práticas como um dos pontos mais fortes do filme.\"},{\"tema\":\"visuais e fotografia\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca imagens deslumbrantes, uso marcante de cores e uma fotografia impressionante que torna cada quadro digno de admiração.\"},{\"tema\":\"design de produção, veículos e figurinos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews enaltecem a criatividade dos veículos, os figurinos e a construção visual do mundo, com detalhes que facilitam até distinguir a hierarquia entre os grupos.\"},{\"tema\":\"trilha sonora e som\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o desenho de som são citados como elementos que amplificam a excitação das cenas, inclusive com elogios ao personagem que toca guitarra durante a ação.\"},{\"tema\":\"ritmo e edição\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo acelerado e a montagem mantêm a atenção do início ao fim, com comentários sobre a eficiência de uma narrativa que não perde tempo.\"},{\"tema\":\"personagens e atuações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações de Tom Hardy e Charlize Theron são elogiadas, enquanto alguns apontam que certos personagens poderiam ser mais desenvolvidos, mas o carisma do elenco compensa.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força da ação, dos visuais e do design de produção, tratando o filme como uma experiência intensa e visualmente marcante. Este grupo também reconhece limitações no roteiro e no desenvolvimento de personagens, mas considera que os elementos técnicos e a energia das cenas superam essas falhas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4691,
+    "completion_tokens": 578
+   },
+   "ts": "2027-01-01T09:21:59+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

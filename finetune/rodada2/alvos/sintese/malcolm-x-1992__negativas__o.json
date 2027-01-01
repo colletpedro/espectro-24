@@ -1,0 +1,116 @@
+{
+ "id": "malcolm-x-1992__negativas__o",
+ "slug": "malcolm-x-1992",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "14e0f959fadd8b1569da1ecbb2fa40ff513e0cd9ad2afe011393c484e897cdbe",
+ "entrada_sha256": "263b73c652cde939b311bb451ade3fd7931361967932a013b560617206e33215",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:55+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 23,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme ultrapassa três horas sem justificar o tempo de tela, arrastando-se em trechos que poderiam ser encurtados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que o filme ultrapassa três horas sem justificar o tempo de tela, arrastando-se em trechos que poderiam ser encurtados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso em relação ao pensamento político e religioso",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme não aprofunda as ideias, contradições e convicções religiosas da figura retratada, ficando em um nível superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme não aprofunda as ideias, contradições e convicções religiosas da figura retratada, ficando em um nível superficial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento hagiográfico e falta de análise crítica",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram que a obra idealiza o protagonista e evita examinar criticamente seus aspectos mais controversos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certos espectadores consideram que a obra idealiza o protagonista e evita examinar criticamente seus aspectos mais controversos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa confusa e edição problemática",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que a montagem salta entre épocas e cenas de modo desorientador, tornando difícil acompanhar a linha do tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio isolado à atuação de Denzel Washington",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas negativas, textos reconhecem o desempenho do protagonista como o ponto mais forte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo nas críticas negativas, vários textos reconhecem o desempenho do protagonista como o ponto mais forte do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Caricatura e superficialidade dos personagens",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que os personagens são tratados como tipos rasos, sem profundidade psicológica convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que os personagens são tratados como tipos rasos, sem profundidade psicológica convincente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na duração excessiva, no ritmo arrastado e na sensação de que o filme lista fatos sem aprofundar o pensamento de Malcolm X, com críticas também à edição confusa e ao tom excessivamente celebratório. A atuação de Denzel Washington é o único ponto de consenso positivo mencionado dentro desta faixa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "14e0f959fadd8b1569da1ecbb2fa40ff513e0cd9ad2afe011393c484e897cdbe",
+   "texto": "{\"bucket\":\">= 4.5\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":23,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme ultrapassa três horas sem justificar o tempo de tela, arrastando-se em trechos que poderiam ser encurtados.\"},{\"tema\":\"Roteiro raso em relação ao pensamento político e religioso\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme não aprofunda as ideias, contradições e convicções religiosas da figura retratada, ficando em um nível superficial.\"},{\"tema\":\"Tratamento hagiográfico e falta de análise crítica\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certos espectadores consideram que a obra idealiza o protagonista e evita examinar criticamente seus aspectos mais controversos.\"},{\"tema\":\"Narrativa confusa e edição problemática\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews destacam que a montagem salta entre épocas e cenas de modo desorientador, tornando difícil acompanhar a linha do tempo.\"},{\"tema\":\"Elogio isolado à atuação de Denzel Washington\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas negativas, vários textos reconhecem o desempenho do protagonista como o ponto mais forte do filme.\"},{\"tema\":\"Caricatura e superficialidade dos personagens\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que os personagens são tratados como tipos rasos, sem profundidade psicológica convincente.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na duração excessiva, no ritmo arrastado e na sensação de que o filme lista fatos sem aprofundar o pensamento de Malcolm X, com críticas também à edição confusa e ao tom excessivamente celebratório. A atuação de Denzel Washington é o único ponto de consenso positivo mencionado dentro desta faixa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8887,
+    "completion_tokens": 568
+   },
+   "ts": "2027-01-01T09:21:59+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

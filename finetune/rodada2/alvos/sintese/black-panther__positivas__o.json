@@ -1,0 +1,116 @@
+{
+ "id": "black-panther__positivas__o",
+ "slug": "black-panther",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "816002fb8994412fc6a1168e5eeac65e47a23d0fc2b06dd133c4f2d8c559e19b",
+ "entrada_sha256": "488b323a8490489d4e8205ca6b5c2139b23d3de4efa162fe0304b57a0d23a82d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:18+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Vilão complexo e cativante",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O antagonista é apontado como o grande destaque, com motivações compreensíveis e carisma que o tornam um dos melhores vilões do universo Marvel, ainda que espectadores considerem seu arco corrido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O antagonista é apontado como o grande destaque, com motivações compreensíveis e carisma que o tornam um dos melhores vilões do universo Marvel, ainda que alguns considerem seu arco corrido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O grupo elogia a força do elenco, destacando a presença magnética do protagonista e as atuações marcantes do restante do time, incluindo as figuras femininas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e score",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A música é citada como um dos pontos mais memoráveis do filme, com uma trilha que se destaca entre as produções da Marvel e contribui para a atmosfera.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música é frequentemente citada como um dos pontos mais memoráveis do filme, com uma trilha que se destaca entre as produções da Marvel e contribui para a atmosfera.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual afrofuturista e figurinos",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A construção visual de Wakanda, com figurinos, cenários e uma paleta colorida, é muito elogiada por dar autenticidade e charme ao universo retratado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representatividade e cultura negra",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "As reviews positivas valorizam a celebração da ancestralidade africana e a representação de personagens negros fortes, tratando isso como algo raro e significativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas políticos e ideológicos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Este grupo destaca o debate sobre tradição versus abertura, isolamento versus cooperação e as reflexões sobre opressão que o roteiro propõe de forma instigante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam para um filme que une um vilão carismático, um elenco forte e uma identidade visual e sonora marcante, com destaque para a valorização da cultura afro. Este grupo enxerga profundidade nos temas políticos e na representatividade, ainda que alguns ressalvem efeitos visuais irregulares e certas escolhas de roteiro.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "816002fb8994412fc6a1168e5eeac65e47a23d0fc2b06dd133c4f2d8c559e19b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Vilão complexo e cativante\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O antagonista é apontado como o grande destaque, com motivações compreensíveis e carisma que o tornam um dos melhores vilões do universo Marvel, ainda que alguns considerem seu arco corrido.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O grupo elogia a força do elenco, destacando a presença magnética do protagonista e as atuações marcantes do restante do time, incluindo as figuras femininas.\"},{\"tema\":\"Trilha sonora e score\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A música é frequentemente citada como um dos pontos mais memoráveis do filme, com uma trilha que se destaca entre as produções da Marvel e contribui para a atmosfera.\"},{\"tema\":\"Visual afrofuturista e figurinos\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A construção visual de Wakanda, com figurinos, cenários e uma paleta colorida, é muito elogiada por dar autenticidade e charme ao universo retratado.\"},{\"tema\":\"Representatividade e cultura negra\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"As reviews positivas valorizam a celebração da ancestralidade africana e a representação de personagens negros fortes, tratando isso como algo raro e significativo.\"},{\"tema\":\"Temas políticos e ideológicos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Este grupo destaca o debate sobre tradição versus abertura, isolamento versus cooperação e as reflexões sobre opressão que o roteiro propõe de forma instigante.\"}],\"observacao_geral\":\"As reviews positivas apontam para um filme que une um vilão carismático, um elenco forte e uma identidade visual e sonora marcante, com destaque para a valorização da cultura afro. Este grupo enxerga profundidade nos temas políticos e na representatividade, ainda que alguns ressalvem efeitos visuais irregulares e certas escolhas de roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6856,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:17:23+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "jaws__positivas__o",
+ "slug": "jaws",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8c4782de8a6642280acf39aeff7cc467c1db21cce3fc10d3e8e4fcc0b66f1bdb",
+ "entrada_sha256": "611e26a588ddd2edfe89c37cc2bfd7fbc70921f880021916af8470afcfd9a959",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Suspense e construção de tensão",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews elogiam a habilidade do filme em criar apreensão pela antecipação, mostrando pouco da ameaça e deixando o medo crescer antes de qualquer confronto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a habilidade do filme em criar apreensão pela antecipação, mostrando pouco da ameaça e deixando o medo crescer antes de qualquer confronto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "A música é citada como peça central do clima, com as passagens orquestrais mais contidas sendo destacadas por intensificar a expectativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia de Spielberg",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "O trabalho de câmera é elogiado por contar a história sem depender de diálogo, usando enquadramento, movimento e distância para gerar tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Clássico e marco do cinema",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "O filme é descrito como um marco histórico que definiu o blockbuster de verão e permanece referência mesmo décadas depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e o prefeito",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews leem a postura das autoridades como comentário sobre como interesses econômicos e de imagem se sobrepõem à segurança das pessoas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews leem a postura das autoridades como comentário sobre como interesses econômicos e de imagem se sobrepõem à segurança das pessoas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e limitações técnicas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "A contenção visual imposta pelas limitações de produção é vista como virtude, tornando a ameaça mais rara e eficaz do que a exposição excessiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo o domínio do suspense, a trilha sonora e a direção visual como pontos fortes do filme. As ressalvas pontuais recaem sobre trechos mais arrastados e sobre a leitura crítica das autoridades retratadas.",
+  "n_validas": 29,
+  "n_analisadas": 29,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8c4782de8a6642280acf39aeff7cc467c1db21cce3fc10d3e8e4fcc0b66f1bdb",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Suspense e construção de tensão\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Várias reviews elogiam a habilidade do filme em criar apreensão pela antecipação, mostrando pouco da ameaça e deixando o medo crescer antes de qualquer confronto.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"A música é citada como peça central do clima, com as passagens orquestrais mais contidas sendo destacadas por intensificar a expectativa.\"},{\"tema\":\"Direção e fotografia de Spielberg\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O trabalho de câmera é elogiado por contar a história sem depender de diálogo, usando enquadramento, movimento e distância para gerar tensão.\"},{\"tema\":\"Clássico e marco do cinema\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O filme é descrito como um marco histórico que definiu o blockbuster de verão e permanece referência mesmo décadas depois.\"},{\"tema\":\"Crítica social e o prefeito\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Algumas reviews leem a postura das autoridades como comentário sobre como interesses econômicos e de imagem se sobrepõem à segurança das pessoas.\"},{\"tema\":\"Efeitos práticos e limitações técnicas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"A contenção visual imposta pelas limitações de produção é vista como virtude, tornando a ameaça mais rara e eficaz do que a exposição excessiva.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo o domínio do suspense, a trilha sonora e a direção visual como pontos fortes do filme. As ressalvas pontuais recaem sobre trechos mais arrastados e sobre a leitura crítica das autoridades retratadas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3954,
+    "completion_tokens": 540
+   },
+   "ts": "2027-01-01T09:21:23+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

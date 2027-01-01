@@ -1,0 +1,116 @@
+{
+ "id": "the-godfather-part-ii__positivas__o",
+ "slug": "the-godfather-part-ii",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b4392608254247fbe3508930095b5db0d1deeebd4abf86eb8078b8b7622c9fc2",
+ "entrada_sha256": "fdafd77df295d99e683df203a1f22b7bb80b2497ff3b44ec6895768144547daf",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:17+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações de Al Pacino e Robert De Niro",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a intensidade de Al Pacino no papel de Michael e a presença de Robert De Niro nos flashbacks, considerando as duas atuações como destaques centrais do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a intensidade de Al Pacino no papel de Michael e a presença de Robert De Niro nos flashbacks, considerando as duas atuações como destaques centrais do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura em duas linhas temporais (passado e presente)",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo valoriza a alternância entre a origem de Vito e a trajetória de Michael, vista como um recurso que enriquece a narrativa ao comparar gerações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Contraste entre Vito e Michael",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam o paralelo entre um patriarca que constrói respeito e um herdeiro que acumula poder ao custo do isolamento pessoal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção de Coppola",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual, o uso de sombras e a composição das cenas são apontados como marcas de uma direção cuidadosa e expressiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o primeiro filme",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram esta sequência no mesmo nível ou superior ao original, enquanto outra parte mantém preferência pelo primeiro capítulo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera esta sequência no mesmo nível ou superior ao original, enquanto outra parte mantém preferência pelo primeiro capítulo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A longa duração é mencionada tanto como desafio quanto como algo que se justifica pela imersão proporcionada pela obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo as atuações, a estrutura em duas linhas temporais e o contraste entre os dois protagonistas como pontos altos. Este grupo também elogia a fotografia e a direção, com parte das avaliações dividindo-se entre preferir esta sequência ou o primeiro filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "b4392608254247fbe3508930095b5db0d1deeebd4abf86eb8078b8b7622c9fc2",
+   "texto": "{\"bucket\":\":positivas\",\"temas\":[{\"tema\":\"Atuações de Al Pacino e Robert De Niro\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a intensidade de Al Pacino no papel de Michael e a presença de Robert De Niro nos flashbacks, considerando as duas atuações como destaques centrais do filme.\"},{\"tema\":\"Estrutura em duas linhas temporais (passado e presente)\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo valoriza a alternância entre a origem de Vito e a trajetória de Michael, vista como um recurso que enriquece a narrativa ao comparar gerações.\"},{\"tema\":\"Contraste entre Vito e Michael\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam o paralelo entre um patriarca que constrói respeito e um herdeiro que acumula poder ao custo do isolamento pessoal.\"},{\"tema\":\"Fotografia e direção de Coppola\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual, o uso de sombras e a composição das cenas são apontados como marcas de uma direção cuidadosa e expressiva.\"},{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera esta sequência no mesmo nível ou superior ao original, enquanto outra parte mantém preferência pelo primeiro capítulo.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A longa duração é mencionada tanto como desafio quanto como algo que se justifica pela imersão proporcionada pela obra.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo as atuações, a estrutura em duas linhas temporais e o contraste entre os dois protagonistas como pontos altos. Este grupo também elogia a fotografia e a direção, com parte das avaliações dividindo-se entre preferir esta sequência ou o primeiro filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6676,
+    "completion_tokens": 554
+   },
+   "ts": "2027-01-01T09:25:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

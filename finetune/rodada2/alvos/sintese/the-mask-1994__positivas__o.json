@@ -1,0 +1,116 @@
+{
+ "id": "the-mask-1994__positivas__o",
+ "slug": "the-mask-1994",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "143c0558c1729d89a1bd748347b9e4c1876cf28d1d952c494b55f8864e23c79f",
+ "entrada_sha256": "44eb79f63aa2a23cafa8c72fad4fdc22e396c1f38645ba4a999756bf8b8cb7fa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/the-mask-1994__positivas.json",
+ "origem_sha256": "d4a5ada77192dcad368ef09a7337df8e8fd880fdaaeeb1ef76ea679ac0828197",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews positivas destacam a performance física e facial de Jim Carrey como o grande motor do filme, elogiando sua energia, expressividade e timing cômico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a performance física e facial de Jim Carrey como o grande motor do filme, elogiando sua energia, expressividade e timing cômico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e comédia pastelão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "O grupo ressalta o humor absurdo e exagerado, com reviews dizendo que riram do início ao fim e que o filme não se leva a sério, o que consideram um acerto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo ressalta o humor absurdo e exagerado, com muitas reviews dizendo que riram do início ao fim e que o filme não se leva a sério, o que consideram um acerto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estreia de Cameron Diaz",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "A estreia de Cameron Diaz é lembrada com carinho por este grupo, que elogia seu carisma e presença em cena como um dos pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e estilo cartunesco",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "As reviews positivas destacam a identidade visual e os efeitos que transformam o protagonista, considerando a mistura de fantasia e cartum uma das maiores qualidades do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews falam do filme como parte da infância ou da adolescência, associando a experiência a lembranças afetivas e a rewatches frequentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam do filme como parte da infância ou da adolescência, associando a experiência a lembranças afetivas e a rewatches frequentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Status de clássico cult",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Este grupo trata o filme como um clássico icônico da comédia americana, mencionando sua originalidade e o fato de resistir bem ao tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atuação energética de Jim Carrey, o humor absurdo e a forte carga nostálgica do filme, tratado aqui como um clássico cult da comédia. Este grupo também elogia o visual cartunesco e a estreia de Cameron Diaz, sem se preocupar com eventuais fragilidades do roteiro.",
+  "n_validas": 16,
+  "n_analisadas": 16,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "143c0558c1729d89a1bd748347b9e4c1876cf28d1d952c494b55f8864e23c79f",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":\">=3,5\",\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a performance física e facial de Jim Carrey como o grande motor do filme, elogiando sua energia, expressividade e timing cômico.\"},{\"tema\":\"Humor e comédia pastelão\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"O grupo ressalta o humor absurdo e exagerado, com muitas reviews dizendo que riram do início ao fim e que o filme não se leva a sério, o que consideram um acerto.\"},{\"tema\":\"Estreia de Cameron Diaz\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"A estreia de Cameron Diaz é lembrada com carinho por este grupo, que elogia seu carisma e presença em cena como um dos pontos altos.\"},{\"tema\":\"Efeitos visuais e estilo cartunesco\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"As reviews positivas destacam a identidade visual e os efeitos que transformam o protagonista, considerando a mistura de fantasia e cartum uma das maiores qualidades do filme.\"},{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Várias reviews falam do filme como parte da infância ou da adolescência, associando a experiência a lembranças afetivas e a rewatches frequentes.\"},{\"tema\":\"Status de clássico cult\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Este grupo trata o filme como um clássico icônico da comédia americana, mencionando sua originalidade e o fato de resistir bem ao tempo.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação energética de Jim Carrey, o humor absurdo e a forte carga nostálgica do filme, tratado aqui como um clássico cult da comédia. Este grupo também elogia o visual cartunesco e a estreia de Cameron Diaz, sem se preocupar com eventuais fragilidades do roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3044,
+    "completion_tokens": 590
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

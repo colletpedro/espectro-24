@@ -1,0 +1,146 @@
+{
+ "id": "oppenheimer-2023__medianas__o",
+ "slug": "oppenheimer-2023",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "5d4b200407c13ae228c4743cc13472d90c062e7c44269cb4ffc7df0f74aceb3a",
+ "entrada_sha256": "265a2cb71e5d633abec026e4dcd59f355ff14602bdbc39c6c55e3726c012f0ff",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:47+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo reclamam que o filme se estende por três horas e que certas passagens parecem intermináveis, com trechos que dão vontade de acelerar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews deste grupo reclamam que o filme se estende por três horas e que várias passagens parecem intermináveis, com trechos que dão vontade de acelerar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura narrativa fragmentada e confusa",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica os saltos temporais constantes e a montagem em pedaços, dizendo que a estrutura atrapalha o acompanhamento e cansa mais do que envolve.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco elogiados",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem a qualidade das atuações do elenco, com destaque para o protagonista e para o ator que dá vida ao personagem do antagonista político.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e som como pontos altos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza o trabalho visual e sonoro, mencionando a fotografia e a trilha como o que há de mais forte no filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza emocional e falta de envolvimento",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas dizem que, apesar do tema denso, o filme soa frio e distante, sem conseguir criar laço emocional com os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Hype e expectativa frustrada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo comenta que a obra recebeu elogios que não se sustentaram na experiência pessoal, deixando a sensação de que o resultado ficou abaixo do que se anunciava.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre virtudes técnicas e um incômodo com a duração e a estrutura narrativa. Este grupo destaca as atuações e a parte visual, mas reclama de frieza e de um ritmo que consideram arrastado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "5d4b200407c13ae228c4743cc13472d90c062e7c44269cb4ffc7df0f74aceb3a",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais, com trechos que se arrastam e uma sensação de que boa parte da projeção poderia ser encurtada sem prejuízo.\"},{\"tema\":\"atuações elogiadas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo costuma destacar o elenco, citando o protagonista e o ator coadjuvante como pontos altos mesmo quando o restante da experiência não convence.\"},{\"tema\":\"fotografia e som de destaque\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O cuidado visual e a trilha sonora são apontados como os aspectos mais memoráveis, com menções à experiência proporcionada pela tela grande.\"},{\"tema\":\"roteiro denso e confuso\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas descrevem um roteiro repleto de informação e nomes, por vezes difícil de acompanhar, que exige conhecimento prévio do assunto para render.\"},{\"tema\":\"frieza emocional e falta de envolvimento\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme não cria conexão emocional, descrevendo um conjunto técnico competente mas que não desperta grande investimento afetivo nos personagens.\"},{\"tema\":\"expectativa frustrada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas relatam ter chegado com expectativas altas e saído decepcionadas, considerando o resultado aquém do que o burburinho em torno do lançamento sugeria.\"}],\"observacao_geral\":\"As reviews medianas deste grupo reconhecem competência técnica e atuações fortes, mas apontam com frequência duração excessiva, ritmo arrastado e uma frieza emocional que limita o envolvimento. As opiniões se dividem entre elogios à fotografia e à trilha sonora e críticas à densidade do roteiro e às expectativas frustradas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5966,
+    "completion_tokens": 591
+   },
+   "ts": "2027-01-01T09:22:52+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "5d4b200407c13ae228c4743cc13472d90c062e7c44269cb4ffc7df0f74aceb3a",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que o filme se estende demais e que o ritmo torna a experiência cansativa, com trechos que parecem se arrastar.\"},{\"tema\":\"Roteiro denso e confuso\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o roteiro é denso, cheio de informação e de saltos temporais que dificultam o acompanhamento da história.\"},{\"tema\":\"Elenco e atuações elogiados\",\"mencoes_aproximadas\":8,\"n_reviews_parafraseado\":\"As reviews medianas reconhecem a qualidade das atuações do elenco como um dos pontos mais fortes do filme, mesmo quando o restante não agrada.\",\"n_reviews_analisadas\":40},{\"tema\":\"Fotografia e som de destaque\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A parte técnica é ressaltada, com elogios à fotografia, à trilha sonora e ao impacto sonoro, sobretudo em tela grande.\"},{\"tema\":\"Enredo pouco envolvente\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo considera a trama pouco cativante, sentindo falta de momentos mais marcantes e de maior conexão emocional com a história.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas criticam o pouco espaço dado às personagens femininas, vistas como figuras secundárias sem autonomia na narrativa.\"}],\"observacao_geral\":\"As reviews medianas reconhecem mérito técnico e boas atuações, mas apontam de forma recorrente a duração longa, o ritmo arrastado e o roteiro denso como fatores que tornam a experiência cansativa. Este grupo destaca ainda a dificuldade de se envolver emocionalmente com a história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6093,
+    "completion_tokens": 548
+   },
+   "ts": "2027-01-01T09:22:56+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "5d4b200407c13ae228c4743cc13472d90c062e7c44269cb4ffc7df0f74aceb3a",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo reclamam que o filme se estende por três horas e que várias passagens parecem intermináveis, com trechos que dão vontade de acelerar.\"},{\"tema\":\"Estrutura narrativa fragmentada e confusa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica os saltos temporais constantes e a montagem em pedaços, dizendo que a estrutura atrapalha o acompanhamento e cansa mais do que envolve.\"},{\"tema\":\"Atuações e elenco elogiados\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a qualidade das atuações do elenco, com destaque para o protagonista e para o ator que dá vida ao personagem do antagonista político.\"},{\"tema\":\"Fotografia e som como pontos altos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza o trabalho visual e sonoro, mencionando a fotografia e a trilha como o que há de mais forte no filme.\"},{\"tema\":\"Frieza emocional e falta de envolvimento\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas dizem que, apesar do tema denso, o filme soa frio e distante, sem conseguir criar laço emocional com os personagens.\"},{\"tema\":\"Hype e expectativa frustrada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo comenta que a obra recebeu elogios que não se sustentaram na experiência pessoal, deixando a sensação de que o resultado ficou abaixo do que se anunciava.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre virtudes técnicas e um incômodo com a duração e a estrutura narrativa. Este grupo destaca as atuações e a parte visual, mas reclama de frieza e de um ritmo que consideram arrastado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6093,
+    "completion_tokens": 571
+   },
+   "ts": "2027-01-01T09:23:00+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

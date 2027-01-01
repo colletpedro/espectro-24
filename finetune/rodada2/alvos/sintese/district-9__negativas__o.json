@@ -1,0 +1,116 @@
+{
+ "id": "district-9__negativas__o",
+ "slug": "district-9",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "62c3221bd28fb2e3448a5a543c7ad29f180c5a4184138b0884a7a6bb80efbb18",
+ "entrada_sha256": "4a590b1b5f1c966deb1245391cdf1078123ff890d7348afdcbdb6573916a6b64",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Metáfora racial e alegoria ao apartheid mal executadas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a metáfora central sobre racismo e segregação é tratada sem sutileza e acaba reproduzindo os próprios estereótipos que tenta condenar, tornando a comparação desconfortável e datada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a metáfora central sobre racismo e segregação é tratada sem sutileza e acaba reproduzindo os próprios estereótipos que tenta condenar, tornando a comparação desconfortável e datada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato racista e xenofóbico de personagens negros e nigerianos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a forma como os personagens negros são retratados como criminosos violentos e como os nigerianos aparecem de maneira caricata, reforçando preconceitos em vez de problematizá-los.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom inconsistente e virada para filme de ação genérico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme começa promissor e logo abandona o formato de falso documentário por uma sucessão de cenas de ação convencionais, perdendo o que tinha de original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista antipático e sem arco de transformação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é descrito como alguém difícil de torcer, cuja suposta evolução soa forçada ou inexistente, o que prejudica o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o início é lento e que o clímax se estende além do necessário, tornando a experiência entediante em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o início é lento e que o clímax se estende além do necessário, tornando a experiência entediante em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos e atuação fracos",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à qualidade dos diálogos e à atuação, vistas como pouco inspiradas e incapazes de sustentar o tom sério que o filme tenta alcançar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a falha da alegoria social, o retrato estereotipado de personagens negros e a virada para o cinema de ação genérico como os principais motivos de insatisfação, além de ressaltarem um protagonista pouco cativante. Mesmo com algumas observações positivas pontuais sobre efeitos visuais e o formato de falso documentário no início, este conjunto avalia a obra como mal executada em suas intenções.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "62c3221bd28fb2e3448a5a543c7ad29f180c5a4184138b0884a7a6bb80efbb18",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Metáfora racial e alegoria ao apartheid mal executadas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a metáfora central sobre racismo e segregação é tratada sem sutileza e acaba reproduzindo os próprios estereótipos que tenta condenar, tornando a comparação desconfortável e datada.\"},{\"tema\":\"Retrato racista e xenofóbico de personagens negros e nigerianos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a forma como os personagens negros são retratados como criminosos violentos e como os nigerianos aparecem de maneira caricata, reforçando preconceitos em vez de problematizá-los.\"},{\"tema\":\"Tom inconsistente e virada para filme de ação genérico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme começa promissor e logo abandona o formato de falso documentário por uma sucessão de cenas de ação convencionais, perdendo o que tinha de original.\"},{\"tema\":\"Protagonista antipático e sem arco de transformação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é descrito como alguém difícil de torcer, cuja suposta evolução soa forçada ou inexistente, o que prejudica o envolvimento com a história.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o início é lento e que o clímax se estende além do necessário, tornando a experiência entediante em vários momentos.\"},{\"tema\":\"Diálogos e atuação fracos\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas à qualidade dos diálogos e à atuação, vistas como pouco inspiradas e incapazes de sustentar o tom sério que o filme tenta alcançar.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a falha da alegoria social, o retrato estereotipado de personagens negros e a virada para o cinema de ação genérico como os principais motivos de insatisfação, além de ressaltarem um protagonista pouco cativante. Mesmo com algumas observações positivas pontuais sobre efeitos visuais e o formato de falso documentário no início, este conjunto avalia a obra como mal executada em suas intenções.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7223,
+    "completion_tokens": 680
+   },
+   "ts": "2027-01-01T09:18:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

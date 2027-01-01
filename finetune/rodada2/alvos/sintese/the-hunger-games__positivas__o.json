@@ -1,0 +1,146 @@
+{
+ "id": "the-hunger-games__positivas__o",
+ "slug": "the-hunger-games",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7acb6dce81945262d30ced1d288d94139d5f3c608a4ffe2037f4f9e3bddfa2cb",
+ "entrada_sha256": "fae46fc417ac4f3b62faacf824a74588695ebfa94236b5cea50e0942019f767e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "Elogios à atuação da protagonista, vista como intensa e capaz de transmitir medo e tensão, e à química e ao carisma do restante do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "A câmera na mão e o estilo documental são citados como escolhas eficazes, ainda que a instabilidade da imagem divida opiniões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Construção de mundo e crítica social",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "A representação do Capitão e dos distritos é vista como marcante e satírica, com temas de desigualdade e poder que ressoam com o mundo real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fidelidade à obra original",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "A adaptação é considerada sólida e próxima do livro, com pequenas mudanças avaliadas de forma positiva por reforçarem laços emocionais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e valor afetivo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "A experiência de rever o filme anos depois é descrita como gratificante, mantendo o impacto sentido na infância e adolescência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento do roteiro",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "O ritmo é criticado por apressar o terceiro ato e por não aprofundar certos personagens, embora a tensão geral seja elogiada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o elenco, a construção de mundo e o valor nostálgico do filme, com ressalvas pontuais sobre o ritmo e a fidelidade à obra original. Este grupo trata a obra como uma introdução eficaz à franquia, ainda que aponte limitações na condução de algumas passagens.",
+  "n_validas": 25,
+  "n_analisadas": 25,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "7acb6dce81945262d30ced1d288d94139d5f3c608a4ffe2037f4f9e3bddfa2cb",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Diversas reviews elogiam a performance de Jennifer Lawrence, destacando como ela transmite o medo e a tensão da personagem com nuances sutis, e apontam que o restante do elenco também entrega atuações sólidas.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A câmera na mão e o estilo documental dividem opiniões: parte do grupo considera a escolha eficaz e marcante, enquanto outra parte critica o tremor excessivo e a montagem em alguns trechos.\"},{\"tema\":\"Construção de mundo e crítica social\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"O grupo valoriza a forma como o filme retrata a cultura do Capitol e as desigualdades entre distritos, lendo a ficção como um espelho de questões reais de poder e classe.\"},{\"tema\":\"Adaptação do livro\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Fãs da obra original consideram a transposição para o cinema competente, elogiando escolhas que reforçam laços emocionais e a fidelidade geral da narrativa.\"},{\"tema\":\"Ritmo e estrutura do roteiro\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Há elogios à construção gradual da tensão, mas também ressalvas sobre um terceiro ato apressado e sobre a sensação de que certos momentos poderiam ter mais desenvolvimento.\"},{\"tema\":\"Nostalgia e valor afetivo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Muitas reviews contam que reassistiram ao filme após anos e relatam que ele mantém o impacto da primeira vez, sendo lembrado com carinho como marco da adolescência.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca atuações fortes, a construção de mundo com tom de crítica social e o valor nostálgico da obra, ainda que aponte ressalvas pontuais sobre o ritmo do terceiro ato e o uso da câmera tremida. As impressões aqui reunidas refletem apenas esta faixa de notas e não representam a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3819,
+    "completion_tokens": 627
+   },
+   "ts": "2027-01-01T09:25:44+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "7acb6dce81945262d30ced1d288d94139d5f3c608a4ffe2037f4f9e3bddfa2cb",
+   "texto": "{\"bucket\":2017,\"type\":\"object\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3946,
+    "completion_tokens": 11
+   },
+   "ts": "2027-01-01T09:25:47+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "7acb6dce81945262d30ced1d288d94139d5f3c608a4ffe2037f4f9e3bddfa2cb",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Elogios à atuação da protagonista, vista como intensa e capaz de transmitir medo e tensão, e à química e ao carisma do restante do elenco.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A câmera na mão e o estilo documental são citados como escolhas eficazes, ainda que a instabilidade da imagem divida opiniões.\"},{\"tema\":\"Construção de mundo e crítica social\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A representação do Capitão e dos distritos é vista como marcante e satírica, com temas de desigualdade e poder que ressoam com o mundo real.\"},{\"tema\":\"Fidelidade à obra original\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A adaptação é considerada sólida e próxima do livro, com pequenas mudanças avaliadas de forma positiva por reforçarem laços emocionais.\"},{\"tema\":\"Nostalgia e valor afetivo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A experiência de rever o filme anos depois é descrita como gratificante, mantendo o impacto sentido na infância e adolescência.\"},{\"tema\":\"Ritmo e desenvolvimento do roteiro\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"O ritmo é criticado por apressar o terceiro ato e por não aprofundar certos personagens, embora a tensão geral seja elogiada.\"}],\"observacao_geral\":\"As reviews positivas destacam o elenco, a construção de mundo e o valor nostálgico do filme, com ressalvas pontuais sobre o ritmo e a fidelidade à obra original. Este grupo trata a obra como uma introdução eficaz à franquia, ainda que aponte limitações na condução de algumas passagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3946,
+    "completion_tokens": 554
+   },
+   "ts": "2027-01-01T09:25:51+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

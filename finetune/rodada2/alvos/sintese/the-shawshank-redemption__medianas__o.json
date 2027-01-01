@@ -1,0 +1,116 @@
+{
+ "id": "the-shawshank-redemption__medianas__o",
+ "slug": "the-shawshank-redemption",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3f0f405f09a4d975b7fa3fc0afd55cdaeb39ac9d0ec0f6fff09e5ff431e2e01e",
+ "entrada_sha256": "ef7b731dd31791e4b8e156f6fb880851c9f789172285580f3fabba3a44073adf",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:51+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Expectativa frustrada frente à aclamação",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que, apesar do status de obra mais bem avaliada, a experiência não correspondeu ao tamanho da fama e que o filme não parece justificar tanto prestígio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews dizem que, apesar do status de obra mais bem avaliada, a experiência não correspondeu ao tamanho da fama e que o filme não parece justificar tanto prestígio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Um grupo aponta que o filme se estende demais e que poderia ser encurtado sem prejuízo, com trechos que tornam a sessão longa e cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a narrativa como previsível e cheia de lugares-comuns, com pouco espaço para surpresas ou complexidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem a narrativa como previsível e cheia de lugares-comuns, com pouco espaço para surpresas ou complexidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom melodramático e sentimental",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica um excesso de sentimentalismo e de idealização, considerando certos momentos piegas e o desfecho bom demais para ser levado a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre esperança tratada de forma simples",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reconhecem o tema da esperança e da resiliência, mas avaliam que ele é conduzido de maneira óbvia e fácil de digerir, sem aprofundar a complexidade proposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reconhecem o tema da esperança e da resiliência, mas avaliam que ele é conduzido de maneira óbvia e fácil de digerir, sem aprofundar a complexidade proposta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio às atuações e à fotografia",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam a qualidade das performances e da fotografia, mesmo quando o conjunto não as conquista por completo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas destacam a qualidade das performances e da fotografia, mesmo quando o conjunto não as conquista por completo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento das qualidades técnicas e do tema central, mas com frequência consideram o filme previsível, arrastado e excessivamente sentimental em relação ao prestígio que recebe. Este grupo destaca uma admiração contida, marcada pela sensação de que a obra não correspondeu à expectativa criada em torno dela.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "3f0f405f09a4d975b7fa3fc0afd55cdaeb39ac9d0ec0f6fff09e5ff431e2e01e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Expectativa frustrada frente à aclamação\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews dizem que, apesar do status de obra mais bem avaliada, a experiência não correspondeu ao tamanho da fama e que o filme não parece justificar tanto prestígio.\"},{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Um grupo aponta que o filme se estende demais e que poderia ser encurtado sem prejuízo, com trechos que tornam a sessão longa e cansativa.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem a narrativa como previsível e cheia de lugares-comuns, com pouco espaço para surpresas ou complexidade.\"},{\"tema\":\"Tom melodramático e sentimental\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica um excesso de sentimentalismo e de idealização, considerando certos momentos piegas e o desfecho bom demais para ser levado a sério.\"},{\"tema\":\"Mensagem sobre esperança tratada de forma simples\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reconhecem o tema da esperança e da resiliência, mas avaliam que ele é conduzido de maneira óbvia e fácil de digerir, sem aprofundar a complexidade proposta.\"},{\"tema\":\"Elogio às atuações e à fotografia\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas destacam a qualidade das performances e da fotografia, mesmo quando o conjunto não as conquista por completo.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento das qualidades técnicas e do tema central, mas com frequência consideram o filme previsível, arrastado e excessivamente sentimental em relação ao prestígio que recebe. Este grupo destaca uma admiração contida, marcada pela sensação de que a obra não correspondeu à expectativa criada em torno dela.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6051,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:25:55+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

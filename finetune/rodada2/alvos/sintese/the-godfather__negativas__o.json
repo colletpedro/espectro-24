@@ -1,0 +1,116 @@
+{
+ "id": "the-godfather__negativas__o",
+ "slug": "the-godfather",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "cc0c4700150048c4caf091b46e5a9ddfb0aee578f2179b54b706931675ded23f",
+ "entrada_sha256": "f1dd2073f9369e5adc40df5950f1f27a9703e8d378960c1ba98ad92685ca697c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews relatam que o filme parece muito mais longo do que é, com trechos arrastados que levaram espectadores a cochilar ou desistir antes do fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme parece muito mais longo do que é, com trechos arrastados que levaram espectadores a cochilar ou desistir antes do fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A extensão de quase três horas é criticada como cansativa por este grupo, que sente que o tempo não se justifica pelo que é mostrado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews negativas questionam a reputação consagrada do filme, considerando que ele não corresponde ao prestígio que recebe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas questionam a reputação consagrada do filme, considerando que ele não corresponde ao prestígio que recebe.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e arrastado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo aponta dificuldade em acompanhar a história, com saltos de tempo sem explicação e sensação de que pouco acontece ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade em distinguir personagens",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews mencionam confusão para identificar quem é quem, descrevendo os personagens como indistinguíveis entre si.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam confusão para identificar quem é quem, descrevendo os personagens como indistinguíveis entre si.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio isolado a Al Pacino",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Mesmo entre as críticas duras, espectadores deste grupo reconhecem a atuação de Al Pacino como o ponto mais positivo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre as críticas duras, parte deste grupo reconhece a atuação de Al Pacino como o ponto mais positivo do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o tédio, a duração excessiva e o ritmo arrastado como principais problemas, além da percepção de que o filme é superestimado. Apesar das críticas, algumas reviews reconhecem méritos pontuais na atuação e na fotografia.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "cc0c4700150048c4caf091b46e5a9ddfb0aee578f2179b54b706931675ded23f",
+   "texto": "{\"bucket\":[\"negativas\"],\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme parece muito mais longo do que é, com trechos arrastados que levaram espectadores a cochilar ou desistir antes do fim.\"},{\"tema\":\"Duração excessiva\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"A extensão de quase três horas é criticada como cansativa por este grupo, que sente que o tempo não se justifica pelo que é mostrado.\"},{\"tema\":\"Superestimado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Várias reviews negativas questionam a reputação consagrada do filme, considerando que ele não corresponde ao prestígio que recebe.\"},{\"tema\":\"Roteiro confuso e arrastado\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Este grupo aponta dificuldade em acompanhar a história, com saltos de tempo sem explicação e sensação de que pouco acontece ao longo da projeção.\"},{\"tema\":\"Dificuldade em distinguir personagens\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Algumas reviews mencionam confusão para identificar quem é quem, descrevendo os personagens como indistinguíveis entre si.\"},{\"tema\":\"Elogio isolado a Al Pacino\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Mesmo entre as críticas duras, parte deste grupo reconhece a atuação de Al Pacino como o ponto mais positivo do filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o tédio, a duração excessiva e o ritmo arrastado como principais problemas, além da percepção de que o filme é superestimado. Apesar das críticas, algumas reviews reconhecem méritos pontuais na atuação e na fotografia.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4901,
+    "completion_tokens": 533
+   },
+   "ts": "2027-01-01T09:16:08+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

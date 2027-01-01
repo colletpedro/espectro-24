@@ -1,0 +1,131 @@
+{
+ "id": "do-the-right-thing__positivas__o",
+ "slug": "do-the-right-thing",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7cc345df70cce94161d8c4d3e1c3e617d150c3f3c64e5d169c3c4da1ba1eb0e1",
+ "entrada_sha256": "97ab182aed521a2f3b73532b799f1517a6da6d19d8d0f67f661e6c748ab62ede",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Retrato do racismo e da tensão racial",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam como o filme expõe o ódio e o preconceito racial de forma complexa, mostrando que ninguém está isento e que o racismo gera mais racismo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens marcantes",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que os personagens são memoráveis e humanos, cada um com defeitos e virtudes, e que o elenco dá vida à comunidade retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, cores e estilo visual",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam as cores vibrantes, o enquadramento cuidadoso e uma linguagem visual que torna o filme impossível de imaginar em outro meio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho e ambiguidade moral",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apontam que o arco final é emocionante e deixa perguntas em aberto sobre o que seria a atitude correta diante do conflito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e montagem",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Citam a música como elemento central da atmosfera e uma montagem ritmada que dá energia e tensão às cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atualidade e relevância social",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reforçam que a mensagem continua relevante e que a obra merece ser vista por discutir problemas que persistem na sociedade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como uma obra poderosa e visualmente marcante, elogiando a construção dos personagens e a forma como aborda o racismo com nuances. Este grupo também valoriza o desfecho impactante e a atualidade da mensagem, ainda que alguns apontem ritmo irregular no início.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "7cc345df70cce94161d8c4d3e1c3e617d150c3f3c64e5d169c3c4da1ba1eb0e1",
+   "texto": "{\"bucket\":\",positivas\",\",temas\":[{\"tema\":\",Retrato do racismo e das tensões raciais\",\",mencoes_aproximadas\":\",26\",\",n_reviews_analisadas\":\",40\",\",exemplo_parafraseado\":\",O grupo enaltece como o filme expõe o ódio racial e as fissuras de uma comunidade, tratando o preconceito como algo que se retroalimenta e permanece atual.\",\",},{\":\"tema:\",\",Elenco e personagens marcantes,mencoes_aproximadas\":\",21,\",\",n_reviews_analisadas\":\",40,\",\",exemplo_parafraseado\":\",As reviews positivas destacam a galeria de figuras do bairro, cada uma com defeitos e carisma próprios, e a sensação de que ninguém ali é isento de culpa.,\"},{\"tema\":\",Fotografia, cores e estilo visual,mencoes_aproximadas}],\",\",\":\",\",\":,,\":\",\"},\"},\"],\"observacao_geral\":\",As reviews positivas tratam o filme como obra marcante e visualmente expressiva, elogiando a construção da comunidade e a seriedade com que aborda o racismo; parte do grupo ressalva o ritmo inicial lento, mas considera que o conjunto compensa.,\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7131,
+    "completion_tokens": 310
+   },
+   "ts": "2027-01-01T09:19:02+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "7cc345df70cce94161d8c4d3e1c3e617d150c3f3c64e5d169c3c4da1ba1eb0e1",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Retrato do racismo e da tensão racial\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam como o filme expõe o ódio e o preconceito racial de forma complexa, mostrando que ninguém está isento e que o racismo gera mais racismo.\"},{\"tema\":\"Elenco e personagens marcantes\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que os personagens são memoráveis e humanos, cada um com defeitos e virtudes, e que o elenco dá vida à comunidade retratada.\"},{\"tema\":\"Fotografia, cores e estilo visual\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam as cores vibrantes, o enquadramento cuidadoso e uma linguagem visual que torna o filme impossível de imaginar em outro meio.\"},{\"tema\":\"Desfecho e ambiguidade moral\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apontam que o arco final é emocionante e deixa perguntas em aberto sobre o que seria a atitude correta diante do conflito.\"},{\"tema\":\"Trilha sonora e montagem\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Citam a música como elemento central da atmosfera e uma montagem ritmada que dá energia e tensão às cenas.\"},{\"tema\":\"Atualidade e relevância social\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reforçam que a mensagem continua relevante e que a obra merece ser vista por discutir problemas que persistem na sociedade.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como uma obra poderosa e visualmente marcante, elogiando a construção dos personagens e a forma como aborda o racismo com nuances. Este grupo também valoriza o desfecho impactante e a atualidade da mensagem, ainda que alguns apontem ritmo irregular no início.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7131,
+    "completion_tokens": 542
+   },
+   "ts": "2027-01-01T09:19:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

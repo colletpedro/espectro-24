@@ -1,0 +1,131 @@
+{
+ "id": "about-time__medianas__s",
+ "slug": "about-time",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "0c944bbf821722226f22173d32a26f20575aaf5bce3431ea7aa3a6f7da33c006",
+ "entrada_sha256": "efcf0a888153bb9f8640fd2595d932b854d7789134ec794382198419f52036ac",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mecânica da viagem no tempo e falta de consequências",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mecânica da viagem no tempo é apontada como confusa e pouco consistente, e o protagonista parece escapar de qualquer consequência real de suas alterações no passado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Romance problemático e personagem feminina sem desenvolvimento",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O romance é visto como problemático porque o protagonista manipula encontros e a personagem feminina carece de agência e profundidade próprias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação pai e filho como ponto forte",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vínculo entre pai e filho é destacado como a parte mais tocante e genuína do filme, trazendo emoção legítima.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem sobre aproveitar a vida",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mensagem de valorizar o cotidiano e viver o presente é reconhecida, ainda que vista como óbvia ou entregue de forma simplista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom e ritmo irregulares",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como oscilando entre comédia e drama de forma abrupta, com ritmo arrastado e conflitos resolvidos rápido demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações do elenco são elogiadas, com destaque para o ator que interpreta o pai, mesmo quando o material parece limitado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme dividido entre uma emoção familiar que funciona e um romance que incomoda pela manipulação e pela falta de agência da personagem feminina. Este grupo destaca ainda a mecânica da viagem no tempo como frágil e a mensagem sobre viver o presente como previsível.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "0c944bbf821722226f22173d32a26f20575aaf5bce3431ea7aa3a6f7da33c006",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Mecânica da viagem no tempo e falta de consequências\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o mecanismo temporal é confuso ou mal explicado, com furos no roteiro, e que o protagonista escapa de qualquer consequência real pelos usos que faz do dom, o que torna a trama fácil e previsível demais.\"},{\"tema\":\"Romance problemático e personagem feminina sem desenvolvimento\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a relação amorosa por parecer fabricada e manipuladora, com a personagem de Rachel McAdams reduzida a um interesse romântico sem autonomia, personalidade ou arco próprio.\"},{\"tema\":\"Elogio à relação pai e filho e ao drama familiar\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo entre pai e filho é destacado como a parte mais tocante e genuína do filme, com atuações elogiadas e momentos de emoção que se sobressaem ao restante da história.\"},{\"tema\":\"Mensagem de aproveitar a vida e o cotidiano\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo quando a execução divide opiniões, várias reviews reconhecem que a ideia de valorizar os pequenos momentos e viver o presente funciona, ainda que soe óbvia ou repetida.\"},{\"tema\":\"Crítica ao protagonista e ao uso egoísta do dom\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comportamento do protagonista é visto como manipulador e egocêntrico, já que ele controla situações para benefício próprio, inclusive em detrimento de outras pessoas, sem que o filme o questione.\"},{\"tema\":\"Ritmo irregular e execução fraca\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção e o roteiro são considerados fracos por parte do grupo, com tom que muda bruscamente e um desfecho que concentra os ensinamentos de forma apressada, deixando a sensação de que falta foco.\"}],\"observacao_geral\":\"As reviews medianas veem o filme como uma mistura desigual: o lado familiar e a mensagem de aproveitar a vida emocionam, mas o romance é considerado manipulador e sem profundidade, e a mecânica da viagem no tempo carece de consequências. Prevalece a impressão de uma obra afetuosa, porém branda e previsível na condução.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7338,
+    "completion_tokens": 675
+   },
+   "ts": "2027-01-01T09:27:24+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "0c944bbf821722226f22173d32a26f20575aaf5bce3431ea7aa3a6f7da33c006",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mecânica da viagem no tempo e falta de consequências\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mecânica da viagem no tempo é apontada como confusa e pouco consistente, e o protagonista parece escapar de qualquer consequência real de suas alterações no passado.\"},{\"tema\":\"Romance problemático e personagem feminina sem desenvolvimento\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O romance é visto como problemático porque o protagonista manipula encontros e a personagem feminina carece de agência e profundidade próprias.\"},{\"tema\":\"Relação pai e filho como ponto forte\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo entre pai e filho é destacado como a parte mais tocante e genuína do filme, trazendo emoção legítima.\"},{\"tema\":\"Mensagem sobre aproveitar a vida\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mensagem de valorizar o cotidiano e viver o presente é reconhecida, ainda que vista como óbvia ou entregue de forma simplista.\"},{\"tema\":\"Tom e ritmo irregulares\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como oscilando entre comédia e drama de forma abrupta, com ritmo arrastado e conflitos resolvidos rápido demais.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações do elenco são elogiadas, com destaque para o ator que interpreta o pai, mesmo quando o material parece limitado.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme dividido entre uma emoção familiar que funciona e um romance que incomoda pela manipulação e pela falta de agência da personagem feminina. Este grupo destaca ainda a mecânica da viagem no tempo como frágil e a mensagem sobre viver o presente como previsível.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7465,
+    "completion_tokens": 559
+   },
+   "ts": "2027-01-01T09:27:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

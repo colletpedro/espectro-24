@@ -1,0 +1,116 @@
+{
+ "id": "the-conjuring__negativas__o",
+ "slug": "the-conjuring",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e9f04a5b8102ceb7fb74fbf62f2e9307051518a1b3b087d2c77f8cc64cdc12e5",
+ "entrada_sha256": "1f50054a30586f664629bd793429c24f3593fe9cfd3372b11cf7703db817537c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:54+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Terror previsível e genérico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews descrevem a obra como um exemplo de terror industrial batido, sem originalidade, com sustos formulaicos e uma sensação de déjà-vu que impede qualquer envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a obra como um exemplo de terror industrial batido, sem originalidade, com sustos formulaicos e uma sensação de déjà-vu que impede qualquer envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e personagens sem profundidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O texto é criticado por não construir vínculo com os personagens, por diálogos artificiais e por decisões ilógicas que minam a tensão que o filme tenta criar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações ruins",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "As interpretações são apontadas como fracas ou exageradas, com gritaria constante e falta de naturalidade que compromete a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sustos que não assustam",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Mesmo espectadores sensíveis relatam que os jumpscares não funcionam, soam aleatórios ou beiram o cômico, tirando qualquer efeito de medo real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e entediante",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A duração é sentida como excessiva, com momentos de tédio e uma sensação de que o filme demora a terminar, tornando a experiência penosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética e trilha genéricas",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A fotografia e a trilha sonora são vistas como esquecíveis e pouco inspiradas, contribuindo para a impressão de produto padronizado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem a obra como um terror industrial previsível, com roteiro e atuações fracos, sustos ineficazes e ritmo arrastado. Este recorte destaca ainda a sensação de genérico e a falta de originalidade como os principais motivos de insatisfação.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e9f04a5b8102ceb7fb74fbf62f2e9307051518a1b3b087d2c77f8cc64cdc12e5",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Terror previsível e genérico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como um exemplo de terror industrial batido, sem originalidade, com sustos formulaicos e uma sensação de déjà-vu que impede qualquer envolvimento.\"},{\"tema\":\"Roteiro fraco e personagens sem profundidade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O texto é criticado por não construir vínculo com os personagens, por diálogos artificiais e por decisões ilógicas que minam a tensão que o filme tenta criar.\"},{\"tema\":\"Atuações ruins\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As interpretações são apontadas como fracas ou exageradas, com gritaria constante e falta de naturalidade que compromete a experiência.\"},{\"tema\":\"Sustos que não assustam\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Mesmo espectadores sensíveis relatam que os jumpscares não funcionam, soam aleatórios ou beiram o cômico, tirando qualquer efeito de medo real.\"},{\"tema\":\"Ritmo arrastado e entediante\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A duração é sentida como excessiva, com momentos de tédio e uma sensação de que o filme demora a terminar, tornando a experiência penosa.\"},{\"tema\":\"Estética e trilha genéricas\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A fotografia e a trilha sonora são vistas como esquecíveis e pouco inspiradas, contribuindo para a impressão de produto padronizado.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem a obra como um terror industrial previsível, com roteiro e atuações fracos, sustos ineficazes e ritmo arrastado. Este recorte destaca ainda a sensação de genérico e a falta de originalidade como os principais motivos de insatisfação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2961,
+    "completion_tokens": 563
+   },
+   "ts": "2027-01-01T09:24:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

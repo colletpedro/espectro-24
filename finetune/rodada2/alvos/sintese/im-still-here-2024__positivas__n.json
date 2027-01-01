@@ -1,0 +1,116 @@
+{
+ "id": "im-still-here-2024__positivas__n",
+ "slug": "im-still-here-2024",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "85a4c735f7cd36d39e41496a8c6619e2dbee17a77f4b185ae3dd57bd24f09f95",
+ "entrada_sha256": "6aff5a5f43171ddf19dd49d0d46f56dd5a622a517aed8c9e7c17ad8ff146edf0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Fernanda Torres",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a performance contida e poderosa da protagonista, elogiando sua capacidade de transmitir força e dor sem recorrer a explosões teatrais, e consideram injusta a não premiação no Oscar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a performance contida e poderosa da protagonista, elogiando sua capacidade de transmitir força e dor sem recorrer a explosões teatrais, e consideram injusta a não premiação no Oscar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e impacto",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata ter chorado ou ficado profundamente abalado, descrevendo o filme como devastador, angustiante e capaz de permanecer na memória por dias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da ditadura militar brasileira",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas valorizam a forma como o regime militar é retratado, destacando a importância histórica da obra e o alerta para que tais eventos não se repitam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogios à direção cuidadosa e à fotografia impecável, com menções à sutileza da câmera e ao uso de texturas visuais para marcar mudanças emocionais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem sutil do roteiro",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é elogiado por mostrar em vez de explicar, focando nas consequências e ausências em vez de discursos expositivos, o que torna a história mais envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema da memória e do luto",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas refletem sobre a memória, a ausência e o luto, destacando como o filme aborda a dor de não saber e a necessidade de lembrar para não repetir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam para uma obra emocionalmente devastadora, com atuações marcantes e uma abordagem sensível da memória e da ditadura. Este grupo destaca a força da protagonista e a sutileza da direção, ainda que alguns apontem pequenas ressalvas pontuais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "85a4c735f7cd36d39e41496a8c6619e2dbee17a77f4b185ae3dd57bd24f09f95",
+   "texto": "{\"bucket\":\". positivas\",\"temas\":[{\"tema\":\"Atuação de Fernanda Torres\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a performance contida e poderosa da protagonista, elogiando sua capacidade de transmitir força e dor sem recorrer a explosões teatrais, e consideram injusta a não premiação no Oscar.\"},{\"tema\":\"Carga emocional e impacto\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata ter chorado ou ficado profundamente abalado, descrevendo o filme como devastador, angustiante e capaz de permanecer na memória por dias.\"},{\"tema\":\"Retrato da ditadura militar brasileira\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas valorizam a forma como o regime militar é retratado, destacando a importância histórica da obra e o alerta para que tais eventos não se repitam.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogios à direção cuidadosa e à fotografia impecável, com menções à sutileza da câmera e ao uso de texturas visuais para marcar mudanças emocionais.\"},{\"tema\":\"Abordagem sutil do roteiro\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é elogiado por mostrar em vez de explicar, focando nas consequências e ausências em vez de discursos expositivos, o que torna a história mais envolvente.\"},{\"tema\":\"Tema da memória e do luto\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas refletem sobre a memória, a ausência e o luto, destacando como o filme aborda a dor de não saber e a necessidade de lembrar para não repetir.\"}],\"observacao_geral\":\"As reviews positivas apontam para uma obra emocionalmente devastadora, com atuações marcantes e uma abordagem sensível da memória e da ditadura. Este grupo destaca a força da protagonista e a sutileza da direção, ainda que alguns apontem pequenas ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6871,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:29:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

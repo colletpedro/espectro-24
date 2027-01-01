@@ -1,0 +1,131 @@
+{
+ "id": "talk-to-me-2022__positivas__o",
+ "slug": "talk-to-me-2022",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8bc3da1e5f0937fcc670af0c82c74dcea18096b4d7f66d214047193cced00a90",
+ "entrada_sha256": "082e07040f2d8d8957c7a896dbef31ff7a109d62210c119ea3e16292672620c9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Terror eficaz e atmosfera perturbadora",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem uma experiência genuinamente assustadora, com clima opressivo e desconfortável que permanece após o fim, elogiando o uso do medo como atmosfera constante em vez de sustos fáceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuação de Sophie Wilde",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A protagonista é apontada como destaque, com uma atuação contida que transmite vulnerabilidade, culpa e desespero sem exageros, sendo vista como alguém que sustenta o filme dramaticamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Alegoria ao vício e ao luto",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é lido como metáfora sobre dependência, fuga do sofrimento e luto, com a premissa sobrenatural servindo de alegoria para a autodestruição e a sedução de alívios imediatos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e decisões questionáveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews comentam o comportamento autodestrutivo dos jovens, que tomam rumos imprudentes e irritantes; parte do prazer está em julgar essas escolhas, ainda que gerem incômodo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro, originalidade e execução",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destaca-se a premissa criativa e bem conduzida, com um roteiro que não entrega tudo de imediato e recompensa na revisão, elogiado por equilibrar substância e entretenimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Gore, maquiagem e efeitos práticos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O gore é descrito como marcante e bem executado, com maquiagem e efeitos práticos elogiados por ampliar o desconforto sem virar espetáculo gratuito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam um terror atmosférico e perturbador, sustentado pela atuação da protagonista e por uma leitura alegórica sobre vício e luto, além de elogiarem a originalidade do roteiro e o uso do gore. Este grupo também critica o comportamento dos personagens, mas considera o conjunto recompensador.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8bc3da1e5f0937fcc670af0c82c74dcea18096b4d7f66d214047193cced00a90",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a atuação da protagonista, tratada como o grande destaque e praticamente responsável por sustentar o filme no plano interpretativo, enquanto o restante do elenco jovem divide opiniões.\"},{\"tema\":\"Efeitos práticos, maquiagem e gore\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza o uso de efeitos práticos e uma maquiagem caprichada, com sequências de gore que causam desconforto físico no espectador e são apontadas como um dos pontos altos.\"},{\"tema\":\"Alegoria ao vício e ao luto\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews leem o filme como uma metáfora sobre dependência, fuga da realidade e luto, elogiando a forma como o tema é construído sem que a mensagem sufogue a tensão.\"},{\"tema\":\"Personagens e decisões questionáveis\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo reclama do comportamento dos personagens, considerados irritantes e tomando escolhas absurdas, embora parte desse incômodo seja encarado como parte do entretenimento.\"},{\"tema\":\"Tensão, sustos e atmosfera\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam o clima opressor e o desconforto constante, com alguns afirmando terem se assustado de verdade, enquanto outras esperavam mais medo do que encontraram.\"},{\"tema\":\"Originalidade da premissa\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ideia central é frequentemente elogiada como criativa e pouco comum no terror atual, sendo apontada como um dos principais motivos para a nota alta.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força das atuações, o desconforto provocado pelo gore e pela atmosfera, além da leitura alegórica sobre vício e luto. Este grupo também critica com frequência as decisões dos personagens, mas trata esse incômodo como parte da experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6465,
+    "completion_tokens": 606
+   },
+   "ts": "2027-01-01T09:24:36+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "8bc3da1e5f0937fcc670af0c82c74dcea18096b4d7f66d214047193cced00a90",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Terror eficaz e atmosfera perturbadora\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem uma experiência genuinamente assustadora, com clima opressivo e desconfortável que permanece após o fim, elogiando o uso do medo como atmosfera constante em vez de sustos fáceis.\"},{\"tema\":\"Elenco e atuação de Sophie Wilde\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A protagonista é apontada como destaque, com uma atuação contida que transmite vulnerabilidade, culpa e desespero sem exageros, sendo vista como alguém que sustenta o filme dramaticamente.\"},{\"tema\":\"Alegoria ao vício e ao luto\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é lido como metáfora sobre dependência, fuga do sofrimento e luto, com a premissa sobrenatural servindo de alegoria para a autodestruição e a sedução de alívios imediatos.\"},{\"tema\":\"Personagens e decisões questionáveis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews comentam o comportamento autodestrutivo dos jovens, que tomam rumos imprudentes e irritantes; parte do prazer está em julgar essas escolhas, ainda que gerem incômodo.\"},{\"tema\":\"Roteiro, originalidade e execução\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destaca-se a premissa criativa e bem conduzida, com um roteiro que não entrega tudo de imediato e recompensa na revisão, elogiado por equilibrar substância e entretenimento.\"},{\"tema\":\"Gore, maquiagem e efeitos práticos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O gore é descrito como marcante e bem executado, com maquiagem e efeitos práticos elogiados por ampliar o desconforto sem virar espetáculo gratuito.\"}],\"observacao_geral\":\"As reviews positivas destacam um terror atmosférico e perturbador, sustentado pela atuação da protagonista e por uma leitura alegórica sobre vício e luto, além de elogiarem a originalidade do roteiro e o uso do gore. Este grupo também critica o comportamento dos personagens, mas considera o conjunto recompensador.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6592,
+    "completion_tokens": 651
+   },
+   "ts": "2027-01-01T09:24:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

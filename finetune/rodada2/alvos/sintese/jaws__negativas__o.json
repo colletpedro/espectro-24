@@ -1,0 +1,116 @@
+{
+ "id": "jaws__negativas__o",
+ "slug": "jaws",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9a5d391b8ec8908da97c0205254a1d43338790b9a1db990efb8f147fc22e4000",
+ "entrada_sha256": "772c83c7927e8db5e6d0539ecaedbf24897a0b1ae28074805614b00faae94314",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:18+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e monótono",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews descrevem o filme como arrastado e entediante, com uma duração que parece excessiva e trechos que fazem o espectador contar os minutos para o término.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem o filme como arrastado e entediante, com uma duração que parece excessiva e trechos que fazem o espectador contar os minutos para o término.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens rasos e atuações fracas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Críticas apontam que os personagens soam como clichês bidimensionais e que as atuações não sustentam o interesse, com diálogos que entediam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "representação prejudicial dos tubarões",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews condenam a forma como o animal é retratado como monstro, associando o filme a danos reais à imagem e à população de tubarões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews condenam a forma como o animal é retratado como monstro, associando o filme a danos reais à imagem e à população de tubarões.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "suspense que não funciona hoje",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que a tensão não se sustenta, com efeitos do tubarão que soam datados ou até involuntariamente engraçados, quebrando o clima de medo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que a tensão não se sustenta, com efeitos do tubarão que soam datados ou até involuntariamente engraçados, quebrando o clima de medo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica ao estilo conservador de Spielberg",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Espectadores veem o filme como uma obra segura e conservadora, voltada para um entretenimento digerível, sem profundidade ou ambição artística.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem veja o filme como uma obra segura e conservadora, voltada para um entretenimento digerível, sem profundidade ou ambição artística.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e história frágeis",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews afirmam que a narrativa é pouco envolvente e que a premissa simples se esgota rápido, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas destaca sobretudo o ritmo arrastado, personagens superficiais e um suspense que não se sustenta para parte do público. Também aparece com força a objeção à forma como os tubarões são retratados e, em menor escala, uma leitura crítica do estilo conservador de Spielberg.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "9a5d391b8ec8908da97c0205254a1d43338790b9a1db990efb8f147fc22e4000",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"ritmo lento e monótono\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Diversas reviews descrevem o filme como arrastado e entediante, com uma duração que parece excessiva e trechos que fazem o espectador contar os minutos para o término.\"},{\"tema\":\"personagens rasos e atuações fracas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Críticas apontam que os personagens soam como clichês bidimensionais e que as atuações não sustentam o interesse, com diálogos que entediam.\"},{\"tema\":\"representação prejudicial dos tubarões\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Algumas reviews condenam a forma como o animal é retratado como monstro, associando o filme a danos reais à imagem e à população de tubarões.\"},{\"tema\":\"suspense que não funciona hoje\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Parte do grupo considera que a tensão não se sustenta, com efeitos do tubarão que soam datados ou até involuntariamente engraçados, quebrando o clima de medo.\"},{\"tema\":\"crítica ao estilo conservador de Spielberg\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Há quem veja o filme como uma obra segura e conservadora, voltada para um entretenimento digerível, sem profundidade ou ambição artística.\"},{\"tema\":\"roteiro e história frágeis\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Reviews afirmam que a narrativa é pouco envolvente e que a premissa simples se esgota rápido, tornando a experiência cansativa.\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo o ritmo arrastado, personagens superficiais e um suspense que não se sustenta para parte do público. Também aparece com força a objeção à forma como os tubarões são retratados e, em menor escala, uma leitura crítica do estilo conservador de Spielberg.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3308,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:21:22+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

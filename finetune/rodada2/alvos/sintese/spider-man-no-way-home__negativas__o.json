@@ -1,0 +1,131 @@
+{
+ "id": "spider-man-no-way-home__negativas__o",
+ "slug": "spider-man-no-way-home",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b9a7d10a7208f052b64ee7c6250981b0af3aee963127ff4f104c510f2cc26f6d",
+ "entrada_sha256": "da1c0246f214b3850778db4ab60a876385ae9b46caa6b728279e30d9e65305b4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:24+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro fraco e cheio de furos de lógica",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews criticam a incoerência da narrativa, apontando decisões dos personagens que soam sem sentido e situações forçadas apenas para fazer a trama avançar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews criticam a incoerência da narrativa, apontando decisões dos personagens que soam sem sentido e situações forçadas apenas para fazer a trama avançar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fan service e apelo à nostalgia como muleta",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Pessoas afirmam que o filme se sustenta em referências e no retorno de elementos antigos, o que consideram um atalho barato no lugar de uma história própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas afirmam que o filme se sustenta em referências e no retorno de elementos antigos, o que consideram um atalho barato no lugar de uma história própria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom Holland como protagonista desinteressante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews consideram o protagonista infantil e irritante, e dizem preferir as versões anteriores do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews consideram o protagonista infantil e irritante, e dizem preferir as versões anteriores do personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor MCU forçado e cansativo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Críticas reclamam que as piadas surgem a todo momento, atrapalham as cenas sérias e soam constrangedoras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Espectadores do grupo afirmam que o filme é lento e longo demais, com trechos entediantes que tornam a sessão penosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo afirma que o filme é lento e longo demais, com trechos entediantes que tornam a sessão penosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "efeitos visuais e direção sofríveis",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews reclamam da qualidade do CGI e da encenação sem graça, descrevendo o resultado como feio e sem impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews reclamam da qualidade do CGI e da encenação sem graça, descrevendo o resultado como feio e sem impacto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas aqui reunidas apontam sobretudo para um roteiro incoerente e sustentado por fan service, além de humor forçado e ritmo arrastado. Este grupo rebaixa o filme a notas mínimas e frequentemente o descreve como uma experiência decepcionante.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b9a7d10a7208f052b64ee7c6250981b0af3aee963127ff4f104c510f2cc26f6d",
+   "texto": "{\"bucket\":\",negativas\",\"temas\":[{\"tema\":\"\",\"mencoes_aproximadas\":0,\"n_reviews_analisadas\":0,\"exemplo_parafraseado\":\"\"}],\"observacao_geral\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 12319,
+    "completion_tokens": 55
+   },
+   "ts": "2027-01-01T09:24:27+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b9a7d10a7208f052b64ee7c6250981b0af3aee963127ff4f104c510f2cc26f6d",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"roteiro fraco e cheio de furos de lógica\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Diversas reviews criticam a incoerência da narrativa, apontando decisões dos personagens que soam sem sentido e situações forçadas apenas para fazer a trama avançar.\"},{\"tema\":\"fan service e apelo à nostalgia como muleta\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Várias pessoas afirmam que o filme se sustenta em referências e no retorno de elementos antigos, o que consideram um atalho barato no lugar de uma história própria.\"},{\"tema\":\"tom Holland como protagonista desinteressante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Algumas reviews consideram o protagonista infantil e irritante, e dizem preferir as versões anteriores do personagem.\"},{\"tema\":\"humor MCU forçado e cansativo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Críticas reclamam que as piadas surgem a todo momento, atrapalham as cenas sérias e soam constrangedoras.\"},{\"tema\":\"ritmo arrastado e longa duração\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Parte do grupo afirma que o filme é lento e longo demais, com trechos entediantes que tornam a sessão penosa.\"},{\"tema\":\"efeitos visuais e direção sofríveis\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Algumas reviews reclamam da qualidade do CGI e da encenação sem graça, descrevendo o resultado como feio e sem impacto.\"}],\"observacao_geral\":\"As reviews negativas aqui reunidas apontam sobretudo para um roteiro incoerente e sustentado por fan service, além de humor forçado e ritmo arrastado. Este grupo rebaixa o filme a notas mínimas e frequentemente o descreve como uma experiência decepcionante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 12319,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:24:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

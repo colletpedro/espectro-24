@@ -1,0 +1,116 @@
+{
+ "id": "perfect-days-2023__negativas__o",
+ "slug": "perfect-days-2023",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "1a507e8297918c38e8ad9513e2f6be359db2783f3b001ab647ba42fe894cfe0a",
+ "entrada_sha256": "e23dcbbf590e6141dd5bd40f6e1bc0a0e237d53e54601a8cb284b921a3c335ad",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e monótono; tédio",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme é arrastado e repetitivo, chegando a provocar sono e a exigir pausas para conseguir terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme é arrastado e repetitivo, chegando a provocar sono e a exigir pausas para conseguir terminar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sentimentalismo excessivo e romantização do trabalho",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a forma açucarada como o cotidiano de trabalho é retratado, vista como romantização conformista da rotina.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro vazio, sem trama ou profundidade",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews afirmam que quase nada acontece na história e que falta substância tanto na trama quanto nos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem pretensiosa ou vazia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o filme pretensioso, que sugere profundidade filosófica onde, na visão deles, só há tédio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ausência de crítica social e mensagem conformista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a falta de questionamento sobre as condições de trabalho e a mensagem de que basta aceitar a própria condição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews critica a falta de questionamento sobre as condições de trabalho e a mensagem de que basta aceitar a própria condição.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia bonita, mas insuficiente",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a beleza das imagens, o som e a fotografia, mas dizem que isso não sustenta o interesse pelo filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a beleza das imagens, o som e a fotografia, mas dizem que isso não sustenta o interesse pelo filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e a sensação de que quase nada acontece, além de considerarem a abordagem sentimentalista e pouco crítica em relação à rotina retratada. Boa parte reconhece méritos na fotografia e, por vezes, na atuação, mas afirma que esses elementos não compensam o tédio.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "1a507e8297918c38e8ad9513e2f6be359db2783f3b001ab647ba42fe894cfe0a",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Ritmo lento e monótono; tédio\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme é arrastado e repetitivo, chegando a provocar sono e a exigir pausas para conseguir terminar.\"},{\"tema\":\"Sentimentalismo excessivo e romantização do trabalho\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a forma açucarada como o cotidiano de trabalho é retratado, vista como romantização conformista da rotina.\"},{\"tema\":\"Roteiro vazio, sem trama ou profundidade\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews afirmam que quase nada acontece na história e que falta substância tanto na trama quanto nos personagens.\"},{\"tema\":\"Abordagem pretensiosa ou vazia\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o filme pretensioso, que sugere profundidade filosófica onde, na visão deles, só há tédio.\"},{\"tema\":\"Ausência de crítica social e mensagem conformista\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews critica a falta de questionamento sobre as condições de trabalho e a mensagem de que basta aceitar a própria condição.\"},{\"tema\":\"Fotografia bonita, mas insuficiente\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a beleza das imagens, o som e a fotografia, mas dizem que isso não sustenta o interesse pelo filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e a sensação de que quase nada acontece, além de considerarem a abordagem sentimentalista e pouco crítica em relação à rotina retratada. Boa parte reconhece méritos na fotografia e, por vezes, na atuação, mas afirma que esses elementos não compensam o tédio.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6941,
+    "completion_tokens": 558
+   },
+   "ts": "2027-01-01T09:15:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

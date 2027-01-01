@@ -1,0 +1,131 @@
+{
+ "id": "black-swan__medianas__o",
+ "slug": "black-swan",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "5c796ea759d037cc0563b6ef79580556dd6ff4b0586c42ab29b796a09af282c5",
+ "entrada_sha256": "a356e7bf85af59e9183986f413fa884ae5cde2c62439f4a8d367db1779cdc126",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:22+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comparações com outras obras e influências",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo comparam o filme a outra obra sobre obsessão artística e a uma animação japonesa anterior, sugerindo que a inspiração não é reconhecida o suficiente e que o resultado soa menos marcante do que essas referências.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Natalie Portman",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desempenho da protagonista é elogiado por dar credibilidade às cenas e sustentar o clima psicológico, sendo apontado como o principal ponto forte mesmo por quem saiu com ressalvas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Obsessão, perfeccionismo e autodestruição",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas discutem como o filme retrata a busca pela perfeição levando à perda de si, com a protagonista se tornando a própria inimiga no caminho da excelência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconforto e intensidade psicológica",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a experiência como perturbadora e angustiante, notando momentos difíceis de assistir, mas reconhecendo que essa tensão faz parte da proposta do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam lentidão em trechos do filme, sensação de espera pelo desenrolar da história e uma trama que nem sempre prende, embora o interesse cresça ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, estética e trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A parte visual é bastante elogiada pela beleza dos enquadramentos, do figurino e da música, embora o excesso de estilização e de imagens explícitas divida as opiniões do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a força da atuação principal e a riqueza visual, mas demonstram reservas quanto ao ritmo, à intensidade desconfortável e à sensação de que o filme não supera as referências que evoca. Este grupo destaca a temática da obsessão e do preço da perfeição como o ponto mais interessante, ainda que o resultado geral deixe a desejar para parte das avaliações.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "5c796ea759d037cc0563b6ef79580556dd6ff4b0586c42ab29b796a09af282c5",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Comparação desfavorável com Whiplash e Perfect Blue\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas sentem que o filme fica devendo diante de obras anteriores que tratam de obsessão e colapso psicológico, achando a abordagem daqui menos envolvente e menos original.\"},{\"tema\":\"Atuação de Natalie Portman\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo costuma elogiar a interpretação da protagonista como o ponto mais forte, considerando-a crível e capaz de sustentar o restante do elenco.\"},{\"tema\":\"Obsessão e busca da perfeição\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas discutem como o tema da dedicação extrema e da autossabotagem é apresentado, oscilando entre reconhecer a mensagem e achar que ela soa pretensiosa.\"},{\"tema\":\"Ritmo lento e cenas arrastadas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte deste grupo relata tédio em trechos do filme, dizendo que esperava que muitas cenas terminassem mais cedo ou que a história demorava a engrenar.\"},{\"tema\":\"Estética e fotografia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios à beleza visual e à direção artística, mas também reparos ao uso repetitivo do preto e branco e a escolhas estéticas consideradas exageradas.\"},{\"tema\":\"Excesso de conteúdo perturbador e sexual\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas se dizem incomodadas com a quantidade de cenas explícitas e de horror corporal, achando que isso desvia do que consideram o núcleo da história.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma obra competente, mas excessivamente hypada: elogiam a atuação principal e a mensagem sobre obsessão, porém criticam o ritmo, o tom pretensioso e a comparação desfavorável com outras obras do mesmo gênero.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5568,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:17:27+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "5c796ea759d037cc0563b6ef79580556dd6ff4b0586c42ab29b796a09af282c5",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Comparações com outras obras e influências\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo comparam o filme a outra obra sobre obsessão artística e a uma animação japonesa anterior, sugerindo que a inspiração não é reconhecida o suficiente e que o resultado soa menos marcante do que essas referências.\"},{\"tema\":\"Atuação de Natalie Portman\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho da protagonista é elogiado por dar credibilidade às cenas e sustentar o clima psicológico, sendo apontado como o principal ponto forte mesmo por quem saiu com ressalvas.\"},{\"tema\":\"Obsessão, perfeccionismo e autodestruição\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas discutem como o filme retrata a busca pela perfeição levando à perda de si, com a protagonista se tornando a própria inimiga no caminho da excelência.\"},{\"tema\":\"Desconforto e intensidade psicológica\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a experiência como perturbadora e angustiante, notando momentos difíceis de assistir, mas reconhecendo que essa tensão faz parte da proposta do filme.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam lentidão em trechos do filme, sensação de espera pelo desenrolar da história e uma trama que nem sempre prende, embora o interesse cresça ao longo da projeção.\"},{\"tema\":\"Fotografia, estética e trilha sonora\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A parte visual é bastante elogiada pela beleza dos enquadramentos, do figurino e da música, embora o excesso de estilização e de imagens explícitas divida as opiniões do grupo.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a força da atuação principal e a riqueza visual, mas demonstram reservas quanto ao ritmo, à intensidade desconfortável e à sensação de que o filme não supera as referências que evoca. Este grupo destaca a temática da obsessão e do preço da perfeição como o ponto mais interessante, ainda que o resultado geral deixe a desejar para parte das avaliações.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5695,
+    "completion_tokens": 654
+   },
+   "ts": "2027-01-01T09:17:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

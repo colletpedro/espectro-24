@@ -1,0 +1,116 @@
+{
+ "id": "monsters-inc__negativas__o",
+ "slug": "monsters-inc",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f9808556e0fa62d352c2068a7c2fe9f7682e772d6de14fe77844c96dc367946e",
+ "entrada_sha256": "0269d2620d75a5accf70b85c38c71d18b8f6169c97f245fb7758e8d237d95a2d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro raso e previsível",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Reviews apontam que a história é simplória demais e explica tudo de forma óbvia, sem sutileza, tratando o público como se precisasse de cada emoção soletrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história é simplória demais e explica tudo de forma óbvia, sem sutileza, tratando o público como se precisasse de cada emoção soletrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e entediante",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "O filme é descrito como parado e sem graça, com a sensação de que nada avança e de que a premissa simples se estica por tempo demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "design de personagens e visual",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Críticas reclamam do traço dos personagens, considerados grotescos ou estranhos, e da fotografia sem vida, além de uma estética que envelheceu mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor fraco e tom infantilizado",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Este grupo considera as piadas pouco engraçadas e o tom excessivamente pueril, com momentos constrangedores que não funcionam para o público adulto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falta de imaginação na construção de mundo",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Reviews argumentam que o universo do filme é apenas uma versão do mundo real com monstros, com regras confusas e pouco aproveitamento do potencial da ideia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews argumentam que o universo do filme é apenas uma versão do mundo real com monstros, com regras confusas e pouco aproveitamento do potencial da ideia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "vilão e subtrama corporativa desperdiçados",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Espectadores destacam que o antagonista é unidimensional e que a parte corporativa da trama soa vazia, sem explorar melhor o lado mais interessante da sociedade dos monstros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem destaque que o antagonista é unidimensional e que a parte corporativa da trama soa vazia, sem explorar melhor o lado mais interessante da sociedade dos monstros.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo um roteiro simplório e arrastado, humor fraco e um visual que envelheceu mal, tratando o filme como uma experiência entediante e sem imaginação. Vale lembrar que esta é apenas a faixa de notas baixas e não representa a recepção geral do filme.",
+  "n_validas": 17,
+  "n_analisadas": 17,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "f9808556e0fa62d352c2068a7c2fe9f7682e772d6de14fe77844c96dc367946e",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"roteiro raso e previsível\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Várias reviews apontam que a história é simplória demais e explica tudo de forma óbvia, sem sutileza, tratando o público como se precisasse de cada emoção soletrada.\"},{\"tema\":\"ritmo arrastado e entediante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"O filme é descrito como parado e sem graça, com a sensação de que nada avança e de que a premissa simples se estica por tempo demais.\"},{\"tema\":\"design de personagens e visual\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Críticas reclamam do traço dos personagens, considerados grotescos ou estranhos, e da fotografia sem vida, além de uma estética que envelheceu mal.\"},{\"tema\":\"humor fraco e tom infantilizado\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Este grupo considera as piadas pouco engraçadas e o tom excessivamente pueril, com momentos constrangedores que não funcionam para o público adulto.\"},{\"tema\":\"falta de imaginação na construção de mundo\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Algumas reviews argumentam que o universo do filme é apenas uma versão do mundo real com monstros, com regras confusas e pouco aproveitamento do potencial da ideia.\"},{\"tema\":\"vilão e subtrama corporativa desperdiçados\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Há quem destaque que o antagonista é unidimensional e que a parte corporativa da trama soa vazia, sem explorar melhor o lado mais interessante da sociedade dos monstros.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo um roteiro simplório e arrastado, humor fraco e um visual que envelheceu mal, tratando o filme como uma experiência entediante e sem imaginação. Vale lembrar que esta é apenas a faixa de notas baixas e não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4089,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:22:34+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

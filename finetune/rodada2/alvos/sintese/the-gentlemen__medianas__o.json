@@ -1,0 +1,116 @@
+{
+ "id": "the-gentlemen__medianas__o",
+ "slug": "the-gentlemen",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "540bb12a4cad1959a6d446dc79f67db5e8192ff21ba49958039f75fcbf6477f6",
+ "entrada_sha256": "a3bbceeab76800e86895f07bdd9c94a74668c05271df44a272069e3bf529db2a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Elenco forte em roteiro fraco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o time de atores, mas consideram que o texto não está à altura, com diálogos artificiais e piadas que não funcionam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam o time de atores, mas consideram que o texto não está à altura, com diálogos artificiais e piadas que não funcionam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo de Guy Ritchie sobre a história",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo aponta que o virtuosismo visual e a montagem chamativa do diretor às vezes sufocam a narrativa, deixando o filme mais estiloso do que envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e racismo problemáticos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas criticam piadas de cunho racista e momentos constrangedores, que soam datados e tiram o espectador da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas criticam piadas de cunho racista e momentos constrangedores, que soam datados e tiram o espectador da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme longo e cansativo, com sensação de que a história se estende mais do que deveria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme longo e cansativo, com sensação de que a história se estende mais do que deveria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa confusa e estrutura não linear",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem que a trama em camadas e a narração constante tornam o enredo difícil de acompanhar e às vezes desconectado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem diga que a trama em camadas e a narração constante tornam o enredo difícil de acompanhar e às vezes desconectado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem feminina mal aproveitada",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews lamentam que a única figura feminina relevante tenha um papel reduzido e seja tratada de forma problemática dentro da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews lamentam que a única figura feminina relevante tenha um papel reduzido e seja tratada de forma problemática dentro da história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam um elenco talentoso e o estilo visual de Guy Ritchie, mas apontam roteiro fraco, humor problemático e ritmo arrastado como os principais pontos negativos. Este grupo vê o filme como uma diversão passageira, porém irregular.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "540bb12a4cad1959a6d446dc79f67db5e8192ff21ba49958039f75fcbf6477f6",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Elenco forte em roteiro fraco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam o time de atores, mas consideram que o texto não está à altura, com diálogos artificiais e piadas que não funcionam.\"},{\"tema\":\"Estilo de Guy Ritchie sobre a história\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aponta que o virtuosismo visual e a montagem chamativa do diretor às vezes sufocam a narrativa, deixando o filme mais estiloso do que envolvente.\"},{\"tema\":\"Humor e racismo problemáticos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas criticam piadas de cunho racista e momentos constrangedores, que soam datados e tiram o espectador da experiência.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme longo e cansativo, com sensação de que a história se estende mais do que deveria.\"},{\"tema\":\"Narrativa confusa e estrutura não linear\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem diga que a trama em camadas e a narração constante tornam o enredo difícil de acompanhar e às vezes desconectado.\"},{\"tema\":\"Personagem feminina mal aproveitada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews lamentam que a única figura feminina relevante tenha um papel reduzido e seja tratada de forma problemática dentro da história.\"}],\"observacao_geral\":\"As reviews medianas destacam um elenco talentoso e o estilo visual de Guy Ritchie, mas apontam roteiro fraco, humor problemático e ritmo arrastado como os principais pontos negativos. Este grupo vê o filme como uma diversão passageira, porém irregular.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5194,
+    "completion_tokens": 545
+   },
+   "ts": "2027-01-01T09:16:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

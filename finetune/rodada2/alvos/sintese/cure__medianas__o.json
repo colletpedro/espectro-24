@@ -1,0 +1,116 @@
+{
+ "id": "cure__medianas__o",
+ "slug": "cure",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6c2c0273d1e54c1ab3788550b02cc3840b9a549eee1803cef1c3634aa7dde66c",
+ "entrada_sha256": "35d95aa7432d977a4f2852ad894d3a86dd1e7c16e91bdb16551d37d5325e37db",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que a cadência arrastada e silenciosa tornou a experiência entediante, com espectadores admitindo que quase pegaram no sono esperando que algo acontecesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam que a cadência arrastada e silenciosa tornou a experiência entediante, com alguns espectadores admitindo que quase pegaram no sono esperando que algo acontecesse.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e perguntas em aberto",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme deixa pistas soltas e questões demais sem resposta, de modo que espectadores sentiram dificuldade em compreender a mensagem pretendida e precisou recorrer a explicações externas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo aponta que o filme deixa pistas soltas e questões demais sem resposta, de modo que parte do público sentiu dificuldade em compreender a mensagem pretendida e precisou recorrer a explicações externas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela fama de clássico",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas mencionam que a obra é superestimada ou que a antecipação criada por listas e recomendações não correspondeu ao que encontraram na tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas mencionam que a obra é superestimada ou que a antecipação criada por listas e recomendações não correspondeu ao que encontraram na tela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética elogiadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Ainda que sem entusiasmo pelo conjunto, pessoas destacam o trabalho de câmera, a iluminação e a composição visual como pontos tecnicamente muito bem executados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Ainda que sem entusiasmo pelo conjunto, várias pessoas destacam o trabalho de câmera, a iluminação e a composição visual como pontos tecnicamente muito bem executados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens pouco envolventes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores reconhecem boas atuações, sobretudo do intérprete do antagonista, mas critique a falta de carisma do protagonista e a construção rasa de personagens secundários.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem reconheça boas atuações, sobretudo do intérprete do antagonista, mas critique a falta de carisma do protagonista e a construção rasa de personagens secundários.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata que, apesar dos méritos formais, não conseguiu se importar com a história nem sentir tensão, ansiedade ou envolvimento emocional ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente admirado, mas frequentemente sentido como lento, confuso e emocionalmente distante por este grupo. A decepção em relação à expectativa criada e a dificuldade com a ambiguidade da narrativa aparecem como os pontos mais recorrentes entre essas avaliações.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6c2c0273d1e54c1ab3788550b02cc3840b9a549eee1803cef1c3634aa7dde66c",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam que a cadência arrastada e silenciosa tornou a experiência entediante, com alguns espectadores admitindo que quase pegaram no sono esperando que algo acontecesse.\"},{\"tema\":\"Roteiro confuso e perguntas em aberto\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme deixa pistas soltas e questões demais sem resposta, de modo que parte do público sentiu dificuldade em compreender a mensagem pretendida e precisou recorrer a explicações externas.\"},{\"tema\":\"Expectativa frustrada pela fama de clássico\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas mencionam que a obra é superestimada ou que a antecipação criada por listas e recomendações não correspondeu ao que encontraram na tela.\"},{\"tema\":\"Fotografia e estética elogiadas\",\"mencoes_aproximadas\":11,\"n_reviews_analysadas\":40,\"exemplo_parafraseado\":\"Ainda que sem entusiasmo pelo conjunto, várias pessoas destacam o trabalho de câmera, a iluminação e a composição visual como pontos tecnicamente muito bem executados.\"},{\"tema\":\"Atuações e personagens pouco envolventes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem reconheça boas atuações, sobretudo do intérprete do antagonista, mas critique a falta de carisma do protagonista e a construção rasa de personagens secundários.\"},{\"tema\":\"Falta de conexão emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata que, apesar dos méritos formais, não conseguiu se importar com a história nem sentir tensão, ansiedade ou envolvimento emocional ao longo da projeção.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente admirado, mas frequentemente sentido como lento, confuso e emocionalmente distante por este grupo. A decepção em relação à expectativa criada e a dificuldade com a ambiguidade da narrativa aparecem como os pontos mais recorrentes entre essas avaliações.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5455,
+    "completion_tokens": 615
+   },
+   "ts": "2027-01-01T09:18:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

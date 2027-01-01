@@ -1,0 +1,146 @@
+{
+ "id": "the-swimming-pool__negativas__o",
+ "slug": "the-swimming-pool",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c3909803aff7d46976d0de40a870e7a32acb0ec83c7c3c1ef24ca359590de9f7",
+ "entrada_sha256": "9daf58049f5e3a15a5d42dd5a36628e9b6e95e01fc6f2eebc0ba69427ec3e7ab",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:05+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como entediante, com uma trama que quase não avança, e pessoas relatam ter precisado pausar ou até cochilar durante a exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como entediante, com uma trama que quase não avança, e algumas pessoas relatam ter precisado pausar ou até cochilar durante a exibição.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e sem profundidade",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a falta de desenvolvimento dos personagens e a superficialidade da história, vista como vazia e sem tensão real apesar do rótulo de suspense psicológico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual elogiados, mas vazios",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews admitem que as imagens, o cenário ensolarado e a beleza do elenco são atraentes, mas afirmam que isso não sustenta o filme por si só.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews admitem que as imagens, o cenário ensolarado e a beleza do elenco são atraentes, mas afirmam que isso não sustenta o filme por si só.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e relações tóxicas ou desagradáveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam de personagens narcisistas e de dinâmicas de ciúme e desejo que soam vazias e irritantes em vez de envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconforto com conotação inadequada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Parte do grupo estranha o teor de perseguição a uma personagem muito jovem, descrevendo a atmosfera como incômoda e mal resolvida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Final e reviravolta pouco satisfatórios",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem que a revelação final não compensa a espera e que o desfecho parece fraco ou decepcionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas dizem que a revelação final não compensa a espera e que o desfecho parece fraco ou decepcionante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam sobretudo tédio diante do ritmo arrastado e da sensação de que pouco acontece, mesmo quando reconhecem a beleza visual do filme; este grupo destaca ainda personagens desagradáveis e um desfecho considerado pouco recompensador.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "c3909803aff7d46976d0de40a870e7a32acb0ec83c7c3c1ef24ca359590de9f7",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6321,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:26:07+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "c3909803aff7d46976d0de40a870e7a32acb0ec83c7c3c1ef24ca359590de9f7",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como entediante, com uma trama que quase não avança, e algumas pessoas relatam ter precisado pausar ou até cochilar durante a exibição.\"},{\"tema\":\"Roteiro raso e sem profundidade\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a falta de desenvolvimento dos personagens e a superficialidade da história, vista como vazia e sem tensão real apesar do rótulo de suspense psicológico.\"},{\"tema\":\"Fotografia e visual elogiados, mas vazios\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews admitem que as imagens, o cenário ensolarado e a beleza do elenco são atraentes, mas afirmam que isso não sustenta o filme por si só.\"},{\"tema\":\"Personagens e relações tóxicas ou desagradáveis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam de personagens narcisistas e de dinâmicas de ciúme e desejo que soam vazias e irritantes em vez de envolventes.\"},{\"tema\":\"Desconforto com conotação inadequada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo estranha o teor de perseguição a uma personagem muito jovem, descrevendo a atmosfera como incômoda e mal resolvida.\"},{\"tema\":\"Final e reviravolta pouco satisfatórios\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas dizem que a revelação final não compensa a espera e que o desfecho parece fraco ou decepcionante.\"}],\"observacao_geral\":\"As reviews negativas apontam sobretudo tédio diante do ritmo arrastado e da sensação de que pouco acontece, mesmo quando reconhecem a beleza visual do filme; este grupo destaca ainda personagens desagradáveis e um desfecho considerado pouco recompensador.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6321,
+    "completion_tokens": 588
+   },
+   "ts": "2027-01-01T09:26:12+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "c3909803aff7d46976d0de40a870e7a32acb0ec83c7c3c1ef24ca359590de9f7",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é apontado como o maior problema, com a narrativa avançando devagar demais e provocando sono\"},{\"tema\":\"Roteiro raso e personagens sem profundidade\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews criticam a falta de desenvolvimento dos personagens e a sensação de que a história fica na superfície\"},{\"tema\":\"Elenco bonito e visual atraente\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo reconhecendo a beleza dos atores e das imagens, o grupo considera que isso não sustenta o filme\"},{\"tema\":\"Tom de voyeurismo e desconforto com a temática\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O olhar sobre os corpos e a dinâmica entre os personagens gera incômodo em parte das reviews\"},{\"tema\":\"Reviravolta e desfecho decepcionantes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A conclusão é vista como fraca e a reviravolta não compensa a espera\"},{\"tema\":\"Atuações fracas ou pouco expressivas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são descritas como apáticas, com expressões faciais que pouco mudam\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado e a falta de profundidade do roteiro, apontando que a beleza visual e o elenco atraente não compensam a experiência. Também aparece o incômodo com o tom voyeurista e com um desfecho considerado fraco.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6448,
+    "completion_tokens": 507
+   },
+   "ts": "2027-01-01T09:26:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

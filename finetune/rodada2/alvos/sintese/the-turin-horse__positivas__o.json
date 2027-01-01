@@ -1,0 +1,116 @@
+{
+ "id": "the-turin-horse__positivas__o",
+ "slug": "the-turin-horse",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "826ccea9049ae3cbf5b8c2d986c14cae5d49f24c61ffb58c8addfdae8a993b9f",
+ "entrada_sha256": "895e608941f3a6e65c16463f001b9b1cf8d375600642274e99939afd79befbea",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:23+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "fotografia em preto e branco e composição visual",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas elogiam a riqueza textural do preto e branco e a elegância da composição, descrevendo quadros que parecem pinturas em movimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas elogiam a riqueza textural do preto e branco e a elegância da composição, descrevendo quadros que parecem pinturas em movimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "planos longos e câmera contemplativa",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enaltece o domínio dos planos-sequência e a segurança da câmera, que sustentam a contemplação em vez de acelerar a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e repetição como proposta",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews favoráveis encaram a lentidão e a repetição como intenção deliberada, associando-as a uma experiência meditativa em vez de defeito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "existencialismo e niilismo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relacionam o filme a temas de vazio existencial, fatalismo e ausência de sentido, tratando isso como a força central da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relacionam o filme a temas de vazio existencial, fatalismo e ausência de sentido, tratando isso como a força central da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "vento e som como elementos expressivos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O som constante do vento e a trilha repetitiva são citados como personagens implícitos que reforçam a atmosfera opressiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atmosfera hipnótica e experiência sensorial",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem uma imersão quase hipnótica, em que o espectador sente o peso do cotidiano mais do que acompanha uma trama convencional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem uma imersão quase hipnótica, em que o espectador sente o peso do cotidiano mais do que acompanha uma trama convencional.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a fotografia em preto e branco, os planos longos e a monotonia deliberada como virtudes que constroem uma experiência contemplativa e existencial. Este grupo trata a lentidão e o silêncio não como falhas, mas como o próprio núcleo do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "826ccea9049ae3cbf5b8c2d986c14cae5d49f24c61ffb58c8addfdae8a993b9f",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"fotografia em preto e branco e composição visual\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam a riqueza textural do preto e branco e a elegância da composição, descrevendo quadros que parecem pinturas em movimento.\"},{\"tema\":\"planos longos e câmera contemplativa\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enaltece o domínio dos planos-sequência e a segurança da câmera, que sustentam a contemplação em vez de acelerar a narrativa.\"},{\"tema\":\"ritmo lento e repetição como proposta\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews favoráveis encaram a lentidão e a repetição como intenção deliberada, associando-as a uma experiência meditativa em vez de defeito.\"},{\"tema\":\"existencialismo e niilismo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews relacionam o filme a temas de vazio existencial, fatalismo e ausência de sentido, tratando isso como a força central da obra.\"},{\"tema\":\"vento e som como elementos expressivos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O som constante do vento e a trilha repetitiva são citados como personagens implícitos que reforçam a atmosfera opressiva.\"},{\"tema\":\"atmosfera hipnótica e experiência sensorial\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem uma imersão quase hipnótica, em que o espectador sente o peso do cotidiano mais do que acompanha uma trama convencional.\"}],\"observacao_geral\":\"As reviews positivas destacam a fotografia em preto e branco, os planos longos e a monotonia deliberada como virtudes que constroem uma experiência contemplativa e existencial. Este grupo trata a lentidão e o silêncio não como falhas, mas como o próprio núcleo do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11257,
+    "completion_tokens": 569
+   },
+   "ts": "2027-01-01T09:26:28+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

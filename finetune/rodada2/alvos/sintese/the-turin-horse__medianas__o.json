@@ -1,0 +1,116 @@
+{
+ "id": "the-turin-horse__medianas__o",
+ "slug": "the-turin-horse",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3b26e20a80c956ac6e2ccbe31d0c530a96a5e70ea3d6bf557a8efbc7c7c1f7df",
+ "entrada_sha256": "c4d2f7e4af9354c6b9b839bc6aa87df7514889c38e34f82a4619de9ac451385f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e repetição exaustiva",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam que a monotonia e a duração tornam a sessão cansativa, com gestos e tarefas cotidianas repetidos à exaustão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas relatam que a monotonia e a duração tornam a sessão cansativa, com gestos e tarefas cotidianas repetidos à exaustão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Contraste entre beleza visual e experiência penosa",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comentam que a fotografia em preto e branco e os planos longos são deslumbrantes, mas que isso não basta para tornar o filme agradável de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas comentam que a fotografia em preto e branco e os planos longos são deslumbrantes, mas que isso não basta para tornar o filme agradável de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas existenciais e niilismo",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca o peso existencial e a influência nietzschiana como ideias interessantes, embora espectadores sintam que o filme não as desenvolve o suficiente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca o peso existencial e a influência nietzschiana como ideias interessantes, embora alguns sintam que o filme não as desenvolve o suficiente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som repetitivos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e o som do vento são citados como marcantes no início, mas acabam desgastando pela repetição constante ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Admiração sem prazer de assistir",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem respeitar a proposta artística do filme, mas não afirmam ter gostado da experiência de vê-lo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem respeitar a proposta artística do filme, mas não afirmam ter gostado da experiência de vê-lo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade de engajamento e necessidade de contexto prévio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam ter precisado de explicações externas para compreender o filme ou sentiram que faltou envolvimento durante a sessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas relatam ter precisado de explicações externas para compreender o filme ou sentiram que faltou envolvimento durante a sessão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento da força estética e temática do filme, sobretudo na fotografia e na proposta existencial, mas frequentemente consideram a experiência lenta e repetitiva a ponto de cansar. Este grupo tende a admirar a intenção artística mais do que a desfrutar de fato do tempo de projeção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "3b26e20a80c956ac6e2ccbe31d0c530a96a5e70ea3d6bf557a8efbc7c7c1f7df",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Ritmo lento e repetição exaustiva\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas relatam que a monotonia e a duração tornam a sessão cansativa, com gestos e tarefas cotidianas repetidos à exaustão.\"},{\"tema\":\"Contraste entre beleza visual e experiência penosa\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas comentam que a fotografia em preto e branco e os planos longos são deslumbrantes, mas que isso não basta para tornar o filme agradável de assistir.\"},{\"tema\":\"Temas existenciais e niilismo\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca o peso existencial e a influência nietzschiana como ideias interessantes, embora alguns sintam que o filme não as desenvolve o suficiente.\"},{\"tema\":\"Trilha sonora e som repetitivos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o som do vento são citados como marcantes no início, mas acabam desgastando pela repetição constante ao longo da projeção.\"},{\"tema\":\"Admiração sem prazer de assistir\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem respeitar a proposta artística do filme, mas não afirmam ter gostado da experiência de vê-lo.\"},{\"tema\":\"Dificuldade de engajamento e necessidade de contexto prévio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas relatam ter precisado de explicações externas para compreender o filme ou sentiram que faltou envolvimento durante a sessão.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento da força estética e temática do filme, sobretudo na fotografia e na proposta existencial, mas frequentemente consideram a experiência lenta e repetitiva a ponto de cansar. Este grupo tende a admirar a intenção artística mais do que a desfrutar de fato do tempo de projeção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9079,
+    "completion_tokens": 584
+   },
+   "ts": "2027-01-01T09:26:27+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

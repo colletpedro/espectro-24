@@ -1,0 +1,116 @@
+{
+ "id": "cars__positivas__o",
+ "slug": "cars",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "944901ca4a71723a03704c651961f72927c51d2da1a9db7429856172805c07d1",
+ "entrada_sha256": "10a0c3bbce8839a498eb7ff77882db7f086d2fa715cc4a65933f1b62b9ce569d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que rever o filme em sessão de aniversário de 20 anos despertou lembranças da infância e emoção, com espectadores associando a obra à própria trajetória pessoal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que rever o filme em sessão de aniversário de 20 anos despertou lembranças da infância e emoção, com espectadores associando a obra à própria trajetória pessoal.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Experiência na tela grande",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comentam que assistir no cinema, em reexibição, elevou o filme a outro patamar, mencionando sessões cheias, risadas coletivas e até sessões praticamente vazias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas comentam que assistir no cinema, em reexibição, elevou o filme a outro patamar, mencionando sessões cheias, risadas coletivas e até sessões praticamente vazias.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem e atuação de Doc Hudson",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia bastante o personagem mentor e a dublagem que lhe dá voz, apontando-o como um dos grandes trunfos do filme e como figura central do arco de aprendizado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e canções marcantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é citada como um dos pontos altos, com destaque para a canção-símbolo do filme e sua capacidade de reforçar o clima de estrada e liberdade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro, temas e profundidade emocional",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam que o filme vai além da premissa de corrida, tratando de humildade, amizade e amadurecimento de forma madura e com boas doses de emoção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e atmosfera visual",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade da animação e a direção de arte são elogiadas, com menções à recriação nostálgica de elementos visuais e ao capricho das cenas na estrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte destacam sobretudo a nostalgia, a força emocional do roteiro e o carinho de longa data pelo filme, além de valorizarem a experiência de revê-lo no cinema. Este grupo enxerga profundidade e humor onde outros poderiam ver apenas uma animação infantil, tratando a obra como parte importante da própria formação afetiva.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "944901ca4a71723a03704c651961f72927c51d2da1a9db7429856172805c07d1",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que rever o filme em sessão de aniversário de 20 anos despertou lembranças da infância e emoção, com espectadores associando a obra à própria trajetória pessoal.\"},{\"tema\":\"Experiência na tela grande\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas comentam que assistir no cinema, em reexibição, elevou o filme a outro patamar, mencionando sessões cheias, risadas coletivas e até sessões praticamente vazias.\"},{\"tema\":\"Personagem e atuação de Doc Hudson\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia bastante o personagem mentor e a dublagem que lhe dá voz, apontando-o como um dos grandes trunfos do filme e como figura central do arco de aprendizado.\"},{\"tema\":\"Trilha sonora e canções marcantes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é citada como um dos pontos altos, com destaque para a canção-símbolo do filme e sua capacidade de reforçar o clima de estrada e liberdade.\"},{\"tema\":\"Roteiro, temas e profundidade emocional\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam que o filme vai além da premissa de corrida, tratando de humildade, amizade e amadurecimento de forma madura e com boas doses de emoção.\"},{\"tema\":\"Animação e atmosfera visual\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade da animação e a direção de arte são elogiadas, com menções à recriação nostálgica de elementos visuais e ao capricho das cenas na estrada.\"}],\"observacao_geral\":\"As reviews positivas deste recorte destacam sobretudo a nostalgia, a força emocional do roteiro e o carinho de longa data pelo filme, além de valorizarem a experiência de revê-lo no cinema. Este grupo enxerga profundidade e humor onde outros poderiam ver apenas uma animação infantil, tratando a obra como parte importante da própria formação afetiva.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6110,
+    "completion_tokens": 632
+   },
+   "ts": "2027-01-01T09:17:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

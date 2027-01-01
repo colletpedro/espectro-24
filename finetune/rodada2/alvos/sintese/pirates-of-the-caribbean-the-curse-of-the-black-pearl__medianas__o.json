@@ -1,0 +1,116 @@
+{
+ "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__medianas__o",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "278f7e40be02fa540192923c31f25bbd0d068e08848bbdb8c8003d6fe012da83",
+ "entrada_sha256": "cb89c1b900520cd68bb09b64b6e95af2103997d0cfd8debc37ed34cf3e74f16e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/pirates-of-the-caribbean-the-curse-of-the-black-pearl__medianas.json",
+ "origem_sha256": "d3ff09028212d50c332ca6f5d3ef1842a3a0661c045365b64195502fada79f5c",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews apontam que o filme se estende além do necessário, com atos em excesso e um desenvolvimento lento que cansa a paciência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se estende além do necessário, com atos em excesso e um desenvolvimento lento que cansa a paciência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Jack Sparrow e atuações",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O desempenho de Johnny Depp é citado como o grande atrativo, enquanto os demais personagens e o romance central soam menos interessantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desempenho de Johnny Depp é frequentemente citado como o grande atrativo, enquanto os demais personagens e o romance central soam menos interessantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Design de produção e figurino",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Os cenários, maquiagens e figurinos são elogiados, mesmo quando outras partes da produção dividem opiniões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e tom infantojuvenil",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Pessoas consideram o tom excessivamente bobo e as piadas repetitivas, o que reduz o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram o tom excessivamente bobo e as piadas repetitivas, o que reduz o envolvimento com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos especiais envelhecidos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Os efeitos digitais, especialmente os esqueletos, são vistos como datados, e cenas noturnas escuras demais prejudicam a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O enredo é descrito como convencional e cheio de clichês, com reviravoltas previsíveis e diálogos que se arrastam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como uma aventura divertida, mas arrastada e presa a fórmulas, com destaque quase unânime para a atuação de Johnny Depp. Este grupo também critica o humor excessivamente bobo, o roteiro previsível e efeitos que envelheceram mal.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "278f7e40be02fa540192923c31f25bbd0d068e08848bbdb8c8003d6fe012da83",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se estende além do necessário, com atos em excesso e um desenvolvimento lento que cansa a paciência.\"},{\"tema\":\"Jack Sparrow e atuações\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O desempenho de Johnny Depp é frequentemente citado como o grande atrativo, enquanto os demais personagens e o romance central soam menos interessantes.\"},{\"tema\":\"Design de produção e figurino\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Os cenários, maquiagens e figurinos são elogiados, mesmo quando outras partes da produção dividem opiniões.\"},{\"tema\":\"Humor e tom infantojuvenil\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Algumas pessoas consideram o tom excessivamente bobo e as piadas repetitivas, o que reduz o envolvimento com a história.\"},{\"tema\":\"Efeitos especiais envelhecidos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Os efeitos digitais, especialmente os esqueletos, são vistos como datados, e cenas noturnas escuras demais prejudicam a experiência.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O enredo é descrito como convencional e cheio de clichês, com reviravoltas previsíveis e diálogos que se arrastam.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma aventura divertida, mas arrastada e presa a fórmulas, com destaque quase unânime para a atuação de Johnny Depp. Este grupo também critica o humor excessivamente bobo, o roteiro previsível e efeitos que envelheceram mal.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4752,
+    "completion_tokens": 542
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

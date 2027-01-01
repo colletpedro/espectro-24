@@ -1,0 +1,116 @@
+{
+ "id": "neighboring-sounds__negativas__s",
+ "slug": "neighboring-sounds",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "f1decefae8103d09b212741d5a4f93c917c90ea0299ed04e73803039b596873c",
+ "entrada_sha256": "a5f2b676ade15b5067cbeaed892056938ddb41927aa0970b90771fb42b168247",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:24+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como parada, com cenas que se prolongam sem que nada de relevante ocorra, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a obra como parada, com cenas que se prolongam sem que nada de relevante ocorra, tornando a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de desenvolvimento ou propósito",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como sem norte, começando e terminando sem que as situações apresentadas levem a algum desdobramento ou conclusão satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social superficial",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que a proposta de comentário social fica apenas implícita, sem clareza ou impacto, deixando a mensagem sem força.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que a proposta de comentário social fica apenas implícita, sem clareza ou impacto, deixando a mensagem sem força.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa fragmentada e desconexa",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A estrutura é vista como um conjunto de cenas soltas, com núcleos mal amarrados entre si e sensação de desordem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações insatisfatórias",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas a personagens pouco cativantes e a atuações avaliadas como artificiais ou pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso do som como recurso",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de sonoplastia é reconhecido por criar desconforto, mas esse aspecto não compensa os problemas apontados no restante do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a sensação de que nada se desenvolve e a crítica social percebida como sutil demais. A fragmentação narrativa e o desinteresse pelos personagens também aparecem com frequência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "f1decefae8103d09b212741d5a4f93c917c90ea0299ed04e73803039b596873c",
+   "texto": "{\"bucket\":\">=0.5 e <=2\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como parada, com cenas que se prolongam sem que nada de relevante ocorra, tornando a experiência cansativa.\"},{\"tema\":\"Falta de desenvolvimento ou propósito\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como sem norte, começando e terminando sem que as situações apresentadas levem a algum desdobramento ou conclusão satisfatória.\"},{\"tema\":\"Crítica social superficial\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que a proposta de comentário social fica apenas implícita, sem clareza ou impacto, deixando a mensagem sem força.\"},{\"tema\":\"Narrativa fragmentada e desconexa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estrutura é vista como um conjunto de cenas soltas, com núcleos mal amarrados entre si e sensação de desordem.\"},{\"tema\":\"Personagens e atuações insatisfatórias\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas a personagens pouco cativantes e a atuações avaliadas como artificiais ou pouco convincentes.\"},{\"tema\":\"Uso do som como recurso\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de sonoplastia é reconhecido por criar desconforto, mas esse aspecto não compensa os problemas apontados no restante do filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a sensação de que nada se desenvolve e a crítica social percebida como sutil demais. A fragmentação narrativa e o desinteresse pelos personagens também aparecem com frequência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7382,
+    "completion_tokens": 527
+   },
+   "ts": "2027-01-01T09:29:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

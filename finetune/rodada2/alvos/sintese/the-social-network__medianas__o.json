@@ -1,0 +1,130 @@
+{
+ "id": "the-social-network__medianas__o",
+ "slug": "the-social-network",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4785fbe12979fb82df053f5bf6a1a27522ebed41c77c3672ca51eadd1d191b0f",
+ "entrada_sha256": "bc0fedaadd4172909095d3339f9680f8da6276fdcee734f92962dbf587f4fb12",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/the-social-network__medianas.json",
+ "origem_sha256": "e674e29207ddd5d3c03b8e14ce9a3b369b29134575ed0ffff14a365ba464be13",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Expectativa frustrada pelo hype",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o filme não corresponde ao prestígio que acumula, soando apenas razoável diante de tanta aclamação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas dizem que o filme não corresponde ao prestígio que acumula, soando apenas razoável diante de tanta aclamação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia o trabalho do elenco, citando a atuação contida do protagonista e destacando o intérprete do melhor amigo como o ponto mais forte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens antipáticos e difícil de torcer",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas comentam que quase todos os personagens são desagradáveis ou egocêntricos, o que dificulta criar vínculo com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Aqui se aponta que a montagem alternando passado e presente ora ajuda, ora soa dispersa, e que o ritmo esfria ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato impreciso e simplificado dos fatos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam a abordagem da cinebiografia, considerando que dramatiza demais, inventa situações e reduz questões complexas a uma narrativa hollywoodiana.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica a abordagem da cinebiografia, considerando que dramatiza demais, inventa situações e reduz questões complexas a uma narrativa hollywoodiana.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas observam que as mulheres ficam à margem, servindo apenas como interesse romântico ou figura secundária.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas observam que as mulheres ficam à margem, servindo apenas como interesse romântico ou figura secundária.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem ofício na direção e força no elenco, mas apontam hype excessivo, personagens pouco cativantes e uma dramatização que simplifica os fatos. Este grupo oscila entre o entretenimento pontual e o tédio, sem entusiasmo unânime.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "4785fbe12979fb82df053f5bf6a1a27522ebed41c77c3672ca51eadd1d191b0f",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Expectativa frustrada pelo hype\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que o filme não corresponde ao prestígio que acumula, soando apenas razoável diante de tanta aclamação.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia o trabalho do elenco, citando a atuação contida do protagonista e destacando o intérprete do melhor amigo como o ponto mais forte do filme.\"},{\"tema\":\"Personagens antipáticos e difícil de torcer\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas comentam que quase todos os personagens são desagradáveis ou egocêntricos, o que dificulta criar vínculo com a história.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Aqui se aponta que a montagem alternando passado e presente ora ajuda, ora soa dispersa, e que o ritmo esfria ao longo da projeção.\"},{\"tema\":\"Retrato impreciso e simplificado dos fatos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica a abordagem da cinebiografia, considerando que dramatiza demais, inventa situações e reduz questões complexas a uma narrativa hollywoodiana.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas observam que as mulheres ficam à margem, servindo apenas como interesse romântico ou figura secundária.\"}],\"observacao_geral\":\"As reviews medianas reconhecem ofício na direção e força no elenco, mas apontam hype excessivo, personagens pouco cativantes e uma dramatização que simplifica os fatos. Este grupo oscila entre o entretenimento pontual e o tédio, sem entusiasmo unânime.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4709,
+    "completion_tokens": 561
+   },
+   "recusada": null
+  },
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "4785fbe12979fb82df053f5bf6a1a27522ebed41c77c3672ca51eadd1d191b0f",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam o desempenho de Jesse Eisenberg e consideram Andrew Garfield o destaque, embora haja quem ache a atuação de Eisenberg contida demais ou repetitiva em relação a outros papéis.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso de alternar entre passado e processo judicial é visto como interessante por parte do grupo, mas há quem o considere arrastado e desconexo, com um avanço que se dispersa.\"},{\"tema\":\"Roteiro e compromisso com a realidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Questionam a dramatização e os inventos sobre pessoas reais, achando que o filme não sinaliza que boa parte é ficção e que simplifica demais os fatos.\"},{\"tema\":\"Personagens e tom moral\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo comenta que ninguém inspira simpatia e que o filme, tentando criticar o protagonista, ainda o retrata com certa complacência e trata as figuras femininas de modo raso.\"},{\"tema\":\"Expectativa e hype\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas registram decepção diante da reputação do longa, dizendo que esperavam mais e que a aclamação não se confirma na experiência de assistir.\"},{\"tema\":\"Diálogo e estilo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto afiado e a montagem caprichada são reconhecidos, ainda que o excesso de falas rápidas e legendas tenha cansado parte do grupo.\"}],\"observacao_geral\":\"As reviews medianas reconhecem ofício na direção e nas atuações, sobretudo no trabalho de Andrew Garfield, mas relatam entusiasmo morno, criticando ritmo arrastado, estrutura fragmentada e o modo como o roteiro dramatiza pessoas reais. Este grupo também destaca o tom ambíguo do filme e a dificuldade de torcer por qualquer personagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4836,
+    "completion_tokens": 600
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

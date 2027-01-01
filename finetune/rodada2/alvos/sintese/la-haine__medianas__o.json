@@ -1,0 +1,116 @@
+{
+ "id": "la-haine__medianas__o",
+ "slug": "la-haine",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "230d5d04447e3bdce5aab0f803ff5bcc71e857f4a712e9e77b3aca4ee4c1047b",
+ "entrada_sha256": "6562ff1802c756a39681736b1cc5bb3297d10261567152e064295eeccb202c88",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme cansativo e vagaroso, com longos trechos em que os personagens apenas circulam e conversam sem que a narrativa avance.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme cansativo e vagaroso, com longos trechos em que os personagens apenas circulam e conversam sem que a narrativa avance.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dificuldade de conexão com os personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores deste grupo relatam não ter criado vínculo emocional com os protagonistas, de modo que o desfecho não gerou impacto sentido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo relata não ter criado vínculo emocional com os protagonistas, de modo que o desfecho não gerou impacto sentido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção elogiadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual é destacada, com menções ao preto e branco, à composição dos planos e ao trabalho de câmera como pontos fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade visual é frequentemente destacada, com menções ao preto e branco, à composição dos planos e ao trabalho de câmera como pontos fortes do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final impactante porém previsível",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A conclusão é descrita como marcante e bem construída, ainda que reviews sintam que o desfecho podia ser antecipado ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A conclusão é descrita como marcante e bem construída, ainda que várias reviews sintam que o desfecho podia ser antecipado ao longo da projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem importante sobre violência e desigualdade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece o peso do tema central, ligado ao ciclo da violência e à marginalidade, mas discorda sobre a eficácia com que essa ideia é conduzida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela fama do clássico",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que a reputação consagrada do filme criou expectativas altas demais, deixando uma sensação de decepção moderada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas dizem que a reputação consagrada do filme criou expectativas altas demais, deixando uma sensação de decepção moderada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem méritos técnicos, sobretudo na fotografia e na direção, mas criticam com frequência o ritmo arrastado e a dificuldade de se envolver com os personagens. Este grupo destaca ainda que o desfecho, embora marcante, parece previsível diante da construção temática do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "230d5d04447e3bdce5aab0f803ff5bcc71e857f4a712e9e77b3aca4ee4c1047b",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme cansativo e vagaroso, com longos trechos em que os personagens apenas circulam e conversam sem que a narrativa avance.\"},{\"tema\":\"Dificuldade de conexão com os personagens\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo relata não ter criado vínculo emocional com os protagonistas, de modo que o desfecho não gerou impacto sentido.\"},{\"tema\":\"Fotografia e direção elogiadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual é frequentemente destacada, com menções ao preto e branco, à composição dos planos e ao trabalho de câmera como pontos fortes do filme.\"},{\"tema\":\"Final impactante porém previsível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A conclusão é descrita como marcante e bem construída, ainda que várias reviews sintam que o desfecho podia ser antecipado ao longo da projeção.\"},{\"tema\":\"Mensagem importante sobre violência e desigualdade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece o peso do tema central, ligado ao ciclo da violência e à marginalidade, mas discorda sobre a eficácia com que essa ideia é conduzida.\"},{\"tema\":\"Expectativa frustrada pela fama do clássico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas dizem que a reputação consagrada do filme criou expectativas altas demais, deixando uma sensação de decepção moderada.\"}],\"observacao_geral\":\"As reviews medianas reconhecem méritos técnicos, sobretudo na fotografia e na direção, mas criticam com frequência o ritmo arrastado e a dificuldade de se envolver com os personagens. Este grupo destaca ainda que o desfecho, embora marcante, parece previsível diante da construção temática do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6171,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:21:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

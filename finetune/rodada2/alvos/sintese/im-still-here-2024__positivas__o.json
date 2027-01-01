@@ -1,0 +1,116 @@
+{
+ "id": "im-still-here-2024__positivas__o",
+ "slug": "im-still-here-2024",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "25a1caf70595d6dc8030d0726ae7a68c9fca69142984d552f65fad3264f3af02",
+ "entrada_sha256": "6dbe7f7903069853385f1e9ab61223085c475ecb235d403a5debf7ed77a4df48",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:34+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Fernanda Torres",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam a performance da protagonista como o coração do filme, elogiando sua capacidade de transmitir angústia, dor e emoção mesmo em silêncio, e lamentando que não tenha levado o Oscar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam a performance da protagonista como o coração do filme, elogiando sua capacidade de transmitir angústia, dor e emoção mesmo em silêncio, e lamentando que não tenha levado o Oscar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e impacto",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a obra como profundamente comovente e devastadora, com relatos de choro durante e após a sessão, e de uma sensação de luto que permanece depois dos créditos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Contexto histórico da ditadura militar",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas valorizam o retrato sensível do período ditatorial brasileiro, elogiando a forma como o filme denuncia a violência e a censura da época e ressalta sua importância educativa e de preservação da memória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações em geral",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Além da protagonista, o grupo elogia o restante do elenco, incluindo as atuações infantis e a participação da atriz que interpreta a versão idosa da personagem, considerando o conjunto impecável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há comentários sobre o caráter lento e paciente da narrativa, com elogios ao crescimento do impacto ao longo do filme, mas também críticas pontuais à perda de ritmo e ao prolongamento de certas passagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, trilha e reconstituição de época",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a qualidade técnica da produção, como a fotografia nostálgica, o uso de imagens de arquivo e a recriação cuidadosa dos anos 70, elementos que reforçam a autenticidade e a emoção da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem este filme como uma experiência profundamente comovente, marcada pela atuação da protagonista e por uma abordagem sensível da memória e da ditadura brasileira. Este grupo destaca a força emocional e a qualidade técnica da obra, ainda que alguns apontem ressalvas pontuais de ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "25a1caf70595d6dc8030d0726ae7a68c9fca69142984d552f65fad3264f3af02",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Atuação de Fernanda Torres\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam a performance da protagonista como o coração do filme, elogiando sua capacidade de transmitir angústia, dor e emoção mesmo em silêncio, e lamentando que não tenha levado o Oscar.\"},{\"tema\":\"Carga emocional e impacto\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a obra como profundamente comovente e devastadora, com relatos de choro durante e após a sessão, e de uma sensação de luto que permanece depois dos créditos.\"},{\"tema\":\"Contexto histórico da ditadura militar\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas valorizam o retrato sensível do período ditatorial brasileiro, elogiando a forma como o filme denuncia a violência e a censura da época e ressalta sua importância educativa e de preservação da memória.\"},{\"tema\":\"Elenco e atuações em geral\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Além da protagonista, o grupo elogia o restante do elenco, incluindo as atuações infantis e a participação da atriz que interpreta a versão idosa da personagem, considerando o conjunto impecável.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há comentários sobre o caráter lento e paciente da narrativa, com elogios ao crescimento do impacto ao longo do filme, mas também críticas pontuais à perda de ritmo e ao prolongamento de certas passagens.\"},{\"tema\":\"Fotografia, trilha e reconstituição de época\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a qualidade técnica da produção, como a fotografia nostálgica, o uso de imagens de arquivo e a recriação cuidadosa dos anos 70, elementos que reforçam a autenticidade e a emoção da obra.\"}],\"observacao_geral\":\"As reviews positivas descrevem este filme como uma experiência profundamente comovente, marcada pela atuação da protagonista e por uma abordagem sensível da memória e da ditadura brasileira. Este grupo destaca a força emocional e a qualidade técnica da obra, ainda que alguns apontem ressalvas pontuais de ritmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6966,
+    "completion_tokens": 662
+   },
+   "ts": "2027-01-01T09:20:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

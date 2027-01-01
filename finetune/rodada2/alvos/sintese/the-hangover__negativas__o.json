@@ -1,0 +1,116 @@
+{
+ "id": "the-hangover__negativas__o",
+ "slug": "the-hangover",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "14bf838bca7131a6fbf60f4c7dc315b4231a2dc77538d7f91e035d88226730f6",
+ "entrada_sha256": "f1454811a12b1a14db5c8e0d281dd9208eac284e1afe6f3f71d005c9d443a3cf",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor que não funciona",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews relatam não ter rido em momento algum, achando as piadas sem graça e o filme arrastado e entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam não ter rido em momento algum, achando as piadas sem graça e o filme arrastado e entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Piadas com assuntos delicados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "O grupo critica o uso de humor envolvendo estereótipos, termos ofensivos e conteúdo desconfortável, considerado problemático para os padrões atuais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação negativa da mulher",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews apontam objetivação e comentários sexistas, sentindo que o filme foi feito por e para homens héteros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam objetivação e comentários sexistas, sentindo que o filme foi feito por e para homens héteros.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor datado de 2009",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Leitores comentam que o tipo de comédia parece característico da época, com piadas que envelheceram mal e estilo de produção ultrapassado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e roteiro superficiais",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "O elenco é descrito como sem carisma e o roteiro como mediano, com cenas desconexas e desenvolvimento fraco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor voltado ao público masculino",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "As reviews afirmam que só homens com certo perfil acharia graça, mencionando um humor cansado sobre casamento e masculinidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o humor que não funciona, o excesso de piadas consideradas problemáticas e a sensação de que o filme é datado e voltado a um público masculino específico. A maioria relata tédio e desconforto em vez de riso.",
+  "n_validas": 21,
+  "n_analisadas": 21,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "14bf838bca7131a6fbf60f4c7dc315b4231a2dc77538d7f91e035d88226730f6",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Humor que não funciona\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Várias reviews relatam não ter rido em momento algum, achando as piadas sem graça e o filme arrastado e entediante.\"},{\"tema\":\"Piadas com assuntos delicados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"O grupo critica o uso de humor envolvendo estereótipos, termos ofensivos e conteúdo desconfortável, considerado problemático para os padrões atuais.\"},{\"tema\":\"Representação negativa da mulher\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Algumas reviews apontam objetivação e comentários sexistas, sentindo que o filme foi feito por e para homens héteros.\"},{\"tema\":\"Humor datado de 2009\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Leitores comentam que o tipo de comédia parece característico da época, com piadas que envelheceram mal e estilo de produção ultrapassado.\"},{\"tema\":\"Personagens e roteiro superficiais\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"O elenco é descrito como sem carisma e o roteiro como mediano, com cenas desconexas e desenvolvimento fraco.\"},{\"tema\":\"Humor voltado ao público masculino\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"As reviews afirmam que só homens com certo perfil acharia graça, mencionando um humor cansado sobre casamento e masculinidade.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o humor que não funciona, o excesso de piadas consideradas problemáticas e a sensação de que o filme é datado e voltado a um público masculino específico. A maioria relata tédio e desconforto em vez de riso.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3296,
+    "completion_tokens": 525
+   },
+   "ts": "2027-01-01T09:25:24+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

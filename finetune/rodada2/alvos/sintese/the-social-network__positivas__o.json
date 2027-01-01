@@ -1,0 +1,116 @@
+{
+ "id": "the-social-network__positivas__o",
+ "slug": "the-social-network",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "870448be730df897b0059441cb81610f84580a862248488eab6542893e3a714e",
+ "entrada_sha256": "9ee6a3a6fa8167a03a836f022539585ec9fa3eba35b399d2eba3d051aa535df9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/the-social-network__positivas.json",
+ "origem_sha256": "e3854324e4b79a31ac28f7af8e1f2fc8f37c56c1042bb2df52136417be0e5020",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro e diálogos afiados",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews positivas elogiam o texto como extremamente envolvente, com falas rápidas e inteligentes que sustentam o interesse mesmo quando o tema central é burocrático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas elogiam o texto como extremamente envolvente, com falas rápidas e inteligentes que sustentam o interesse mesmo quando o tema central é burocrático.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações do elenco",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O grupo destaca o desempenho do elenco principal, especialmente o ator que dá vida ao protagonista, descrito como capaz de transmitir com precisão a personalidade difícil do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "direção de David Fincher",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A direção é citada como um dos pontos mais fortes, com elogios à montagem, ao ritmo e à capacidade de transformar uma história de origem empresarial em algo tenso e cativante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A direção é frequentemente citada como um dos pontos mais fortes, com elogios à montagem, ao ritmo e à capacidade de transformar uma história de origem empresarial em algo tenso e cativante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e som",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "A trilha sonora é lembrada como icônica e memorável, e o desenho de som recebe elogios por reforçar a atmosfera de festa, ambição e desconexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagem Eduardo Saverin",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "Reviews demonstram forte afeição pelo personagem de Andrew Garfield, com torcida declarada e indignação diante do que consideram um tratamento injusto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews demonstram forte afeição pelo personagem de Andrew Garfield, com torcida declarada e indignação diante do que consideram um tratamento injusto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tema da ambição e das relações de poder",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 34,
+    "exemplo_parafraseado": "O filme é elogiado por explorar ego, competição, desejo de reconhecimento e a fragilidade dos vínculos humanos por trás de uma ideia bilionária.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o roteiro afiado, as atuações e a direção de Fincher como principais pontos fortes, além de valorizarem a trilha sonora e a forma como o filme retrata ambição e conflitos interpessoais. Este grupo demonstra forte apego a certos personagens e considera a obra envolvente mesmo para quem não se interessa pelo tema de origem.",
+  "n_validas": 34,
+  "n_analisadas": 34,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "870448be730df897b0059441cb81610f84580a862248488eab6542893e3a714e",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":13,\"temas\":[{\"tema\":\"roteiro e diálogos afiados\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam o texto como extremamente envolvente, com falas rápidas e inteligentes que sustentam o interesse mesmo quando o tema central é burocrático.\"},{\"tema\":\"atuações do elenco\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O grupo destaca o desempenho do elenco principal, especialmente o ator que dá vida ao protagonista, descrito como capaz de transmitir com precisão a personalidade difícil do personagem.\"},{\"tema\":\"direção de David Fincher\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A direção é frequentemente citada como um dos pontos mais fortes, com elogios à montagem, ao ritmo e à capacidade de transformar uma história de origem empresarial em algo tenso e cativante.\"},{\"tema\":\"trilha sonora e som\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"A trilha sonora é lembrada como icônica e memorável, e o desenho de som recebe elogios por reforçar a atmosfera de festa, ambição e desconexão.\"},{\"tema\":\"personagem Eduardo Saverin\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"Várias reviews demonstram forte afeição pelo personagem de Andrew Garfield, com torcida declarada e indignação diante do que consideram um tratamento injusto.\"},{\"tema\":\"tema da ambição e das relações de poder\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":34,\"exemplo_parafraseado\":\"O filme é elogiado por explorar ego, competição, desejo de reconhecimento e a fragilidade dos vínculos humanos por trás de uma ideia bilionária.\"}],\"observacao_geral\":\"As reviews positivas destacam o roteiro afiado, as atuações e a direção de Fincher como principais pontos fortes, além de valorizarem a trilha sonora e a forma como o filme retrata ambição e conflitos interpessoais. Este grupo demonstra forte apego a certos personagens e considera a obra envolvente mesmo para quem não se interessa pelo tema de origem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4561,
+    "completion_tokens": 612
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

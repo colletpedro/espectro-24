@@ -1,0 +1,116 @@
+{
+ "id": "hard-to-be-a-god__medianas__o",
+ "slug": "hard-to-be-a-god",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1d52f463560536d12514d8d2da113d08bbb0be73ce248ec2624633d3f82d5b22",
+ "entrada_sha256": "f87ba989a9ed250048078feca7f70de37a1c538bcfae0a1bd69936b4454da948",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Estética imunda e imersiva",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem uma experiência sensorial sufocante, com lama, sujeira, fluidos e uma fotografia que faz o espectador quase sentir o cheiro da tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas consideram o filme longo demais para o que oferece, com longos trechos em que sentem que pouco acontece e a atenção se dispersa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas consideram o filme longo demais para o que oferece, com longos trechos em que sentem que pouco acontece e a atenção se dispersa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e difícil de acompanhar",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata dificuldade em entender a história e identificar personagens, recorrendo por vezes a resumos externos para compreender o enredo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa interessante mal aproveitada",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a ideia de ficção científica em um mundo medieval estagnado, mas sentem que o potencial narrativo não é explorado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a ideia de ficção científica em um mundo medieval estagnado, mas sentem que o potencial narrativo não é explorado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção marcantes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das ressalvas, há elogios ao trabalho de câmera, aos planos longos e à construção visual detalhada do universo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos murmurados e ilegíveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam falas sussurradas e desconexas que dificultam o entendimento, contribuindo para a sensação de confusão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a originalidade e o rigor técnico da produção, mas apontam um roteiro confuso, ritmo arrastado e uma estética repulsiva que torna a experiência difícil de acompanhar. Este grupo parece dividido entre admiração pela ambição visual e frustração com a falta de clareza narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "1d52f463560536d12514d8d2da113d08bbb0be73ce248ec2624633d3f82d5b22",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Estética imunda e imersiva\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem uma experiência sensorial sufocante, com lama, sujeira, fluidos e uma fotografia que faz o espectador quase sentir o cheiro da tela.\"},{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas consideram o filme longo demais para o que oferece, com longos trechos em que sentem que pouco acontece e a atenção se dispersa.\"},{\"tema\":\"Roteiro confuso e difícil de acompanhar\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata dificuldade em entender a história e identificar personagens, recorrendo por vezes a resumos externos para compreender o enredo.\"},{\"tema\":\"Premissa interessante mal aproveitada\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews elogiam a ideia de ficção científica em um mundo medieval estagnado, mas sentem que o potencial narrativo não é explorado.\"},{\"tema\":\"Fotografia e direção marcantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar das ressalvas, há elogios ao trabalho de câmera, aos planos longos e à construção visual detalhada do universo.\"},{\"tema\":\"Diálogos murmurados e ilegíveis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam falas sussurradas e desconexas que dificultam o entendimento, contribuindo para a sensação de confusão.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a originalidade e o rigor técnico da produção, mas apontam um roteiro confuso, ritmo arrastado e uma estética repulsiva que torna a experiência difícil de acompanhar. Este grupo parece dividido entre admiração pela ambição visual e frustração com a falta de clareza narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7321,
+    "completion_tokens": 564
+   },
+   "ts": "2027-01-01T09:20:25+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

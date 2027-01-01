@@ -1,0 +1,116 @@
+{
+ "id": "get-out-2017__positivas__o",
+ "slug": "get-out-2017",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "dbc31a3c99903e509ca951b099f9f778f7eb723219dd49474ae0fadb837b7363",
+ "entrada_sha256": "def4c26a9f3bd6525ccf586a7cc7cb8679af0743d47e137b166c7d034f4c7aa3",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "tensão e desconforto psicológico",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam como o filme constrói uma atmosfera de tensão constante e desconforto, mesmo nas cenas em que nada explicitamente ameaçador acontece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam como o filme constrói uma atmosfera de tensão constante e desconforto, mesmo nas cenas em que nada explicitamente ameaçador acontece.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica social ao racismo",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a forma como o longa aborda o racismo velado e disfarçado de cordialidade, tratando isso como o grande diferencial temático da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações do elenco",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews enaltecem o desempenho do protagonista e dos coadjuvantes, citando a expressividade e a entrega emocional como pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "reviravoltas e roteiro intrincado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam que as reviravoltas da trama surpreendem e que o roteiro recompensa quem presta atenção aos detalhes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews comentam que as reviravoltas da trama surpreendem e que o roteiro recompensa quem presta atenção aos detalhes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "originalidade e mistura de gêneros",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O público deste grupo ressalta a originalidade do filme, que mescla terror, suspense, humor e crítica social de forma equilibrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "referências à escravidão e simbolismos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam o uso de paralelos com a escravidão e a presença de simbolismos que enriquecem a leitura da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam o uso de paralelos com a escravidão e a presença de simbolismos que enriquecem a leitura da obra.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a tensão psicológica, a crítica social ao racismo e as atuações como principais trunfos do filme, além de valorizarem as reviravoltas e a originalidade da mistura de gêneros. Este grupo específico demonstra entusiasmo com a abordagem temática e a execução do suspense.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "dbc31a3c99903e509ca951b099f9f778f7eb723219dd49474ae0fadb837b7363",
+   "texto": "{\"bucket\":\">=4 estrelas\",\"temas\":[{\"tema\":\"tensão e desconforto psicológico\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews destacam como o filme constrói uma atmosfera de tensão constante e desconforto, mesmo nas cenas em que nada explicitamente ameaçador acontece.\"},{\"tema\":\"crítica social ao racismo\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a forma como o longa aborda o racismo velado e disfarçado de cordialidade, tratando isso como o grande diferencial temático da obra.\"},{\"tema\":\"atuações do elenco\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews enaltecem o desempenho do protagonista e dos coadjuvantes, citando a expressividade e a entrega emocional como pontos altos.\"},{\"tema\":\"reviravoltas e roteiro intrincado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews comentam que as reviravoltas da trama surpreendem e que o roteiro recompensa quem presta atenção aos detalhes.\"},{\"tema\":\"originalidade e mistura de gêneros\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O público deste grupo ressalta a originalidade do filme, que mescla terror, suspense, humor e crítica social de forma equilibrada.\"},{\"tema\":\"referências à escravidão e simbolismos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam o uso de paralelos com a escravidão e a presença de simbolismos que enriquecem a leitura da obra.\"}],\"observacao_geral\":\"As reviews positivas destacam a tensão psicológica, a crítica social ao racismo e as atuações como principais trunfos do filme, além de valorizarem as reviravoltas e a originalidade da mistura de gêneros. Este grupo específico demonstra entusiasmo com a abordagem temática e a execução do suspense.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5588,
+    "completion_tokens": 569
+   },
+   "ts": "2027-01-01T09:20:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

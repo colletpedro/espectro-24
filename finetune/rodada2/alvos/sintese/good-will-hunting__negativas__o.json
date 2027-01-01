@@ -1,0 +1,131 @@
+{
+ "id": "good-will-hunting__negativas__o",
+ "slug": "good-will-hunting",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8da3e7dd5d297cadb29799581ee7f2e1e818c2ffedb637bce89e3cdcf02b7c12",
+ "entrada_sha256": "bb0116fbacc828c302a17b48bca2cbac31fb63f8f64b9c3397042c593d0ee749",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro raso e premissa desperdiçada",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O roteiro é apontado como fraco, com a ideia central sendo considerada boa mas mal executada, deixando a sensação de que faltou substância e aprofundamento no que o filme se propõe a discutir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e tédio",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O filme é descrito como arrastado e entediante, com uma sensação de repetição nas cenas e um desenvolvimento que custa a engatar, levando a abandonos antes do final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista antipático e sem arco convincente",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O personagem principal é visto como arrogante e insuportável, e sua suposta transformação ao longo do filme é considerada insuficiente ou pouco crível por quem assistiu.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "retrato simplista do gênio e da terapia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A inteligência do protagonista é mostrada apenas pela capacidade de resolver problemas que outros não conseguem, e a abordagem da terapia e do trauma é considerada superficial e irrealista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "filme superestimado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O filme é classificado como sobrevalorizado, com a expectativa criada em torno dele sendo vista como desproporcional ao que a obra entrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens femininas mal tratadas",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As personagens femininas são descritas como rasas e mal desenvolvidas, servindo apenas de apoio ao protagonista, com um relacionamento considerado apressado e pouco coerente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o roteiro raso, o ritmo lento e o protagonista visto como antipático, além de criticarem o retrato simplista da genialidade e da terapia. Este grupo também considera a obra superestimada e aponta problemas no tratamento das personagens femininas.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "8da3e7dd5d297cadb29799581ee7f2e1e818c2ffedb637bce89e3cdcf02b7c12",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"roteiro fraco e previsível\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Diversas reviews criticam o texto como raso e formulaico, apontando que a história se desenrola de forma óbvia e que os diálogos soam vazios ou repetitivos.\"},{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Várias pessoas relatam tédio e dificuldade de assistir até o fim, descrevendo o filme como arrastado e sem substância que sustente a duração.\"},{\"tema\":\"protagonista antipático e arrogante\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O personagem principal é descrito como alguém de quem é difícil gostar, que trata mal os outros e nunca parece aprender nada ao longo da história.\"},{\"tema\":\"retrato simplista do gênio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O filme é acusado de provar a inteligência do protagonista apenas rebaixando os demais personagens, sem mostrar de fato o processo de raciocínio dele.\"},{\"tema\":\"superestimado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Boa parte do grupo considera a obra exageradamente elogiada e afirma não entender o prestígio que ela carrega.\"},{\"tema\":\"psicologia e trauma tratados de forma rasa\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"As reviews questionam a representação da terapia e do trauma, dizendo que a cura emocional acontece de forma excessivamente fácil e pouco convincente.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra suas queixas em um roteiro visto como raso e previsível, no ritmo arrastado e em um protagonista considerado antipático. Também critica a forma simplista com que o filme retrata gênio, trauma e terapia, além de considerar a obra superestimada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5363,
+    "completion_tokens": 554
+   },
+   "ts": "2027-01-01T09:20:03+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "8da3e7dd5d297cadb29799581ee7f2e1e818c2ffedb637bce89e3cdcf02b7c12",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"roteiro raso e premissa desperdiçada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O roteiro é apontado como fraco, com a ideia central sendo considerada boa mas mal executada, deixando a sensação de que faltou substância e aprofundamento no que o filme se propõe a discutir.\"},{\"tema\":\"ritmo lento e tédio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O filme é descrito como arrastado e entediante, com uma sensação de repetição nas cenas e um desenvolvimento que custa a engatar, levando a abandonos antes do final.\"},{\"tema\":\"protagonista antipático e sem arco convincente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O personagem principal é visto como arrogante e insuportável, e sua suposta transformação ao longo do filme é considerada insuficiente ou pouco crível por quem assistiu.\"},{\"tema\":\"retrato simplista do gênio e da terapia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A inteligência do protagonista é mostrada apenas pela capacidade de resolver problemas que outros não conseguem, e a abordagem da terapia e do trauma é considerada superficial e irrealista.\"},{\"tema\":\"filme superestimado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O filme é classificado como sobrevalorizado, com a expectativa criada em torno dele sendo vista como desproporcional ao que a obra entrega.\"},{\"tema\":\"personagens femininas mal tratadas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"As personagens femininas são descritas como rasas e mal desenvolvidas, servindo apenas de apoio ao protagonista, com um relacionamento considerado apressado e pouco coerente.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o roteiro raso, o ritmo lento e o protagonista visto como antipático, além de criticarem o retrato simplista da genialidade e da terapia. Este grupo também considera a obra superestimada e aponta problemas no tratamento das personagens femininas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5490,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:20:07+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

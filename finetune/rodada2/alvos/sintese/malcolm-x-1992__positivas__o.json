@@ -1,0 +1,116 @@
+{
+ "id": "malcolm-x-1992__positivas__o",
+ "slug": "malcolm-x-1992",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "afe825cce27fb3f1076ac86df6fcdea1276ebb4e1e4042ac66ddddf5bc920aa7",
+ "entrada_sha256": "126fa40a3ec28a413ec896368499edc0e87e37b922350572da1b2e4fecc527bd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:59+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que o filme é longo demais, com trechos que poderiam ser encurtados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas apontam que o filme é longo demais, com trechos que poderiam ser encurtados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Denzel Washington",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O destaque vai para a performance de Denzel Washington, descrita como um dos pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Spike Lee",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Spike Lee é elogiada pela ambição e pelo cuidado em retratar a trajetória do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aspectos técnicos e visuais",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e as escolhas visuais são citadas como elementos que enriquecem a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews comentam que a narrativa demora a engrenar, mas melhora na segunda metade, com estrutura dividida em fases.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Figura histórica e aprendizado",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como uma introdução eficaz à vida e às ideias de Malcolm X, despertando interesse pelo tema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste grupo destacam a atuação de Denzel Washington e a direção de Spike Lee, embora apontem a longa duração como um problema. Há também elogios à fotografia e à capacidade do filme de apresentar a figura histórica de forma envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "afe825cce27fb3f1076ac86df6fcdea1276ebb4e1e4042ac66ddddf5bc920aa7",
+   "texto": "{\"bucket\":\">=3,5<4,0\",\"temas\":[{\"tema\":\"Duração excessiva\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas apontam que o filme é longo demais, com trechos que poderiam ser encurtados.\"},{\"tema\":\"Atuação de Denzel Washington\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O destaque vai para a performance de Denzel Washington, descrita como um dos pontos mais fortes do filme.\"},{\"tema\":\"Direção de Spike Lee\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de Spike Lee é elogiada pela ambição e pelo cuidado em retratar a trajetória do protagonista.\"},{\"tema\":\"Aspectos técnicos e visuais\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e as escolhas visuais são citadas como elementos que enriquecem a narrativa.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews comentam que a narrativa demora a engrenar, mas melhora na segunda metade, com estrutura dividida em fases.\"},{\"tema\":\"Figura histórica e aprendizado\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é visto como uma introdução eficaz à vida e às ideias de Malcolm X, despertando interesse pelo tema.\"}],\"observacao_geral\":\"As reviews positivas deste grupo destacam a atuação de Denzel Washington e a direção de Spike Lee, embora apontem a longa duração como um problema. Há também elogios à fotografia e à capacidade do filme de apresentar a figura histórica de forma envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11823,
+    "completion_tokens": 493
+   },
+   "ts": "2027-01-01T09:22:05+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

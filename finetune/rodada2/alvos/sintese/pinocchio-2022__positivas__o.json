@@ -1,0 +1,116 @@
+{
+ "id": "pinocchio-2022__positivas__o",
+ "slug": "pinocchio-2022",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0a6dbdb91e97be5d65b60a4986735984c49f91cfbd9d6cbd4528c6528cc752c4",
+ "entrada_sha256": "dd82454958d8e22ee30c87d41b831d439c488c5104085cb7aa29a0c4a3515791",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fidelidade e carinho pela animação clássica",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a forma respeitosa com que o filme preserva a essência e os elementos da animação original, mantendo personagens e canções reconhecíveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a forma respeitosa com que o filme preserva a essência e os elementos da animação original, mantendo personagens e canções reconhecíveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários destacam o trabalho do elenco, com menções elogiosas à voz do protagonista e à presença de atores conhecidos em papéis coadjuvantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual, CGI e design de produção",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo ressalta a beleza dos cenários, o capricho no design e a qualidade geral dos efeitos, embora espectadores apontem momentos em que a computação gráfica soa estranha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo ressalta a beleza dos cenários, o capricho no design e a qualidade geral dos efeitos, embora alguns apontem momentos em que a computação gráfica soa estranha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e mensagem edificante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como tocante e cheia de ensinamentos sobre honestidade, coragem e afeto, chegando a emocionar espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem a obra como tocante e cheia de ensinamentos sobre honestidade, coragem e afeto, chegando a emocionar espectadores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e experiência em família",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é lembrado como uma experiência afetiva para fãs da Disney, sendo recomendado para assistir em família e despertando memórias da infância.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mudanças em relação ao original",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo comentam as alterações feitas na história, dividindo-se entre quem as considerou interessantes e quem sentiu que faltou explorar melhor certos elementos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo comenta as alterações feitas na história, dividindo-se entre quem as considerou interessantes e quem sentiu que faltou explorar melhor certos elementos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a fidelidade ao clássico, o apelo nostálgico e a emoção da história, com elogios ao visual e ao elenco. Este grupo reconhece mudanças em relação ao original, mas em geral as avalia como acertos ou detalhes que não comprometem a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "0a6dbdb91e97be5d65b60a4986735984c49f91cfbd9d6cbd4528c6528cc752c4",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fidelidade e carinho pela animação clássica\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a forma respeitosa com que o filme preserva a essência e os elementos da animação original, mantendo personagens e canções reconhecíveis.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam o trabalho do elenco, com menções elogiosas à voz do protagonista e à presença de atores conhecidos em papéis coadjuvantes.\"},{\"tema\":\"Visual, CGI e design de produção\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo ressalta a beleza dos cenários, o capricho no design e a qualidade geral dos efeitos, embora alguns apontem momentos em que a computação gráfica soa estranha.\"},{\"tema\":\"Emoção e mensagem edificante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem a obra como tocante e cheia de ensinamentos sobre honestidade, coragem e afeto, chegando a emocionar espectadores.\"},{\"tema\":\"Nostalgia e experiência em família\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é lembrado como uma experiência afetiva para fãs da Disney, sendo recomendado para assistir em família e despertando memórias da infância.\"},{\"tema\":\"Mudanças em relação ao original\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo comenta as alterações feitas na história, dividindo-se entre quem as considerou interessantes e quem sentiu que faltou explorar melhor certos elementos.\"}],\"observacao_geral\":\"As reviews positivas destacam a fidelidade ao clássico, o apelo nostálgico e a emoção da história, com elogios ao visual e ao elenco. Este grupo reconhece mudanças em relação ao original, mas em geral as avalia como acertos ou detalhes que não comprometem a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8682,
+    "completion_tokens": 582
+   },
+   "ts": "2027-01-01T09:23:17+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

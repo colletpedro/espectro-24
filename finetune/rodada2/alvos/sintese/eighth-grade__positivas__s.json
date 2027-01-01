@@ -1,0 +1,116 @@
+{
+ "id": "eighth-grade__positivas__s",
+ "slug": "eighth-grade",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "0182c42f5b5236a5efef940a0e7ba213a27dcbece003abdc6217a968567c378c",
+ "entrada_sha256": "cd197cb5d06481d853d0ea177b93a70d58aa7e3bc53f9e7c2eb16c114241a94b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "retrato autêntico e realista da adolescência",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam como o filme captura a adolescência inicial de forma crua e verdadeira, sem romantizar as inseguranças e os momentos constrangedores típicos dessa fase.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam como o filme captura a adolescência inicial de forma crua e verdadeira, sem romantizar as inseguranças e os momentos constrangedores típicos dessa fase.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "identificação e nostalgia do público",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam ter se reconhecido na protagonista e revivido memórias do próprio ensino fundamental, sentindo-se vistas pela forma como o filme retrata o isolamento e a vontade de ser aceito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas relatam ter se reconhecido na protagonista e revivido memórias do próprio ensino fundamental, sentindo-se vistas pela forma como o filme retrata o isolamento e a vontade de ser aceito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desempenho de Elsie Fisher",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a atuação da protagonista pela naturalidade e pela capacidade de transmitir toda a vulnerabilidade da idade com uma autenticidade impressionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "representação do uso das redes sociais e da internet",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por mostrar o papel dos vlogs, do consumo de conteúdo online e da comparação digital na construção da autoestima dos jovens de forma sensível e reconhecível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "relação entre pai e filha",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vínculo afetuoso e canhestro entre a protagonista e seu pai é apontado como um dos pontos mais tocantes, sendo citado como motivo para lágrimas em reviews.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O vínculo afetuoso e canhestro entre a protagonista e seu pai é apontado como um dos pontos mais tocantes, sendo citado como motivo para lágrimas em várias reviews.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mistura de emoção e efeito terapêutico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a experiência como dolorosa e emocionante ao mesmo tempo, mencionando que o filme causa um impacto catártico ao revisitar feridas antigas de forma reconfortante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como um retrato autêntico e incômodo da adolescência, ressaltando a atuação da protagonista, a sensibilidade de Bo Burnham e a forte identificação que provoca no público. Para este grupo, a obra é elogiada justamente por sua crueza emocional e pela forma como transforma desconforto em catarse.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "0182c42f5b5236a5efef940a0e7ba213a27dcbece003abdc6217a968567c378c",
+   "texto": "{\"bucket\":\">=3.5\",\"temas\":[{\"tema\":\"retrato autêntico e realista da adolescência\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews destacam como o filme captura a adolescência inicial de forma crua e verdadeira, sem romantizar as inseguranças e os momentos constrangedores típicos dessa fase.\"},{\"tema\":\"identificação e nostalgia do público\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas relatam ter se reconhecido na protagonista e revivido memórias do próprio ensino fundamental, sentindo-se vistas pela forma como o filme retrata o isolamento e a vontade de ser aceito.\"},{\"tema\":\"desempenho de Elsie Fisher\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a atuação da protagonista pela naturalidade e pela capacidade de transmitir toda a vulnerabilidade da idade com uma autenticidade impressionante.\"},{\"tema\":\"representação do uso das redes sociais e da internet\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é elogiado por mostrar o papel dos vlogs, do consumo de conteúdo online e da comparação digital na construção da autoestima dos jovens de forma sensível e reconhecível.\"},{\"tema\":\"relação entre pai e filha\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo afetuoso e canhestro entre a protagonista e seu pai é apontado como um dos pontos mais tocantes, sendo citado como motivo para lágrimas em várias reviews.\"},{\"tema\":\"mistura de emoção e efeito terapêutico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a experiência como dolorosa e emocionante ao mesmo tempo, mencionando que o filme causa um impacto catártico ao revisitar feridas antigas de forma reconfortante.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como um retrato autêntico e incômodo da adolescência, ressaltando a atuação da protagonista, a sensibilidade de Bo Burnham e a forte identificação que provoca no público. Para este grupo, a obra é elogiada justamente por sua crueza emocional e pela forma como transforma desconforto em catarse.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5053,
+    "completion_tokens": 627
+   },
+   "ts": "2027-01-01T09:28:34+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

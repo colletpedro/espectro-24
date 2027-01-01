@@ -1,0 +1,131 @@
+{
+ "id": "satantango__negativas__o",
+ "slug": "satantango",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a8ed8f1ee6378a3ae2fa4e5927557dbf2df87bdf8ce8cdd767fef644bfd3caef",
+ "entrada_sha256": "cd3438ea012e70335a7265f733d19e9643142c0e3f38be0d269ae865347e076f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:56+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme se estende muito além do necessário, com cenas que se prolongam sem que nada aconteça, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de longa duração sem propósito",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica os planos arrastados e sequências intermináveis que, na avaliação dos espectadores, não acrescentam significado nem imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro vago e falta de enredo",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam que a história é rarefeita e que os fios narrativos parecem não levar a lugar algum, deixando a sensação de vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem interesse",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma não ter se conectado a nenhum personagem, considerando-os distantes e pouco cativantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crueldade animal em cena",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas condenam a sequência com um animal, considerando-a angustiante e suficiente para abandonar o filme ou perder o respeito pela obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Percepção de pretensão e elitismo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como pretensioso e sugere que sua reputação de obra-prima vem mais de pose do que de mérito real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para uma experiência marcada pela extensão excessiva, pelo ritmo arrastado e pela sensação de vazio narrativo. Este grupo destaca ainda desconforto com a cena do animal e desconfiança em relação ao prestígio da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "a8ed8f1ee6378a3ae2fa4e5927557dbf2df87bdf8ce8cdd767fef644bfd3caef",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews consideram que o filme se estende muito além do necessário, com cenas que poderiam ser encurtadas drasticamente e que tornam a experiência cansativa.\"},{\"tema\":\"Planos longos e lentidão sem propósito\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O uso insistente de tomadas demoradas é visto como repetitivo e vazio, sem que a lentidão gere contemplação ou impacto para quem assiste.\"},{\"tema\":\"Pretensão e elitismo do público\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo sugere que a obra é supervalorizada por uma suposta postura pretensiosa, com fãs que fingiriam admiração para parecer mais sofisticados.\"},{\"tema\":\"Roteiro e narrativa sem profundidade\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam uma história rarefeita e um roteiro que daria para contar em muito menos tempo, com personagens pouco interessantes e trama difusa.\"},{\"tema\":\"Cena com o gato e maus-tratos animais\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência envolvendo um animal é citada como perturbadora e imoral, levando parte do grupo a abandonar o filme ou a perder o respeito pela obra.\"},{\"tema\":\"Fotografia e som bons, mas insuficientes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Embora alguns reconheçam mérito na fotografia e na trilha, este grupo avalia que a qualidade técnica não sustenta a experiência como um todo.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração excessiva, a lentidão repetitiva e a percepção de pretensão, além de condenarem a cena com o animal; para estas pessoas, os méritos técnicos não compensam o tédio e o desconforto da experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10846,
+    "completion_tokens": 570
+   },
+   "ts": "2027-01-01T09:24:01+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "a8ed8f1ee6378a3ae2fa4e5927557dbf2df87bdf8ce8cdd767fef644bfd3caef",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme se estende muito além do necessário, com cenas que se prolongam sem que nada aconteça, tornando a experiência cansativa.\"},{\"tema\":\"Cenas de longa duração sem propósito\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica os planos arrastados e sequências intermináveis que, na avaliação dos espectadores, não acrescentam significado nem imersão.\"},{\"tema\":\"Roteiro vago e falta de enredo\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam que a história é rarefeita e que os fios narrativos parecem não levar a lugar algum, deixando a sensação de vazio.\"},{\"tema\":\"Personagens sem interesse\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo afirma não ter se conectado a nenhum personagem, considerando-os distantes e pouco cativantes.\"},{\"tema\":\"Crueldade animal em cena\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas condenam a sequência com um animal, considerando-a angustiante e suficiente para abandonar o filme ou perder o respeito pela obra.\"},{\"tema\":\"Percepção de pretensão e elitismo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como pretensioso e sugere que sua reputação de obra-prima vem mais de pose do que de mérito real.\"}],\"observacao_geral\":\"As reviews negativas apontam para uma experiência marcada pela extensão excessiva, pelo ritmo arrastado e pela sensação de vazio narrativo. Este grupo destaca ainda desconforto com a cena do animal e desconfiança em relação ao prestígio da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10973,
+    "completion_tokens": 534
+   },
+   "ts": "2027-01-01T09:24:05+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

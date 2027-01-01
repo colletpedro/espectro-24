@@ -1,0 +1,131 @@
+{
+ "id": "iron-man-2008__positivas__o",
+ "slug": "iron-man-2008",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4357a62ee16ccd7df9fd70e12d8ab3e78e27f6ca01920b4cb9dc2e9d0d00eddf",
+ "entrada_sha256": "ec849d2429bd66748f5f68633a27539fb30aaa51ec251509721343f8fea428e9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Robert Downey Jr. e carisma de Tony Stark",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews elogiam a escolha de Robert Downey Jr. para o papel, descrevendo sua atuação como uma das melhores do gênero e destacando o carisma e o humor que ele confere ao protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Início do MCU e legado do filme",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "O filme é tratado como um marco fundador da franquia, com as reviews apontando seu papel influente e a sensação de frescor por não depender de conexões com outras produções.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Entretenimento e ritmo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews descrevem a obra como divertida e envolvente, elogiando o ritmo ágil e a capacidade de prender a atenção mesmo em revisões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e som",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Comentários destacam a qualidade dos efeitos para a época, o design de som e a trilha sonora, incluindo o uso de rock clássico em cenas de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Arco de redenção e desenvolvimento do personagem",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews destacam a jornada de transformação do protagonista, saindo de uma postura arrogante para alguém que busca assumir responsabilidade por suas ações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao complexo militar-industrial",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews mencionam o pano de fundo político do filme e sua tentativa de criticar o lucro com armamentos, ainda que considerem essa abordagem limitada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam o pano de fundo político do filme e sua tentativa de criticar o lucro com armamentos, ainda que considerem essa abordagem limitada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o carisma de Robert Downey Jr., o entretenimento proporcionado pelo filme e seu papel como marco inicial da franquia, além da jornada de redenção do protagonista. Este grupo também aponta críticas pontuais ao roteiro e ao tratamento do tema militar, mas em tom de apreço geral pela obra.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "4357a62ee16ccd7df9fd70e12d8ab3e78e27f6ca01920b4cb9dc2e9d0d00eddf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Robert Downey Jr. e carisma de Tony Stark\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Várias reviews elogiam a escolha de elenco como um acerto definitivo, destacando que o ator dá carisma e personalidade ao protagonista, tornando-o alguém que se quer acompanhar mesmo quando o personagem é arrogante.\"},{\"tema\":\"Início do MCU e filme fundador da franquia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Parte do grupo trata o filme como o ponto de partida da saga, elogiando como ele estabelece o personagem e abre caminho para o universo que viria depois, sem a pressão de conexões excessivas.\"},{\"tema\":\"Efeitos visuais e design de som\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Há elogios recorrentes aos efeitos e ao som, considerados impressionantes e marcantes, com algumas reviews lembrando que envelheceram bem apesar do tempo desde o lançamento.\"},{\"tema\":\"Ritmo e entretenimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O filme é descrito como envolvente e divertido, com ritmo que prende a atenção do começo ao fim e momentos de ação que funcionam bem.\"},{\"tema\":\"Arco de redenção do protagonista\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Este grupo valoriza a trajetória de transformação do personagem, saindo de uma postura egoísta para uma tentativa de reparar os danos que ajudou a causar, o que gera satisfação em acompanhá-lo.\"},{\"tema\":\"Nostalgia e rewatchability\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Muitas reviews contam que reviram o filme várias vezes e que ele continua agradando, sendo tratado como um conforto familiar mesmo para quem já conhece bem a história.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma do protagonista e a força da atuação principal como grandes trunfos, além do papel do filme como marco inicial de uma franquia. Este grupo também valoriza o entretenimento, os efeitos visuais e o arco de transformação do personagem, tratando-o como um filme que continua agradando em revisões.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3540,
+    "completion_tokens": 641
+   },
+   "ts": "2027-01-01T09:21:15+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "4357a62ee16ccd7df9fd70e12d8ab3e78e27f6ca01920b4cb9dc2e9d0d00eddf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Robert Downey Jr. e carisma de Tony Stark\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews elogiam a escolha de Robert Downey Jr. para o papel, descrevendo sua atuação como uma das melhores do gênero e destacando o carisma e o humor que ele confere ao protagonista.\"},{\"tema\":\"Início do MCU e legado do filme\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O filme é tratado como um marco fundador da franquia, com as reviews apontando seu papel influente e a sensação de frescor por não depender de conexões com outras produções.\"},{\"tema\":\"Entretenimento e ritmo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews descrevem a obra como divertida e envolvente, elogiando o ritmo ágil e a capacidade de prender a atenção mesmo em revisões.\"},{\"tema\":\"Efeitos visuais e som\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Comentários destacam a qualidade dos efeitos para a época, o design de som e a trilha sonora, incluindo o uso de rock clássico em cenas de ação.\"},{\"tema\":\"Arco de redenção e desenvolvimento do personagem\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews destacam a jornada de transformação do protagonista, saindo de uma postura arrogante para alguém que busca assumir responsabilidade por suas ações.\"},{\"tema\":\"Crítica ao complexo militar-industrial\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Algumas reviews mencionam o pano de fundo político do filme e sua tentativa de criticar o lucro com armamentos, ainda que considerem essa abordagem limitada.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma de Robert Downey Jr., o entretenimento proporcionado pelo filme e seu papel como marco inicial da franquia, além da jornada de redenção do protagonista. Este grupo também aponta críticas pontuais ao roteiro e ao tratamento do tema militar, mas em tom de apreço geral pela obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3667,
+    "completion_tokens": 599
+   },
+   "ts": "2027-01-01T09:21:18+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "se7en__medianas__o",
+ "slug": "se7en",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e4af42aba2e466a37487356b224390ab6e5b671f85b5030cf00e2c456cc3761a",
+ "entrada_sha256": "c4a34daf22b234a789a0c5569dbd318f24d9e68116c26d367d2cbfc0fcea78c2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:05+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme parado e sonolento, com trechos prolongados que dificultam a imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme parado e sonolento, com trechos prolongados que dificultam a imersão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reviravolta previsível",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma ter antecipado o desfecho, o que reduziu o impacto da revelação final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e atuações do par central",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam o desempenho da dupla principal, embora reviews critiquem a falta de química ou o tom cômico de certas cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas elogiam o desempenho da dupla principal, embora algumas critiquem a falta de química ou o tom cômico de certas cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trama superficial e investigação fraca",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que a investigação avança por conveniência, com pouco trabalho detetivesco real e explicações óbvias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que a investigação avança por conveniência, com pouco trabalho detetivesco real e explicações óbvias.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final impactante porém questionável",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é descrito como marcante, mas reviews o consideram abrupto, artificial ou de lógica frágil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho é descrito como marcante, mas várias reviews o consideram abrupto, artificial ou de lógica frágil.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e fotografia eficaz",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de arte e a ambientação opressiva e chuvosa são elogiadas como os pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente, com atmosfera marcante e boas atuações, mas frequentemente descrito como lento, previsível e com um desfecho que divide opiniões. Este grupo destaca a investigação pouco envolvente e a sensação de que a obra não aprofunda as ideias que propõe.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "e4af42aba2e466a37487356b224390ab6e5b671f85b5030cf00e2c456cc3761a",
+   "texto": "{\"bucket\":\". medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme parado e sonolento, com trechos prolongados que dificultam a imersão.\"},{\"tema\":\"Reviravolta previsível\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo afirma ter antecipado o desfecho, o que reduziu o impacto da revelação final.\"},{\"tema\":\"Química e atuações do par central\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam o desempenho da dupla principal, embora algumas critiquem a falta de química ou o tom cômico de certas cenas.\"},{\"tema\":\"Trama superficial e investigação fraca\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que a investigação avança por conveniência, com pouco trabalho detetivesco real e explicações óbvias.\"},{\"tema\":\"Final impactante porém questionável\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é descrito como marcante, mas várias reviews o consideram abrupto, artificial ou de lógica frágil.\"},{\"tema\":\"Atmosfera sombria e fotografia eficaz\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de arte e a ambientação opressiva e chuvosa são elogiadas como os pontos mais fortes do filme.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente, com atmosfera marcante e boas atuações, mas frequentemente descrito como lento, previsível e com um desfecho que divide opiniões. Este grupo destaca a investigação pouco envolvente e a sensação de que a obra não aprofunda as ideias que propõe.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7563,
+    "completion_tokens": 538
+   },
+   "ts": "2027-01-01T09:24:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

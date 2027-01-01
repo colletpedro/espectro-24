@@ -1,0 +1,116 @@
+{
+ "id": "neighboring-sounds__negativas__o",
+ "slug": "neighboring-sounds",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4f86b890abf0b39e8de3376a7edad9b2afa868cd460770a03d3371839f3df000",
+ "entrada_sha256": "98e9d57dfdef94ebb56576d552dad92e16cd8d2a54899a4fdf1575f00589fa5a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:42+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como cansativa, com cenas que se prolongam sem que nada aconteça, fazendo duas horas parecerem uma eternidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como cansativa, com cenas que se prolongam sem que nada aconteça, fazendo duas horas parecerem uma eternidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de foco e narrativa dispersa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam que o filme abre núcleos e não os amarra, deixando a história sem direção clara e com cenas desconexas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As críticas apontam que o filme abre muitos núcleos e não os amarra, deixando a história sem direção clara e com cenas desconexas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social superficial",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram que o comentário sobre desigualdade e classes fica só na superfície, sem aprofundamento, exigindo pesquisa externa para ser compreendido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews consideram que o comentário sobre desigualdade e classes fica só na superfície, sem aprofundamento, exigindo pesquisa externa para ser compreendido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem carisma",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que os personagens soam apáticos e forçados, dificultando qualquer conexão ou empatia do espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de que nada acontece",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas repetem a impressão de que o filme constrói expectativa o tempo todo e nunca entrega um acontecimento à altura, deixando um vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pretensão e obscuridade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o filme se esforça para parecer inteligente e misterioso, mas acaba soando hermético e artificial, afastando quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o filme se esforça para parecer inteligente e misterioso, mas acaba soando hermético e artificial, afastando quem assiste.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo convergem na percepção de um filme arrastado, disperso e que trata seus temas sociais de forma superficial. Este recorte destaca ainda personagens pouco envolventes e uma sensação recorrente de que a obra constrói expectativas que não se concretizam.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "4f86b890abf0b39e8de3376a7edad9b2afa868cd460770a03d3371839f3df000",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como cansativa, com cenas que se prolongam sem que nada aconteça, fazendo duas horas parecerem uma eternidade.\"},{\"tema\":\"Falta de foco e narrativa dispersa\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam que o filme abre muitos núcleos e não os amarra, deixando a história sem direção clara e com cenas desconexas.\"},{\"tema\":\"Crítica social superficial\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews consideram que o comentário sobre desigualdade e classes fica só na superfície, sem aprofundamento, exigindo pesquisa externa para ser compreendido.\"},{\"tema\":\"Personagens sem carisma\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que os personagens soam apáticos e forçados, dificultando qualquer conexão ou empatia do espectador.\"},{\"tema\":\"Sensação de que nada acontece\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas repetem a impressão de que o filme constrói expectativa o tempo todo e nunca entrega um acontecimento à altura, deixando um vazio.\"},{\"tema\":\"Pretensão e obscuridade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme se esforça para parecer inteligente e misterioso, mas acaba soando hermético e artificial, afastando quem assiste.\"}],\"observacao_geral\":\"As reviews negativas deste grupo convergem na percepção de um filme arrastado, disperso e que trata seus temas sociais de forma superficial. Este recorte destaca ainda personagens pouco envolventes e uma sensação recorrente de que a obra constrói expectativas que não se concretizam.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7094,
+    "completion_tokens": 546
+   },
+   "ts": "2027-01-01T09:22:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

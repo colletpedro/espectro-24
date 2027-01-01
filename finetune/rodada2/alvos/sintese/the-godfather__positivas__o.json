@@ -1,0 +1,131 @@
+{
+ "id": "the-godfather__positivas__o",
+ "slug": "the-godfather",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "bfe028b73648dccbb1f0797679bc0beab96eab16f5a9d6f63a0e51c7165e93ac",
+ "entrada_sha256": "5552530948d232302b1c6c8f3b02adc517618d22790874e9c1741c8c9b31ee62",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:08+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações (Pacino, Brando e elenco)",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas exaltam a atuação de Al Pacino na construção do protagonista e o carisma de Marlon Brando, com elogios ao conjunto do elenco e à naturalidade das interpretações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas exaltam a atuação de Al Pacino na construção do protagonista e o carisma de Marlon Brando, com vários elogios ao conjunto do elenco e à naturalidade das interpretações.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Poder, família, lealdade e traição",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca que o filme vai além do gênero de máfia ao tratar de confiança, poder, lealdade e o peso da traição nas relações familiares.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Transformação do protagonista",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o arco de mudança gradual do personagem central como um dos pontos mais marcantes, elogiando como essa evolução é construída visualmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam o arco de mudança gradual do personagem central como um dos pontos mais marcantes, elogiando como essa evolução é construída visualmente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A extensa duração é mencionada ora como um ponto que pesa, ora como algo que não incomoda pela forma como o ritmo sustenta o interesse ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Status de clássico e legado cultural",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas reconhecem o impacto histórico e a influência do filme no cinema, ainda que algumas relativizem o título de melhor de todos os tempos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Fotografia, trilha e ambientação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual, a iluminação cuidadosa, a trilha marcante e a reprodução da atmosfera da máfia nova-iorquina são bastante elogiadas pelo grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas exaltam a atuação de Pacino e Brando, o arco de transformação do protagonista e a riqueza temática em torno de família, poder e lealdade. Este grupo considera o filme tecnicamente impecável e um marco cultural, embora alguns apontem a longa duração como um leve tropeço.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "bfe028b73648dccbb1f0797679bc0beab96eab16f5a9d6f63a0e51c7165e93ac",
+   "texto": "{\"bucket\":\">= 3.5 e <= 5.0\",\"temas\":[{\"tema\":\"Atuações (Pacino, Brando e elenco)\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas exaltam a atuação de Al Pacino na construção do protagonista e o carisma de Marlon Brando, com vários elogios ao conjunto do elenco e à naturalidade das interpretações.\"},{\"tema\":\"Poder, família, lealdade e traição\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca que o filme vai além do gênero de máfia ao tratar de confiança, poder, lealdade e o peso da traição nas relações familiares.\"},{\"tema\":\"Transformação do protagonista\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam o arco de mudança gradual do personagem central como um dos pontos mais marcantes, elogiando como essa evolução é construída visualmente.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensa duração é mencionada ora como um ponto que pesa, ora como algo que não incomoda pela forma como o ritmo sustenta o interesse ao longo do filme.\"},{\"tema\":\"Status de clássico e legado cultural\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas reconhecem o impacto histórico e a influência do filme no cinema, ainda que algumas relativizem o título de melhor de todos os tempos.\"},{\"tema\":\"Fotografia, trilha e ambientação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual, a iluminação cuidadosa, a trilha marcante e a reprodução da atmosfera da máfia nova-iorquina são bastante elogiadas pelo grupo.\"}],\"observacao_geral\":\"As reviews positivas exaltam a atuação de Pacino e Brando, o arco de transformação do protagonista e a riqueza temática em torno de família, poder e lealdade. Este grupo considera o filme tecnicamente impecável e um marco cultural, embora alguns apontem a longa duração como um leve tropeço.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6116,
+    "completion_tokens": 608
+   },
+   "ts": "2027-01-01T09:16:13+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "bfe028b73648dccbb1f0797679bc0beab96eab16f5a9d6f63a0e51c7165e93ac",
+   "texto": "{\"bucket\":3.5,\"temas\":[{\"tema\":\"Transformação do protagonista\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trajetória do protagonista, que passa de alguém de fora para o centro do poder, é apontada como um dos pontos mais marcantes do filme, com a atuação sendo elogiada por dar peso a essa mudança.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As interpretações do elenco são descritas como impressionantes, com destaque para o carisma e a presença de cena dos atores principais.\"},{\"tema\":\"Poder, família e lealdade\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é visto não apenas como uma história de máfia, mas como uma reflexão sobre poder, família, lealdade e traição.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A duração longa é comentada, com parte do grupo achando o ritmo lento e arrastado em certos momentos, enquanto outra parte considera que a lentidão é proposital e prende a atenção.\"},{\"tema\":\"Fotografia e direção\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção e a fotografia são elogiadas pela composição cuidadosa, pelo uso de cores e pela atmosfera que torna o mundo do filme vivo.\"},{\"tema\":\"Status de clássico\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reconhece o peso cultural e histórico da obra, embora parte questione se ela realmente merece o título de melhor filme de todos os tempos.\"}],\"observacao_geral\":\"As reviews positivas destacam a transformação do protagonista, as atuações e a construção temática em torno de poder e família como os principais méritos do filme. Este grupo também pondera sobre a duração e o ritmo, reconhecendo o status de clássico sem necessariamente endossar o rótulo de melhor filme de todos os tempos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6243,
+    "completion_tokens": 566
+   },
+   "ts": "2027-01-01T09:16:18+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

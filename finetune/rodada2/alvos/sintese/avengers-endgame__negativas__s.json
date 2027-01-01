@@ -1,0 +1,116 @@
+{
+ "id": "avengers-endgame__negativas__s",
+ "slug": "avengers-endgame",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "43c017c2231d2b2e428e83207c05bc96f866ebd9cbdb05a33bdf5017dd287ed8",
+ "entrada_sha256": "556fe7ec61cb3ddc94e14f7a7106eb30c49405e16ac5620bedffd9c3d4cddc75",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro e lógica internos inconsistentes",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam furos e incoerências no roteiro, sobretudo na forma como o tempo é tratado e em soluções que parecem artificiais ou mal explicadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews apontam furos e incoerências no roteiro, sobretudo na forma como o tempo é tratado e em soluções que parecem artificiais ou mal explicadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de mesmice e fórmula Marvel",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas descrevem o filme como mais do mesmo, seguindo a receita habitual de piadas, batalhas e reviravoltas previsíveis, sem novidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas descrevem o filme como mais do mesmo, seguindo a receita habitual de piadas, batalhas e reviravoltas previsíveis, sem novidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tempo de tela de três horas é citado como excessivo, com trechos entediantes que fazem a projeção parecer bem mais longa do que é.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tempo de tela de três horas é frequentemente citado como excessivo, com trechos entediantes que fazem a projeção parecer bem mais longa do que é.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenvolvimento de personagens e arcos desperdiçados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que personagens têm arcos ignorados ou resolvidos de forma apressada, com mudanças que parecem contrariar o que foi construído antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reclama que vários personagens têm arcos ignorados ou resolvidos de forma apressada, com mudanças que parecem contrariar o que foi construído antes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual apagado e fotografia sem graça",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas descrevem a imagem como sem cor e sem vida, com iluminação monótona e efeitos que em certos momentos parecem artificiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas descrevem a imagem como sem cor e sem vida, com iluminação monótona e efeitos que em vários momentos parecem artificiais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de fanservice e nostalgia fabricada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas consideram o filme recheado de acenos nostálgicos e cenas feitas para agradar fãs, o que soa forçado e toma o lugar de uma história própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas consideram o filme recheado de acenos nostálgicos e cenas feitas para agradar fãs, o que soa forçado e toma o lugar de uma história própria.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo problemas de roteiro, ritmo e identidade visual, descrevendo o filme como previsível e dependente de nostalgia. A maioria das queixas recai sobre a sensação de mesmice e sobre personagens cujos arcos parecem mal aproveitados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "43c017c2231d2b2e428e83207c05bc96f866ebd9cbdb05a33bdf5017dd287ed8",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Roteiro e lógica internos inconsistentes\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews apontam furos e incoerências no roteiro, sobretudo na forma como o tempo é tratado e em soluções que parecem artificiais ou mal explicadas.\"},{\"tema\":\"Sensação de mesmice e fórmula Marvel\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas descrevem o filme como mais do mesmo, seguindo a receita habitual de piadas, batalhas e reviravoltas previsíveis, sem novidade.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tempo de tela de três horas é frequentemente citado como excessivo, com trechos entediantes que fazem a projeção parecer bem mais longa do que é.\"},{\"tema\":\"Desenvolvimento de personagens e arcos desperdiçados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que vários personagens têm arcos ignorados ou resolvidos de forma apressada, com mudanças que parecem contrariar o que foi construído antes.\"},{\"tema\":\"Visual apagado e fotografia sem graça\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem a imagem como sem cor e sem vida, com iluminação monótona e efeitos que em vários momentos parecem artificiais.\"},{\"tema\":\"Excesso de fanservice e nostalgia fabricada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas consideram o filme recheado de acenos nostálgicos e cenas feitas para agradar fãs, o que soa forçado e toma o lugar de uma história própria.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo problemas de roteiro, ritmo e identidade visual, descrevendo o filme como previsível e dependente de nostalgia. A maioria das queixas recai sobre a sensação de mesmice e sobre personagens cujos arcos parecem mal aproveitados.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8808,
+    "completion_tokens": 603
+   },
+   "ts": "2027-01-01T09:27:33+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

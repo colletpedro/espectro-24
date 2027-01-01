@@ -1,0 +1,116 @@
+{
+ "id": "the-truman-show__negativas__o",
+ "slug": "the-truman-show",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ba13cbaa8a928f370f77302cac238568e133ee6ad67caf88072793e2289c1445",
+ "entrada_sha256": "3611aaed8834fcd8b016faa27404e92c40433870c86c48456d915f0e624433d7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Superestimado / não entende o hype",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Reviews dizem não entender por que o filme é tão aclamado, considerando-o superestimado e sem nada que justifique a reputação de clássico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews dizem não entender por que o filme é tão aclamado, considerando-o superestimado e sem nada que justifique a reputação de clássico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O ritmo arrastado é apontado como principal defeito; espectadores dizem não ter conseguido terminar a sessão ou largado o filme por achar monótono e sem estímulo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo arrastado é apontado como principal defeito; há quem diga não ter conseguido terminar a sessão ou largado o filme por achar monótono e sem estímulo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho insatisfatório",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O desfecho é descrito como abrupto, morno ou preguiçoso, deixando a sensação de que a história termina antes de explorar as consequências do que foi construído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa interessante, execução rasa",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Reconhecem a originalidade do conceito, mas consideram a execução vazia, superficial e sem o peso emocional ou a reflexão que o tema prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e atuação de Jim Carrey não funcionam",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "A performance de Jim Carrey é criticada por ser exagerada ou sem graça, e o tom cômico é visto como deslocado em relação à premissa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e pouco convincente",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "O roteiro é acusado de ser confuso, mal explicado ou de exigir demais da suspensão de descrença, com furos na lógica interna da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra-se em críticas ao ritmo lento, à sensação de que o filme é superestimado e à execução rasa de uma premissa considerada interessante. Há também queixas recorrentes sobre o desfecho, o humor de Jim Carrey e a pouca credibilidade do roteiro.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "ba13cbaa8a928f370f77302cac238568e133ee6ad67caf88072793e2289c1445",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Superestimado / não entende o hype\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Várias reviews dizem não entender por que o filme é tão aclamado, considerando-o superestimado e sem nada que justifique a reputação de clássico.\"},{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O ritmo arrastado é apontado como principal defeito; há quem diga não ter conseguido terminar a sessão ou largado o filme por achar monótono e sem estímulo.\"},{\"tema\":\"Desfecho insatisfatório\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O desfecho é descrito como abrupto, morno ou preguiçoso, deixando a sensação de que a história termina antes de explorar as consequências do que foi construído.\"},{\"tema\":\"Premissa interessante, execução rasa\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Reconhecem a originalidade do conceito, mas consideram a execução vazia, superficial e sem o peso emocional ou a reflexão que o tema prometia.\"},{\"tema\":\"Humor e atuação de Jim Carrey não funcionam\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"A performance de Jim Carrey é criticada por ser exagerada ou sem graça, e o tom cômico é visto como deslocado em relação à premissa.\"},{\"tema\":\"Roteiro confuso e pouco convincente\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"O roteiro é acusado de ser confuso, mal explicado ou de exigir demais da suspensão de descrença, com furos na lógica interna da história.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra-se em críticas ao ritmo lento, à sensação de que o filme é superestimado e à execução rasa de uma premissa considerada interessante. Há também queixas recorrentes sobre o desfecho, o humor de Jim Carrey e a pouca credibilidade do roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3755,
+    "completion_tokens": 591
+   },
+   "ts": "2027-01-01T09:26:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

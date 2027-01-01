@@ -1,0 +1,131 @@
+{
+ "id": "do-the-right-thing__medianas__o",
+ "slug": "do-the-right-thing",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "941fbb28fdb61ae092d85a1f9a3d30788079fd9c0b23c62cc5e68fca1460e7ad",
+ "entrada_sha256": "6994bd8914bc7995a57e1d7bd50793142f0a583590dbc0cc301d81bea1239e93",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:54+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e falta de envolvimento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A avaliação aponta que a narrativa demora a engatar, com trechos intermediários que soam dispersos e não prendem a atenção, ainda que o trecho final consiga compensar em parte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Calor, cores e fotografia como recurso sensorial",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comentário elogia o uso de cores quentes, enquadramentos inclinados e primeiros planos para transmitir a sensação de calor e desconforto do bairro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão racial e a mensagem do filme",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A leitura destaca que a obra expõe o racismo e as tensões do bairro de forma direta e sem açúcar, ainda que a forma de apresentar essa mensagem pareça confusa para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A leitura destaca que a obra expõe o racismo e as tensões do bairro de forma direta e sem açúcar, ainda que a forma de apresentar essa mensagem pareça confusa para parte do público.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ambiguidade moral e o título do filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A reflexão gira em torno da dificuldade de decidir quem agiu certo, sugerindo que a obra evita uma resposta simples e deixa o público com o desconforto da ambiguidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comentário considera os personagens caricaturais ou unidimensionais em certos momentos, com atuações que ora convencem, ora soam artificiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comentário considera os personagens caricaturais ou unidimensionais em vários momentos, com atuações que ora convencem, ora soam artificiais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de gritaria e desconforto ao assistir",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A avaliação relata incômodo com a quantidade de discussões e gritos, tornando a experiência de assistir cansativa apesar do tema relevante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a relevância temática e o trabalho visual do filme, mas apontam ritmo arrastado, personagens pouco desenvolvidos e um clima de tensão que torna a experiência desconfortável. Este grupo destaca a mensagem sobre racismo e a ambiguidade moral, embora parte considere a abordagem confusa ou pouco envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "941fbb28fdb61ae092d85a1f9a3d30788079fd9c0b23c62cc5e68fca1460e7ad",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme demora a engatar, com a primeira metade arrastada e momentos dispersivos, embora algumas reconheçam que a reta final compensa.\"},{\"tema\":\"Fotografia e uso da cor/sensação de calor\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia é elogiada por transmitir o calor sufocante através de cores saturadas, enquadramentos fechados e ângulos inclinados, ainda que parte do grupo diga que não chegou a sentir essa imersão.\"},{\"tema\":\"Mensagem sobre racismo e violência\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas discutem a mensagem antirracista e a espiral de violência, dividindo-se entre quem considera o tema bem construído e quem acha a mensagem confusa ou mal executada.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam personagens caricatos ou unidimensionais e atuações que, para parte do grupo, soam teatrais e pouco naturais, enquanto outros elogiam o elenco coral.\"},{\"tema\":\"Excesso de gritaria e desconforto\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews relatam incômodo com o volume constante de discussões e gritos, descrevendo a experiência como cansativa e pouco prazerosa de assistir.\"},{\"tema\":\"Roteiro fragmentado e falta de trama central\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme salta entre personagens sem uma linha narrativa coesa, com cenas que parecem preenchimento em vez de avanço da história.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a relevância temática e a força visual do filme, mas destacam ritmo arrastado, gritaria excessiva e falta de coesão narrativa como os principais pontos negativos. Este grupo se divide entre elogiar a construção da tensão e criticar a execução da mensagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10141,
+    "completion_tokens": 613
+   },
+   "ts": "2027-01-01T09:18:59+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "941fbb28fdb61ae092d85a1f9a3d30788079fd9c0b23c62cc5e68fca1460e7ad",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo arrastado e falta de envolvimento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A avaliação aponta que a narrativa demora a engatar, com trechos intermediários que soam dispersos e não prendem a atenção, ainda que o trecho final consiga compensar em parte.\"},{\"tema\":\"Calor, cores e fotografia como recurso sensorial\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comentário elogia o uso de cores quentes, enquadramentos inclinados e primeiros planos para transmitir a sensação de calor e desconforto do bairro.\"},{\"tema\":\"Tensão racial e a mensagem do filme\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A leitura destaca que a obra expõe o racismo e as tensões do bairro de forma direta e sem açúcar, ainda que a forma de apresentar essa mensagem pareça confusa para parte do público.\"},{\"tema\":\"Ambiguidade moral e o título do filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A reflexão gira em torno da dificuldade de decidir quem agiu certo, sugerindo que a obra evita uma resposta simples e deixa o público com o desconforto da ambiguidade.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comentário considera os personagens caricaturais ou unidimensionais em vários momentos, com atuações que ora convencem, ora soam artificiais.\"},{\"tema\":\"Excesso de gritaria e desconforto ao assistir\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A avaliação relata incômodo com a quantidade de discussões e gritos, tornando a experiência de assistir cansativa apesar do tema relevante.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a relevância temática e o trabalho visual do filme, mas apontam ritmo arrastado, personagens pouco desenvolvidos e um clima de tensão que torna a experiência desconfortável. Este grupo destaca a mensagem sobre racismo e a ambiguidade moral, embora parte considere a abordagem confusa ou pouco envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10268,
+    "completion_tokens": 607
+   },
+   "ts": "2027-01-01T09:19:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

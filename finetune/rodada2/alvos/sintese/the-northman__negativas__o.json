@@ -1,0 +1,116 @@
+{
+ "id": "the-northman__negativas__o",
+ "slug": "the-northman",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "534311d59078a283bc25b90534e9a579313f0d163ce5f2aa682692b1bbebee40",
+ "entrada_sha256": "b8ec48b246c9bdbf8f58a1d66a27a530eea1e4b1173ed3aa5fe1558ffa81a4b2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro fraco e história inconsistente",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a trama é arrastada e previsível, com cenas que parecem soltas e sem propósito, e que resumir a história em duas frases não perde nada de essencial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a trama é arrastada e previsível, com cenas que parecem soltas e sem propósito, e que resumir a história em duas frases não perde nada de essencial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e cansativo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas descrevem a experiência como torturante e entediante, com uma narrativa que se arrasta e faz com que desistam do filme no meio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas descrevem a experiência como torturante e entediante, com uma narrativa que se arrasta e faz com que desistam do filme no meio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens sem desenvolvimento e desinteressantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo reclama que o protagonista é raso e que seus motivos deixam de importar cedo, e que o romance soa artificial, de modo que fica impossível se envolver com qualquer personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações irregulares e exageradas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews criticam atuações sem emoção ou exageradas, com destaque negativo para o excesso de gritos e para o desempenho de Nicole Kidman, considerado deslocado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "visual bonito mas vazio (estilo sobre substância)",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários admitem que a fotografia e as paisagens são bonitas, mas afirmam que o filme se apoia só nisso e não oferece conteúdo por trás da imagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários admitem que a fotografia e as paisagens são bonitas, mas afirmam que o filme se apoia só nisso e não oferece conteúdo por trás da imagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "elementos místicos e rituais que soam ridículos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo considera as cenas de misticismo e de comunhão com espíritos mal executadas, com efeitos que parecem falsos e sequências rituais vistas como constrangedoras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem o filme como uma experiência lenta, previsível e vazia, em que o belo visual não compensa problemas de roteiro, ritmo e desenvolvimento de personagens. Este grupo destaca ainda atuações irregulares e um uso do misticismo que soa exagerado ou involuntariamente engraçado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "534311d59078a283bc25b90534e9a579313f0d163ce5f2aa682692b1bbebee40",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"roteiro fraco e história inconsistente\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a trama é arrastada e previsível, com cenas que parecem soltas e sem propósito, e que resumir a história em duas frases não perde nada de essencial.\"},{\"tema\":\"ritmo lento e cansativo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas descrevem a experiência como torturante e entediante, com uma narrativa que se arrasta e faz com que desistam do filme no meio.\"},{\"tema\":\"personagens sem desenvolvimento e desinteressantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reclama que o protagonista é raso e que seus motivos deixam de importar cedo, e que o romance soa artificial, de modo que fica impossível se envolver com qualquer personagem.\"},{\"tema\":\"atuações irregulares e exageradas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews criticam atuações sem emoção ou exageradas, com destaque negativo para o excesso de gritos e para o desempenho de Nicole Kidman, considerado deslocado.\"},{\"tema\":\"visual bonito mas vazio (estilo sobre substância)\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Vários comentários admitem que a fotografia e as paisagens são bonitas, mas afirmam que o filme se apoia só nisso e não oferece conteúdo por trás da imagem.\"},{\"tema\":\"elementos místicos e rituais que soam ridículos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo considera as cenas de misticismo e de comunhão com espíritos mal executadas, com efeitos que parecem falsos e sequências rituais vistas como constrangedoras.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem o filme como uma experiência lenta, previsível e vazia, em que o belo visual não compensa problemas de roteiro, ritmo e desenvolvimento de personagens. Este grupo destaca ainda atuações irregulares e um uso do misticismo que soa exagerado ou involuntariamente engraçado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7178,
+    "completion_tokens": 625
+   },
+   "ts": "2027-01-01T09:25:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

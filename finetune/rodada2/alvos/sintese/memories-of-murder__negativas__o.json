@@ -1,0 +1,146 @@
+{
+ "id": "memories-of-murder__negativas__o",
+ "slug": "memories-of-murder",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e9a5b5b87225fb1c77165f8a1b9936539f3941fa222bf89146d09bdd17135302",
+ "entrada_sha256": "3f2eee9165a8bea53401250bdf9696e06531b7f0c0ef9da1b88e55fd56461ced",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:14+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e falta de tensão",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A review descreve o filme como arrastado, sem gancho, com sequências que se acumulam sem construir suspense e que levam o espectador ao tédio antes de qualquer virada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor em choque com o tema sombrio",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Uma review reclama que as piadas e os momentos pastelão interrompem a atmosfera de thriller e impedem que o espectador se envolva com a seriedade dos crimes retratados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Incompetência e violência policial",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A review critica detetives que espancam suspeitos aleatórios e recorrem a métodos anticientíficos em vez de investigar de verdade, gerando frustração com a conduta dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final sem resolução",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Uma review diz que a obra constrói expectativa para uma solução que nunca chega e que, apesar de reconhecer a intenção, isso deixou a experiência decepcionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filme superestimado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Uma review afirma não entender o prestígio da obra, classificando-a como uma das mais sobrevalorizadas que já viu e sugerindo que o hype não se sustenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações fracas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Uma review considera os personagens caricatos e pouco cativantes, com reações exageradas e diálogos que soam artificiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o humor que descaracteriza o tom sombrio e a frustração com uma investigação inconclusiva. Este grupo também aponta incômodo com a violência policial e com a forma como os personagens e as atuações são construídos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e9a5b5b87225fb1c77165f8a1b9936539f3941fa222bf89146d09bdd17135302",
+   "texto": "{\"bucket\":true,\"observacao_geral\":true}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6391,
+    "completion_tokens": 14
+   },
+   "ts": "2027-01-01T09:22:17+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e9a5b5b87225fb1c77165f8a1b9936539f3941fa222bf89146d09bdd17135302",
+   "texto": "{\"bucket\":\",negativas\",\"temas\":[{\"tema\":\",ritmo,lento e arrastado\",\"mencoes_aproximadas\":\",18\",\"n_reviews_analisadas\":\",40\",\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como arrastada e entediante, com uma trama que demora a engatar e não consegue sustentar o interesse ao longo da projeção.\"},{\"tema\":\",tom de comédia que quebra a tensão\",\"mencoes_aproximadas\":\",12\",\"n_reviews_analisadas\":\",40\",\"exemplo_parafraseado\":\"O humor incomodou parte do grupo, que considerou as piadas deslocadas diante da gravidade do tema e responsáveis por afastar o espectador do clima de suspense.\"},{\"tema\":\",incompetência e brutalidade policial\",\"mencoes_aproximadas\":\",10\",\"n_reviews_analisadas\":\",40\",\"exemplo_parafraseado\":\"As reviews criticam a forma como os policiais são retratados, com métodos violentos e desorientados que soam exagerados e pouco convincentes.\"},{\"tema\":\",final sem resolução\",\"mencoes_aproximadas\":\",9\",\"n_reviews_analisadas\":\",40\",\"exemplo_parafraseado\":\"A ausência de respostas claras sobre o caso desagradou vários espectadores, que sentiram que o filme acumula expectativa sem entregar conclusão satisfatória.\"},{\"tema\":\",filme superestimado\",\"mencoes_aproximadas\":\",8\",\"n_reviews_analisadas\":\",40\",\"exemplo_parafraseado\":\"Várias pessoas afirmam não entender o prestígio da obra, considerando que o entusiasmo em torno dela não se sustenta na experiência de assistir.\"},{\"tema\":\",roteiro e personagens pouco envolventes\",\"mencoes_aproximadas\":\",7\",\"n_reviews_analisadas\":\",40\",\"exemplo_parafraseado\":\"O grupo reclama de personagens caricatos e sem carisma, além de uma condução de roteiro que daria voltas sem construir envolvimento real com a investigação.\"}],\"observacao_geral\":\",As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o humor deslocado e a frustração diante de uma investigação sem desfecho claro, além de considerarem a obra superestimada. Este recorte representa apenas a faixa de notas mais baixas e não resume a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6391,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:22:21+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "e9a5b5b87225fb1c77165f8a1b9936539f3941fa222bf89146d09bdd17135302",
+   "texto": "{\"bucket\":\">=0.5 e <2.0\",\"temas\":[{\"tema\":\"Ritmo lento e falta de tensão\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A review descreve o filme como arrastado, sem gancho, com sequências que se acumulam sem construir suspense e que levam o espectador ao tédio antes de qualquer virada.\"},{\"tema\":\"Humor em choque com o tema sombrio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma review reclama que as piadas e os momentos pastelão interrompem a atmosfera de thriller e impedem que o espectador se envolva com a seriedade dos crimes retratados.\"},{\"tema\":\"Incompetência e violência policial\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A review critica detetives que espancam suspeitos aleatórios e recorrem a métodos anticientíficos em vez de investigar de verdade, gerando frustração com a conduta dos personagens.\"},{\"tema\":\"Final sem resolução\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma review diz que a obra constrói expectativa para uma solução que nunca chega e que, apesar de reconhecer a intenção, isso deixou a experiência decepcionante.\"},{\"tema\":\"Filme superestimado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma review afirma não entender o prestígio da obra, classificando-a como uma das mais sobrevalorizadas que já viu e sugerindo que o hype não se sustenta.\"},{\"tema\":\"Personagens e atuações fracas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma review considera os personagens caricatos e pouco cativantes, com reações exageradas e diálogos que soam artificiais.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o humor que descaracteriza o tom sombrio e a frustração com uma investigação inconclusiva. Este grupo também aponta incômodo com a violência policial e com a forma como os personagens e as atuações são construídos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6518,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:22:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

@@ -1,0 +1,116 @@
+{
+ "id": "the-wailing__positivas__s",
+ "slug": "the-wailing",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "f4b666c17b6f19a7c62193d75771483e7c9eb0bcdb617fe3d18507f9bdf00de6",
+ "entrada_sha256": "4e13d2fe9f1e88472ed953c64a64c4338e5a2818a0a3004a765a7e1bbf8c4b3d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:30:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o elenco, com destaque para a atriz mirim, considerada uma das melhores performances infantis já vistas, e para o protagonista, que transmite desespero e afeto ao mesmo tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam o elenco, com destaque para a atriz mirim, considerada uma das melhores performances infantis já vistas, e para o protagonista, que transmite desespero e afeto ao mesmo tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atmosfera e tensão",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam a construção de uma atmosfera densa e opressiva, que prende a atenção sem depender de sustos fáceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam a construção de uma atmosfera densa e opressiva, que prende a atenção sem depender de sustos fáceis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ambiguidade e confusão proposital",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza a narrativa que deixa o espectador sem certezas, questionando quem é confiável e qual é a verdade, e reviews recomendam abandonar a tentativa de decifrar tudo e apenas se entregar à experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo valoriza a narrativa que deixa o espectador sem certezas, questionando quem é confiável e qual é a verdade, e algumas reviews recomendam abandonar a tentativa de decifrar tudo e apenas se entregar à experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "duração longa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram o filme arrastado ou com minutos a mais, enquanto outras afirmam que a duração prolongada não incomoda diante do envolvimento proporcionado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews considera o filme arrastado ou com minutos a mais, enquanto outras afirmam que a duração prolongada não incomoda diante do envolvimento proporcionado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mistura de gêneros e folclore",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews ressaltam a combinação de horror, suspense, humor e elementos folclóricos coreanos, com menções ao misticismo e aos rituais como pontos fortes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e visual",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia e o visual são elogiados, especialmente as cenas de chuva e a ambientação rural, descritas como bonitas e vibrantes apesar do tom sombrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam atuações marcantes, atmosfera densa e a ousadia da mistura de gêneros, com a ambiguidade sendo vista como virtude por parte do grupo. A duração longa e a confusão narrativa dividem opiniões, mas em geral são encaradas como parte da experiência proposta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "f4b666c17b6f19a7c62193d75771483e7c9eb0bcdb617fe3d18507f9bdf00de6",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam o elenco, com destaque para a atriz mirim, considerada uma das melhores performances infantis já vistas, e para o protagonista, que transmite desespero e afeto ao mesmo tempo.\"},{\"tema\":\"atmosfera e tensão\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam a construção de uma atmosfera densa e opressiva, que prende a atenção sem depender de sustos fáceis.\"},{\"tema\":\"ambiguidade e confusão proposital\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a narrativa que deixa o espectador sem certezas, questionando quem é confiável e qual é a verdade, e algumas reviews recomendam abandonar a tentativa de decifrar tudo e apenas se entregar à experiência.\"},{\"tema\":\"duração longa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews considera o filme arrastado ou com minutos a mais, enquanto outras afirmam que a duração prolongada não incomoda diante do envolvimento proporcionado.\"},{\"tema\":\"mistura de gêneros e folclore\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews ressaltam a combinação de horror, suspense, humor e elementos folclóricos coreanos, com menções ao misticismo e aos rituais como pontos fortes.\"},{\"tema\":\"fotografia e visual\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e o visual são elogiados, especialmente as cenas de chuva e a ambientação rural, descritas como bonitas e vibrantes apesar do tom sombrio.\"}],\"observacao_geral\":\"As reviews positivas destacam atuações marcantes, atmosfera densa e a ousadia da mistura de gêneros, com a ambiguidade sendo vista como virtude por parte do grupo. A duração longa e a confusão narrativa dividem opiniões, mas em geral são encaradas como parte da experiência proposta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6984,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:30:16+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

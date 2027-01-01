@@ -1,0 +1,116 @@
+{
+ "id": "marty-supreme__positivas__o",
+ "slug": "marty-supreme",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d2103f42579672c510bdc90018f1dda5a44de4280718fed842e7a4582404013e",
+ "entrada_sha256": "355566a88db6162e5b655c796d105e3f7cbe4608aae6cef59c36e65d091c2e10",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:07+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "atuação de Timothée Chalamet",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a performance do protagonista como o grande alicerce do filme, descrevendo-a como intensa, magnética e capaz de tornar o personagem ao mesmo tempo detestável e fascinante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a performance do protagonista como o grande alicerce do filme, descrevendo-a como intensa, magnética e capaz de tornar o personagem ao mesmo tempo detestável e fascinante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista narcisista e obsessivo",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca como o filme constrói um protagonista egocêntrico, manipulador e disposto a tudo pelo próprio objetivo, e elogia justamente essa escolha de tornar o personagem difícil de torcer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tensão e ritmo acelerado",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como eletrizante e estressante, comparando a sensação de urgência constante a outros trabalhos do mesmo diretor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem a experiência como eletrizante e estressante, comparando a sensação de urgência constante a outros trabalhos do mesmo diretor.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e som",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e o desenho sonoro são citados como pontos fortes, com comentários sobre como a trilha amplifica a emoção das cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e direção",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há elogios à direção e ao visual, com menções a enquadramentos marcantes e a uma condução que mantém o espectador preso à tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "duração e desgaste",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme longo e exaustivo, relatando cansaço durante a projeção mesmo entre quem gostou da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme longo e exaustivo, relatando cansaço durante a projeção mesmo entre quem gostou da obra.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atuação do protagonista e a construção de um personagem narcisista e obsessivo, elogiando a tensão e o ritmo acelerado. Este grupo também aponta ressalvas quanto à duração e ao desgaste da experiência, sem que isso abale o entusiasmo geral pela obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d2103f42579672c510bdc90018f1dda5a44de4280718fed842e7a4582404013e",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"atuação de Timothée Chalamet\",\"mencoes_aproximadas\":26,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a performance do protagonista como o grande alicerce do filme, descrevendo-a como intensa, magnética e capaz de tornar o personagem ao mesmo tempo detestável e fascinante.\"},{\"tema\":\"protagonista narcisista e obsessivo\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca como o filme constrói um protagonista egocêntrico, manipulador e disposto a tudo pelo próprio objetivo, e elogia justamente essa escolha de tornar o personagem difícil de torcer.\"},{\"tema\":\"tensão e ritmo acelerado\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem a experiência como eletrizante e estressante, comparando a sensação de urgência constante a outros trabalhos do mesmo diretor.\"},{\"tema\":\"trilha sonora e som\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o desenho sonoro são citados como pontos fortes, com comentários sobre como a trilha amplifica a emoção das cenas.\"},{\"tema\":\"fotografia e direção\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios à direção e ao visual, com menções a enquadramentos marcantes e a uma condução que mantém o espectador preso à tela.\"},{\"tema\":\"duração e desgaste\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme longo e exaustivo, relatando cansaço durante a projeção mesmo entre quem gostou da obra.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação do protagonista e a construção de um personagem narcisista e obsessivo, elogiando a tensão e o ritmo acelerado. Este grupo também aponta ressalvas quanto à duração e ao desgaste da experiência, sem que isso abale o entusiasmo geral pela obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5837,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:22:12+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

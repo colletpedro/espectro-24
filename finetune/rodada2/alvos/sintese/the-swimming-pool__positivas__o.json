@@ -1,0 +1,131 @@
+{
+ "id": "the-swimming-pool__positivas__o",
+ "slug": "the-swimming-pool",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "5a2ac94c8ce2909e43ff855334e404e1ae6dcb20213c21372f7c65862db56f83",
+ "entrada_sha256": "9243425a68866d7081211586ae8a69ff627e6db1e0422534dea27bb5f24e37f0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:07+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tensão e atmosfera construídas com sutileza",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a forma como o filme cria desconforto e tensão por meio de pequenos gestos, silêncios e olhares, sem recorrer a confrontos dramáticos explícitos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo de reviews destaca a presença magnética dos atores e a profundidade psicológica das personagens, com atenção especial ao carisma e à ambiguidade moral do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, cores e estética",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews exaltam as imagens luminosas do verão mediterrâneo, a paleta de azuis, dourados e verdes, e a elegância visual que torna o filme um prazer de se assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desejo, ciúme e ambiguidade moral",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como um estudo sensual e inquietante sobre desejo, inveja e orgulho, em que as relações se deterioram sob a superfície de uma calmaria aparente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Figurino e estilo dos anos 1960",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews comentam o charme dos figurinos e do visual da época, das roupas de banho aos vestidos e penteados, que reforçam a atmosfera sofisticada do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e desfecho",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram a narrativa arrastada em certos momentos e aponta que o desfecho poderia ser mais intenso, embora reconheça qualidades na condução geral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews considera a narrativa arrastada em certos momentos e aponta que o desfecho poderia ser mais intenso, embora reconheça qualidades na condução geral.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a beleza visual, a sensualidade contida e a construção sutil de tensão, com elogios ao elenco e à atmosfera mediterrânea. Este grupo também sinaliza reservas quanto ao ritmo e ao impacto do desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "5a2ac94c8ce2909e43ff855334e404e1ae6dcb20213c21372f7c65862db56f83",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Tensão psicológica construída em silêncios\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam como o filme sustenta o desconforto quase sem diálogo explícito, fazendo dos olhares, pausas e pequenos gestos a base do clima de ciúme e desconfiança.\"},{\"tema\":\"Fotografia e estética de verão\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A luz solar, as cores da piscina e o visual sessentista da Riviera Francesa são elogiados como um dos grandes trunfos, com enquadramentos e movimentos de câmera que embelezam a atmosfera.\"},{\"tema\":\"Figurino e estilo dos personagens\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Vestidos marcantes, camisas amplas e a moda praia da época são lembrados com entusiasmo, contribuindo para o charme e o erotismo visual do filme.\"},{\"tema\":\"Atuações do trio principal\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco, com destaque para Delon, Schneider e Birkin, é descrito como carismático e seguro, com performances contidas que reforçam a sensualidade e a ambiguidade dos personagens.\"},{\"tema\":\"Sensualidade e erotismo do verão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é frequentemente celebrada como quente e sedutora, com química entre os personagens e uma relação entre desejo e perigo que sustenta boa parte do prazer de assistir.\"},{\"tema\":\"Ritmo lento e final divisivo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo aprecia a cadência paciente, mas outra parte sente que o ritmo esmorece após certo ponto, tornando o desfecho menos impactante do que a construção que o antecede.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atmosfera sensual e sufocante, a fotografia luminosa e o modo como a tensão cresce a partir de gestos e silêncios. Este grupo também sinaliza reservas quanto ao ritmo lento e ao desfecho, que divide opiniões mesmo entre quem avaliou bem o filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7570,
+    "completion_tokens": 637
+   },
+   "ts": "2027-01-01T09:26:12+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "5a2ac94c8ce2909e43ff855334e404e1ae6dcb20213c21372f7c65862db56f83",
+   "texto": "{\"bucket\":false,\"temas\":[{\"tema\":\"Tensão e atmosfera construídas com sutileza\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o filme cria desconforto e tensão por meio de pequenos gestos, silêncios e olhares, sem recorrer a confrontos dramáticos explícitos.\"},{\"tema\":\"Elenco e personagens\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo de reviews destaca a presença magnética dos atores e a profundidade psicológica das personagens, com atenção especial ao carisma e à ambiguidade moral do protagonista.\"},{\"tema\":\"Fotografia, cores e estética\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews exaltam as imagens luminosas do verão mediterrâneo, a paleta de azuis, dourados e verdes, e a elegância visual que torna o filme um prazer de se assistir.\"},{\"tema\":\"Desejo, ciúme e ambiguidade moral\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como um estudo sensual e inquietante sobre desejo, inveja e orgulho, em que as relações se deterioram sob a superfície de uma calmaria aparente.\"},{\"tema\":\"Figurino e estilo dos anos 1960\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews comentam o charme dos figurinos e do visual da época, das roupas de banho aos vestidos e penteados, que reforçam a atmosfera sofisticada do filme.\"},{\"tema\":\"Ritmo lento e desfecho\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews considera a narrativa arrastada em certos momentos e aponta que o desfecho poderia ser mais intenso, embora reconheça qualidades na condução geral.\"}],\"observacao_geral\":\"As reviews positivas destacam a beleza visual, a sensualidade contida e a construção sutil de tensão, com elogios ao elenco e à atmosfera mediterrânea. Este grupo também sinaliza reservas quanto ao ritmo e ao impacto do desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7697,
+    "completion_tokens": 601
+   },
+   "ts": "2027-01-01T09:26:16+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

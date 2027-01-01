@@ -1,0 +1,116 @@
+{
+ "id": "gravity-2013__negativas__o",
+ "slug": "gravity-2013",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b00771fc13dbff70e686cf909d318caed82f544a5fad9c74dfe2fd724ea7adc2",
+ "entrada_sha256": "8f3caf542fe7cd37cd76e1f3cab851afb0625d4419b6d062bfc9c2742a0ee98e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro fraco e história vazia",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Reviews apontam que o filme tem pouco ou nenhum enredo, com uma premissa que não se sustenta e uma narrativa que parece não levar a lugar algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme tem pouco ou nenhum enredo, com uma premissa que não se sustenta e uma narrativa que parece não levar a lugar algum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Este grupo considera o filme arrastado e entediante, com cenas que se prolongam além do necessário e uma sensação de que quase nada acontece.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e efeitos visuais elogiados, mas insuficientes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "As reviews negativas reconhecem a qualidade visual e o design de som, mas afirmam que o espetáculo técnico não compensa as falhas de história e de condução.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos ruins",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Críticas destacam atuações fracas e diálogos artificiais ou constrangedores, que soam fora de lugar e prejudicam a imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal incompetente e sem carisma",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Espectadores do grupo reclamam que a protagonista é retratada como pouco competente e que o filme não constrói conexão emocional com ela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo reclama que a protagonista é retratada como pouco competente e que o filme não constrói conexão emocional com ela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Incoerências e falta de realismo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Reviews mencionam situações implausíveis e escolhas que contrariam a lógica, tirando a credibilidade da ficção científica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews mencionam situações implausíveis e escolhas que contrariam a lógica, tirando a credibilidade da ficção científica.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a falta de história e o ritmo arrastado, reconhecendo o valor técnico da fotografia e do som, mas considerando-o insuficiente para sustentar o filme. Também aparecem críticas recorrentes às atuações, aos diálogos e à construção da protagonista.",
+  "n_validas": 37,
+  "n_analisadas": 37,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b00771fc13dbff70e686cf909d318caed82f544a5fad9c74dfe2fd724ea7adc2",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"Roteiro fraco e história vazia\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme tem pouco ou nenhum enredo, com uma premissa que não se sustenta e uma narrativa que parece não levar a lugar algum.\"},{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Este grupo considera o filme arrastado e entediante, com cenas que se prolongam além do necessário e uma sensação de que quase nada acontece.\"},{\"tema\":\"Fotografia e efeitos visuais elogiados, mas insuficientes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As reviews negativas reconhecem a qualidade visual e o design de som, mas afirmam que o espetáculo técnico não compensa as falhas de história e de condução.\"},{\"tema\":\"Atuações e diálogos ruins\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Críticas destacam atuações fracas e diálogos artificiais ou constrangedores, que soam fora de lugar e prejudicam a imersão.\"},{\"tema\":\"Personagem principal incompetente e sem carisma\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Parte do grupo reclama que a protagonista é retratada como pouco competente e que o filme não constrói conexão emocional com ela.\"},{\"tema\":\"Incoerências e falta de realismo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Várias reviews mencionam situações implausíveis e escolhas que contrariam a lógica, tirando a credibilidade da ficção científica.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a falta de história e o ritmo arrastado, reconhecendo o valor técnico da fotografia e do som, mas considerando-o insuficiente para sustentar o filme. Também aparecem críticas recorrentes às atuações, aos diálogos e à construção da protagonista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5203,
+    "completion_tokens": 572
+   },
+   "ts": "2027-01-01T09:20:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

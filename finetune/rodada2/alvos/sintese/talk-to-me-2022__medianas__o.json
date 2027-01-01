@@ -1,0 +1,131 @@
+{
+ "id": "talk-to-me-2022__medianas__o",
+ "slug": "talk-to-me-2022",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "483ab0bb22ad78312bff0948d06f191ab661d00e1c2c70c0e4670ca21f8b54a5",
+ "entrada_sha256": "04ab63172e93657262b819f856c8681b9ed23ce15bb6e243b41a4dc88d7a97e0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens adolescentes irresponsáveis e irritantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o grupo de amigos age de forma burra e inconsequente, o que gera frustração em vez de envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o grupo de amigos age de forma burra e inconsequente, o que gera frustração em vez de envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e roteiro inconsistente",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Este grupo aponta que a primeira metade demora a engatar, com tramas secundárias pouco desenvolvidas e uma reta final que parece apressada ou mal explicada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Boa atuação da protagonista e do elenco jovem",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Há elogios à performance da atriz principal, que carrega o filme, e à atuação do jovem coadjuvante, ainda que o restante do elenco seja visto como apenas competente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há elogios recorrentes à performance da atriz principal, que carrega o filme, e à atuação do jovem coadjuvante, ainda que o restante do elenco seja visto como apenas competente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa criativa com execução aquém do potencial",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "As reviews medianas consideram a ideia central original e promissora, mas sentem que o resultado final não explora todo o seu potencial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Maquiagem e efeitos práticos eficazes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A maquiagem das possessões e o visual dos espíritos são destacados como pontos altos, contribuindo para a imersão mesmo quando a história não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom mais de desconforto do que de medo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Parte do grupo afirma que o filme causa mais agonia e desconforto do que sustos, e alguns acham que ele se apoia em clichês do gênero de possessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a originalidade da premissa e a qualidade técnica da maquiagem e da atuação principal, mas apontam ritmo irregular, personagens adolescentes irritantes e uma execução que fica abaixo do potencial. Este grupo específico demonstra uma experiência morna, com elogios pontuais e ressalvas frequentes ao roteiro.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "483ab0bb22ad78312bff0948d06f191ab661d00e1c2c70c0e4670ca21f8b54a5",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Personagens adolescentes irresponsáveis e irritantes\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Várias reviews medianas reclamam que o grupo de amigos age de forma burra e inconsequente, o que gera frustração em vez de envolvimento.\"},{\"tema\":\"Ritmo arrastado e roteiro inconsistente\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Este grupo aponta que a primeira metade demora a engatar, com tramas secundárias pouco desenvolvidas e uma reta final que parece apressada ou mal explicada.\"},{\"tema\":\"Boa atuação da protagonista e do elenco jovem\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Há elogios recorrentes à performance da atriz principal, que carrega o filme, e à atuação do jovem coadjuvante, ainda que o restante do elenco seja visto como apenas competente.\"},{\"tema\":\"Premissa criativa com execução aquém do potencial\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"As reviews medianas consideram a ideia central original e promissora, mas sentem que o resultado final não explora todo o seu potencial.\"},{\"tema\":\"Maquiagem e efeitos práticos eficazes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A maquiagem das possessões e o visual dos espíritos são destacados como pontos altos, contribuindo para a imersão mesmo quando a história não convence.\"},{\"tema\":\"Tom mais de desconforto do que de medo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Parte do grupo afirma que o filme causa mais agonia e desconforto do que sustos, e alguns acham que ele se apoia em clichês do gênero de possessão.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a originalidade da premissa e a qualidade técnica da maquiagem e da atuação principal, mas apontam ritmo irregular, personagens adolescentes irritantes e uma execução que fica abaixo do potencial. Este grupo específico demonstra uma experiência morna, com elogios pontuais e ressalvas frequentes ao roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5812,
+    "completion_tokens": 602
+   },
+   "ts": "2027-01-01T09:24:36+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "483ab0bb22ad78312bff0948d06f191ab661d00e1c2c70c0e4670ca21f8b54a5",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"execução aquém do potencial da premissa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A ideia da mão que permite contato com espíritos é vista como criativa e crível no contexto adolescente, mas a execução é percebida como abaixo do que o conceito prometia, com desenvolvimento que não explora todo o mistério do artefato.\"},{\"tema\":\"comportamento irresponsável dos personagens\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A decisão dos jovens de brincar com a possessão como diversão de festa é apontada como irritante, e a falta de bom senso do grupo é vista como fator que torna difícil se envolver com a história.\"},{\"tema\":\"ritmo arrastado e roteiro inconsistente\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A percepção é de que a narrativa demora a engatar, com a primeira metade se arrastando e o roteiro se perdendo em ambiguidades e fios deixados em aberto que não se sustentam.\"},{\"tema\":\"impacto do terror e das cenas de possessão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"As cenas de possessão com olhos dilatados e a maquiagem de ferimentos são destacadas como perturbadoras e imersivas, embora parte do público considere que o filme não chega a assustar de fato.\"},{\"tema\":\"atuações e construção dos personagens\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A protagonista é elogiada por carregar o filme, assim como o jovem ator que se destaca, mas o restante do elenco é visto como apenas competente e os personagens secundários pouco desenvolvidos.\"},{\"tema\":\"fotografia, montagem e atmosfera\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A direção é elogiada por criar enquadramentos claustrofóbicos e uma sequência de montagem ao som de música que transmite tensão, ainda que parte do público sinta que falta aprofundamento dramático.\"}],\"observacao_geral\":\"As reviews medianas apontam uma premissa criativa e uma atmosfera técnica bem executada, mas destacam execução abaixo do potencial, ritmo arrastado e personagens que irritam pela irresponsabilidade. Este grupo reconhece méritos na atuação principal e no trabalho de imagem, sem que isso baste para gerar envolvimento pleno.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5939,
+    "completion_tokens": 664
+   },
+   "ts": "2027-01-01T09:24:41+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

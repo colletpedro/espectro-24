@@ -1,0 +1,116 @@
+{
+ "id": "joker-folie-a-deux__negativas__s",
+ "slug": "joker-folie-a-deux",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "347d9a7d314cb21cae6ef9cd6a9a45d8e7d1dc186306a818155caa3915d5ccb1",
+ "entrada_sha256": "9b2a47882aceaecf804385c775348c6ff1a66652c6cf8c2d96a90ff32aef3e11",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:03+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Formato musical inadequado",
+    "mencoes_aproximadas": 27,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a escolha do formato musical destoa do tom sombrio do original e interrompe o desenvolvimento da história, com números que soam desconectados da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a escolha do formato musical destoa do tom sombrio do original e interrompe o desenvolvimento da história, com números que soam desconectados da narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve a experiência como tediosa, com longos trechos em que a história parece não avançar, tornando a duração cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Descaracterização do protagonista",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o personagem principal perde a essência ameaçadora e imprevisível vista no primeiro filme, soando descaracterizado ou até motivo de chacota.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro vago e sem novidades",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários afirmam que o enredo é repetitivo, não acrescenta nada ao que já foi mostrado antes e carece de desenvolvimento convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários afirmam que o enredo é repetitivo, não acrescenta nada ao que já foi mostrado antes e carece de desenvolvimento convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho frustrante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o encerramento decepcionante ou sem propósito, sentindo que a conclusão esvazia o que veio antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o encerramento decepcionante ou sem propósito, sentindo que a conclusão esvazia o que veio antes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas destacam que a continuação fica muito abaixo do original, sendo vista como uma queda brusca de qualidade para a franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a adoção do formato musical como um erro que destoa do tom do original, somado a um ritmo arrastado e a um roteiro que consideram sem rumo. Este recorte também critica a descaracterização do protagonista e um desfecho visto como frustrante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "347d9a7d314cb21cae6ef9cd6a9a45d8e7d1dc186306a818155caa3915d5ccb1",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Formato musical inadequado\",\"mencoes_aproximadas\":27,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a escolha do formato musical destoa do tom sombrio do original e interrompe o desenvolvimento da história, com números que soam desconectados da narrativa.\"},{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a experiência como tediosa, com longos trechos em que a história parece não avançar, tornando a duração cansativa.\"},{\"tema\":\"Descaracterização do protagonista\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o personagem principal perde a essência ameaçadora e imprevisível vista no primeiro filme, soando descaracterizado ou até motivo de chacota.\"},{\"tema\":\"Roteiro vago e sem novidades\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Vários comentários afirmam que o enredo é repetitivo, não acrescenta nada ao que já foi mostrado antes e carece de desenvolvimento convincente.\"},{\"tema\":\"Desfecho frustrante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o encerramento decepcionante ou sem propósito, sentindo que a conclusão esvazia o que veio antes.\"},{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas destacam que a continuação fica muito abaixo do original, sendo vista como uma queda brusca de qualidade para a franquia.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a adoção do formato musical como um erro que destoa do tom do original, somado a um ritmo arrastado e a um roteiro que consideram sem rumo. Este recorte também critica a descaracterização do protagonista e um desfecho visto como frustrante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5705,
+    "completion_tokens": 559
+   },
+   "ts": "2027-01-01T09:29:08+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

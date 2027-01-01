@@ -1,0 +1,116 @@
+{
+ "id": "prisoners__medianas__o",
+ "slug": "prisoners",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a61a9347243f335571dc1b9e0cb749386422248d47c06abe08a705f7de0946e2",
+ "entrada_sha256": "a1a95127b10a4ea16ced2e894733556530d5ece7c0ab67536cde8cdf81ee8090",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:34+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme é longo demais para o tipo de história que conta, com um início arrastado e trechos que se estendem sem acrescentar muito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme é longo demais para o tipo de história que conta, com um início arrastado e trechos que se estendem sem acrescentar muito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e furos de lógica",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a narrativa por deixar pontas soltas e explicações insuficientes, com motivações pouco claras e momentos em que os personagens tomam decisões que soam implausíveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações elogiados",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas destacam o trabalho do elenco como o ponto mais forte, elogiando especialmente as atuações dos protagonistas e a intensidade que imprimem aos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho insatisfatório",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A conclusão divide opiniões neste grupo: parte considera o final fraco, corrido ou ambíguo de forma frustrante, enquanto outras o veem como o melhor momento do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera sombria e tensa",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O clima pesado e angustiante é reconhecido como eficaz, ainda que reviews relatem desconforto com o teor perturbador e a crueza do material.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O clima pesado e angustiante é reconhecido como eficaz, ainda que várias reviews relatem desconforto com o teor perturbador e a crueza do material.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção competentes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual e a condução de cena são elogiadas, com menções a enquadramentos marcantes e a uma direção tecnicamente sólida, ainda que vista como pouco original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem competência técnica e atuações fortes, mas criticam sobretudo a duração, o ritmo e a resolução da trama. Este grupo parece dividido entre o desconforto proposital do filme e a sensação de que ele não sustenta as expectativas criadas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "a61a9347243f335571dc1b9e0cb749386422248d47c06abe08a705f7de0946e2",
+   "texto": "{\"bucket\":\",medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme é longo demais para o tipo de história que conta, com um início arrastado e trechos que se estendem sem acrescentar muito.\"},{\"tema\":\"Roteiro confuso e furos de lógica\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a narrativa por deixar pontas soltas e explicações insuficientes, com motivações pouco claras e momentos em que os personagens tomam decisões que soam implausíveis.\"},{\"tema\":\"Elenco e atuações elogiados\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam o trabalho do elenco como o ponto mais forte, elogiando especialmente as atuações dos protagonistas e a intensidade que imprimem aos personagens.\"},{\"tema\":\"Desfecho insatisfatório\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A conclusão divide opiniões neste grupo: parte considera o final fraco, corrido ou ambíguo de forma frustrante, enquanto outras o veem como o melhor momento do filme.\"},{\"tema\":\"Atmosfera sombria e tensa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O clima pesado e angustiante é reconhecido como eficaz, ainda que várias reviews relatem desconforto com o teor perturbador e a crueza do material.\"},{\"tema\":\"Fotografia e direção competentes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual e a condução de cena são elogiadas, com menções a enquadramentos marcantes e a uma direção tecnicamente sólida, ainda que vista como pouco original.\"}],\"observacao_geral\":\"As reviews medianas reconhecem competência técnica e atuações fortes, mas criticam sobretudo a duração, o ritmo e a resolução da trama. Este grupo parece dividido entre o desconforto proposital do filme e a sensação de que ele não sustenta as expectativas criadas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5827,
+    "completion_tokens": 596
+   },
+   "ts": "2027-01-01T09:23:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

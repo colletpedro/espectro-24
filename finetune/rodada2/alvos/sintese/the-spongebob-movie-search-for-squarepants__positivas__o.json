@@ -1,0 +1,131 @@
+{
+ "id": "the-spongebob-movie-search-for-squarepants__positivas__o",
+ "slug": "the-spongebob-movie-search-for-squarepants",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a3abfd1ee22f20141461b64ac240645457ebb7d744b45a7f88e221a85e5d0a15",
+ "entrada_sha256": "9514330b9784f6ca4d5e13248561a707a698e6896f5e2afbca5f637f85134032",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:57+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e gaguesco",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que o filme mantém o humor absurdo e pastelão característico da série, com piadas que arrancam risadas e preservam a energia cômica das temporadas clássicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com filmes anteriores",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comparam esta produção às demais da franquia, apontando que, embora não supere o primeiro filme, é vista como superior a alguns dos mais recentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comparam esta produção às demais da franquia, apontando que, embora não supere o primeiro filme, é vista como superior a alguns dos mais recentes.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Animação e visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A animação em 3D é elogiada por sua beleza e cores vivas, com comentários sobre a fidelidade ao espírito do desenho original e a qualidade dos efeitos visuais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e conexão com a infância",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews mencionam a nostalgia, com espectadores relatando que o filme resgata memórias de infância e proporciona momentos afetivos ligados à série.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews frequentemente mencionam a nostalgia, com espectadores relatando que o filme resgata memórias de infância e proporciona momentos afetivos ligados à série.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo é descrito como acelerado e semelhante a um episódio estendido, com críticas sobre a sensação de que certas cenas poderiam ser mais desenvolvidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo é descrito como acelerado e semelhante a um episódio estendido, com algumas críticas sobre a sensação de que certas cenas poderiam ser mais desenvolvidas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco de voz e atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de voz é elogiada, com destaque para a participação de Mark Hamill como o Holandês Voador, que é considerado uma adição acertada ao elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas apontam para uma recepção calorosa, destacando o humor fiel à série, a animação caprichada e a nostalgia como principais pontos fortes. Este grupo considera o filme uma diversão leve e agradável, ainda que alguns o vejam como inferior aos primeiros da franquia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a3abfd1ee22f20141461b64ac240645457ebb7d744b45a7f88e221a85e5d0a15",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Humor e gag físico\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews destacam que o filme mantém o humor absurdo e o pastelão característicos da série, arrancando risadas mesmo de quem já é mais velho.\"},{\"tema\":\"Nostalgia e fidelidade à série clássica\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo elogia como o filme resgata o espírito das primeiras temporadas e desperta lembranças de infância de quem acompanha o desenho há anos.\"},{\"tema\":\"Animação e visual\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade da animação é bastante comentada, com elogios às cores vivas e à mistura entre o estilo 2D do desenho e o 3D, embora alguns prefiram o traço original.\"},{\"tema\":\"Público infantil e diversão em família\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como uma diversão leve para toda a família, boa para relaxar e assistir com amigos ou filhos.\"},{\"tema\":\"Comparação com filmes anteriores\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas situam este filme em relação aos anteriores, considerando-o melhor que os mais recentes, mas nem sempre à altura do primeiro clássico.\"},{\"tema\":\"Comparação com episódios e formato\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é avaliado às vezes como um episódio estendido da série, funcional e leve, com ritmo considerado ágil, ainda que alguns desejassem mais duração em certas passagens.\"}],\"observacao_geral\":\"As reviews positivas destacam o humor pastelão fiel à série, a nostalgia das temporadas clássicas e o visual colorido como os principais atrativos. Este grupo considera o filme uma diversão leve e familiar, embora muitos ressalvem que ele não supera os primeiros filmes da franquia.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5800,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:26:02+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "a3abfd1ee22f20141461b64ac240645457ebb7d744b45a7f88e221a85e5d0a15",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Humor e gaguesco\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam que o filme mantém o humor absurdo e pastelão característico da série, com piadas que arrancam risadas e preservam a energia cômica das temporadas clássicas.\"},{\"tema\":\"Comparação com filmes anteriores\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews comparam esta produção às demais da franquia, apontando que, embora não supere o primeiro filme, é vista como superior a alguns dos mais recentes.\"},{\"tema\":\"Animação e visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A animação em 3D é elogiada por sua beleza e cores vivas, com comentários sobre a fidelidade ao espírito do desenho original e a qualidade dos efeitos visuais.\"},{\"tema\":\"Nostalgia e conexão com a infância\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews frequentemente mencionam a nostalgia, com espectadores relatando que o filme resgata memórias de infância e proporciona momentos afetivos ligados à série.\"},{\"tema\":\"Ritmo e estrutura\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é descrito como acelerado e semelhante a um episódio estendido, com algumas críticas sobre a sensação de que certas cenas poderiam ser mais desenvolvidas.\"},{\"tema\":\"Elenco de voz e atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de voz é elogiada, com destaque para a participação de Mark Hamill como o Holandês Voador, que é considerado uma adição acertada ao elenco.\"}],\"observacao_geral\":\"As reviews positivas apontam para uma recepção calorosa, destacando o humor fiel à série, a animação caprichada e a nostalgia como principais pontos fortes. Este grupo considera o filme uma diversão leve e agradável, ainda que alguns o vejam como inferior aos primeiros da franquia.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5927,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:26:07+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

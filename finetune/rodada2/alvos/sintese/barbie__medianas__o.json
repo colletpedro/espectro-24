@@ -1,0 +1,116 @@
+{
+ "id": "barbie__medianas__o",
+ "slug": "barbie",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8f75235cf5b77f4b5a90455062c061bf8402c63a215c6eea6c5c1de3e75e7354",
+ "entrada_sha256": "e4296c2b8c37b8b412ce07cbb9fe548f101f0bb6a96138e8d61c00908143eea8",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:09+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem feminista simplista ou panfletária",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o discurso feminista do filme soa raso, óbvio e por vezes forçado, mais próximo de uma lição mastigada do que de uma reflexão profunda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o discurso feminista do filme soa raso, óbvio e por vezes forçado, mais próximo de uma lição mastigada do que de uma reflexão profunda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio ao visual, figurino e direção de arte",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenho de produção, os figurinos e a fotografia recebem elogios consistentes, sendo descritos como impecáveis e responsáveis por dar personalidade imediata ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de Margot Robbie e Ryan Gosling",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas destacam o carisma e o timing cômico dos protagonistas, com Gosling citado como um dos pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas destacam o carisma e o timing cômico dos protagonistas, com Gosling frequentemente citado como um dos pontos altos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor eficaz em parte, irregular em outra",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo considera o filme engraçado em certos momentos, mas nota que certas piadas e esquetes não funcionam e soam constrangedores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo considera o filme engraçado em vários momentos, mas nota que algumas piadas e esquetes não funcionam e soam constrangedores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e queda de interesse",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas a uma perda de fôlego em certas partes, com trechos que parecem se arrastar e um terço final mais sério que diminui o encanto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom comercial e caráter publicitário da Mattel",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews enxergam o filme como um produto de marketing sofisticado que critica o sistema enquanto depende dele, o que gera desconfiança.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews enxergam o filme como um produto de marketing sofisticado que critica o sistema enquanto depende dele, o que gera desconfiança.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre encanto visual e frustração com o discurso, elogiando figurino, atuações e humor enquanto criticam a mensagem simplista e o tom excessivamente publicitário. Este grupo vê o filme como divertido, mas irregular, com quedas de ritmo e um recado feminista que soa óbvio demais para o que prometia.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "8f75235cf5b77f4b5a90455062c061bf8402c63a215c6eea6c5c1de3e75e7354",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mensagem feminista simplista ou panfletária\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o discurso feminista do filme soa raso, óbvio e por vezes forçado, mais próximo de uma lição mastigada do que de uma reflexão profunda.\"},{\"tema\":\"Elogio ao visual, figurino e direção de arte\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenho de produção, os figurinos e a fotografia recebem elogios consistentes, sendo descritos como impecáveis e responsáveis por dar personalidade imediata ao filme.\"},{\"tema\":\"Atuações de Margot Robbie e Ryan Gosling\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam o carisma e o timing cômico dos protagonistas, com Gosling frequentemente citado como um dos pontos altos.\"},{\"tema\":\"Humor eficaz em parte, irregular em outra\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo considera o filme engraçado em vários momentos, mas nota que algumas piadas e esquetes não funcionam e soam constrangedores.\"},{\"tema\":\"Ritmo e queda de interesse\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas a uma perda de fôlego em certas partes, com trechos que parecem se arrastar e um terço final mais sério que diminui o encanto.\"},{\"tema\":\"Tom comercial e caráter publicitário da Mattel\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews enxergam o filme como um produto de marketing sofisticado que critica o sistema enquanto depende dele, o que gera desconfiança.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre encanto visual e frustração com o discurso, elogiando figurino, atuações e humor enquanto criticam a mensagem simplista e o tom excessivamente publicitário. Este grupo vê o filme como divertido, mas irregular, com quedas de ritmo e um recado feminista que soa óbvio demais para o que prometia.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5254,
+    "completion_tokens": 612
+   },
+   "ts": "2027-01-01T09:17:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

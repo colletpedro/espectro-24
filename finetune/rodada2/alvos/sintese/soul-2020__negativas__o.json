@@ -1,0 +1,131 @@
+{
+ "id": "soul-2020__negativas__o",
+ "slug": "soul-2020",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8838d4c747d58b5898d1d67ddb4f2249104553a7acb02ffb595b3f066eab0466",
+ "entrada_sha256": "eadadcad774f4c4969c64ea26a5fd0609a287cb0b76f1c7fd93a1652b1563cdf",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:09+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desfecho covarde e incoerente com a mensagem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme prega que a vida é única e passageira, mas o desfecho contraria essa ideia ao conceder ao protagonista algo que a própria história dizia ser impossível, soando como uma escolha confortável demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Este grupo descreve a experiência como entediante e sem envolvimento, afirmando que a narrativa demora a engatar e que a atenção se dispersa ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Partes no mundo real superiores às do além",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "As reviews negativas apontam que as cenas ambientadas no cotidiano terreno funcionam bem, enquanto os trechos passados no plano espiritual derrubam o interesse e quebram o ritmo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem existencial rasa e confusa",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "As reviews negativas consideram a reflexão sobre vida e morte superficial e mal amarrada, com regras inventadas conforme a conveniência do roteiro e uma abordagem espiritual que evita se comprometer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem 22 e humor infantil irritantes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Este grupo critica a personagem secundária por ser insuportável e pelas piadas repetitivas no estilo de esquetes, que soam deslocadas e puxam o filme para baixo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Não funcionou para crianças e adultos",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 37,
+    "exemplo_parafraseado": "Este grupo diz que o filme tenta equilibrar temas densos com alívio cômico e acaba não agradando nem ao público infantil nem ao adulto, soando desajeitado nessa divisão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a incoerência entre a mensagem proposta e o desfecho, o ritmo arrastado e a preferência pelas cenas no mundo real em relação às passagens no plano espiritual. Este grupo também aponta personagens e humor infantil como pontos fracos e considera a reflexão existencial rasa ou mal executada.",
+  "n_validas": 37,
+  "n_analisadas": 37,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "8838d4c747d58b5898d1d67ddb4f2249104553a7acb02ffb595b3f066eab0466",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Roteiro e execução decepcionantes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Várias reviews apontam que a premissa tinha potencial, mas a execução se perde, com uma narrativa arrastada e decisões de roteiro que parecem covardes ou incoerentes com a própria mensagem.\"},{\"tema\":\"Mensagem e filosofia do filme\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Este grupo critica a forma como o filme trata temas existenciais e a relação com a morte, considerando o discurso raso, confuso ou até contraditório em relação ao desfecho.\"},{\"tema\":\"Falta de envolvimento emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Muitas reviews relatam tédio e dificuldade de se conectar com a história, dizendo que o filme não emociona nem prende a atenção.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As críticas recaem sobre personagens considerados irritantes ou pouco carismáticos, além de atuações de voz que incomodaram parte do público.\"},{\"tema\":\"Animação e visual elogiados, mas insuficientes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"A qualidade da animação e a beleza visual são reconhecidas, porém vistas como insuficientes para salvar o filme de seus problemas de roteiro e ritmo.\"},{\"tema\":\"Foco no público adulto versus infantil\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Algumas reviews questionam o equilíbrio entre temas maduros e piadas infantis, achando que o filme não agrada nem crianças nem adultos.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam decepção com o roteiro e a execução, além de falta de envolvimento emocional e críticas à abordagem da mensagem existencial. A animação é elogiada, mas considerada insuficiente para compensar os pontos fracos apontados.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4547,
+    "completion_tokens": 574
+   },
+   "ts": "2027-01-01T09:24:13+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "8838d4c747d58b5898d1d67ddb4f2249104553a7acb02ffb595b3f066eab0466",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Desfecho covarde e incoerente com a mensagem\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme prega que a vida é única e passageira, mas o desfecho contraria essa ideia ao conceder ao protagonista algo que a própria história dizia ser impossível, soando como uma escolha confortável demais.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Este grupo descreve a experiência como entediante e sem envolvimento, afirmando que a narrativa demora a engatar e que a atenção se dispersa ao longo da projeção.\"},{\"tema\":\"Partes no mundo real superiores às do além\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As reviews negativas apontam que as cenas ambientadas no cotidiano terreno funcionam bem, enquanto os trechos passados no plano espiritual derrubam o interesse e quebram o ritmo.\"},{\"tema\":\"Personagem 22 e humor infantil irritantes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Este grupo critica a personagem secundária por ser insuportável e pelas piadas repetitivas no estilo de esquetes, que soam deslocadas e puxam o filme para baixo.\"},{\"tema\":\"Mensagem existencial rasa e confusa\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"As reviews negativas consideram a reflexão sobre vida e morte superficial e mal amarrada, com regras inventadas conforme a conveniência do roteiro e uma abordagem espiritual que evita se comprometer.\"},{\"tema\":\"Não funcionou para crianças e adultos\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":37,\"exemplo_parafraseado\":\"Este grupo diz que o filme tenta equilibrar temas densos com alívio cômico e acaba não agradando nem ao público infantil nem ao adulto, soando desajeitado nessa divisão.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a incoerência entre a mensagem proposta e o desfecho, o ritmo arrastado e a preferência pelas cenas no mundo real em relação às passagens no plano espiritual. Este grupo também aponta personagens e humor infantil como pontos fracos e considera a reflexão existencial rasa ou mal executada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4674,
+    "completion_tokens": 639
+   },
+   "ts": "2027-01-01T09:24:18+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

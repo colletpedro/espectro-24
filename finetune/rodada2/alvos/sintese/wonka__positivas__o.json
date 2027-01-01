@@ -1,0 +1,131 @@
+{
+ "id": "wonka__positivas__o",
+ "slug": "wonka",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ddd2c6e407ba12f5c8a50536d96b9908d18b968ab3cbf8c70377719eb9051fd0",
+ "entrada_sha256": "4a3b0122834ebeb2ffd7860bc4bef616ed7cec34825072638f877512724dcf91",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Timothée Chalamet",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a performance do protagonista, descrevendo-o como carismático, carismático e capaz de dominar as cenas em que aparece, mesmo quando a voz para cantar não é o ponto mais forte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a performance do protagonista, descrevendo-o como carismático, carismático e capaz de dominar as cenas em que aparece, mesmo quando a voz para cantar não é o ponto mais forte.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom encantador e espírito natalino/familiar",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como aconchegante, mágico e cheio de coração, lembrando a sensação de assistir a filmes infantis na infância e sendo uma boa opção para toda a família.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Números musicais e trilha sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As canções são apontadas como grudentas e divertidas, com reviews dizendo que ficaram na cabeça e que o formato de musical funciona melhor do que esperavam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As canções são apontadas como grudentas e divertidas, com algumas reviews dizendo que ficaram na cabeça e que o formato de musical funciona melhor do que esperavam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e fotografia coloridos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual é elogiado como bonito e caprichado, com cenários e cores que contribuem para a atmosfera fantasiosa e encantadora da produção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e diversão leve",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O longa é visto como uma diversão leve e ágil, que prende a atenção e não cansa, embora reviews considerem a história um pouco repetitiva em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O longa é visto como uma diversão leve e ágil, que prende a atenção e não cansa, embora algumas reviews considerem a história um pouco repetitiva em certos momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco coadjuvante e vilões",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco de apoio é lembrado com carinho, incluindo os antagonistas e participações especiais, ainda que parte das reviews sinta que certos personagens secundários são pouco desenvolvidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O elenco de apoio é lembrado com carinho, incluindo os antagonistas e participações especiais, ainda que parte das reviews sinta que alguns personagens secundários são pouco desenvolvidos.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca principalmente o carisma do protagonista, a atmosfera encantadora e os números musicais, tratando o filme como uma experiência afetiva e divertida. As críticas dentro da faixa positiva concentram-se em aspectos pontuais, como personagens secundários pouco aprofundados e certo tom repetitivo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "ddd2c6e407ba12f5c8a50536d96b9908d18b968ab3cbf8c70377719eb9051fd0",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Timothée Chalamet\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a performance do protagonista, descrevendo-o como carismático, carismático e capaz de dominar as cenas em que aparece, mesmo quando a voz para cantar não é o ponto mais forte.\"},{\"tema\":\"Tom encantador e espírito natalino/familiar\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como aconchegante, mágico e cheio de coração, lembrando a sensação de assistir a filmes infantis na infância e sendo uma boa opção para toda a família.\"},{\"tema\":\"Números musicais e trilha sonora\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As canções são apontadas como grudentas e divertidas, com algumas reviews dizendo que ficaram na cabeça e que o formato de musical funciona melhor do que esperavam.\"},{\"tema\":\"Visual e fotografia coloridos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual é elogiado como bonito e caprichado, com cenários e cores que contribuem para a atmosfera fantasiosa e encantadora da produção.\"},{\"tema\":\"Ritmo e diversão leve\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é visto como uma diversão leve e ágil, que prende a atenção e não cansa, embora algumas reviews considerem a história um pouco repetitiva em certos momentos.\"},{\"tema\":\"Elenco coadjuvante e vilões\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco de apoio é lembrado com carinho, incluindo os antagonistas e participações especiais, ainda que parte das reviews sinta que alguns personagens secundários são pouco desenvolvidos.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca principalmente o carisma do protagonista, a atmosfera encantadora e os números musicais, tratando o filme como uma experiência afetiva e divertida. As críticas dentro da faixa positiva concentram-se em aspectos pontuais, como personagens secundários pouco aprofundados e certo tom repetitivo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5368,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:27:15+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "ddd2c6e407ba12f5c8a50536d96b9908d18b968ab3cbf8c70377719eb9051fd0",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Timothée Chalamet\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores elogiam o carisma e o talento do protagonista, dizendo que ele domina as cenas e dá vida ao personagem com energia e charme, ainda que parte do grupo questione a escolha de elenco ou o desempenho vocal.\"},{\"tema\":\"Tom encantador e atmosfera mágica\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como aconchegante, doce e cheio de imaginação, fazendo o público se sentir criança de novo e funcionando como uma experiência reconfortante e alegre.\"},{\"tema\":\"Trilha sonora e números musicais\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As canções são vistas como contagiantes e memoráveis, com parte do público dizendo que continuará cantando-as e que a música acrescenta coração à obra, mesmo quando algumas faixas soam menos marcantes.\"},{\"tema\":\"Visual, cores e fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de arte e a fotografia recebem elogios por sua beleza e pelo colorido, com comentários sobre planos deslumbrantes e um estilo visual que encanta.\"},{\"tema\":\"Diversão em família e clima natalino\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é avaliado como uma diversão leve para todas as idades, com clima festivo e comparações ao trabalho do mesmo diretor em outras adaptações familiares.\"},{\"tema\":\"Roteiro, ritmo e personagens secundários\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios à história original e ao arco afetivo, ao lado de ressalvas sobre repetição, personagens coadjuvantes pouco desenvolvidos e um elenco talvez sobrecarregado.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma do protagonista, a atmosfera encantadora e as canções contagiantes, frequentemente descrevendo o filme como uma experiência afetiva e divertida para toda a família. Este grupo também registra ressalvas pontuais sobre o roteiro e o desenvolvimento de personagens, sem que isso abale o entusiasmo geral.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5495,
+    "completion_tokens": 631
+   },
+   "ts": "2027-01-01T09:27:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

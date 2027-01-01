@@ -1,0 +1,116 @@
+{
+ "id": "the-conjuring__positivas__o",
+ "slug": "the-conjuring",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a1ed5b5d4ad3a84098584db95225e0e1dbf54d7b8089bca3d823167eb049aeff",
+ "entrada_sha256": "131681e8a83bfe73ec1742b016bceaa44fef509a84732a098951dfc0d0d31222",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera e construção de suspense",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews elogiam a forma gradual como o desconforto cresce, sem pressa em apresentar as ameaças, e destacam a capacidade do filme de deixar até cenas silenciosas inquietantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e linguagem visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Comentários exaltam o controle da câmera e dos enquadramentos usados para manipular a expectativa do espectador, além das homenagens ao terror dos anos 1970.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários comentários exaltam o controle da câmera e dos enquadramentos usados para manipular a expectativa do espectador, além das homenagens ao terror dos anos 1970.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química entre os protagonistas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A parceria em cena de Vera Farmiga e Patrick Wilson é citada como um dos pontos mais cativantes, com a dupla sendo apontada como carismática e convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A parceria em cena de Vera Farmiga e Patrick Wilson é frequentemente citada como um dos pontos mais cativantes, com a dupla sendo apontada como carismática e convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso eficaz dos sustos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Os sustos são vistos como bem preparados e eficazes justamente porque há uma construção anterior de tensão, em vez de apelos gratuitos ao longo de todo o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "A casa como espaço de horror",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "A ambientação doméstica é elogiada por transformar um lugar comum em fonte de insegurança, com atenção aos cômodos e detalhes do cenário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filme de destaque na franquia",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Este grupo considera o primeiro título o melhor da série, apontando um equilíbrio entre atmosfera, direção e personagens que os demais não teriam alcançado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a atmosfera, a construção gradual do suspense e a direção precisa, além da química entre os protagonistas. Este grupo vê o filme como um marco competente do terror doméstico, ainda que alguns apontem previsibilidade em certos sustos.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a1ed5b5d4ad3a84098584db95225e0e1dbf54d7b8089bca3d823167eb049aeff",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera e construção de suspense\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews elogiam a forma gradual como o desconforto cresce, sem pressa em apresentar as ameaças, e destacam a capacidade do filme de deixar até cenas silenciosas inquietantes.\"},{\"tema\":\"Direção e linguagem visual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Vários comentários exaltam o controle da câmera e dos enquadramentos usados para manipular a expectativa do espectador, além das homenagens ao terror dos anos 1970.\"},{\"tema\":\"Química entre os protagonistas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A parceria em cena de Vera Farmiga e Patrick Wilson é frequentemente citada como um dos pontos mais cativantes, com a dupla sendo apontada como carismática e convincente.\"},{\"tema\":\"Uso eficaz dos sustos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Os sustos são vistos como bem preparados e eficazes justamente porque há uma construção anterior de tensão, em vez de apelos gratuitos ao longo de todo o filme.\"},{\"tema\":\"A casa como espaço de horror\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"A ambientação doméstica é elogiada por transformar um lugar comum em fonte de insegurança, com atenção aos cômodos e detalhes do cenário.\"},{\"tema\":\"Filme de destaque na franquia\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Este grupo considera o primeiro título o melhor da série, apontando um equilíbrio entre atmosfera, direção e personagens que os demais não teriam alcançado.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a atmosfera, a construção gradual do suspense e a direção precisa, além da química entre os protagonistas. Este grupo vê o filme como um marco competente do terror doméstico, ainda que alguns apontem previsibilidade em certos sustos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4652,
+    "completion_tokens": 573
+   },
+   "ts": "2027-01-01T09:25:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

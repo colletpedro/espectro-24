@@ -1,0 +1,131 @@
+{
+ "id": "cujo__negativas__o",
+ "slug": "cujo",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8075ac0934a7c87a11fe9dced2d70dfedf40368a70c2efe047f510780ffb7337",
+ "entrada_sha256": "4f8353178a00f71a361472e110ee6b0c1f1f7f1474d712cdc0a85ebdbc0ac785",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:25+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme demora demais para chegar ao ponto e que a espera se torna entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme demora demais para chegar ao ponto e que a espera se torna entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro frágil e decisões forçadas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é criticado por situações convenientes e escolhas pouco críveis que empurram a história adiante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desvio para drama familiar em vez de terror",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo estranha que boa parte do filme foque em conflitos conjugais e familiares em vez do terror prometido pelo título.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "criança gritando e irritante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comportamento e os gritos do menino são apontados como um incômodo recorrente durante a projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "falta de tensão e de sustos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas dizem que o filme pouco assusta e que a premissa do cão raivoso rende pouca tensão real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "adaptação inferior ao livro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Quem leu a obra original sente que o filme perde a profundidade dos personagens e a atmosfera do texto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro pouco convincente e o desvio para o drama familiar em detrimento do terror. Este recorte também critica o incômodo causado pela criança e a sensação de que a adaptação desperdiça o potencial da obra original.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "8075ac0934a7c87a11fe9dced2d70dfedf40368a70c2efe047f510780ffb7337",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme demora demais para chegar ao ponto e que a espera se torna entediante.\"},{\"tema\":\"roteiro frágil e decisões forçadas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é criticado por situações convenientes e escolhas pouco críveis que empurram a história adiante.\"},{\"tema\":\"desvio para drama familiar em vez de terror\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo estranha que boa parte do filme foque em conflitos conjugais e familiares em vez do terror prometido pelo título.\"},{\"tema\":\"criança gritando e irritante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comportamento e os gritos do menino são apontados como um incômodo recorrente durante a projeção.\"},{\"tema\":\"falta de tensão e de sustos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas dizem que o filme pouco assusta e que a premissa do cão raivoso rende pouca tensão real.\"},{\"tema\":\"adaptação inferior ao livro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Quem leu a obra original sente que o filme perde a profundidade dos personagens e a atmosfera do texto.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, um roteiro pouco convincente e o desvio para o drama familiar em detrimento do terror. Este recorte também critica o incômodo causado pela criança e a sensação de que a adaptação desperdiça o potencial da obra original.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7009,
+    "completion_tokens": 515
+   },
+   "ts": "2027-01-01T09:18:30+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "8075ac0934a7c87a11fe9dced2d70dfedf40368a70c2efe047f510780ffb7337",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como lenta e entediante, com a sensação de que a duração se estende muito além do que a história sustenta, e que a tensão prometida demora a aparecer.\"},{\"tema\":\"Roteiro forçado e decisões inverossímeis\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica situações convenientes e escolhas pouco críveis dos personagens, que parecem existir apenas para empurrar a trama adiante, além de soluções que soam artificiais.\"},{\"tema\":\"Criança gritando e irritante\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comportamento da criança na trama é apontado como cansativo, com gritos e choros constantes que incomodam parte do público, ainda que sua atuação seja reconhecida.\"},{\"tema\":\"Descompasso com o livro de Stephen King\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas lamentam que a adaptação não capture a profundidade e o clima do texto original, perdendo a caracterização e as nuances que tornavam a obra literária envolvente.\"},{\"tema\":\"Foco excessivo no drama familiar\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do público esperava um filme de terror sobre um cão raivoso e se decepcionou ao encontrar uma trama centrada em conflitos conjugais e familiares, deixando o animal em segundo plano por muito tempo.\"},{\"tema\":\"Final e resolução decepcionantes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam um desfecho abrupto, apressado ou pouco satisfatório, que não resolve as expectativas criadas ao longo da história.\"}],\"observacao_geral\":\"As reviews negativas destacam sobretudo o ritmo arrastado, um roteiro cheio de conveniências e o descompasso entre a proposta de terror e o foco no drama familiar. Este grupo também aponta incômodo com a criança e insatisfação com o desfecho, ainda que reconheça qualidades pontuais na atuação e em algumas cenas de tensão.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7136,
+    "completion_tokens": 625
+   },
+   "ts": "2027-01-01T09:18:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

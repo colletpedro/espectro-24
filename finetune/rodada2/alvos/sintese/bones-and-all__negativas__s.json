@@ -1,0 +1,131 @@
+{
+ "id": "bones-and-all__negativas__s",
+ "slug": "bones-and-all",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "0ad143c84653eb32d83a3dbd8ddb1deb0ff3eafa6feaee6fbc2e66f03b3534f8",
+ "entrada_sha256": "5c2ade900f10d8008a6f4705ea6bbae3dbce571902c7d93d2ee09a262031598e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:49+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Romance sem química e pouco convincente",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o casal central não tem química e que a história de amor soa forçada, comparada a fanfic adolescente, sem construir vínculo emocional crível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o casal central não tem química e que a história de amor soa forçada, comparada a fanfic adolescente, sem construir vínculo emocional crível.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro desconexo e sem rumo",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o roteiro por abrir temas interessantes e abandoná-los, resultando em narrativa arrastada e vazia, sem arco claro ou coesão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência e canibalismo excessivos e repulsivos",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas relatam desconforto com cenas explícitas de canibalismo e gore, consideradas grotescas e gratuitas, a ponto de gerar enjoo ou saída da sessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e cansativo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas destacam a duração arrastada, com cenas que não avançam e longos trechos entediantes que tornam a experiência penosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas destacam a duração arrastada, com cenas que não avançam e longos trechos entediantes que tornam a experiência penosa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas ou mal direcionadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram as atuações irregulares, com destaque para a insatisfação com o desempenho de Chalamet e o exagero de certos coadjuvantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera as atuações irregulares, com destaque para a insatisfação com o desempenho de Chalamet e o exagero de alguns coadjuvantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom confuso e incapacidade de mesclar gêneros",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam que o filme não equilibra terror, romance e coming-of-age, gerando cenas de humor involuntário e uma sensação de desorientação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o romance pouco convincente, o roteiro sem coesão e o desconforto com a violência explícita. Mesmo reconhecendo qualidades na fotografia, este recorte considera a experiência arrastada e tematicamente confusa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0ad143c84653eb32d83a3dbd8ddb1deb0ff3eafa6feaee6fbc2e66f03b3534f8",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7885,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:27:51+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0ad143c84653eb32d83a3dbd8ddb1deb0ff3eafa6feaee6fbc2e66f03b3534f8",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Romance sem química e pouco convincente\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o casal central não tem química e que a história de amor soa forçada, comparada a fanfic adolescente, sem construir vínculo emocional crível.\"},{\"tema\":\"Roteiro desconexo e sem rumo\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica o roteiro por abrir temas interessantes e abandoná-los, resultando em narrativa arrastada e vazia, sem arco claro ou coesão.\"},{\"tema\":\"Violência e canibalismo excessivos e repulsivos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas relatam desconforto com cenas explícitas de canibalismo e gore, consideradas grotescas e gratuitas, a ponto de gerar enjoo ou saída da sessão.\"},{\"tema\":\"Ritmo lento e cansativo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas destacam a duração arrastada, com cenas que não avançam e longos trechos entediantes que tornam a experiência penosa.\"},{\"tema\":\"Atuações fracas ou mal direcionadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera as atuações irregulares, com destaque para a insatisfação com o desempenho de Chalamet e o exagero de alguns coadjuvantes.\"},{\"tema\":\"Tom confuso e incapacidade de mesclar gêneros\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam que o filme não equilibra terror, romance e coming-of-age, gerando cenas de humor involuntário e uma sensação de desorientação.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o romance pouco convincente, o roteiro sem coesão e o desconforto com a violência explícita. Mesmo reconhecendo qualidades na fotografia, este recorte considera a experiência arrastada e tematicamente confusa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7885,
+    "completion_tokens": 595
+   },
+   "ts": "2027-01-01T09:27:57+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

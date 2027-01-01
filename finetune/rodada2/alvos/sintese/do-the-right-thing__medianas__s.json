@@ -1,0 +1,146 @@
+{
+ "id": "do-the-right-thing__medianas__s",
+ "slug": "do-the-right-thing",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "95b39457640333da2fe26c544b0696b453133fa7069fa57578c9d5a818f194db",
+ "entrada_sha256": "d4dd927eb679fc67f220f58199b022512d6de8e84d26997261bacc6e330d74aa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a maior parte do filme entediante e sem acontecimentos, com uma longa introdução que só engata perto do desfecho, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram a maior parte do filme entediante e sem acontecimentos, com uma longa introdução que só engata perto do desfecho, tornando a experiência cansativa.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Estilo visual e fotografia marcantes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a fotografia colorida, os enquadramentos inclinados e o uso expressivo das cores e da luz como recurso para transmitir calor e tensão, ainda que espectadores achem esses recursos incômodos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo elogia a fotografia colorida, os enquadramentos inclinados e o uso expressivo das cores e da luz como recurso para transmitir calor e tensão, ainda que alguns achem esses recursos incômodos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem social pouco convincente",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o tema racial é pertinente, mas sentem que a forma como a mensagem é conduzida soa simplista, mal resolvida ou exagerada na escalada do conflito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações irregulares",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores deste grupo criticam o desempenho de Spike Lee como protagonista e considera certas atuações artificiais ou exageradas, embora reconheça bons momentos do elenco de apoio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo critica o desempenho de Spike Lee como protagonista e considera algumas atuações artificiais ou exageradas, embora reconheça bons momentos do elenco de apoio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e tom pouco envolventes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas acham os personagens caricatos ou difíceis de se relacionar, o que distancia o espectador, apesar de reconhecerem que o conjunto de figuras do bairro é memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas acham os personagens caricatos ou difíceis de se relacionar, o que distancia o espectador, apesar de reconhecerem que o conjunto de figuras do bairro é memorável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de obra superestimada",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma que não compreende o prestígio do filme, considerando-o superestimado e distante das expectativas criadas por tantos comentários positivos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam o estilo visual marcante e a relevância do tema, mas criticam o ritmo arrastado, a construção dos personagens e a forma como a mensagem social é conduzida. Este grupo demonstra respeito pela força técnica do filme, porém relata baixo envolvimento emocional e sensação de que a obra é superestimada.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "95b39457640333da2fe26c544b0696b453133fa7069fa57578c9d5a818f194db",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8071,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:28:21+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "95b39457640333da2fe26c544b0696b453133fa7069fa57578c9d5a818f194db",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a maior parte do filme entediante e sem acontecimentos, com uma longa introdução que só engata perto do desfecho, tornando a experiência cansativa.\"},{\"tema\":\"Estilo visual e fotografia marcantes\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a fotografia colorida, os enquadramentos inclinados e o uso expressivo das cores e da luz como recurso para transmitir calor e tensão, ainda que alguns achem esses recursos incômodos.\"},{\"tema\":\"Mensagem social pouco convincente\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews medianas apontam que o tema racial é pertinente, mas sentem que a forma como a mensagem é conduzida soa simplista, mal resolvida ou exagerada na escalada do conflito.\"},{\"tema\":\"Atuações irregulares\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo critica o desempenho de Spike Lee como protagonista e considera algumas atuações artificiais ou exageradas, embora reconheça bons momentos do elenco de apoio.\"},{\"tema\":\"Personagens e tom pouco envolventes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas acham os personagens caricatos ou difíceis de se relacionar, o que distancia o espectador, apesar de reconhecerem que o conjunto de figuras do bairro é memorável.\"},{\"tema\":\"Sensação de obra superestimada\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo afirma que não compreende o prestígio do filme, considerando-o superestimado e distante das expectativas criadas por tantos comentários positivos.\"}],\"observacao_geral\":\"As reviews medianas destacam o estilo visual marcante e a relevância do tema, mas criticam o ritmo arrastado, a construção dos personagens e a forma como a mensagem social é conduzida. Este grupo demonstra respeito pela força técnica do filme, porém relata baixo envolvimento emocional e sensação de que a obra é superestimada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8071,
+    "completion_tokens": 619
+   },
+   "ts": "2027-01-01T09:28:27+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "95b39457640333da2fe26c544b0696b453133fa7069fa57578c9d5a818f194db",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme arrastado e entediante por longos trechos, com a sensação de que a história demora a engatar.\"},{\"tema\":\"Fotografia, cor e estilo visual\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a vibração das cores, o calor transmitido pelas imagens e o estilo marcante de filmar, mesmo quando isso não basta para conquistar o espectador.\"},{\"tema\":\"Elenco e personagens\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que os personagens são memoráveis e que o elenco convence, embora haja quem critique a atuação do próprio diretor no papel principal.\"},{\"tema\":\"Mensagem racial e sua condução\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo debate se o comentário social é claro e bem executado, com parte das reviews achando a mensagem importante e outra parte considerando o tratamento confuso.\"},{\"tema\":\"Clímax e desfecho\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho provoca opiniões divididas: para alguns é o ponto alto e mais instigante, para outros soa exagerado ou deslocado do restante.\"},{\"tema\":\"Tom excessivo e atuações caricatas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem sinta o tom exagerado, com personagens caricaturais e diálogos artificializados que afastam a identificação.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento do estilo visual e da relevância temática, mas cobram ritmo mais ágil e uma condução da mensagem que as convença. Este grupo destaca ainda divisão sobre o desfecho e o tom exagerado de parte das atuações.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8198,
+    "completion_tokens": 545
+   },
+   "ts": "2027-01-01T09:28:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

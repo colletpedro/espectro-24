@@ -1,0 +1,116 @@
+{
+ "id": "longlegs__medianas__o",
+ "slug": "longlegs",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "57220f80af29e43204a2bfee68d8941ab74d3e85e95866bac57cacbb04d7c58e",
+ "entrada_sha256": "13f65d9b3344452fe990fda58855a521f3adaa32516e02fba44e82c060eac6f2",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Nicolas Cage",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o empenho de Cage e o consideram o ponto mais marcante do filme, embora outras achem sua composição exagerada ou caricata demais para causar medo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam o empenho de Cage e o consideram o ponto mais marcante do filme, embora outras achem sua composição exagerada ou caricata demais para causar medo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo costuma destacar a fotografia caprichada, o uso expressivo das lentes e a construção de uma atmosfera densa e opressiva como os maiores acertos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o roteiro confuso ou mal desenvolvido, com fios soltos e explicações insuficientes que prejudicam o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram o roteiro confuso ou mal desenvolvido, com fios soltos e explicações insuficientes que prejudicam o envolvimento com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Terceiro ato e desfecho",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a reta final não amarra bem os elementos apresentados e soa previsível ou pouco satisfatória em relação ao que foi construído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo frequentemente aponta que a reta final não amarra bem os elementos apresentados e soa previsível ou pouco satisfatória em relação ao que foi construído.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e progressão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas divergem sobre o ritmo: reviews elogiam a tensão lenta do início, enquanto outras acham que o filme perde força e fica arrastado no meio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas divergem sobre o ritmo: algumas elogiam a tensão lenta do início, enquanto outras acham que o filme perde força e fica arrastado no meio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elementos sobrenaturais e satanismo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que a abordagem do ocultismo e do satanismo pesa demais ou soa genérica, tirando parte do impacto que o mistério inicial prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que a abordagem do ocultismo e do satanismo pesa demais ou soa genérica, tirando parte do impacto que o mistério inicial prometia.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem qualidades técnicas e atmosféricas claras, mas apontam de forma recorrente problemas de roteiro, desenvolvimento e desfecho que impedem uma experiência plenamente satisfatória. Este grupo específico vê o filme como estiloso porém irregular, com potencial que não se concretiza por completo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "57220f80af29e43204a2bfee68d8941ab74d3e85e95866bac57cacbb04d7c58e",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Atuação de Nicolas Cage\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam o empenho de Cage e o consideram o ponto mais marcante do filme, embora outras achem sua composição exagerada ou caricata demais para causar medo.\"},{\"tema\":\"Fotografia e atmosfera\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo costuma destacar a fotografia caprichada, o uso expressivo das lentes e a construção de uma atmosfera densa e opressiva como os maiores acertos do filme.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas consideram o roteiro confuso ou mal desenvolvido, com fios soltos e explicações insuficientes que prejudicam o envolvimento com a história.\"},{\"tema\":\"Terceiro ato e desfecho\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo frequentemente aponta que a reta final não amarra bem os elementos apresentados e soa previsível ou pouco satisfatória em relação ao que foi construído.\"},{\"tema\":\"Ritmo e progressão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas divergem sobre o ritmo: algumas elogiam a tensão lenta do início, enquanto outras acham que o filme perde força e fica arrastado no meio.\"},{\"tema\":\"Elementos sobrenaturais e satanismo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que a abordagem do ocultismo e do satanismo pesa demais ou soa genérica, tirando parte do impacto que o mistério inicial prometia.\"}],\"observacao_geral\":\"As reviews medianas reconhecem qualidades técnicas e atmosféricas claras, mas apontam de forma recorrente problemas de roteiro, desenvolvimento e desfecho que impedem uma experiência plenamente satisfatória. Este grupo específico vê o filme como estiloso porém irregular, com potencial que não se concretiza por completo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6737,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:15:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

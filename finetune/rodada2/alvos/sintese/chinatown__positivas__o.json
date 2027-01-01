@@ -1,0 +1,116 @@
+{
+ "id": "chinatown__positivas__o",
+ "slug": "chinatown",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "9ad4c67d4052593dcad9ce5dcb4f085de12ec8086091d0601be62ef184ed4574",
+ "entrada_sha256": "0812481aa5359d0ec7e1b9616142246af98c568f5b1a551b0550affa1fcb153a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jack Nicholson",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o carisma e a segurança cênica do protagonista, destacando como ele sustenta o filme e torna o detetive uma figura carismática e convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam o carisma e a segurança cênica do protagonista, destacando como ele sustenta o filme e torna o detetive uma figura carismática e convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Corrupção e poder institucional",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga no filme um retrato amargo de como o dinheiro e a influência moldam a realidade e protegem os poderosos, deixando a justiça em segundo plano.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho marcante e pessimista",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam o encerramento sombrio como um dos pontos mais fortes, descrevendo um fecho cruel e difícil de esquecer que reforça a atmosfera de impotência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam o encerramento sombrio como um dos pontos mais fortes, descrevendo um fecho cruel e difícil de esquecer que reforça a atmosfera de impotência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera e fotografia",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A reconstrução da Los Angeles dos anos 30, com cores quentes e luz intensa, é muito elogiada por criar uma sensação de beleza elegante sobre algo podre por baixo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e construção do mistério",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como preciso e envolvente, avançando o mistério de forma gradual e fazendo cada resposta abrir uma nova questão para o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ressalvas à pessoa do diretor",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews separam o mérito artístico do filme da reprovação moral ao diretor, dizendo que a obra é excelente apesar da má reputação dele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews separam o mérito artístico do filme da reprovação moral ao diretor, dizendo que a obra é excelente apesar da má reputação dele.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atuação de Jack Nicholson, a atmosfera visual e o retrato amargo do poder e da corrupção, com forte peso no desfecho sombrio. Este grupo também demonstra desconforto com a figura do diretor, mas em geral separa essa questão do valor que atribui ao filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "9ad4c67d4052593dcad9ce5dcb4f085de12ec8086091d0601be62ef184ed4574",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Jack Nicholson\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam o carisma e a segurança cênica do protagonista, destacando como ele sustenta o filme e torna o detetive uma figura carismática e convincente.\"},{\"tema\":\"Corrupção e poder institucional\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga no filme um retrato amargo de como o dinheiro e a influência moldam a realidade e protegem os poderosos, deixando a justiça em segundo plano.\"},{\"tema\":\"Desfecho marcante e pessimista\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam o encerramento sombrio como um dos pontos mais fortes, descrevendo um fecho cruel e difícil de esquecer que reforça a atmosfera de impotência.\"},{\"tema\":\"Atmosfera e fotografia\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A reconstrução da Los Angeles dos anos 30, com cores quentes e luz intensa, é muito elogiada por criar uma sensação de beleza elegante sobre algo podre por baixo.\"},{\"tema\":\"Roteiro e construção do mistério\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como preciso e envolvente, avançando o mistério de forma gradual e fazendo cada resposta abrir uma nova questão para o espectador.\"},{\"tema\":\"Ressalvas à pessoa do diretor\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews separam o mérito artístico do filme da reprovação moral ao diretor, dizendo que a obra é excelente apesar da má reputação dele.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação de Jack Nicholson, a atmosfera visual e o retrato amargo do poder e da corrupção, com forte peso no desfecho sombrio. Este grupo também demonstra desconforto com a figura do diretor, mas em geral separa essa questão do valor que atribui ao filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7511,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:15:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

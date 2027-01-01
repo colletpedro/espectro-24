@@ -1,0 +1,116 @@
+{
+ "id": "mean-girls__negativas__o",
+ "slug": "mean-girls",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7fff0d4c2f7e8dfaabe7beb85b4779f4dd36b4656992db7785e4c7681a280182",
+ "entrada_sha256": "b0edd2bb26f9f50e771c432a3ae530389f4f2d8a591ea0accaa27441298a181d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:08+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens estereotipados e irritantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews criticam a construção caricata das figuras femininas, vistas como clichês sem profundidade, e reclamam que nenhuma delas desperta simpatia ou identificação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente e piadas fracas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Este grupo considera o humor pouco eficaz, apontando que as piadas soam forçadas e que o filme não entrega o entretenimento que prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e previsível",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As críticas descrevem o roteiro como genérico e sem aprofundamento, com uma estrutura previsível que não sustenta o interesse ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Racismo e homofobia",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Reviews acusam o filme de reproduzir estereótipos raciais e de retratar a homossexualidade de forma problemática, tratando esses elementos como piada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews acusam o filme de reproduzir estereótipos raciais e de retratar a homossexualidade de forma problemática, tratando esses elementos como piada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato problemático das mulheres",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Este grupo aponta misoginia na forma como o filme representa o corpo feminino e reforça imagens depreciativas das mulheres, inclusive em sequências cômicas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e ritmo arrastado",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews relatam tédio durante a exibição, com sensação de duração excessiva e dificuldade de manter o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o humor fraco, os personagens estereotipados e o roteiro raso, além de acusações de racismo, homofobia e misoginia. Este recorte também critica o tédio e a falta de originalidade, sem que isso represente a recepção geral do filme.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "7fff0d4c2f7e8dfaabe7beb85b4779f4dd36b4656992db7785e4c7681a280182",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens estereotipados e irritantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews criticam a construção caricata das figuras femininas, vistas como clichês sem profundidade, e reclamam que nenhuma delas desperta simpatia ou identificação.\"},{\"tema\":\"Humor deficiente e piadas fracas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Este grupo considera o humor pouco eficaz, apontando que as piadas soam forçadas e que o filme não entrega o entretenimento que prometia.\"},{\"tema\":\"Roteiro raso e previsível\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As críticas descrevem o roteiro como genérico e sem aprofundamento, com uma estrutura previsível que não sustenta o interesse ao longo da projeção.\"},{\"tema\":\"Racismo e homofobia\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Algumas reviews acusam o filme de reproduzir estereótipos raciais e de retratar a homossexualidade de forma problemática, tratando esses elementos como piada.\"},{\"tema\":\"Retrato problemático das mulheres\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Este grupo aponta misoginia na forma como o filme representa o corpo feminino e reforça imagens depreciativas das mulheres, inclusive em sequências cômicas.\"},{\"tema\":\"Tédio e ritmo arrastado\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews relatam tédio durante a exibição, com sensação de duração excessiva e dificuldade de manter o envolvimento com a história.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o humor fraco, os personagens estereotipados e o roteiro raso, além de acusações de racismo, homofobia e misoginia. Este recorte também critica o tédio e a falta de originalidade, sem que isso represente a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6989,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:22:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

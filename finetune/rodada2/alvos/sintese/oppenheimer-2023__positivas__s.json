@@ -1,0 +1,116 @@
+{
+ "id": "oppenheimer-2023__positivas__s",
+ "slug": "oppenheimer-2023",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "903ceda7a1c00da0436c633cdbf349a17b024fcb4781533ad3a51859b0fca846",
+ "entrada_sha256": "de92e787b60886eff9df96efaa9ea071c78fd214f35bd3f11c1f70973906726d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a performance do protagonista como merecedora de prêmios, além de destacarem o trabalho do ator que interpreta o antagonista político como um dos melhores de sua carreira.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a performance do protagonista como merecedora de prêmios, além de destacarem o trabalho do ator que interpreta o antagonista político como um dos melhores de sua carreira.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo enaltece a condução visual do diretor, com imagens grandiosas e um uso marcante do formato de tela amplo, descrevendo a experiência como um espetáculo para os olhos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é citada como um dos pontos mais altos, com menções a temas específicos que elevam a tensão e tornam a experiência sonora memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das quase três horas, espectadores do grupo consideram que o ritmo é envolvente e que o tempo passa rápido, enquanto outros admitem que a extensão intimida ou cansa em certos trechos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das quase três horas, parte do grupo considera que o ritmo é envolvente e que o tempo passa rápido, enquanto outros admitem que a extensão intimida ou cansa em certos trechos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e complexidade narrativa",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como denso e repleto de diálogos, exigindo atenção e certo conhecimento prévio, mas elogiado pela forma como mantém o interesse mesmo sendo essencialmente conversado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Peso moral e reflexão sobre a bomba",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a forma como o filme transmite o peso das consequências da criação da arma e provoca reflexões sobre responsabilidade e os limites da ciência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força das atuações, a direção visual e a trilha sonora como os principais atrativos, além de valorizarem a reflexão moral proposta. Este grupo reconhece a densidade e a longa duração como desafios, mas considera que o conjunto compensa e prende a atenção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "903ceda7a1c00da0436c633cdbf349a17b024fcb4781533ad3a51859b0fca846",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Atuações\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a performance do protagonista como merecedora de prêmios, além de destacarem o trabalho do ator que interpreta o antagonista político como um dos melhores de sua carreira.\"},{\"tema\":\"Direção e fotografia\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enaltece a condução visual do diretor, com imagens grandiosas e um uso marcante do formato de tela amplo, descrevendo a experiência como um espetáculo para os olhos.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é citada como um dos pontos mais altos, com menções a temas específicos que elevam a tensão e tornam a experiência sonora memorável.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar das quase três horas, parte do grupo considera que o ritmo é envolvente e que o tempo passa rápido, enquanto outros admitem que a extensão intimida ou cansa em certos trechos.\"},{\"tema\":\"Roteiro e complexidade narrativa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como denso e repleto de diálogos, exigindo atenção e certo conhecimento prévio, mas elogiado pela forma como mantém o interesse mesmo sendo essencialmente conversado.\"},{\"tema\":\"Peso moral e reflexão sobre a bomba\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a forma como o filme transmite o peso das consequências da criação da arma e provoca reflexões sobre responsabilidade e os limites da ciência.\"},{\"tema\":\"Tema histórico e científico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza a abordagem de um episódio histórico real, elogiando o cuidado em retratar detalhes científicos e políticos de maneira acessível e envolvente.\"}],\"observacao_geral\":\"As reviews positivas destacam a força das atuações, a direção visual e a trilha sonora como os principais atrativos, além de valorizarem a reflexão moral proposta. Este grupo reconhece a densidade e a longa duração como desafios, mas considera que o conjunto compensa e prende a atenção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6679,
+    "completion_tokens": 665
+   },
+   "ts": "2027-01-01T09:29:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

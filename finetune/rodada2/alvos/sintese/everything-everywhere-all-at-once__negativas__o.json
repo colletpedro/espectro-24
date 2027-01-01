@@ -1,0 +1,131 @@
+{
+ "id": "everything-everywhere-all-at-once__negativas__o",
+ "slug": "everything-everywhere-all-at-once",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "5724980dada40300a807229dc226e38c132d82ae9931d6b85f88ece4bb760844",
+ "entrada_sha256": "15e0ad1ebc76ee1d71f136b41c373a611c6eea262429ef72dfe786795d996d3b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo cansativo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é arrastado e longo demais, com uma reta final que se estende sem necessidade e deixa a experiência exaustiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e exageros constrangedores",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As piadas soam forçadas e bobas, os excessos visuais causam vergonha alheia e o caos parece mais gratuito do que divertido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e sem profundidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narrativa é uma bagunça difícil de acompanhar, acumula subtramas e não chega a uma mensagem clara ou a um desenvolvimento consistente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e questionamento dos prêmios",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O entusiasmo em torno do filme e o Oscar recebido soam inexplicáveis diante do que a obra entrega.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Multiverso saturado e pastiche de referências",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O conceito de multiverso parece desgastado, lembrando franquias de super-heróis e misturando influências de outros cineastas sem invenção própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza emocional e mensagem banal",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os momentos sentimentais não comovem e a moral final é apresentada de forma piegas e óbvia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem o filme como cansativo, confuso e sobrecarregado de exageros, considerando o humor forçado e a mensagem final banal. Este grupo também questiona o prestígio e os prêmios recebidos, enxergando o conceito de multiverso como desgastado e pouco original.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "5724980dada40300a807229dc226e38c132d82ae9931d6b85f88ece4bb760844",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo cansativo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme é longo demais e que a segunda metade se arrasta, com momentos em câmera lenta que não justificam seu peso e uma sensação de esgotamento antes do fim.\"},{\"tema\":\"Humor deficiente e piadas sem graça\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o humor infantil e previsível, com piadas repetidas à exaustão e esquetes constrangedoras que quebram qualquer momento de profundidade.\"},{\"tema\":\"Excesso de estímulo e confusão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem o filme como sobrecarregado e confuso, comparando a experiência a um anúncio frenético ou a uma bagunça visual difícil de acompanhar.\"},{\"tema\":\"Roteiro raso e mensagem forçada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas apontam que o longa parece querer ser mais profundo do que é, entregando platitudes sobre empatia e família de forma piegas e sem desenvolvimento real.\"},{\"tema\":\"Multiverso saturado e genérico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem diga que a premissa do multiverso já está desgastada e que o filme não traz nada de novo, soando como uma versão alternativa de produções da Marvel sem a mesma identidade.\"},{\"tema\":\"Superestimado e premiação questionada\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo estranha o alto número de estatuetas e o prestígio do filme, considerando-o superestimado e sem merecimento dos principais prêmios que recebeu.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo cansaço com a duração, o humor sem graça e a confusão visual, além de questionarem a profundidade e o prestígio do filme. As críticas se concentram na execução e no exagero, e não na premissa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7130,
+    "completion_tokens": 611
+   },
+   "ts": "2027-01-01T09:19:34+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "5724980dada40300a807229dc226e38c132d82ae9931d6b85f88ece4bb760844",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo cansativo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é arrastado e longo demais, com uma reta final que se estende sem necessidade e deixa a experiência exaustiva.\"},{\"tema\":\"Humor e exageros constrangedores\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As piadas soam forçadas e bobas, os excessos visuais causam vergonha alheia e o caos parece mais gratuito do que divertido.\"},{\"tema\":\"Roteiro confuso e sem profundidade\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa é uma bagunça difícil de acompanhar, acumula subtramas e não chega a uma mensagem clara ou a um desenvolvimento consistente.\"},{\"tema\":\"Superestimado e questionamento dos prêmios\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O entusiasmo em torno do filme e o Oscar recebido soam inexplicáveis diante do que a obra entrega.\"},{\"tema\":\"Multiverso saturado e pastiche de referências\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O conceito de multiverso parece desgastado, lembrando franquias de super-heróis e misturando influências de outros cineastas sem invenção própria.\"},{\"tema\":\"Frieza emocional e mensagem banal\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os momentos sentimentais não comovem e a moral final é apresentada de forma piegas e óbvia.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem o filme como cansativo, confuso e sobrecarregado de exageros, considerando o humor forçado e a mensagem final banal. Este grupo também questiona o prestígio e os prêmios recebidos, enxergando o conceito de multiverso como desgastado e pouco original.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7257,
+    "completion_tokens": 559
+   },
+   "ts": "2027-01-01T09:19:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

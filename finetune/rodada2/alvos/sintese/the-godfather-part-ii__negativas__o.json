@@ -1,0 +1,131 @@
+{
+ "id": "the-godfather-part-ii__negativas__o",
+ "slug": "the-godfather-part-ii",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "002b8b82667375f0b1a724bd68e5a6567fbb9d2b4f1a0caa5d7582ddc6b053fa",
+ "entrada_sha256": "addf0e72dc5ebbf64cb448ca1e49c7fc4fd209152181700e3a7e4f3cf17edf47",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme se arrasta por mais de três horas, com longos trechos em que nada parece acontecer, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e falta de envolvimento",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata dificuldade em manter o interesse, com espectadores admitindo que pegaram no celular ou cochilaram durante a projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e difícil de acompanhar",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam que a quantidade de personagens e as duas linhas temporais tornam a trama confusa, deixando o espectador sem saber quem trai quem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem arco ou emoção",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo considera os personagens rasos e frios, sem evolução emocional, o que impede qualquer vínculo afetivo com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de obra superestimada",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas estranham o prestígio do filme e dizem não entender o entusiasmo em torno dele, sugerindo que a fama não se sustenta na experiência de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio às atuações apesar das ressalvas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas desfavoráveis, o grupo reconhece a qualidade das atuações de Al Pacino e Robert De Niro, ainda que isso não baste para salvar o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas descrevem o filme como arrastado, confuso e emocionalmente distante, com destaque para a duração excessiva e o tédio. Este grupo reconhece méritos técnicos e algumas atuações, mas considera que eles não compensam a falta de envolvimento com a história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "002b8b82667375f0b1a724bd68e5a6567fbb9d2b4f1a0caa5d7582ddc6b053fa",
+   "texto": "{\"bucket\":\": negativas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme se arrasta por mais de três horas, com longos trechos em que nada parece acontecer, tornando a experiência cansativa.\"},{\"tema\":\"Tédio e falta de envolvimento\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem ter se distraído, cochilado ou perdido o interesse, descrevendo a experiência como arrastada e sem gancho.\"},{\"tema\":\"Roteiro confuso e difícil de acompanhar\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam excesso de personagens e subtramas, afirmando que se perderam sobre quem faz o quê e que faltam explicações claras.\"},{\"tema\":\"Preferência pelo primeiro filme\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comparações com o filme anterior aparecem com frequência, com este grupo considerando a continuação inferior e menos envolvente.\"},{\"tema\":\"Personagens e arcos pouco desenvolvidos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas à falta de profundidade emocional dos personagens, com relações e mudanças tratadas de forma superficial e pouco convincente.\"},{\"tema\":\"Sensação de obra superestimada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo estranha o prestígio do filme, sugerindo que a fama e as notas altas não correspondem à experiência que tiveram.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a duração longa e a dificuldade de se envolver com a história e os personagens. Mesmo reconhecendo qualidades técnicas e de elenco, este recorte considera a obra cansativa e aquém da expectativa criada em torno dela.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6363,
+    "completion_tokens": 548
+   },
+   "ts": "2027-01-01T09:25:15+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "002b8b82667375f0b1a724bd68e5a6567fbb9d2b4f1a0caa5d7582ddc6b053fa",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme se arrasta por mais de três horas, com longos trechos em que nada parece acontecer, tornando a experiência cansativa.\"},{\"tema\":\"Tédio e falta de envolvimento\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata dificuldade em manter o interesse, com espectadores admitindo que pegaram no celular ou cochilaram durante a projeção.\"},{\"tema\":\"Roteiro confuso e difícil de acompanhar\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam que a quantidade de personagens e as duas linhas temporais tornam a trama confusa, deixando o espectador sem saber quem trai quem.\"},{\"tema\":\"Personagens sem arco ou emoção\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo considera os personagens rasos e frios, sem evolução emocional, o que impede qualquer vínculo afetivo com a história.\"},{\"tema\":\"Sensação de obra superestimada\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas estranham o prestígio do filme e dizem não entender o entusiasmo em torno dele, sugerindo que a fama não se sustenta na experiência de assistir.\"},{\"tema\":\"Elogio às atuações apesar das ressalvas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas desfavoráveis, o grupo reconhece a qualidade das atuações de Al Pacino e Robert De Niro, ainda que isso não baste para salvar o filme.\"}],\"observacao_geral\":\"As reviews negativas descrevem o filme como arrastado, confuso e emocionalmente distante, com destaque para a duração excessiva e o tédio. Este grupo reconhece méritos técnicos e algumas atuações, mas considera que eles não compensam a falta de envolvimento com a história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6490,
+    "completion_tokens": 578
+   },
+   "ts": "2027-01-01T09:25:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

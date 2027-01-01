@@ -1,0 +1,116 @@
+{
+ "id": "uncut-gems__negativas__o",
+ "slug": "uncut-gems",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c5af3e9bbeb853d796fd75dc64cdfaf98ee80372039c3a3f53754404bfa73591",
+ "entrada_sha256": "4455611395ba32901037371f4fd31d61672eb5b3c52a35572dca6178e66c5003",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista desagradável e sem torcida",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o protagonista é detestável e toma decisões seguidas que tornam impossível se importar com o que acontece com ele, deixando a experiência sem alguém por quem torcer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o protagonista é detestável e toma decisões seguidas que tornam impossível se importar com o que acontece com ele, deixando a experiência sem alguém por quem torcer.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo frenético e ansiedade provocada",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma experiência sufocante e acelerada, que gera estresse em vez de envolvimento, com cenas que parecem urgentes sem necessidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de gritaria e sobreposição de falas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam de personagens que gritam e falam por cima uns dos outros o tempo todo, o que torna a escuta exaustiva e às vezes incompreensível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens rasos e sem desenvolvimento",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas mencionam que os coadjuvantes são caricatos e mal explorados, sem tempo de tela suficiente para ganhar profundidade ou despertar interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e repetitivo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que a história se repete em ciclos de erros e que o roteiro não oferece clareza nem progressão, parecendo longo e vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que a história se repete em ciclos de erros e que o roteiro não oferece clareza nem progressão, parecendo longo e vazio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho decepcionante",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o desfecho implausível ou frustrante, avaliando que ele compromete a tensão construída antes e deixa uma sensação de insatisfação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o desfecho implausível ou frustrante, avaliando que ele compromete a tensão construída antes e deixa uma sensação de insatisfação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o desconforto com o ritmo ansioso e a gritaria constante, além da dificuldade de se envolver com um protagonista visto como desagradável e com personagens pouco desenvolvidos. A atuação de Adam Sandler é frequentemente elogiada mesmo por quem rejeita o filme, mas isso não basta para tornar a experiência agradável para estas pessoas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "c5af3e9bbeb853d796fd75dc64cdfaf98ee80372039c3a3f53754404bfa73591",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Protagonista desagradável e sem torcida\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o protagonista é detestável e toma decisões seguidas que tornam impossível se importar com o que acontece com ele, deixando a experiência sem alguém por quem torcer.\"},{\"tema\":\"Ritmo frenético e ansiedade provocada\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma experiência sufocante e acelerada, que gera estresse em vez de envolvimento, com cenas que parecem urgentes sem necessidade.\"},{\"tema\":\"Excesso de gritaria e sobreposição de falas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam de personagens que gritam e falam por cima uns dos outros o tempo todo, o que torna a escuta exaustiva e às vezes incompreensível.\"},{\"tema\":\"Personagens rasos e sem desenvolvimento\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas mencionam que os coadjuvantes são caricatos e mal explorados, sem tempo de tela suficiente para ganhar profundidade ou despertar interesse.\"},{\"tema\":\"Roteiro confuso e repetitivo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que a história se repete em ciclos de erros e que o roteiro não oferece clareza nem progressão, parecendo longo e vazio.\"},{\"tema\":\"Desfecho decepcionante\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o desfecho implausível ou frustrante, avaliando que ele compromete a tensão construída antes e deixa uma sensação de insatisfação.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o desconforto com o ritmo ansioso e a gritaria constante, além da dificuldade de se envolver com um protagonista visto como desagradável e com personagens pouco desenvolvidos. A atuação de Adam Sandler é frequentemente elogiada mesmo por quem rejeita o filme, mas isso não basta para tornar a experiência agradável para estas pessoas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6331,
+    "completion_tokens": 615
+   },
+   "ts": "2027-01-01T09:26:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

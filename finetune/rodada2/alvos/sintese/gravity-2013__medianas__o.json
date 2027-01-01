@@ -1,0 +1,116 @@
+{
+ "id": "gravity-2013__medianas__o",
+ "slug": "gravity-2013",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b766deab49d0cc3119adbce23727090d9b84eb6cd0359dece97a3771e7c2f755",
+ "entrada_sha256": "6479a0f28a6efbcd7c0466fe01bc5349bec2c030e8af752c5f55e821529fbeb6",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:07+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro fraco e furos de lógica",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história é simplória demais para sustentar o filme, com soluções convenientes e situações pouco críveis que minam a tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história é simplória demais para sustentar o filme, com soluções convenientes e situações pouco críveis que minam a tensão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "visuais e fotografia impressionantes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia bastante o espetáculo visual, os planos longos e a qualidade dos efeitos, considerando a parte técnica o grande destaque.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e tédio",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam tédio em certos trechos, descrevendo o filme como quieto e lento demais em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews relatam tédio em certos trechos, descrevendo o filme como quieto e lento demais em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagem principal pouco desenvolvida",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentem que a protagonista não é desenvolvida o suficiente para despertar empatia, e que o arco emocional dela soa forçado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem sinta que a protagonista não é desenvolvida o suficiente para despertar empatia, e que o arco emocional dela soa forçado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "boas atuações",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram a atuação competente, ainda que ache que o material não estava à altura do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera a atuação competente, ainda que ache que o material não estava à altura do elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "diálogos e falas piegas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam os diálogos excessivos e clichês, que soam artificiais e tiram o espectador da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews criticam os diálogos excessivos e clichês, que soam artificiais e tiram o espectador da experiência.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem o impacto visual e técnico como ponto forte, mas apontam roteiro raso, ritmo irregular e personagens pouco cativantes como os principais motivos para não se envolverem totalmente. Este grupo vê o filme como um espetáculo tecnicamente admirável, porém emocionalmente distante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b766deab49d0cc3119adbce23727090d9b84eb6cd0359dece97a3771e7c2f755",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"roteiro fraco e furos de lógica\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a história é simplória demais para sustentar o filme, com soluções convenientes e situações pouco críveis que minam a tensão.\"},{\"tema\":\"visuais e fotografia impressionantes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia bastante o espetáculo visual, os planos longos e a qualidade dos efeitos, considerando a parte técnica o grande destaque.\"},{\"tema\":\"ritmo arrastado e tédio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews relatam tédio em certos trechos, descrevendo o filme como quieto e lento demais em vários momentos.\"},{\"tema\":\"personagem principal pouco desenvolvida\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem sinta que a protagonista não é desenvolvida o suficiente para despertar empatia, e que o arco emocional dela soa forçado.\"},{\"tema\":\"boas atuações\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a atuação competente, ainda que ache que o material não estava à altura do elenco.\"},{\"tema\":\"diálogos e falas piegas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Certas reviews criticam os diálogos excessivos e clichês, que soam artificiais e tiram o espectador da experiência.\"}],\"observacao_geral\":\"As reviews medianas reconhecem o impacto visual e técnico como ponto forte, mas apontam roteiro raso, ritmo irregular e personagens pouco cativantes como os principais motivos para não se envolverem totalmente. Este grupo vê o filme como um espetáculo tecnicamente admirável, porém emocionalmente distante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5488,
+    "completion_tokens": 541
+   },
+   "ts": "2027-01-01T09:20:12+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

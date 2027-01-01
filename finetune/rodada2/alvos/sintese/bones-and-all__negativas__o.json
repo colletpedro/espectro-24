@@ -1,0 +1,116 @@
+{
+ "id": "bones-and-all__negativas__o",
+ "slug": "bones-and-all",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "aad4b43c394149f4d4f94fd8388f013c204b395e9b031e25114fdca695651b06",
+ "entrada_sha256": "bc1710cdda31bbf9247ff7f176d5f86550e81fb868f95ace71b550c4f47eea8d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:28+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Repulsa e teor gore",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam desconforto físico e enjoo diante das cenas explícitas de violência e consumo de carne, consideradas gratuitas e desnecessárias para a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam desconforto físico e enjoo diante das cenas explícitas de violência e consumo de carne, consideradas gratuitas e desnecessárias para a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a duração excessiva e o ritmo vagaroso, dizendo que a narrativa demora a engatar e que finalizar a sessão virou quase uma obrigação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e sem propósito",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam falta de clareza no roteiro, com diálogos artificiais e uma trama que não parece levar a lugar nenhum, deixando uma sensação de vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química fraca do casal romântico",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem não sentir paixão nem conexão entre os protagonistas, achando que o romance soa forçado e sem emoção genuína.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem não sentir paixão nem conexão entre os protagonistas, achando que o romance soa forçado e sem emoção genuína.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Metáfora do canibalismo não funciona",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entendendo a proposta simbólica, este grupo considera que a alegoria entre canibalismo e amor é mal explorada, romantizada de forma incômoda ou simplesmente repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom inconsistente e previsível",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas mencionam uma mistura desequilibrada de humor, terror e drama indie, além de escolhas narrativas previsíveis que soam como algo já visto antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o desconforto com o teor explícito, o ritmo arrastado e a falta de conexão com o romance central. Ainda que reconheçam qualidades visuais e atuações, consideram que a proposta simbólica não se sustenta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "aad4b43c394149f4d4f94fd8388f013c204b395e9b031e25114fdca695651b06",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Repulsa e teor gore\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam desconforto físico e enjoo diante das cenas explícitas de violência e consumo de carne, consideradas gratuitas e desnecessárias para a história.\"},{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a duração excessiva e o ritmo vagaroso, dizendo que a narrativa demora a engatar e que finalizar a sessão virou quase uma obrigação.\"},{\"tema\":\"Roteiro confuso e sem propósito\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam falta de clareza no roteiro, com diálogos artificiais e uma trama que não parece levar a lugar nenhum, deixando uma sensação de vazio.\"},{\"tema\":\"Química fraca do casal romântico\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem não sentir paixão nem conexão entre os protagonistas, achando que o romance soa forçado e sem emoção genuína.\"},{\"tema\":\"Metáfora do canibalismo não funciona\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entendendo a proposta simbólica, este grupo considera que a alegoria entre canibalismo e amor é mal explorada, romantizada de forma incômoda ou simplesmente repetitiva.\"},{\"tema\":\"Tom inconsistente e previsível\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas mencionam uma mistura desequilibrada de humor, terror e drama indie, além de escolhas narrativas previsíveis que soam como algo já visto antes.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o desconforto com o teor explícito, o ritmo arrastado e a falta de conexão com o romance central. Ainda que reconheçam qualidades visuais e atuações, consideram que a proposta simbólica não se sustenta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4889,
+    "completion_tokens": 576
+   },
+   "ts": "2027-01-01T09:17:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

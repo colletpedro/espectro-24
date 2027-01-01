@@ -1,0 +1,116 @@
+{
+ "id": "cure__negativas__s",
+ "slug": "cure",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "a4743697b0f5d1e40ad6eca0e8a82045f0dd867de1ab7b80d3ab95303a3c694c",
+ "entrada_sha256": "84ed340bdcd0184b67a28beac1a1adc167216a47de1467cacff9876b272d5c42",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e monótono",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como arrastada e enfadonha, comparando a sensação a esperar sem que nada de relevante aconteça na tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como arrastada e enfadonha, comparando a sensação a esperar sem que nada de relevante aconteça na tela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro vago sem respostas ou desfecho",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas afirmam que a história acumula perguntas e termina sem oferecer explicações ou conclusão compensatória, deixando a impressão de vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas afirmam que a história acumula perguntas e termina sem oferecer explicações ou conclusão compensatória, deixando a impressão de vazio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falsa profundidade e pretensão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é acusado de se apresentar como profundo e enigmático sem sustentar essa seriedade, parecendo mais confuso do que instigante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "superestimado / fama injustificada",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona o prestígio do filme e sugere que o entusiasmo em torno dele não se confirma na experiência de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens apáticos e mal desenvolvidos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam falta de envolvimento com os personagens, considerados pouco interessantes e sem desenvolvimento suficiente para despertar cuidado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "premissa de hipnose implausível",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A mecânica central baseada em hipnose é vista como pouco crível, com buracos na lógica que dificultam aceitar a premissa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a vagueza narrativa e a percepção de uma profundidade fingida. Mesmo quando elogiam a fotografia e a atmosfera, consideram que esses elementos não sustentam a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "a4743697b0f5d1e40ad6eca0e8a82045f0dd867de1ab7b80d3ab95303a3c694c",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"ritmo lento e monótono\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como arrastada e enfadonha, comparando a sensação a esperar sem que nada de relevante aconteça na tela.\"},{\"tema\":\"roteiro vago sem respostas ou desfecho\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas afirmam que a história acumula perguntas e termina sem oferecer explicações ou conclusão compensatória, deixando a impressão de vazio.\"},{\"tema\":\"falsa profundidade e pretensão\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é acusado de se apresentar como profundo e enigmático sem sustentar essa seriedade, parecendo mais confuso do que instigante.\"},{\"tema\":\"superestimado / fama injustificada\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona o prestígio do filme e sugere que o entusiasmo em torno dele não se confirma na experiência de assistir.\"},{\"tema\":\"personagens apáticos e mal desenvolvidos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam falta de envolvimento com os personagens, considerados pouco interessantes e sem desenvolvimento suficiente para despertar cuidado.\"},{\"tema\":\"premissa de hipnose implausível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mecânica central baseada em hipnose é vista como pouco crível, com buracos na lógica que dificultam aceitar a premissa.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a vagueza narrativa e a percepção de uma profundidade fingida. Mesmo quando elogiam a fotografia e a atmosfera, consideram que esses elementos não sustentam a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6582,
+    "completion_tokens": 540
+   },
+   "ts": "2027-01-01T09:28:14+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

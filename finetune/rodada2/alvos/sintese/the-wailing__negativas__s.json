@@ -1,0 +1,116 @@
+{
+ "id": "the-wailing__negativas__s",
+ "slug": "the-wailing",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "13cc69257fd44c0b0ebb66c6f45062cb2b0021c47990cc7a87183b44f6abd384",
+ "entrada_sha256": "88562d6bbe4be6492faa5282c24bda34eaf63fe00a60bc5b09dcb47312c9584f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:30:09+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e se arrasta, com trechos que poderiam ser cortados sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é longo demais e se arrasta, com trechos que poderiam ser cortados sem prejuízo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e mal desenvolvido",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como enrolado, cheio de reviravoltas desconexas e com explicações que não se sustentam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final anticlimático e insatisfatório",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é visto como frustrante e pouco recompensador, deixando a sensação de que a história não se resolve de forma coerente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de tensão e de sustos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que o filme não assusta nem cria tensão, repetindo cenas barulhentas em vez de construir medo real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews dizem que o filme não assusta nem cria tensão, repetindo cenas barulhentas em vez de construir medo real.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista e personagens irritantes ou incoerentes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é criticado por agir de forma tola e tomar decisões sem lógica, o que afasta o espectador dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de gritaria e tom teatral",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como barulhento e exagerado, com atuações melodramáticas e muita gritaria que cansam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração arrastada, o roteiro confuso e o desfecho insatisfatório, além da falta de tensão e do excesso de gritaria. Este recorte reúne apenas as notas mais baixas atribuídas ao filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "13cc69257fd44c0b0ebb66c6f45062cb2b0021c47990cc7a87183b44f6abd384",
+   "texto": "{\"bucket\":\"> negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme é longo demais e se arrasta, com trechos que poderiam ser cortados sem prejuízo.\"},{\"tema\":\"Roteiro confuso e mal desenvolvido\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como enrolado, cheio de reviravoltas desconexas e com explicações que não se sustentam.\"},{\"tema\":\"Final anticlimático e insatisfatório\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é visto como frustrante e pouco recompensador, deixando a sensação de que a história não se resolve de forma coerente.\"},{\"tema\":\"Falta de tensão e de sustos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews dizem que o filme não assusta nem cria tensão, repetindo cenas barulhentas em vez de construir medo real.\"},{\"tema\":\"Protagonista e personagens irritantes ou incoerentes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é criticado por agir de forma tola e tomar decisões sem lógica, o que afasta o espectador dos personagens.\"},{\"tema\":\"Excesso de gritaria e tom teatral\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como barulhento e exagerado, com atuações melodramáticas e muita gritaria que cansam.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração arrastada, o roteiro confuso e o desfecho insatisfatório, além da falta de tensão e do excesso de gritaria. Este recorte reúne apenas as notas mais baixas atribuídas ao filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5892,
+    "completion_tokens": 540
+   },
+   "ts": "2027-01-01T09:30:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

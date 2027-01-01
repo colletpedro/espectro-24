@@ -1,0 +1,116 @@
+{
+ "id": "talk-to-me-2022__negativas__o",
+ "slug": "talk-to-me-2022",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "eef1b77c14a02ef96175c952f5cb097d80f99b8884a7339fc86f31804c07cada",
+ "entrada_sha256": "00996869815e02b07df4808d0c87618a31958de77c84974464ad551bf578cc6c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:31+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens irritantes e sem carisma",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que os personagens, especialmente a protagonista, são detestáveis e tomam decisões burras, fazendo o espectador torcer contra eles em vez de se importar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que os personagens, especialmente a protagonista, são detestáveis e tomam decisões burras, fazendo o espectador torcer contra eles em vez de se importar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e mal desenvolvido",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é criticado por ser raso, cheio de furos e por se perder em subtramas e mensagens sem aprofundar nada, deixando a sensação de que faltou desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sustos fracos e falta de terror genuíno",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que o filme não assusta de verdade, apostando em gore e incômodo em vez de tensão, e que o suspense não leva a lugar nenhum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews dizem que o filme não assusta de verdade, apostando em gore e incômodo em vez de tensão, e que o suspense não leva a lugar nenhum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de gore e cenas nojentas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam o uso de violência gráfica e cenas desagradáveis como recurso de choque, considerando isso gratuito e cansativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique o uso de violência gráfica e cenas desagradáveis como recurso de choque, considerando isso gratuito e cansativo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom australiano e humor adolescente que não funciona",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor com gírias e referências adolescentes e o clima australiano são apontados como forçados, parecendo algo feito por alguém que não entende como os jovens falam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e reviravolta confusos ou decepcionantes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo acharam o desfecho confuso, mal explicado ou decepcionante, com pessoas dizendo que gostaram do final e outras que ele soou improvisado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo achou o desfecho confuso, mal explicado ou decepcionante, com algumas pessoas dizendo que gostaram do final e outras que ele soou improvisado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a irritação com a protagonista e com personagens que consideram burros, além de um roteiro raso e mal desenvolvido. Também apontam sustos fracos, excesso de gore e um humor adolescente que soa forçado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "eef1b77c14a02ef96175c952f5cb097d80f99b8884a7339fc86f31804c07cada",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens irritantes e sem carisma\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que os personagens, especialmente a protagonista, são detestáveis e tomam decisões burras, fazendo o espectador torcer contra eles em vez de se importar.\"},{\"tema\":\"Roteiro raso e mal desenvolvido\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é criticado por ser raso, cheio de furos e por se perder em subtramas e mensagens sem aprofundar nada, deixando a sensação de que faltou desenvolvimento.\"},{\"tema\":\"Sustos fracos e falta de terror genuíno\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews dizem que o filme não assusta de verdade, apostando em gore e incômodo em vez de tensão, e que o suspense não leva a lugar nenhum.\"},{\"tema\":\"Excesso de gore e cenas nojentas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique o uso de violência gráfica e cenas desagradáveis como recurso de choque, considerando isso gratuito e cansativo.\"},{\"tema\":\"Tom australiano e humor adolescente que não funciona\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O humor com gírias e referências adolescentes e o clima australiano são apontados como forçados, parecendo algo feito por alguém que não entende como os jovens falam.\"},{\"tema\":\"Final e reviravolta confusos ou decepcionantes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo achou o desfecho confuso, mal explicado ou decepcionante, com algumas pessoas dizendo que gostaram do final e outras que ele soou improvisado.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a irritação com a protagonista e com personagens que consideram burros, além de um roteiro raso e mal desenvolvido. Também apontam sustos fracos, excesso de gore e um humor adolescente que soa forçado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5810,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:24:36+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "parasite-2019__positivas__s",
+ "slug": "parasite-2019",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "d90e2069e3eee4ae37cf2234ca926d87fed58dee21e82d6e2d877427c2f9b996",
+ "entrada_sha256": "99e23b3c85615d188cc5bae2cff79bc1d9227a0deb0b4f007e768b9adb8eed57",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desigualdade de classe como tema central",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam como o contraste entre ricos e pobres é apresentado de forma constante nos cenários, nos comportamentos e nos detalhes do cotidiano, tornando a divisão social quase palpável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Simbologia e metáforas visuais",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comentam que o filme é recheado de símbolos e metáforas que convidam a pensar mesmo depois que a exibição termina, inclusive quem admite não ter captado tudo de imediato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas comentam que o filme é recheado de símbolos e metáforas que convidam a pensar mesmo depois que a exibição termina, inclusive quem admite não ter captado tudo de imediato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e mise-en-scène",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de câmera, os enquadramentos, a iluminação e o uso dos espaços são elogiados como elementos que sustentam a força do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mudança de tom entre comédia e suspense",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo observa que o filme começa engraçado e vai se transformando em algo tenso e perturbador, e espectadores consideram essa transição bem construída ou impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo observa que o filme começa engraçado e vai se transformando em algo tenso e perturbador, e muitos consideram essa transição bem construída ou impactante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews enaltecem o elenco, citando a ligação criada com a família protagonista e a força de personagens coadjuvantes, além de uma ou outra ressalva sobre consistência de alguma figura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e progressão da tensão",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas elogiam a paciência do ritmo e a forma gradual com que a tensão se acumula até explodir, mantendo o interesse do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas elogiam a paciência do ritmo e a forma gradual com que a tensão se acumula até explodir, mantendo o interesse do começo ao fim.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a força do tema da desigualdade social, a riqueza de simbologia e o cuidado técnico da direção e da fotografia. Este grupo também valoriza bastante a transição entre humor e suspense e o elenco, tratando o filme como uma experiência marcante e tecnicamente admirável.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d90e2069e3eee4ae37cf2234ca926d87fed58dee21e82d6e2d877427c2f9b996",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Desigualdade de classe como tema central\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam como o contraste entre ricos e pobres é apresentado de forma constante nos cenários, nos comportamentos e nos detalhes do cotidiano, tornando a divisão social quase palpável.\"},{\"tema\":\"Simbologia e metáforas visuais\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas comentam que o filme é recheado de símbolos e metáforas que convidam a pensar mesmo depois que a exibição termina, inclusive quem admite não ter captado tudo de imediato.\"},{\"tema\":\"Fotografia e mise-en-scène\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de câmera, os enquadramentos, a iluminação e o uso dos espaços são elogiados como elementos que sustentam a força do filme.\"},{\"tema\":\"Mudança de tom entre comédia e suspense\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo observa que o filme começa engraçado e vai se transformando em algo tenso e perturbador, e muitos consideram essa transição bem construída ou impactante.\"},{\"tema\":\"Atuações e personagens\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews enaltecem o elenco, citando a ligação criada com a família protagonista e a força de personagens coadjuvantes, além de uma ou outra ressalva sobre consistência de alguma figura.\"},{\"tema\":\"Ritmo e progressão da tensão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas elogiam a paciência do ritmo e a forma gradual com que a tensão se acumula até explodir, mantendo o interesse do começo ao fim.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força do tema da desigualdade social, a riqueza de simbologia e o cuidado técnico da direção e da fotografia. Este grupo também valoriza bastante a transição entre humor e suspense e o elenco, tratando o filme como uma experiência marcante e tecnicamente admirável.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6628,
+    "completion_tokens": 608
+   },
+   "ts": "2027-01-01T09:29:34+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

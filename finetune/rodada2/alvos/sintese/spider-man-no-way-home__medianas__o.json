@@ -1,0 +1,116 @@
+{
+ "id": "spider-man-no-way-home__medianas__o",
+ "slug": "spider-man-no-way-home",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f982d7a8168246d0ddfb9f53112d546e132e954e5069d7cf878ca9bbe71ad3c8",
+ "entrada_sha256": "dd70fe48f41c6adcb27d9ba767295959b5f90ad00ef0666a46c11e11d82e0787",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso de fanservice e nostalgia",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se apoia demais em referências e no retorno de atores do passado, funcionando mais como um evento para fãs do que como uma obra que se sustenta sozinha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se apoia demais em referências e no retorno de atores do passado, funcionando mais como um evento para fãs do que como uma obra que se sustenta sozinha.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e decisões do protagonista",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como inconsistente, com o protagonista tomando atitudes impulsivas que geram toda a confusão e deixam os problemas da trama fáceis demais de resolver.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retorno dos Homens-Aranha anteriores",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo quando criticam o conjunto, reviews destacam o prazer de rever os intérpretes anteriores e a química entre os três Homens-Aranha como o ponto mais divertido do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo quando criticam o conjunto, muitas reviews destacam o prazer de rever os intérpretes anteriores e a química entre os três Homens-Aranha como o ponto mais divertido do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI irregulares",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o visual artificial em certos momentos, com efeitos que parecem de videogame e escolhas estéticas pouco inspiradas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o visual artificial em vários momentos, com efeitos que parecem de videogame e escolhas estéticas pouco inspiradas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam que o filme se alonga por mais de duas horas e meia, com trechos que ficam entediantes e uma sensação de que a história poderia ser mais enxuta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme se alonga por mais de duas horas e meia, com trechos que ficam entediantes e uma sensação de que a história poderia ser mais enxuta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilões e atuações do elenco de apoio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho dos atores vilanescos é bastante elogiado, sendo apontado por reviews como o que há de melhor no filme, em contraste com o material que recebem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O trabalho dos atores vilanescos é bastante elogiado, sendo apontado por várias reviews como o que há de melhor no filme, em contraste com o material que recebem.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas veem o filme como um entretenimento nostálgico que se apoia demais em fanservice e no retorno de personagens antigos para esconder fragilidades de roteiro e ritmo. Este grupo reconhece momentos divertidos e boas atuações do elenco de apoio, mas aponta inconsistências na escrita e nos efeitos visuais que impedem uma avaliação mais alta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "f982d7a8168246d0ddfb9f53112d546e132e954e5069d7cf878ca9bbe71ad3c8",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Excesso de fanservice e nostalgia\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se apoia demais em referências e no retorno de atores do passado, funcionando mais como um evento para fãs do que como uma obra que se sustenta sozinha.\"},{\"tema\":\"Roteiro fraco e decisões do protagonista\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como inconsistente, com o protagonista tomando atitudes impulsivas que geram toda a confusão e deixam os problemas da trama fáceis demais de resolver.\"},{\"tema\":\"Retorno dos Homens-Aranha anteriores\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo quando criticam o conjunto, muitas reviews destacam o prazer de rever os intérpretes anteriores e a química entre os três Homens-Aranha como o ponto mais divertido do filme.\"},{\"tema\":\"Efeitos visuais e CGI irregulares\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o visual artificial em vários momentos, com efeitos que parecem de videogame e escolhas estéticas pouco inspiradas.\"},{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o filme se alonga por mais de duas horas e meia, com trechos que ficam entediantes e uma sensação de que a história poderia ser mais enxuta.\"},{\"tema\":\"Vilões e atuações do elenco de apoio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho dos atores vilanescos é bastante elogiado, sendo apontado por várias reviews como o que há de melhor no filme, em contraste com o material que recebem.\"}],\"observacao_geral\":\"As reviews medianas veem o filme como um entretenimento nostálgico que se apoia demais em fanservice e no retorno de personagens antigos para esconder fragilidades de roteiro e ritmo. Este grupo reconhece momentos divertidos e boas atuações do elenco de apoio, mas aponta inconsistências na escrita e nos efeitos visuais que impedem uma avaliação mais alta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6439,
+    "completion_tokens": 635
+   },
+   "ts": "2027-01-01T09:24:31+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

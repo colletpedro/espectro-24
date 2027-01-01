@@ -1,0 +1,116 @@
+{
+ "id": "despicable-me__positivas__o",
+ "slug": "despicable-me",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a00fd6ddcd1b1b0077ade942167d28b1c6a37238097a764388b286cbafb5aa3b",
+ "entrada_sha256": "df74466f159131a8d2f6ba62b32be47d2e944672ba79ed9e0ca34d52f38df54f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e leveza",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews positivas destacam o humor como o grande acerto, com piadas que funcionam para crianças e adultos e que rendem boas risadas ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam o humor como o grande acerto, com piadas que funcionam para crianças e adultos e que rendem boas risadas ao longo do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Os Minions",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Os Minions são apontados como a parte mais engraçada e carismática, vistos como criação inspirada e motivo de entusiasmo em avaliações deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Os Minions são apontados como a parte mais engraçada e carismática, vistos como criação inspirada e motivo de entusiasmo em várias avaliações deste grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Arco familiar de Gru",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O vínculo afetivo que se constrói entre o protagonista e as meninas é elogiado como tocante, com uma jornada de amadurecimento emocional que comove quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews contam que o filme marcou a infância e que segue agradando mesmo anos depois, sendo revisto com carinho e tratado como clássico geracional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews contam que o filme marcou a infância e que segue agradando mesmo anos depois, sendo revisto com carinho e tratado como clássico geracional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilões e personagens secundários",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O antagonista é citado como divertido e um dos pontos altos, e outros coadjuvantes também recebem elogios por reforçarem o tom cômico da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e acabamento técnico",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A qualidade da animação é descrita como eficiente e bonita, contribuindo para a sensação de capricho visual e para o charme geral do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo o humor, o carisma dos Minions e o arco afetivo do protagonista, com forte peso nostálgico. Mesmo entre elogios, aparecem ressalvas pontuais sobre ritmo e sobre escolhas de elenco, sem comprometer o tom geral de afeição.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "a00fd6ddcd1b1b0077ade942167d28b1c6a37238097a764388b286cbafb5aa3b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Humor e leveza\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam o humor como o grande acerto, com piadas que funcionam para crianças e adultos e que rendem boas risadas ao longo do filme.\"},{\"tema\":\"Os Minions\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Os Minions são apontados como a parte mais engraçada e carismática, vistos como criação inspirada e motivo de entusiasmo em várias avaliações deste grupo.\"},{\"tema\":\"Arco familiar de Gru\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O vínculo afetivo que se constrói entre o protagonista e as meninas é elogiado como tocante, com uma jornada de amadurecimento emocional que comove quem assiste.\"},{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Muitas reviews contam que o filme marcou a infância e que segue agradando mesmo anos depois, sendo revisto com carinho e tratado como clássico geracional.\"},{\"tema\":\"Vilões e personagens secundários\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O antagonista é citado como divertido e um dos pontos altos, e outros coadjuvantes também recebem elogios por reforçarem o tom cômico da história.\"},{\"tema\":\"Animação e acabamento técnico\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A qualidade da animação é descrita como eficiente e bonita, contribuindo para a sensação de capricho visual e para o charme geral do filme.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo o humor, o carisma dos Minions e o arco afetivo do protagonista, com forte peso nostálgico. Mesmo entre elogios, aparecem ressalvas pontuais sobre ritmo e sobre escolhas de elenco, sem comprometer o tom geral de afeição.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3238,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:18:49+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

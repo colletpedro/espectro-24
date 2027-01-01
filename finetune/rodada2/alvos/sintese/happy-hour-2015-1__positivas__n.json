@@ -1,0 +1,116 @@
+{
+ "id": "happy-hour-2015-1__positivas__n",
+ "slug": "happy-hour-2015-1",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "21f8115121f9b92d222922f97c65f339fd934904f439961f3dbc341626d2d764",
+ "entrada_sha256": "36e5aad94f3fbdee8f88c733dcf40f24c45e305080cfca69ba50daaab6b4eb9d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo prolongado",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam que as mais de cinco horas de duração tornam a experiência um teste de paciência, com momentos de tédio, mas esse tempo é visto como necessário para criar imersão e profundidade emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que as mais de cinco horas de duração tornam a experiência um teste de paciência, com momentos de tédio, mas muitas vezes esse tempo é visto como necessário para criar imersão e profundidade emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Profundidade dos personagens e das relações",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a forma detalhada como as quatro protagonistas e seus vínculos são construídos, permitindo que o espectador se apegue a elas e acompanhe mudanças sutis em suas amizades.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humanismo e sensibilidade de Hamaguchi",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a abordagem humanista do diretor, que observa a vida cotidiana com nuances, honestidade emocional e uma sensibilidade rara ao retratar pessoas comuns.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos e naturalidade das atuações",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A naturalidade dos diálogos e a qualidade das atuações são muito elogiadas, com destaque para a sensação de que as conversas fluem como na vida real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Condição feminina no Japão",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme examina com cuidado as pressões sociais e conjugais enfrentadas por mulheres japonesas, incluindo questões como divórcio e expectativas familiares.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme examina com cuidado as pressões sociais e conjugais enfrentadas por mulheres japonesas, incluindo questões como divórcio e expectativas familiares.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à lentidão e ao terceiro ato",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre as positivas, há ressalvas sobre cenas excessivamente longas e um desfecho que, para espectadores, recorre a soluções menos convincentes ou deixa a sensação de que o filme se arrasta em certos trechos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre as positivas, há ressalvas sobre cenas excessivamente longas e um desfecho que, para alguns, recorre a soluções menos convincentes ou deixa a sensação de que o filme se arrasta em certos trechos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a imersão proporcionada pela longa duração, a profundidade dos personagens e a sensibilidade humanista da direção, embora várias delas também apontem lentidão e ressalvas pontuais. Este grupo valoriza especialmente a naturalidade dos diálogos e a forma como o filme retrata relações humanas complexas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "21f8115121f9b92d222922f97c65f339fd934904f439961f3dbc341626d2d764",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Duração e ritmo prolongado\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews comentam que as mais de cinco horas de duração tornam a experiência um teste de paciência, com momentos de tédio, mas muitas vezes esse tempo é visto como necessário para criar imersão e profundidade emocional.\"},{\"tema\":\"Profundidade dos personagens e das relações\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a forma detalhada como as quatro protagonistas e seus vínculos são construídos, permitindo que o espectador se apegue a elas e acompanhe mudanças sutis em suas amizades.\"},{\"tema\":\"Humanismo e sensibilidade de Hamaguchi\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a abordagem humanista do diretor, que observa a vida cotidiana com nuances, honestidade emocional e uma sensibilidade rara ao retratar pessoas comuns.\"},{\"tema\":\"Diálogos e naturalidade das atuações\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A naturalidade dos diálogos e a qualidade das atuações são muito elogiadas, com destaque para a sensação de que as conversas fluem como na vida real.\"},{\"tema\":\"Condição feminina no Japão\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam que o filme examina com cuidado as pressões sociais e conjugais enfrentadas por mulheres japonesas, incluindo questões como divórcio e expectativas familiares.\"},{\"tema\":\"Crítica à lentidão e ao terceiro ato\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre as positivas, há ressalvas sobre cenas excessivamente longas e um desfecho que, para alguns, recorre a soluções menos convincentes ou deixa a sensação de que o filme se arrasta em certos trechos.\"}],\"observacao_geral\":\"As reviews positivas destacam a imersão proporcionada pela longa duração, a profundidade dos personagens e a sensibilidade humanista da direção, embora várias delas também apontem lentidão e ressalvas pontuais. Este grupo valoriza especialmente a naturalidade dos diálogos e a forma como o filme retrata relações humanas complexas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10782,
+    "completion_tokens": 634
+   },
+   "ts": "2027-01-01T09:28:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

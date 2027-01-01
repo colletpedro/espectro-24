@@ -1,0 +1,131 @@
+{
+ "id": "avengers-endgame__positivas__n",
+ "slug": "avengers-endgame",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "2a40721a48dc3a327176f42adf5f6012eb81fb0df70c52dd53050cff8f616b3b",
+ "entrada_sha256": "82b930d624c4ff11347a0b6695ed187a0cc1d48003c2d8b397a5a015561e7918",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:34+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Culminação emocional da saga",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a obra como um encerramento que recompensa quem acompanhou a trajetória, com carga emocional intensa e sensação de dever cumprido ao final.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fan service e celebração do universo Marvel",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é tratado como uma celebração para os fãs, repleto de referências e momentos feitos para agradar quem acompanha a franquia há anos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco numeroso e tempo de tela",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que a grande quantidade de personagens faz com que nem todos tenham espaço relevante, embora os heróis principais recebam tratamento respeitoso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram o ritmo inicial mais lento, mas afirma que as três horas passam rapidamente e que o conjunto se mantém envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews considera o ritmo inicial mais lento, mas afirma que as três horas passam rapidamente e que o conjunto se mantém envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e leveza",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é apontado como acerto, funcionando como alívio cômico em meio à dramaticidade e equilibrando o tom da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação e grandiosidade visual",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam as sequências de ação e o porte visual como pontos altos, descrevendo uma experiência de tela grande impactante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme como um encerramento emocionalmente recompensador da saga, celebrando o elenco e os momentos de fan service. Este grupo também pondera sobre ritmo, humor e grandiosidade das cenas de ação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "2a40721a48dc3a327176f42adf5f6012eb81fb0df70c52dd53050cff8f616b3b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Conclusão emocionante e gratificante da saga\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas descrevem o filme como um encerramento emocionalmente potente e satisfatório para anos de construção do universo, recompensando quem acompanhou a trajetória.\"},{\"tema\":\"Homenagem aos fãs e à trajetória do universo\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga a obra como uma carta de amor aos fãs, repleta de acenos nostálgicos e momentos feitos para agradar quem acompanha a franquia há muito tempo.\"},{\"tema\":\"Elenco e personagens com destaque equilibrado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma como os personagens centrais recebem espaço para brilhar, com atuações marcantes e arcos tratados com respeito.\"},{\"tema\":\"Grandiosidade das cenas de ação e do espetáculo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam sequências de ação impressionantes e um senso de escala épica, apontando o ato final como um dos pontos mais fortes.\"},{\"tema\":\"Equilíbrio entre humor e dramaticidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo valoriza a mistura de alívio cômico com momentos dramáticos, considerando que o filme acerta ao alternar leveza e emoção.\"},{\"tema\":\"Ritmo e longa duração\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há divergência: parte das reviews positivas considera a duração bem aproveitada e imersiva, enquanto outras acham o início arrastado ou o conjunto irregular.\"}],\"observacao_geral\":\"As reviews positivas descrevem o filme como um encerramento grandioso e emocionalmente recompensador da saga, com destaque para a homenagem aos fãs, o elenco e as sequências de ação. Mesmo neste grupo, várias críticas ponderam sobre ritmo irregular e longa duração, sem que isso abale a satisfação geral com o desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6363,
+    "completion_tokens": 610
+   },
+   "ts": "2027-01-01T09:27:39+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "2a40721a48dc3a327176f42adf5f6012eb81fb0df70c52dd53050cff8f616b3b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Culminação emocional da saga\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como um encerramento que recompensa quem acompanhou a trajetória, com carga emocional intensa e sensação de dever cumprido ao final.\"},{\"tema\":\"Fan service e celebração do universo Marvel\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é tratado como uma celebração para os fãs, repleto de referências e momentos feitos para agradar quem acompanha a franquia há anos.\"},{\"tema\":\"Elenco numeroso e tempo de tela\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que a grande quantidade de personagens faz com que nem todos tenham espaço relevante, embora os heróis principais recebam tratamento respeitoso.\"},{\"tema\":\"Ritmo e duração\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews considera o ritmo inicial mais lento, mas afirma que as três horas passam rapidamente e que o conjunto se mantém envolvente.\"},{\"tema\":\"Humor e leveza\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O humor é apontado como acerto, funcionando como alívio cômico em meio à dramaticidade e equilibrando o tom da narrativa.\"},{\"tema\":\"Ação e grandiosidade visual\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam as sequências de ação e o porte visual como pontos altos, descrevendo uma experiência de tela grande impactante.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme como um encerramento emocionalmente recompensador da saga, celebrando o elenco e os momentos de fan service. Este grupo também pondera sobre ritmo, humor e grandiosidade das cenas de ação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6490,
+    "completion_tokens": 532
+   },
+   "ts": "2027-01-01T09:27:44+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

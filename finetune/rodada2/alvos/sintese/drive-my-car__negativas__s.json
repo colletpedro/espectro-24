@@ -1,0 +1,116 @@
+{
+ "id": "drive-my-car__negativas__s",
+ "slug": "drive-my-car",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "059370657915e301313f4bb7a988c47e2c61cb10d7fd8633f06084e52ca86f58",
+ "entrada_sha256": "c080691cc4741385a42d97a9d9e114ca19d3d89e6262e17ff976185b9135b577",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:21+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 28,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se arrasta por cerca de três horas sem que isso se justifique, com ritmo vagaroso e alongado que cansa e entedia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se arrasta por cerca de três horas sem que isso se justifique, com ritmo vagaroso e alongado que cansa e entedia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza emocional e falta de conexão",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o filme retrata o luto e temas profundos de forma contida demais, sem despertar emoção, tornando difícil se envolver com os personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos artificiais e monótonos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam diálogos robóticos, expositivos e repetitivos, que soam artificiais e não soam naturais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro vago e sem propósito claro",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o roteiro arrastado e sem objetivo definido, com cenas que parecem não levar a lugar algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o roteiro arrastado e sem objetivo definido, com cenas que parecem não levar a lugar algum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Hype e expectativa frustrada",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem ter criado expectativas altas pelo prestígio e pelas notas elevadas, mas saíram decepcionadas e sem entender a aclamação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem ter criado expectativas altas pelo prestígio e pelas notas elevadas, mas saíram decepcionadas e sem entender a aclamação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações apagadas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam personagens sem expressão e coadjuvantes desperdiçados, com atuações contidas que não transmitem emoção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam personagens sem expressão e coadjuvantes desperdiçados, com atuações contidas que não transmitem emoção.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo lento e a frieza emocional, com críticas recorrentes à falta de conexão e ao roteiro pouco cativante. Mesmo reconhecendo qualidades técnicas e visuais, este grupo diz que a experiência se tornou entediante e aquém das expectativas criadas pela aclamação.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "059370657915e301313f4bb7a988c47e2c61cb10d7fd8633f06084e52ca86f58",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se arrasta por cerca de três horas sem que isso se justifique, com ritmo vagaroso e alongado que cansa e entedia.\"},{\"tema\":\"Frieza emocional e falta de conexão\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme retrata o luto e temas profundos de forma contida demais, sem despertar emoção, tornando difícil se envolver com os personagens.\"},{\"tema\":\"Diálogos artificiais e monótonos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas criticam diálogos robóticos, expositivos e repetitivos, que soam artificiais e não soam naturais.\"},{\"tema\":\"Roteiro vago e sem propósito claro\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o roteiro arrastado e sem objetivo definido, com cenas que parecem não levar a lugar algum.\"},{\"tema\":\"Hype e expectativa frustrada\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem ter criado expectativas altas pelo prestígio e pelas notas elevadas, mas saíram decepcionadas e sem entender a aclamação.\"},{\"tema\":\"Personagens e atuações apagadas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam personagens sem expressão e coadjuvantes desperdiçados, com atuações contidas que não transmitem emoção.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo lento e a frieza emocional, com críticas recorrentes à falta de conexão e ao roteiro pouco cativante. Mesmo reconhecendo qualidades técnicas e visuais, este grupo diz que a experiência se tornou entediante e aquém das expectativas criadas pela aclamação.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6467,
+    "completion_tokens": 582
+   },
+   "ts": "2027-01-01T09:28:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

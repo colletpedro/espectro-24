@@ -1,0 +1,116 @@
+{
+ "id": "spider-man-2__positivas__o",
+ "slug": "spider-man-2",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "aa0c756813e884cf62fa26c5f863723e51ec2d39bc4aa8986aa4de9f46022c7c",
+ "entrada_sha256": "c71a686a56a9b64956a93d54fb263c872eed47ea7aaa3904f3edad941f1dc226",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:23+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Conflito entre a vida pessoal e a responsabilidade de herói",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O grupo valoriza como o filme mostra a dificuldade de Peter em conciliar a rotina pessoal com o papel de herói, equilibrando identidade e dever.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cena do trem e emoção do público",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews destacam a sequência do trem como um dos pontos mais marcantes e emocionantes do longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam a sequência do trem como um dos pontos mais marcantes e emocionantes do longa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão Doutor Octopus",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O antagonista é elogiado como carismático e bem construído, com motivações claras e boa atuação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom mais sombrio e melancólico em relação ao primeiro filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As reviews apontam um salto de qualidade em relação ao anterior, com mais coração e temas mais densos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ressalvas ao arco de Mary Jane",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Espectadores do grupo criticam as escolhas da personagem Mary Jane, considerando seu arco pouco convincente ou desnecessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica as escolhas da personagem Mary Jane, considerando seu arco pouco convincente ou desnecessário.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e valor afetivo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Pessoas relatam carinho pessoal pelo filme e o quanto ele marcou sua infância ou formação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas relatam carinho pessoal pelo filme e o quanto ele marcou sua infância ou formação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força emocional do filme, o equilíbrio entre vida pessoal e heroísmo e o carisma do vilão, além de um forte apego nostálgico. Mesmo neste grupo, há ressalvas pontuais ao arco de Mary Jane e a alguns aspectos de atuação e roteiro.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "aa0c756813e884cf62fa26c5f863723e51ec2d39bc4aa8986aa4de9f46022c7c",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Conflito entre a vida pessoal e a responsabilidade de herói\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O grupo valoriza como o filme mostra a dificuldade de Peter em conciliar a rotina pessoal com o papel de herói, equilibrando identidade e dever.\"},{\"tema\":\"Cena do trem e emoção do público\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Muitas reviews destacam a sequência do trem como um dos pontos mais marcantes e emocionantes do longa.\"},{\"tema\":\"Vilão Doutor Octopus\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O antagonista é elogiado como carismático e bem construído, com motivações claras e boa atuação.\"},{\"tema\":\"Tom mais sombrio e melancólico em relação ao primeiro filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"As reviews apontam um salto de qualidade em relação ao anterior, com mais coração e temas mais densos.\"},{\"tema\":\"Ressalvas ao arco de Mary Jane\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Parte do grupo critica as escolhas da personagem Mary Jane, considerando seu arco pouco convincente ou desnecessário.\"},{\"tema\":\"Nostalgia e valor afetivo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Várias pessoas relatam carinho pessoal pelo filme e o quanto ele marcou sua infância ou formação.\"}],\"observacao_geral\":\"As reviews positivas destacam a força emocional do filme, o equilíbrio entre vida pessoal e heroísmo e o carisma do vilão, além de um forte apego nostálgico. Mesmo neste grupo, há ressalvas pontuais ao arco de Mary Jane e a alguns aspectos de atuação e roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4343,
+    "completion_tokens": 527
+   },
+   "ts": "2027-01-01T09:24:27+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

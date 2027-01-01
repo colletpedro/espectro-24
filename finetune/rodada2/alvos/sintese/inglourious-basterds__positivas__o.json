@@ -1,0 +1,116 @@
+{
+ "id": "inglourious-basterds__positivas__o",
+ "slug": "inglourious-basterds",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "064ee3b45a993cf62313c452d7cd7174f3730d946a91348d1d773615aa5bcd2f",
+ "entrada_sha256": "964bd332366246b24d7bf99bf945d2e1771df0869f45b39c64951589118fc5f4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Christoph Waltz",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam que o ator que interpreta o vilão domina a tela, sendo apontado como o grande destaque do elenco e responsável por tornar o personagem inesquecível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam que o ator que interpreta o vilão domina a tela, sendo frequentemente apontado como o grande destaque do elenco e responsável por tornar o personagem inesquecível.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão construída pelo roteiro e pelos diálogos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo elogia a habilidade do filme em gerar suspense a partir de conversas longas, com sequências que prendem a atenção mesmo sem ação, além de diálogos considerados afiados e bem escritos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de gêneros e tom (humor, violência e sátira)",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o equilíbrio entre humor sombrio, brutalidade e sátira histórica, tratando essa combinação como um dos pontos mais eficazes e originais da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam o equilíbrio entre humor sombrio, brutalidade e sátira histórica, tratando essa combinação como um dos pontos mais eficazes e originais da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo visual de Tarantino",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários elogiam a ousadia da direção, o trabalho de câmera, a composição dos enquadramentos e a fotografia, vistos como marcas autorais que elevam o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens marcantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam a força do conjunto de personagens, mencionando a química do elenco e a presença de figuras carismáticas que sustentam o interesse ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cena de abertura e sequências de confronto",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sequência inicial é citada como um dos momentos mais impressionantes, com destaque também para outras cenas de confronto que geram grande apreensão no espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A sequência inicial é frequentemente citada como um dos momentos mais impressionantes, com destaque também para outras cenas de confronto que geram grande apreensão no espectador.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas exalta principalmente a atuação do vilão, a tensão construída pelos diálogos e o estilo visual ousado da direção, tratando a mistura de humor e violência como um diferencial. As críticas dentro desta faixa concentram-se sobretudo em questões de ritmo e duração, sem abalar o entusiasmo geral pela obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "064ee3b45a993cf62313c452d7cd7174f3730d946a91348d1d773615aa5bcd2f",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Christoph Waltz\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam que o ator que interpreta o vilão domina a tela, sendo frequentemente apontado como o grande destaque do elenco e responsável por tornar o personagem inesquecível.\"},{\"tema\":\"Tensão construída pelo roteiro e pelos diálogos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a habilidade do filme em gerar suspense a partir de conversas longas, com sequências que prendem a atenção mesmo sem ação, além de diálogos considerados afiados e bem escritos.\"},{\"tema\":\"Mistura de gêneros e tom (humor, violência e sátira)\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o equilíbrio entre humor sombrio, brutalidade e sátira histórica, tratando essa combinação como um dos pontos mais eficazes e originais da obra.\"},{\"tema\":\"Direção e estilo visual de Tarantino\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários elogiam a ousadia da direção, o trabalho de câmera, a composição dos enquadramentos e a fotografia, vistos como marcas autorais que elevam o filme.\"},{\"tema\":\"Elenco e personagens marcantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a força do conjunto de personagens, mencionando a química do elenco e a presença de figuras carismáticas que sustentam o interesse ao longo da projeção.\"},{\"tema\":\"Cena de abertura e sequências de confronto\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência inicial é frequentemente citada como um dos momentos mais impressionantes, com destaque também para outras cenas de confronto que geram grande apreensão no espectador.\"}],\"observacao_geral\":\"Este grupo de reviews positivas exalta principalmente a atuação do vilão, a tensão construída pelos diálogos e o estilo visual ousado da direção, tratando a mistura de humor e violência como um diferencial. As críticas dentro desta faixa concentram-se sobretudo em questões de ritmo e duração, sem abalar o entusiasmo geral pela obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6807,
+    "completion_tokens": 648
+   },
+   "ts": "2027-01-01T09:20:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

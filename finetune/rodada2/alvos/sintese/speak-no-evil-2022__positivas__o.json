@@ -1,0 +1,116 @@
+{
+ "id": "speak-no-evil-2022__positivas__o",
+ "slug": "speak-no-evil-2022",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "fde9735c178b77c85a4da387da4031523b52a525d569204008a38708b3e77578",
+ "entrada_sha256": "b370699dd5978ffe5e7201fb4303e44b93799cb22b1ad6102fb1b755ad6810e9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desfecho brutal e chocante",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam que o encerramento é profundamente desagradável e impactante, deixando imagens difíceis de esquecer e um mal-estar duradouro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam que o encerramento é profundamente desagradável e impactante, deixando imagens difíceis de esquecer e um mal-estar duradouro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Passividade e complacência dos protagonistas",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam a frustração diante da dificuldade do casal em impor limites, dizendo que a vontade de agradar os leva a ignorar sinais evidentes de perigo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e atmosfera sufocante",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como angustiante e claustrofóbico, com um clima de desconforto constante que mantém o espectador em estado de alerta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com o remake americano",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews contrapõem esta versão à refilmagem hollywoodiana, considerando a original mais crua e corajosa por não suavizar o desconforto e o desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews contrapõem esta versão à refilmagem hollywoodiana, considerando a original mais crua e corajosa por não suavizar o desconforto e o desfecho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social às convenções de polidez",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O longa é lido como um comentário sobre o custo de seguir normas sociais e evitar conflitos, mostrando como pequenas concessões podem levar a situações extremas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e construção dos personagens",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogios destacam o elenco, com menções à naturalidade das interpretações e à forma como os personagens transmitem vulnerabilidade e desconforto ao público.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte destacam a eficácia do filme em gerar desconforto e tensão, elogiando o desfecho impactante e a crítica à passividade social. Este grupo também valoriza a crueza da versão original em contraste com a refilmagem americana, mesmo quando reconhece a frustração provocada pelas escolhas dos protagonistas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "fde9735c178b77c85a4da387da4031523b52a525d569204008a38708b3e77578",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Desfecho brutal e chocante\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam que o encerramento é profundamente desagradável e impactante, deixando imagens difíceis de esquecer e um mal-estar duradouro.\"},{\"tema\":\"Passividade e complacência dos protagonistas\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam a frustração diante da dificuldade do casal em impor limites, dizendo que a vontade de agradar os leva a ignorar sinais evidentes de perigo.\"},{\"tema\":\"Tensão e atmosfera sufocante\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como angustiante e claustrofóbico, com um clima de desconforto constante que mantém o espectador em estado de alerta.\"},{\"tema\":\"Comparação com o remake americano\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contrapõem esta versão à refilmagem hollywoodiana, considerando a original mais crua e corajosa por não suavizar o desconforto e o desfecho.\"},{\"tema\":\"Crítica social às convenções de polidez\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é lido como um comentário sobre o custo de seguir normas sociais e evitar conflitos, mostrando como pequenas concessões podem levar a situações extremas.\"},{\"tema\":\"Atuações e construção dos personagens\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogios destacam o elenco, com menções à naturalidade das interpretações e à forma como os personagens transmitem vulnerabilidade e desconforto ao público.\"}],\"observacao_geral\":\"As reviews positivas deste recorte destacam a eficácia do filme em gerar desconforto e tensão, elogiando o desfecho impactante e a crítica à passividade social. Este grupo também valoriza a crueza da versão original em contraste com a refilmagem americana, mesmo quando reconhece a frustração provocada pelas escolhas dos protagonistas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6172,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:24:23+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

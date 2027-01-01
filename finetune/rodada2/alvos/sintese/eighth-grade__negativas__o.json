@@ -1,0 +1,116 @@
+{
+ "id": "eighth-grade__negativas__o",
+ "slug": "eighth-grade",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "427d806cc9bf5ed30f0ba4ef7d114e6078476e3db29eed2294f0420d26216f1d",
+ "entrada_sha256": "5db4e00a30c53aab5c601aec1334bb25ecd87b12cb896b059fa2d17bcc21dbf5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista irritante e sem carisma",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a protagonista como insuportável, sem graça e difícil de torcer, com uma postura que gera impaciência do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem a protagonista como insuportável, sem graça e difícil de torcer, com uma postura que gera impaciência do começo ao fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vergonha alheia e constrangimento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tom de vergonha alheia é citado como excessivo, a ponto de tornar certas cenas difíceis de assistir e o conjunto desconfortável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tom de vergonha alheia é citado como excessivo, a ponto de tornar algumas cenas difíceis de assistir e o conjunto desconfortável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e sensação de que nada acontece",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo reclama de um filme arrastado, em que parece que pouca coisa avança e que poderia ser encurtado sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos fracos e maneirismos verbais repetitivos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As falas são criticadas como artificiais e repetitivas, com o jeito de falar da personagem soando forçado e cansativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação com o pai mal construída",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews estranham a dinâmica entre a protagonista e o pai, achando a figura paterna ora irritante, ora mal aproveitada, e consideram a abordagem injusta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews estranham a dinâmica entre a protagonista e o pai, achando a figura paterna ora irritante, ora mal aproveitada, e consideram a abordagem injusta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato datado e exagerado da adolescência",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é visto como preso a referências de uma época específica da cultura adolescente, soando exagerado e pouco atemporal para espectadores deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O filme é visto como preso a referências de uma época específica da cultura adolescente, soando exagerado e pouco atemporal para parte deste grupo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas concentram-se na protagonista considerada irritante e no desconforto constante que o filme provoca neste grupo. Também aparecem queixas sobre ritmo lento, diálogos artificiais e um retrato da adolescência visto como datado ou forçado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "427d806cc9bf5ed30f0ba4ef7d114e6078476e3db29eed2294f0420d26216f1d",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Protagonista irritante e sem carisma\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem a protagonista como insuportável, sem graça e difícil de torcer, com uma postura que gera impaciência do começo ao fim.\"},{\"tema\":\"Vergonha alheia e constrangimento\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tom de vergonha alheia é citado como excessivo, a ponto de tornar algumas cenas difíceis de assistir e o conjunto desconfortável.\"},{\"tema\":\"Ritmo lento e sensação de que nada acontece\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reclama de um filme arrastado, em que parece que pouca coisa avança e que poderia ser encurtado sem prejuízo.\"},{\"tema\":\"Diálogos fracos e maneirismos verbais repetitivos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As falas são criticadas como artificiais e repetitivas, com o jeito de falar da personagem soando forçado e cansativo.\"},{\"tema\":\"Relação com o pai mal construída\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews estranham a dinâmica entre a protagonista e o pai, achando a figura paterna ora irritante, ora mal aproveitada, e consideram a abordagem injusta.\"},{\"tema\":\"Retrato datado e exagerado da adolescência\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é visto como preso a referências de uma época específica da cultura adolescente, soando exagerado e pouco atemporal para parte deste grupo.\"}],\"observacao_geral\":\"As reviews negativas concentram-se na protagonista considerada irritante e no desconforto constante que o filme provoca neste grupo. Também aparecem queixas sobre ritmo lento, diálogos artificiais e um retrato da adolescência visto como datado ou forçado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5011,
+    "completion_tokens": 574
+   },
+   "ts": "2027-01-01T09:19:25+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

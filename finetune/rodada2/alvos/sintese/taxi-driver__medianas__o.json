@@ -1,0 +1,130 @@
+{
+ "id": "taxi-driver__medianas__o",
+ "slug": "taxi-driver",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "157b420cf62fa416dbd6a02f6bc77b1ac7945ff7a5f62b725cae7175425e515f",
+ "entrada_sha256": "452b0b097a9e4c7db650e78c5d8f34c79c0e96df0fbc78038898867a37f8947e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/taxi-driver__medianas.json",
+ "origem_sha256": "36dd3934c54cf148507f33af7e24bc4f1c21b689b1fca3d5962d9d43983f80a3",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram que o filme se arrasta em boa parte da duração, com trechos de diálogo no meio que parecem sem propósito e fazem o espectador quase cochilar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que o filme se arrasta em boa parte da duração, com trechos de diálogo no meio que parecem sem propósito e fazem o espectador quase cochilar.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "superestimado frente à reputação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona a fama de obra-prima e diz que o filme não corresponde ao prestígio que carrega, saindo da experiência sem se sentir satisfeito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e trilha elogiadas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas medianas, a fotografia e a trilha sonora são apontadas repetidamente como pontos altos, com planos marcantes e uma música que dá personalidade à obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagem e masculinidade tóxica",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam o retrato de um protagonista egocêntrico e ressentido, lido como crítica ou glorificação da masculinidade e da solidão masculina de forma incômoda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desenvolvimento do protagonista e roteiro",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o protagonista é ao mesmo tempo superexposto e pouco desenvolvido, e que a virada da história e o desfecho ficam confusos ou decepcionantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o protagonista é ao mesmo tempo superexposto e pouco desenvolvido, e que a virada da história e o desfecho ficam confusos ou decepcionantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "solidão e isolamento urbano",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reconhecem que a solidão do personagem e o retrato da cidade barulhenta e suja são bem transmitidos, ainda que o conjunto não as tenha conquistado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews reconhecem que a solidão do personagem e o retrato da cidade barulhenta e suja são bem transmitidos, ainda que o conjunto não as tenha conquistado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem qualidades técnicas, como a fotografia, a trilha e a atuação, mas criticam o ritmo arrastado, o roteiro pouco desenvolvido e a fama que consideram exagerada. Este grupo destaca ainda desconforto com o retrato do protagonista e da masculinidade, sem que isso se traduza em uma recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "157b420cf62fa416dbd6a02f6bc77b1ac7945ff7a5f62b725cae7175425e515f",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "texto": "{\"bucket\":\": medianas\",\"temas\":[{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que o filme se arrasta em boa parte da duração, com trechos de diálogo no meio que parecem sem propósito e fazem o espectador quase cochilar.\"},{\"tema\":\"superestimado frente à reputação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona a fama de obra-prima e diz que o filme não corresponde ao prestígio que carrega, saindo da experiência sem se sentir satisfeito.\"},{\"tema\":\"fotografia e trilha elogiadas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas medianas, a fotografia e a trilha sonora são apontadas repetidamente como pontos altos, com planos marcantes e uma música que dá personalidade à obra.\"},{\"tema\":\"personagem e masculinidade tóxica\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam o retrato de um protagonista egocêntrico e ressentido, lido como crítica ou glorificação da masculinidade e da solidão masculina de forma incômoda.\"},{\"tema\":\"desenvolvimento do protagonista e roteiro\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o protagonista é ao mesmo tempo superexposto e pouco desenvolvido, e que a virada da história e o desfecho ficam confusos ou decepcionantes.\"},{\"tema\":\"solidão e isolamento urbano\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews reconhecem que a solidão do personagem e o retrato da cidade barulhenta e suja são bem transmitidos, ainda que o conjunto não as tenha conquistado.\"}],\"observacao_geral\":\"As reviews medianas reconhecem qualidades técnicas, como a fotografia, a trilha e a atuação, mas criticam o ritmo arrastado, o roteiro pouco desenvolvido e a fama que consideram exagerada. Este grupo destaca ainda desconforto com o retrato do protagonista e da masculinidade, sem que isso se traduza em uma recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6474,
+    "completion_tokens": 619
+   },
+   "recusada": null
+  },
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "157b420cf62fa416dbd6a02f6bc77b1ac7945ff7a5f62b725cae7175425e515f",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores relatam que a projeção se estende sem urgência, com trechos do meio considerados enfadonhos, chegando a quase adormecer em cena.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas apontam que a história carece de substância e coerência, com viradas que parecem desconexas ou pouco explicadas em relação ao que foi construído.\"},{\"tema\":\"Solidão e alienação urbana\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O retrato do isolamento do protagonista em meio à cidade é reconhecido como bem representado, ainda que a abordagem do tema canse parte do público.\"},{\"tema\":\"Atuação de De Niro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação do protagonista é elogiada pela entrega e pela capacidade de dar verossimilhança a um personagem de convicções perturbadoras.\"},{\"tema\":\"Trilha sonora e fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e a imagem de uma Nova York suja e fluorescente são citadas como os pontos que sustentam o filme mesmo para quem não se envolveu.\"},{\"tema\":\"Superestimado e conexão fraca\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere a obra supervalorizada diante da fama que carrega, sem conseguir estabelecer vínculo pessoal com o que é mostrado.\"}],\"observacao_geral\":\"As reviews medianas reconhecem qualidades técnicas e interpretativas, mas apontam ritmo arrastado, roteiro pouco desenvolvido e dificuldade de conexão com o protagonista. Este grupo destaca que o prestígio do filme não se converteu, para ele, em experiência envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6601,
+    "completion_tokens": 550
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

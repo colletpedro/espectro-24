@@ -1,0 +1,116 @@
+{
+ "id": "chinatown__medianas__o",
+ "slug": "chinatown",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "2420260ae63921968de400329341d8f01e3ae31d2449026d224d3d979cb43449",
+ "entrada_sha256": "cfe9e0f07948d9ad88c3638fb8b32c429925ec56b8188079dd2ad1b83077524e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam que o filme se arrasta e que tiveram dificuldade de manter o interesse, com espectadores dizendo que precisaram se esforçar para chegar ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas relatam que o filme se arrasta e que tiveram dificuldade de manter o interesse, com alguns dizendo que precisaram se esforçar para chegar ao fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Jack Nicholson",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é elogiada como o ponto mais forte, com comentários sobre seu carisma e presença em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A performance do protagonista é frequentemente elogiada como o ponto mais forte, com comentários sobre seu carisma e presença em cena.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao diretor e ao tema de abuso",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews condenam o diretor por seu histórico e questionam a forma como o filme retrata violência sexual e abuso, considerando problemático separar a obra do artista nesse caso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews condenam o diretor por seu histórico e questionam a forma como o filme retrata violência sexual e abuso, considerando problemático separar a obra do artista nesse caso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera noir",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual é bastante elogiado, com destaque para a recriação de época, os figurinos e a ambientação que remete ao cinema noir clássico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama de detetive",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é visto como inteligente e bem construído por espectadores, enquanto outros o consideram confuso ou pouco envolvente apesar da premissa interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é visto como inteligente e bem construído por alguns, enquanto outros o consideram confuso ou pouco envolvente apesar da premissa interessante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final impactante",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho divide opiniões: espectadores o consideram marcante e bem executado, outros o acham perturbador ou previsível em sua sensação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desfecho divide opiniões: alguns o consideram marcante e bem executado, outros o acham perturbador ou previsível em sua sensação.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência morna: este grupo reconhece qualidades técnicas e a atuação principal, mas frequentemente relata tédio e falta de envolvimento emocional, além de reservas éticas em relação ao diretor e ao tratamento de temas sensíveis.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2420260ae63921968de400329341d8f01e3ae31d2449026d224d3d979cb43449",
+   "texto": "{\"bucket\":[\"medianas\"],\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam que o filme se arrasta e que tiveram dificuldade de manter o interesse, com alguns dizendo que precisaram se esforçar para chegar ao fim.\"},{\"tema\":\"Atuação de Jack Nicholson\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é frequentemente elogiada como o ponto mais forte, com comentários sobre seu carisma e presença em cena.\"},{\"tema\":\"Crítica ao diretor e ao tema de abuso\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews condenam o diretor por seu histórico e questionam a forma como o filme retrata violência sexual e abuso, considerando problemático separar a obra do artista nesse caso.\"},{\"tema\":\"Fotografia e atmosfera noir\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual é bastante elogiado, com destaque para a recriação de época, os figurinos e a ambientação que remete ao cinema noir clássico.\"},{\"tema\":\"Roteiro e trama de detetive\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é visto como inteligente e bem construído por alguns, enquanto outros o consideram confuso ou pouco envolvente apesar da premissa interessante.\"},{\"tema\":\"Final impactante\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide opiniões: alguns o consideram marcante e bem executado, outros o acham perturbador ou previsível em sua sensação.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência morna: este grupo reconhece qualidades técnicas e a atuação principal, mas frequentemente relata tédio e falta de envolvimento emocional, além de reservas éticas em relação ao diretor e ao tratamento de temas sensíveis.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5993,
+    "completion_tokens": 551
+   },
+   "ts": "2027-01-01T09:15:12+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

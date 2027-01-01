@@ -1,0 +1,131 @@
+{
+ "id": "psycho__medianas__o",
+ "slug": "psycho",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2c59ececd9f1b310199d0dcfcbbd0c906913d7d8be1d56c9e8fd68918f2f50d4",
+ "entrada_sha256": "d77c7cb157222be7e75ca99c43a0b8c9e81394c7e9756677323692ca073d43c4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:39+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Explicação excessiva no desfecho",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que o desfecho explica demais o que já estava claro, com um monólogo expositivo que soa didático e enfraquece o mistério, tirando o espectador da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que o desfecho explica demais o que já estava claro, com um monólogo expositivo que soa didático e enfraquece o mistério, tirando o espectador da experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam trechos que se alongam demais e um início lento, fazendo a experiência parecer pesada em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas apontam trechos que se alongam demais e um início lento, fazendo a experiência parecer pesada em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Envelhecimento e impacto datado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme foi inovador para a época, mas que assistido hoje perde impacto, com elementos que soam ultrapassados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Anthony Perkins",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A interpretação de Anthony Perkins é elogiada como o ponto mais forte, com uma presença marcante e um trabalho de atuação que se destaca frente ao restante do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e fotografia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha e a fotografia em preto e branco são citadas como responsáveis por boa parte da tensão e do clima do filme, com menção ao trabalho de câmera e à iluminação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Previsibilidade por conhecimento prévio",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo relata que já conhecia o desfecho de antemão, o que reduziu o suspense e o impacto da experiência, tornando o filme menos surpreendente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um clássico reconhecido por sua influência e por elementos técnicos marcantes, mas com ressalvas quanto ao ritmo, à exposição excessiva no desfecho e ao impacto reduzido para quem já conhece a história. Este grupo demonstra respeito pela importância histórica do filme sem necessariamente se envolver com ele.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2c59ececd9f1b310199d0dcfcbbd0c906913d7d8be1d56c9e8fd68918f2f50d4",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Explicação excessiva no desfecho\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas reclamam que o filme se explica demais perto do fim, com um personagem despejando a psicologia do protagonista de forma didática e artificial, o que soa barato e tira o espectador da história.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve a experiência como lenta e por vezes entediante, com trechos que se alongam sem manter o interesse, sensação agravada para quem já conhecia o desfecho.\"},{\"tema\":\"Envelhecimento e impacto datado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a importância histórica da obra, mas argumentam que hoje ela parece datada, e que seu impacto pertencia muito mais ao contexto em que foi lançada do que à experiência de assistir agora.\"},{\"tema\":\"Atuação de Anthony Perkins\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O destaque positivo recorrente é o intérprete do protagonista, elogiado por uma performance marcante e por vezes moderninha em relação ao restante do elenco, mesmo quando o filme como um todo não convence.\"},{\"tema\":\"Efeito de suspense e previsibilidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contam que o suspense não funcionou bem para elas, seja porque adivinharam o rumo da história cedo demais, seja porque a tensão oferecida pareceu forçada e não conseguiu segurá-las.\"},{\"tema\":\"Trilha sonora e fotografia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e a fotografia em preto e branco são citadas como pontos fortes, com a trilha de cordas tensas sendo vista como responsável por boa parte do clima, embora alguns sintam que ela carrega o filme mais do que as próprias cenas.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a importância histórica e alguns elementos técnicos e de atuação, mas destacam ritmo lento, sensação de déjà-vu e um desfecho explicativo demais que compromete a experiência. Este grupo específico vê o filme como relevante para sua época, porém pouco envolvente para quem o assiste hoje.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7017,
+    "completion_tokens": 665
+   },
+   "ts": "2027-01-01T09:23:45+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "2c59ececd9f1b310199d0dcfcbbd0c906913d7d8be1d56c9e8fd68918f2f50d4",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Explicação excessiva no desfecho\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que o desfecho explica demais o que já estava claro, com um monólogo expositivo que soa didático e enfraquece o mistério, tirando o espectador da experiência.\"},{\"tema\":\"Ritmo arrastado\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam trechos que se alongam demais e um início lento, fazendo a experiência parecer pesada em vários momentos.\"},{\"tema\":\"Envelhecimento e impacto datado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o filme foi inovador para a época, mas que assistido hoje perde impacto, com elementos que soam ultrapassados.\"},{\"tema\":\"Atuação de Anthony Perkins\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação de Anthony Perkins é elogiada como o ponto mais forte, com uma presença marcante e um trabalho de atuação que se destaca frente ao restante do elenco.\"},{\"tema\":\"Trilha sonora e fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha e a fotografia em preto e branco são citadas como responsáveis por boa parte da tensão e do clima do filme, com menção ao trabalho de câmera e à iluminação.\"},{\"tema\":\"Previsibilidade por conhecimento prévio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo relata que já conhecia o desfecho de antemão, o que reduziu o suspense e o impacto da experiência, tornando o filme menos surpreendente.\"}],\"observacao_geral\":\"As reviews medianas apontam um clássico reconhecido por sua influência e por elementos técnicos marcantes, mas com ressalvas quanto ao ritmo, à exposição excessiva no desfecho e ao impacto reduzido para quem já conhece a história. Este grupo demonstra respeito pela importância histórica do filme sem necessariamente se envolver com ele.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7144,
+    "completion_tokens": 588
+   },
+   "ts": "2027-01-01T09:23:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

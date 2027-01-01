@@ -1,0 +1,131 @@
+{
+ "id": "the-truman-show__medianas__o",
+ "slug": "the-truman-show",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c3abc4e84fb23566f50989d3984a239d38d02431ff01a4208a696335a8a865a7",
+ "entrada_sha256": "56aacd51f82edbc28b6bd7d5a9cee349bf90781f744e4e1e16983aaf9963acc9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "premissa forte, execução aquém",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A ideia central é inventiva e rende discussão, mas a forma como é conduzida na tela não acompanha o potencial do conceito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e repetitivo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme demora a engrenar e se alonga em situações que se repetem, tornando a experiência lenta e, por vezes, entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Jim Carrey",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desempenho do protagonista é elogiado e visto como o principal sustentáculo do filme, mesmo em um registro mais sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mensagem filosófica e sátira social",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a reflexão sobre controle, liberdade e vigilância, além da crítica ao consumo e à indiferença coletiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "final e desfecho do arco",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho divide opiniões: parte considera emocionante e satisfatório, outra acha que encerra cedo demais e não explora o que vem depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "expectativa frustrada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A recepção é marcada pela sensação de que o filme não corresponde ao prestígio que acumula, deixando a impressão de que faltou algo para justificar a fama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a originalidade da premissa e o trabalho do protagonista, mas apontam ritmo lento, repetição e execução que não acompanha o conceito. Este grupo destaca ainda a mensagem filosófica e a sátira social, ao mesmo tempo que expressa expectativa frustrada em relação ao prestígio do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "c3abc4e84fb23566f50989d3984a239d38d02431ff01a4208a696335a8a865a7",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Execução aquém da premissa\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a ideia central é inventiva e rende reflexão, mas a forma como é conduzida na tela não sustenta o mesmo nível de interesse, ficando devendo em relação ao que o conceito prometia.\"},{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme vagaroso, com trechos que se estendem demais e tornam a experiência cansativa em certos momentos.\"},{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho do protagonista é bastante elogiado, destacado como um dos pontos mais fortes e como capaz de carregar boa parte do peso do filme.\"},{\"tema\":\"Mensagem e questões existenciais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas valorizam as reflexões sobre controle, liberdade e o sentido da vida, além da sensação de vigilância constante que a obra provoca em quem assiste.\"},{\"tema\":\"Expectativa frustrada e hype\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas opiniões mencionam que as expectativas criadas não foram correspondidas, já que o filme não parece entregar tudo o que a fama e a reputação sugeriam.\"},{\"tema\":\"Desfecho e desejo de continuidade\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas gostaram do desfecho, mas ficaram com a impressão de que a história termina justamente quando gostariam de ver mais desdobramentos.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a premissa criativa e as boas atuações, mas apontam execução morna, ritmo irregular e expectativas frustradas como principais motivos para a nota intermediária. Este grupo não chega a rejeitar o filme, porém o considera mais interessante de pensar do que de assistir.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5719,
+    "completion_tokens": 585
+   },
+   "ts": "2027-01-01T09:26:19+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "c3abc4e84fb23566f50989d3984a239d38d02431ff01a4208a696335a8a865a7",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"premissa forte, execução aquém\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ideia central é inventiva e rende discussão, mas a forma como é conduzida na tela não acompanha o potencial do conceito.\"},{\"tema\":\"ritmo arrastado e repetitivo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme demora a engrenar e se alonga em situações que se repetem, tornando a experiência lenta e, por vezes, entediante.\"},{\"tema\":\"atuação de Jim Carrey\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho do protagonista é elogiado e visto como o principal sustentáculo do filme, mesmo em um registro mais sério.\"},{\"tema\":\"mensagem filosófica e sátira social\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a reflexão sobre controle, liberdade e vigilância, além da crítica ao consumo e à indiferença coletiva.\"},{\"tema\":\"final e desfecho do arco\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide opiniões: parte considera emocionante e satisfatório, outra acha que encerra cedo demais e não explora o que vem depois.\"},{\"tema\":\"expectativa frustrada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A recepção é marcada pela sensação de que o filme não corresponde ao prestígio que acumula, deixando a impressão de que faltou algo para justificar a fama.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a originalidade da premissa e o trabalho do protagonista, mas apontam ritmo lento, repetição e execução que não acompanha o conceito. Este grupo destaca ainda a mensagem filosófica e a sátira social, ao mesmo tempo que expressa expectativa frustrada em relação ao prestígio do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5846,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:26:23+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

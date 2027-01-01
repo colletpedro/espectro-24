@@ -1,0 +1,116 @@
+{
+ "id": "drive-my-car__medianas__s",
+ "slug": "drive-my-car",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "ac85af2079230d550f8f873b7b88e09ff0085a5463a8fb08e97cfed1dde9f9e6",
+ "entrada_sha256": "a57161090c1563968b086cb37e2bebf3fb8467cd466d0399cbb0d677c4d608ba",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:24+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram as três horas de projeção desnecessárias, com trechos arrastados que tornam a experiência cansativa e dispersam a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram as três horas de projeção desnecessárias, com trechos arrastados que tornam a experiência cansativa e dispersam a atenção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conexão emocional limitada",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata dificuldade em se envolver com a história e os personagens, sentindo frieza ou distanciamento apesar da temática emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam subtramas e excesso de elementos que, na visão delas, diluem o foco e enfraquecem a progressão narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam subtramas e excesso de elementos que, na visão delas, diluem o foco e enfraquecem a progressão narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há elogios à qualidade do elenco, mas também observações de que a entrega teatral dos diálogos soa rígida ou pouco natural para espectadores deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há elogios à qualidade do elenco, mas também observações de que a entrega teatral dos diálogos soa rígida ou pouco natural para parte deste grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e realização técnica",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A beleza visual e o capricho técnico são reconhecidos, ainda que avaliados como insuficientes para sustentar o interesse ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem do luto e da culpa",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme trata perda e culpa com sensibilidade, embora reviews considerem a perspectiva unilateral ou pouco convincente na condução do tema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca que o filme trata perda e culpa com sensibilidade, embora algumas reviews considerem a perspectiva unilateral ou pouco convincente na condução do tema.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem qualidades técnicas e momentos de beleza, mas apontam de forma recorrente a duração prolongada e o ritmo lento como obstáculos ao envolvimento. Este grupo também demonstra reservas quanto ao desenvolvimento dos personagens e à força emocional da narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "ac85af2079230d550f8f873b7b88e09ff0085a5463a8fb08e97cfed1dde9f9e6",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram as três horas de projeção desnecessárias, com trechos arrastados que tornam a experiência cansativa e dispersam a atenção.\"},{\"tema\":\"Conexão emocional limitada\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata dificuldade em se envolver com a história e os personagens, sentindo frieza ou distanciamento apesar da temática emocional.\"},{\"tema\":\"Roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam subtramas e excesso de elementos que, na visão delas, diluem o foco e enfraquecem a progressão narrativa.\"},{\"tema\":\"Atuações e diálogos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios à qualidade do elenco, mas também observações de que a entrega teatral dos diálogos soa rígida ou pouco natural para parte deste grupo.\"},{\"tema\":\"Fotografia e realização técnica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A beleza visual e o capricho técnico são reconhecidos, ainda que avaliados como insuficientes para sustentar o interesse ao longo do filme.\"},{\"tema\":\"Abordagem do luto e da culpa\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o filme trata perda e culpa com sensibilidade, embora algumas reviews considerem a perspectiva unilateral ou pouco convincente na condução do tema.\"}],\"observacao_geral\":\"As reviews medianas reconhecem qualidades técnicas e momentos de beleza, mas apontam de forma recorrente a duração prolongada e o ritmo lento como obstáculos ao envolvimento. Este grupo também demonstra reservas quanto ao desenvolvimento dos personagens e à força emocional da narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7696,
+    "completion_tokens": 554
+   },
+   "ts": "2027-01-01T09:28:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

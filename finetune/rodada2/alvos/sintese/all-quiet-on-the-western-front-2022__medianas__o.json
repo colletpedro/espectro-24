@@ -1,0 +1,116 @@
+{
+ "id": "all-quiet-on-the-western-front-2022__medianas__o",
+ "slug": "all-quiet-on-the-western-front-2022",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "308e5e159c7a91939f922eeb7a6f414170d5df7b5ebccf4f2bf6095bd56ad74c",
+ "entrada_sha256": "2361f570f3945c7780ffdf8c1542427871c5b2200ee81303f3fcefafa5af3fb1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Falta de conexão emocional com os personagens",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam dificuldade em se apegar ao protagonista e ao grupo de soldados, que soam genéricos e pouco memoráveis, o que enfraquece o impacto emocional pretendido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas relatam dificuldade em se apegar ao protagonista e ao grupo de soldados, que soam genéricos e pouco memoráveis, o que enfraquece o impacto emocional pretendido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme lento e prolongado, com sequências que se estendem sem necessidade e momentos em que a atenção se dispersa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme lento e prolongado, com sequências que se estendem sem necessidade e momentos em que a atenção se dispersa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual tecnicamente competentes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a qualidade da imagem, dos enquadramentos amplos e da recriação de época, ainda que essa competência técnica nem sempre gere envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Perda do material original e mensagem esvaziada",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a adaptação corta passagens centrais do livro e dilui o recado antiguerra, resultando em uma obra que parece não acrescentar nada de novo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a adaptação corta passagens centrais do livro e dilui o recado antiguerra, resultando em uma obra que parece não acrescentar nada de novo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência brutal e retrato realista da guerra",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a competência em retratar as trincheiras, o medo e a desumanização dos soldados, embora o efeito pareça insuficiente para sustentar o filme inteiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Banalidade e excesso de espetáculo das cenas de batalha",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas sentem que a sucessão de combates, com mortos, cansa e que a espetacularização ameniza a mensagem, deixando a impressão de uma obra bem executada, mas vazia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas sentem que a sucessão de combates, com muitos mortos, cansa e que a espetacularização ameniza a mensagem, deixando a impressão de uma obra bem executada, mas vazia.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma obra tecnicamente caprichada, com destaque para fotografia, som e recriação da brutalidade das trincheiras, mas apontam pouco envolvimento com os personagens, ritmo arrastado e dificuldade em extrair algo novo ou coerente com o material original. Este grupo não chega a hostilizar o filme, mas o classifica como competente e esquecível, em que o espetáculo não se converte em emoção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "308e5e159c7a91939f922eeb7a6f414170d5df7b5ebccf4f2bf6095bd56ad74c",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Falta de conexão emocional com os personagens\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas relatam dificuldade em se apegar ao protagonista e ao grupo de soldados, que soam genéricos e pouco memoráveis, o que enfraquece o impacto emocional pretendido.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme lento e prolongado, com sequências que se estendem sem necessidade e momentos em que a atenção se dispersa.\"},{\"tema\":\"Fotografia e visual tecnicamente competentes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a qualidade da imagem, dos enquadramentos amplos e da recriação de época, ainda que essa competência técnica nem sempre gere envolvimento.\"},{\"tema\":\"Perda do material original e mensagem esvaziada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a adaptação corta passagens centrais do livro e dilui o recado antiguerra, resultando em uma obra que parece não acrescentar nada de novo.\"},{\"tema\":\"Violência brutal e retrato realista da guerra\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a competência em retratar as trincheiras, o medo e a desumanização dos soldados, embora o efeito pareça insuficiente para sustentar o filme inteiro.\"},{\"tema\":\"Banalidade e excesso de espetáculo das cenas de batalha\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas sentem que a sucessão de combates, com muitos mortos, cansa e que a espetacularização ameniza a mensagem, deixando a impressão de uma obra bem executada, mas vazia.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma obra tecnicamente caprichada, com destaque para fotografia, som e recriação da brutalidade das trincheiras, mas apontam pouco envolvimento com os personagens, ritmo arrastado e dificuldade em extrair algo novo ou coerente com o material original. Este grupo não chega a hostilizar o filme, mas o classifica como competente e esquecível, em que o espetáculo não se converte em emoção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6875,
+    "completion_tokens": 671
+   },
+   "ts": "2027-01-01T09:16:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

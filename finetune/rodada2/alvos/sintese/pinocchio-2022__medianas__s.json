@@ -1,0 +1,116 @@
+{
+ "id": "pinocchio-2022__medianas__s",
+ "slug": "pinocchio-2022",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "e052ca01dc2e460df093e0d0b9e9de1c936613182905872365e1d0e4355b9b49",
+ "entrada_sha256": "18762b072614a5f444e649f5d71dd16a93bb276495fd259b17f4e4e93d7d0735",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:30+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Remakes live-action desnecessários",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews questionam por que refazer um clássico animado que já funcionava, sentindo que a nova versão pouco acrescenta e existe mais por conveniência comercial do que por necessidade artística.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews questionam por que refazer um clássico animado que já funcionava, sentindo que a nova versão pouco acrescenta e existe mais por conveniência comercial do que por necessidade artística.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo divide opiniões sobre o visual: espectadores elogiam o detalhamento dos cenários e das criaturas digitais, enquanto outros acham o resultado artificial, com a marionete soando estranha ou inacabada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo divide opiniões sobre o visual: alguns elogiam o detalhamento dos cenários e das criaturas digitais, enquanto outros acham o resultado artificial, com a marionete soando estranha ou inacabada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de alma e emoção",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como tecnicamente competente, porém frio, apontando que a produção impressiona na imagem mas não consegue transmitir o encanto e a emoção da animação original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem o filme como tecnicamente competente, porém frio, apontando que a produção impressiona na imagem mas não consegue transmitir o encanto e a emoção da animação original.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fidelidade à animação original",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo valorizam a proximidade com o clássico de 1940, considerando a transposição fiel e satisfatória, enquanto outros veem essa mesma fidelidade como falta de ousadia ou de identidade própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo valoriza a proximidade com o clássico de 1940, considerando a transposição fiel e satisfatória, enquanto outros veem essa mesma fidelidade como falta de ousadia ou de identidade própria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Canções e trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas comentam a música de forma ambígua: a trilha clássica agrada e desperta nostalgia, mas as novas canções são vistas como fracas e a mixagem de áudio é criticada por abafar as vozes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas ao excesso de duração e a trechos arrastados, com a sensação de que o filme estica a história original com momentos vazios que tornam a experiência mais lenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente caprichado, mas frequentemente sentido como sem alma e desnecessário enquanto remake, dividindo-se entre quem valoriza a fidelidade ao clássico e quem cobra mais emoção e identidade própria. Este grupo também oscila sobre o CGI, a duração e as canções, sem consenso interno.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "e052ca01dc2e460df093e0d0b9e9de1c936613182905872365e1d0e4355b9b49",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Remakes live-action desnecessários\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews questionam por que refazer um clássico animado que já funcionava, sentindo que a nova versão pouco acrescenta e existe mais por conveniência comercial do que por necessidade artística.\"},{\"tema\":\"Efeitos visuais e CGI\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo divide opiniões sobre o visual: alguns elogiam o detalhamento dos cenários e das criaturas digitais, enquanto outros acham o resultado artificial, com a marionete soando estranha ou inacabada.\"},{\"tema\":\"Falta de alma e emoção\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem o filme como tecnicamente competente, porém frio, apontando que a produção impressiona na imagem mas não consegue transmitir o encanto e a emoção da animação original.\"},{\"tema\":\"Fidelidade à animação original\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza a proximidade com o clássico de 1940, considerando a transposição fiel e satisfatória, enquanto outros veem essa mesma fidelidade como falta de ousadia ou de identidade própria.\"},{\"tema\":\"Canções e trilha sonora\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas comentam a música de forma ambígua: a trilha clássica agrada e desperta nostalgia, mas as novas canções são vistas como fracas e a mixagem de áudio é criticada por abafar as vozes.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas ao excesso de duração e a trechos arrastados, com a sensação de que o filme estica a história original com momentos vazios que tornam a experiência mais lenta.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente caprichado, mas frequentemente sentido como sem alma e desnecessário enquanto remake, dividindo-se entre quem valoriza a fidelidade ao clássico e quem cobra mais emoção e identidade própria. Este grupo também oscila sobre o CGI, a duração e as canções, sem consenso interno.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7493,
+    "completion_tokens": 646
+   },
+   "ts": "2027-01-01T09:29:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

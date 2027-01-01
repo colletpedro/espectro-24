@@ -1,0 +1,116 @@
+{
+ "id": "avengers-endgame__positivas__o",
+ "slug": "avengers-endgame",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d630b4f506744bcd31d7770d8ad6d34d67fcdc0e862ec02f167d98d26f756854",
+ "entrada_sha256": "ad04a13dd92ab88f2e8f1525741b9f70a52c3013fd41eed9fdeca6e7f09dff25",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Impacto emocional e choro",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme provocou choro intenso e emoção difícil de conter, mesmo em revisões posteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme provocou choro intenso e emoção difícil de conter, mesmo em revisões posteriores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Culminância e batalha final",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O confronto coletivo e o clímax são descritos como espetáculo visual arrebatador e o ponto mais alto da experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Encerramento de uma era e nostalgia",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga o longa como um fechamento digno de um ciclo de onze anos, carregado de nostalgia e significado geracional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fan service e experiência coletiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas destacam o filme como evento cultural compartilhado, feito para recompensar quem acompanhou a franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e arcos dos personagens",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações e o desenvolvimento emocional dos heróis são elogiados, com atenção especial ao peso dramático de seus encerramentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o início arrastado, mas sente que as três horas passam rapidamente e valem a pena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o início arrastado, mas sente que as três horas passam rapidamente e valem a pena.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem o filme como um marco emocional e cultural, valorizando o clímax, o encerramento de uma era e a ligação afetiva com os personagens. Este grupo reconhece irregularidades pontuais, mas as considera secundárias diante do impacto sentimental da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d630b4f506744bcd31d7770d8ad6d34d67fcdc0e862ec02f167d98d26f756854",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Impacto emocional e choro\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme provocou choro intenso e emoção difícil de conter, mesmo em revisões posteriores.\"},{\"tema\":\"Culminância e batalha final\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O confronto coletivo e o clímax são descritos como espetáculo visual arrebatador e o ponto mais alto da experiência.\"},{\"tema\":\"Encerramento de uma era e nostalgia\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga o longa como um fechamento digno de um ciclo de onze anos, carregado de nostalgia e significado geracional.\"},{\"tema\":\"Fan service e experiência coletiva\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam o filme como evento cultural compartilhado, feito para recompensar quem acompanhou a franquia.\"},{\"tema\":\"Atuações e arcos dos personagens\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações e o desenvolvimento emocional dos heróis são elogiados, com atenção especial ao peso dramático de seus encerramentos.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o início arrastado, mas sente que as três horas passam rapidamente e valem a pena.\"}],\"observacao_geral\":\"As reviews positivas descrevem o filme como um marco emocional e cultural, valorizando o clímax, o encerramento de uma era e a ligação afetiva com os personagens. Este grupo reconhece irregularidades pontuais, mas as considera secundárias diante do impacto sentimental da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5188,
+    "completion_tokens": 516
+   },
+   "ts": "2027-01-01T09:17:08+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

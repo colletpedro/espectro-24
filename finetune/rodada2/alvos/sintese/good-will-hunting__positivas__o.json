@@ -1,0 +1,131 @@
+{
+ "id": "good-will-hunting__positivas__o",
+ "slug": "good-will-hunting",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "59a10cb8a108aa633bc6bbdcbd500728e30f8ddae57393fee77b9b3d90b58b21",
+ "entrada_sha256": "74f304ef648ab04da8ad41c4c027e58af695e568d3e781f3321a0f7b9acbe707",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações e química do elenco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "Reviews positivas elogiam as performances, sobretudo a dupla de protagonistas, e apontam a química entre os dois como um dos pontos altos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas elogiam as performances, sobretudo a dupla de protagonistas, e apontam a química entre os dois como um dos pontos altos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e construção dos personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "Este grupo valoriza o texto, a forma como cada personagem vai sendo revelado aos poucos e a profundidade psicológica das relações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Carga emocional e catarse",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "As reviews descrevem a experiência como intensa emocionalmente, com relatos de choro e de forte identificação pessoal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Maturidade e atualidade dos temas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "Reviews falam da abordagem de temas como vulnerabilidade masculina e saúde mental como algo à frente do seu tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam da abordagem de temas como vulnerabilidade masculina e saúde mental como algo à frente do seu tempo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e fotografia",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "Reviews mencionam a fotografia como bela e a trilha como marcante, embora uma delas a considere o ponto mais fraco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam a fotografia como bela e a trilha como marcante, embora uma delas a considere o ponto mais fraco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e previsibilidade",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 25,
+    "exemplo_parafraseado": "Críticas positivas notam um ritmo lento e um desenvolvimento previsível, sem que isso comprometa o apreço pelo filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas positivas notam um ritmo lento e um desenvolvimento previsível, sem que isso comprometa o apreço pelo filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam atuações, roteiro e carga emocional como os principais atrativos, com forte identificação pessoal por parte de quem assistiu. Este grupo também aponta alguns reparos pontuais, como lentidão e previsibilidade, mas em tom de apreço pelo conjunto.",
+  "n_validas": 25,
+  "n_analisadas": 25,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "59a10cb8a108aa633bc6bbdcbd500728e30f8ddae57393fee77b9b3d90b58b21",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Atuações e química do elenco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam as performances, sobretudo a dupla de protagonistas, e apontam a química entre os dois como um dos pontos altos.\"},{\"tema\":\"Roteiro e construção dos personagens\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Este grupo valoriza o texto, a forma como cada personagem vai sendo revelado aos poucos e a profundidade psicológica das relações.\"},{\"tema\":\"Carga emocional e catarse\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"As reviews descrevem a experiência como intensa emocionalmente, com relatos de choro e de forte identificação pessoal.\"},{\"tema\":\"Maturidade e atualidade dos temas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Várias reviews falam da abordagem de temas como vulnerabilidade masculina e saúde mental como algo à frente do seu tempo.\"},{\"tema\":\"Trilha sonora e fotografia\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Algumas reviews mencionam a fotografia como bela e a trilha como marcante, embora uma delas a considere o ponto mais fraco.\"},{\"tema\":\"Ritmo e previsibilidade\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Algumas críticas positivas notam um ritmo lento e um desenvolvimento previsível, sem que isso comprometa o apreço pelo filme.\"}],\"observacao_geral\":\"As reviews positivas destacam atuações, roteiro e carga emocional como os principais atrativos, com forte identificação pessoal por parte de quem assistiu. Este grupo também aponta alguns reparos pontuais, como lentidão e previsibilidade, mas em tom de apreço pelo conjunto.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3718,
+    "completion_tokens": 520
+   },
+   "ts": "2027-01-01T09:20:06+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "59a10cb8a108aa633bc6bbdcbd500728e30f8ddae57393fee77b9b3d90b58b21",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações e diálogos marcantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"Espectadores enaltecem a química e a entrega do elenco, com destaque para a dupla central e para a força das falas do terapeuta, consideradas algumas das melhores do filme.\"},{\"tema\":\"Crescimento pessoal e aceitação de si\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"O arco de transformação do protagonista é lido como uma jornada de baixar a guarda, reconhecer o próprio valor e aceitar quem se é, sem precisar virar outra pessoa.\"},{\"tema\":\"Roteiro e escrita\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"O texto é elogiado como bem construído, com camadas que se revelam aos poucos e surpreendem quem esperava apenas a premissa inicial.\"},{\"tema\":\"Carga emocional e catarse\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A experiência é descrita como intensa do ponto de vista afetivo, capaz de provocar lágrimas e um misto de emoção e vazio ao término.\"},{\"tema\":\"Temas psicológicos e vulnerabilidade masculina\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"O filme é valorizado por abordar conflitos internos, medo de mudar, solidão e a dificuldade de homens falarem sobre trauma, com conflitos psicológicos bem conduzidos.\"},{\"tema\":\"Robin Williams em papel dramático\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":25,\"exemplo_parafraseado\":\"A presença do ator é apontada como prova de seu alcance dramático, com atuação lembrada como inesquecível e cheia de falas marcantes.\"}],\"observacao_geral\":\"As reviews positivas destacam a força das atuações, a escrita cuidadosa e a jornada de amadurecimento emocional do protagonista, tratada com sensibilidade. Este grupo também valoriza o tom catártico e a discussão sobre vulnerabilidade e autoconhecimento.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3845,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:20:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

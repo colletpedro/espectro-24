@@ -1,0 +1,116 @@
+{
+ "id": "mad-max-fury-road__negativas__o",
+ "slug": "mad-max-fury-road",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "31e57462f73b2c6afd66417db3bdbb02983d77dea8800f05dbd7b55b6454b58a",
+ "entrada_sha256": "02ff211a63d695334040ba90f074613630e477c572c74812b3fa535c1325685c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:49+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro e história inexistentes",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme não tem trama desenvolvida, passa quase todo o tempo em perseguições e combates sem construir contexto, regras de mundo ou motivação para o que acontece na tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme não tem trama desenvolvida, passa quase todo o tempo em perseguições e combates sem construir contexto, regras de mundo ou motivação para o que acontece na tela.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens rasos e sem carisma",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo afirma que não conseguiu se importar com nenhum personagem, descrevendo o protagonista como apático e os demais como unidimensionais, sem traços que gerem envolvimento emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e repetitivo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas descrevem a experiência como entediante, comparando o filme a uma longa viagem de carro sem distração, com cenas de ação que se tornam monótonas de tanto se repetirem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "excesso de ação em detrimento do resto",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Para este grupo, o filme é praticamente uma sequência ininterrupta de perseguições, explosões e tiroteios, o que, em vez de empolgar, deixa a narrativa esvaziada e cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "efeitos visuais e edição fracos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a qualidade dos efeitos, a montagem das cenas de ação e escolhas visuais exageradas, considerando o resultado artificial e mal executado apesar do orçamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a qualidade dos efeitos, a montagem das cenas de ação e escolhas visuais exageradas, considerando o resultado artificial e mal executado apesar do orçamento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falta de coesão e verossimilhança",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta decisões e situações que parecem contradizer a lógica do próprio universo do filme, tornando difícil entrar na proposta e levar a sério o que é mostrado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste bucket concentram as críticas na ausência de uma história desenvolvida, na falta de envolvimento com os personagens e no ritmo cansativo de ação constante. Mesmo reconhecendo méritos visuais e de produção, este grupo considera que esses elementos não sustentam a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "31e57462f73b2c6afd66417db3bdbb02983d77dea8800f05dbd7b55b6454b58a",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"roteiro e história inexistentes\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme não tem trama desenvolvida, passa quase todo o tempo em perseguições e combates sem construir contexto, regras de mundo ou motivação para o que acontece na tela.\"},{\"tema\":\"personagens rasos e sem carisma\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo afirma que não conseguiu se importar com nenhum personagem, descrevendo o protagonista como apático e os demais como unidimensionais, sem traços que gerem envolvimento emocional.\"},{\"tema\":\"ritmo arrastado e repetitivo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem a experiência como entediante, comparando o filme a uma longa viagem de carro sem distração, com cenas de ação que se tornam monótonas de tanto se repetirem.\"},{\"tema\":\"excesso de ação em detrimento do resto\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Para este grupo, o filme é praticamente uma sequência ininterrupta de perseguições, explosões e tiroteios, o que, em vez de empolgar, deixa a narrativa esvaziada e cansativa.\"},{\"tema\":\"efeitos visuais e edição fracos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews criticam a qualidade dos efeitos, a montagem das cenas de ação e escolhas visuais exageradas, considerando o resultado artificial e mal executado apesar do orçamento.\"},{\"tema\":\"falta de coesão e verossimilhança\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta decisões e situações que parecem contradizer a lógica do próprio universo do filme, tornando difícil entrar na proposta e levar a sério o que é mostrado.\"}],\"observacao_geral\":\"As reviews negativas deste bucket concentram as críticas na ausência de uma história desenvolvida, na falta de envolvimento com os personagens e no ritmo cansativo de ação constante. Mesmo reconhecendo méritos visuais e de produção, este grupo considera que esses elementos não sustentam a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7009,
+    "completion_tokens": 627
+   },
+   "ts": "2027-01-01T09:21:55+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

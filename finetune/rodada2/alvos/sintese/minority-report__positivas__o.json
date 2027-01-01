@@ -1,0 +1,131 @@
+{
+ "id": "minority-report__positivas__o",
+ "slug": "minority-report",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "43f6ea04d7ba360ec7c1f436c174ec4b7fc1037f7ab71d879b25705cfde97ee5",
+ "entrada_sha256": "247cb4953004a19293ce7bf8e55cdcad44fc857a21a25ced57397bb9033e327c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:27+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "conceito e ideias filosóficas",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a premissa sobre livre-arbítrio e determinismo, tratando o filme como um bom ponto de partida para reflexões e debates sobre prever crimes antes que aconteçam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações do elenco",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto destaca o trabalho de Tom Cruise e comenta o desempenho de Colin Farrell, Samantha Morton e Max von Sydow como pontos fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e estética visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia com tons dessaturados, os enquadramentos incomuns e o visual noir sci-fi são exaltados, embora o excesso de brilho e o CGI datado gerem ressalvas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "construção de mundo futurista",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto considera a construção do mundo convincente e coerente, elogiando a forma como a tecnologia e a sociedade futuristas são apresentadas sem soar exageradas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo e suspense",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews afirmam que o filme prende a atenção do começo ao fim, com sequências de ação bem ritmadas e uma tensão constante que faz a longa duração passar rápido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "direção de Spielberg",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto enaltece a direção de Spielberg, citando o domínio da câmera e a capacidade de equilibrar entretenimento de blockbuster com temas complexos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o conceito filosófico, as atuações e a construção de mundo futurista como principais virtudes, com ressalvas pontuais ao CGI datado e a escolhas estéticas. Este grupo trata o filme como um sci-fi instigante e bem dirigido, ainda que reconheça exageros visuais e um roteiro por vezes previsível.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "43f6ea04d7ba360ec7c1f436c174ec4b7fc1037f7ab71d879b25705cfde97ee5",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Conceito e premissa de ficção científica\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a ideia central de prever crimes antes que aconteçam, considerando-a instigante e um ponto de partida forte para debates filosóficos sobre livre-arbítrio e determinismo.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enaltece o desempenho de Tom Cruise e reserva elogios especiais à atuação de Samantha Morton e ao trabalho de Colin Farrell e Max von Sydow no elenco de apoio.\"},{\"tema\":\"Direção e construção de mundo\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas destacam a habilidade de Spielberg em criar um futuro distópico detalhado e imersivo, com world-building eficiente e uma visão tecnológica que envelheceu bem.\"},{\"tema\":\"Fotografia e estética visual\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários recorrentes mencionam o visual estourado e a paleta desaturada como escolhas estilísticas marcantes, que agradam parte do grupo e são vistas como parte do charme do filme.\"},{\"tema\":\"Ritmo e montagem\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme mantém o interesse do início ao fim, com ritmo ágil e boa condução da tensão ao longo da longa duração.\"},{\"tema\":\"Roteiro e reviravoltas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo elogia a estrutura do roteiro, com viradas que prendem a atenção, ainda que alguns considerem certos desenvolvimentos previsíveis ou levemente confusos.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo o conceito instigante, as atuações e a construção de mundo como pontos mais fortes, com eventuais ressalvas à estética e a trechos previsíveis. Este grupo demonstra entusiasmo com a mistura de ficção científica, ação e reflexão filosófica proposta pelo filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7141,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:22:32+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "43f6ea04d7ba360ec7c1f436c174ec4b7fc1037f7ab71d879b25705cfde97ee5",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"conceito e ideias filosóficas\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a premissa sobre livre-arbítrio e determinismo, tratando o filme como um bom ponto de partida para reflexões e debates sobre prever crimes antes que aconteçam.\"},{\"tema\":\"atuações do elenco\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto destaca o trabalho de Tom Cruise e comenta o desempenho de Colin Farrell, Samantha Morton e Max von Sydow como pontos fortes do filme.\"},{\"tema\":\"fotografia e estética visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia com tons dessaturados, os enquadramentos incomuns e o visual noir sci-fi são exaltados, embora o excesso de brilho e o CGI datado gerem ressalvas.\"},{\"tema\":\"construção de mundo futurista\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto considera a construção do mundo convincente e coerente, elogiando a forma como a tecnologia e a sociedade futuristas são apresentadas sem soar exageradas.\"},{\"tema\":\"ritmo e suspense\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews afirmam que o filme prende a atenção do começo ao fim, com sequências de ação bem ritmadas e uma tensão constante que faz a longa duração passar rápido.\"},{\"tema\":\"direção de Spielberg\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto enaltece a direção de Spielberg, citando o domínio da câmera e a capacidade de equilibrar entretenimento de blockbuster com temas complexos.\"}],\"observacao_geral\":\"As reviews positivas destacam o conceito filosófico, as atuações e a construção de mundo futurista como principais virtudes, com ressalvas pontuais ao CGI datado e a escolhas estéticas. Este grupo trata o filme como um sci-fi instigante e bem dirigido, ainda que reconheça exageros visuais e um roteiro por vezes previsível.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7268,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:22:37+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

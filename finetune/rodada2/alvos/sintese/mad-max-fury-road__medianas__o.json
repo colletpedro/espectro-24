@@ -1,0 +1,131 @@
+{
+ "id": "mad-max-fury-road__medianas__o",
+ "slug": "mad-max-fury-road",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f8f988f3f357d52dfb5f1b93cb8c342fe30da4f6a2aefa565bdc1ef175714aba",
+ "entrada_sha256": "18da5cf2d579dc2f91390650d1bceff4d1ba5b251e9cb69aed879c7c4857f4a4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Elenco e personagens pouco envolventes",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo comentam que os personagens soam rasos ou pouco interessantes, com destaque para a percepção de que o protagonista masculino não carrega o filme e para a falta de conexão com o elenco em geral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de ação repetitiva",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram que a sequência contínua de perseguições e combates cansa depois de um tempo, tornando o ritmo monótono e deixando pouco espaço para desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews considera que a sequência contínua de perseguições e combates cansa depois de um tempo, tornando o ritmo monótono e deixando pouco espaço para desenvolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e efeitos práticos impressionantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam os cenários desérticos, o figurino e as acrobacias práticas, descrevendo um mundo visualmente marcante e imersivo mesmo quando o restante não agrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Universo raso e sem contexto",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que o mundo pós-apocalíptico carece de explicação sobre sua origem e funcionamento, pedindo mais construção de mundo e detalhes sobre a sociedade retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo confuso e edição excessiva",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam dificuldade em acompanhar o que acontece, atribuindo isso à montagem acelerada e à enxurrada de informação que não deixa tempo para assimilar as cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam dificuldade em acompanhar o que acontece, atribuindo isso à montagem acelerada e à enxurrada de informação que não deixa tempo para assimilar as cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro simples demais",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews do grupo observam que a história é básica e funciona apenas como desculpa para a ação, faltando profundidade no enredo e nas motivações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a força visual e a qualidade das cenas de ação, mas apontam limitações no desenvolvimento dos personagens, no roteiro e na construção do universo. Este grupo demonstra uma recepção dividida, valorizando o espetáculo técnico sem se envolver plenamente com a narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "f8f988f3f357d52dfb5f1b93cb8c342fe30da4f6a2aefa565bdc1ef175714aba",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"ação e perseguições como espetáculo\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam as sequências de perseguição e as acrobacias como tecnicamente impressionantes e cheias de energia, embora algumas as considerem repetitivas ou cansativas após certo ponto.\"},{\"tema\":\"design visual e construção de mundo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual desértico, os figurinos e os veículos são frequentemente descritos como marcantes e coerentes, ainda que parte do grupo ache o universo exagerado e pouco explorado em profundidade.\"},{\"tema\":\"ritmo acelerado e edição\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O fluxo constante de ação divide opiniões: alguns acham a montagem frenética empolgante, outros relatam dificuldade de acompanhar ou digerir tantas informações ao mesmo tempo.\"},{\"tema\":\"roteiro simples e falta de desenvolvimento\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo considera a história excessivamente simples, com pouco espaço para aprofundar personagens, lore ou temas, tratando a premissa como um mero pretexto para a ação.\"},{\"tema\":\"personagens e atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As opiniões se dividem entre elogios à protagonista feminina e críticas ao protagonista masculino, visto por alguns como apagado, enquanto personagens secundários são lembrados com carinho pela excentricidade.\"},{\"tema\":\"tom exagerado e absurdo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo descreve o filme como caricato e voluntariamente ridículo, ora divertindo-se com o exagero, ora sentindo que ele compromete o envolvimento emocional.\"}],\"observacao_geral\":\"As reviews medianas reconhecem o impacto visual e a competência técnica das sequências de ação, mas apontam limitações no roteiro, no desenvolvimento de personagens e no ritmo excessivo. Este grupo oscila entre o entusiasmo pelo espetáculo e o cansaço diante da intensidade constante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6300,
+    "completion_tokens": 601
+   },
+   "ts": "2027-01-01T09:21:56+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "f8f988f3f357d52dfb5f1b93cb8c342fe30da4f6a2aefa565bdc1ef175714aba",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Elenco e personagens pouco envolventes\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo comentam que os personagens soam rasos ou pouco interessantes, com destaque para a percepção de que o protagonista masculino não carrega o filme e para a falta de conexão com o elenco em geral.\"},{\"tema\":\"Excesso de ação repetitiva\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews considera que a sequência contínua de perseguições e combates cansa depois de um tempo, tornando o ritmo monótono e deixando pouco espaço para desenvolvimento.\"},{\"tema\":\"Visual e efeitos práticos impressionantes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam os cenários desérticos, o figurino e as acrobacias práticas, descrevendo um mundo visualmente marcante e imersivo mesmo quando o restante não agrada.\"},{\"tema\":\"Universo raso e sem contexto\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o mundo pós-apocalíptico carece de explicação sobre sua origem e funcionamento, pedindo mais construção de mundo e detalhes sobre a sociedade retratada.\"},{\"tema\":\"Ritmo confuso e edição excessiva\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam dificuldade em acompanhar o que acontece, atribuindo isso à montagem acelerada e à enxurrada de informação que não deixa tempo para assimilar as cenas.\"},{\"tema\":\"Roteiro simples demais\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews do grupo observam que a história é básica e funciona apenas como desculpa para a ação, faltando profundidade no enredo e nas motivações.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a força visual e a qualidade das cenas de ação, mas apontam limitações no desenvolvimento dos personagens, no roteiro e na construção do universo. Este grupo demonstra uma recepção dividida, valorizando o espetáculo técnico sem se envolver plenamente com a narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6427,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:22:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

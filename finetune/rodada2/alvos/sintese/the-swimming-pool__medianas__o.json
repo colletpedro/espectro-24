@@ -1,0 +1,116 @@
+{
+ "id": "the-swimming-pool__medianas__o",
+ "slug": "the-swimming-pool",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e3b4ca10e163bcdd9704dcadbd91b5c2cd72735dde7d94a5fe2bfcf7b4833a20",
+ "entrada_sha256": "194d06268cae965151ebbcedf41189767eca7f53a38f6d93d8e1e7c06a2075c6",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme excessivamente demorado, com longos trechos em que quase nada acontece, tornando a experiência cansativa apesar dos atrativos visuais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme excessivamente demorado, com longos trechos em que quase nada acontece, tornando a experiência cansativa apesar dos atrativos visuais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens atraentes",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca repetidamente a beleza do elenco e dos personagens, com Alain Delon e Romy Schneider sendo citados como grande atrativo do longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual deslumbrantes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a fotografia, o cenário ensolarado da Riviera Francesa e o estilo visual elegante como os pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Figurino e estética dos anos 60",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O guarda-roupa e o clima visual da época são mencionados como parte do charme, com elogios ao estilo de Jane Birkin e à ambientação sessentista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O guarda-roupa e o clima visual da época são frequentemente mencionados como parte do charme, com elogios ao estilo de Jane Birkin e à ambientação sessentista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Enredo raso e sem substância",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a história carece de profundidade, com dinâmicas entre os personagens pouco desenvolvidas e uma trama que parece vazia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história carece de profundidade, com dinâmicas entre os personagens pouco desenvolvidas e uma trama que parece vazia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final e desfecho decepcionantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a conclusão do filme como insatisfatória ou anticlimática, com espectadores considerando que a reta final não sustenta o que foi construído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo critica a conclusão do filme como insatisfatória ou anticlimática, com alguns considerando que a reta final não sustenta o que foi construído.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a beleza visual, o elenco atraente e a estética sessentista como principais atrativos, mas criticam o ritmo arrastado, a falta de profundidade do enredo e um desfecho pouco satisfatório. Este grupo parece dividido entre o prazer estético que o filme proporciona e a frustração com sua condução narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "e3b4ca10e163bcdd9704dcadbd91b5c2cd72735dde7d94a5fe2bfcf7b4833a20",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme excessivamente demorado, com longos trechos em que quase nada acontece, tornando a experiência cansativa apesar dos atrativos visuais.\"},{\"tema\":\"Elenco e personagens atraentes\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca repetidamente a beleza do elenco e dos personagens, com Alain Delon e Romy Schneider sendo citados como grande atrativo do longa.\"},{\"tema\":\"Fotografia e visual deslumbrantes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a fotografia, o cenário ensolarado da Riviera Francesa e o estilo visual elegante como os pontos mais fortes do filme.\"},{\"tema\":\"Figurino e estética dos anos 60\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O guarda-roupa e o clima visual da época são frequentemente mencionados como parte do charme, com elogios ao estilo de Jane Birkin e à ambientação sessentista.\"},{\"tema\":\"Enredo raso e sem substância\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a história carece de profundidade, com dinâmicas entre os personagens pouco desenvolvidas e uma trama que parece vazia.\"},{\"tema\":\"Final e desfecho decepcionantes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a conclusão do filme como insatisfatória ou anticlimática, com alguns considerando que a reta final não sustenta o que foi construído.\"}],\"observacao_geral\":\"As reviews medianas destacam a beleza visual, o elenco atraente e a estética sessentista como principais atrativos, mas criticam o ritmo arrastado, a falta de profundidade do enredo e um desfecho pouco satisfatório. Este grupo parece dividido entre o prazer estético que o filme proporciona e a frustração com sua condução narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5792,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:26:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "coco-2017__medianas__o",
+ "slug": "coco-2017",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6fdeb46848c4ecfcfa6558e054621391e8b7c56313785b2c1272ab8a2c37dab0",
+ "entrada_sha256": "4be6f1bc568b8f73781d0465368c03df9800f47fb3c0b217eeb9dab5d19c093d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:22+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro previsível e fórmula Pixar",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews apontam que a história segue um caminho fácil de antecipar e se apoia em personagens familiares, obedecendo a um sistema narrativo padronizado do estúdio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "apelo emocional artificial",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "O grupo critica a construção sentimental, vista como calculada para arrancar lágrimas em vez de surgir de forma orgânica da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "visual e animação elogiados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews medianas destacam a riqueza cromática, a direção de arte e a fluidez da animação, com o mundo dos mortos sendo considerado o ponto mais forte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "burocracia e lógica do mundo dos mortos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews estranham a ideia de uma espécie de controle migratório entre os mundos e as incoerências nas regras que regem a existência após a morte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "representação cultural e apropriação",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "O grupo questiona a abordagem de uma tradição mexicana por um estúdio estrangeiro, citando inclusive a tentativa de registro da data comemorativa como marca.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e músicas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews medianas consideram a música agradável, mas parte delas sente que as canções poderiam ser mais marcantes para um filme tão centrado em música.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem o acabamento técnico e a beleza visual do filme, mas apontam um roteiro previsível e um sentimentalismo percebido como fabricado. Este grupo também demonstra reservas quanto à lógica interna do mundo dos mortos e à forma como a tradição cultural é retratada.",
+  "n_validas": 28,
+  "n_analisadas": 28,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6fdeb46848c4ecfcfa6558e054621391e8b7c56313785b2c1272ab8a2c37dab0",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Fórmula previsível da Pixar\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o roteiro fácil de antecipar e apontam que o filme segue um molde já conhecido do estúdio, com personagens familiares e uma construção emocional que soa calculada em vez de surgir da própria história.\"},{\"tema\":\"Sentimentalismo excessivo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Este grupo critica a tentativa deliberada de comover o espectador, dizendo que o filme força momentos de emoção ligados à família e à memória em vez de conquistá-los organicamente.\"},{\"tema\":\"Animação e uso das cores\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Mesmo nas reviews medianas, a parte visual é elogiada: as cores vivas, a direção de arte caprichada e o retrato do mundo dos mortos são vistos como o ponto mais forte da produção.\"},{\"tema\":\"Visão cultural estrangeira\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Algumas reviews questionam a abordagem de uma tradição mexicana feita por estúdio de fora, citando a burocratização do além e a tentativa de registro comercial do nome da festividade como sinais de desconexão cultural.\"},{\"tema\":\"Foco pouco aproveitado na morte\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Há quem lamente que, apesar do cenário de além-túmulo, o tema da finitude e da lembrança seja tratado de forma rasa, com o mundo dos mortos funcionando quase como uma cópia do dos vivos.\"},{\"tema\":\"Trilha sonora e músicas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As opiniões se dividem: parte das reviews elogia as canções e a voz do elenco, enquanto outra parte considera a música aquém do esperado para um filme cujo enredo gira em torno dela.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam a qualidade técnica e visual da animação, mas criticam de forma recorrente o roteiro previsível e a emotividade vista como forçada. Parte delas também questiona como o filme aborda a tradição cultural que serve de pano de fundo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6133,
+    "completion_tokens": 642
+   },
+   "ts": "2027-01-01T09:18:28+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "6fdeb46848c4ecfcfa6558e054621391e8b7c56313785b2c1272ab8a2c37dab0",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"roteiro previsível e fórmula Pixar\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews apontam que a história segue um caminho fácil de antecipar e se apoia em personagens familiares, obedecendo a um sistema narrativo padronizado do estúdio.\"},{\"tema\":\"apelo emocional artificial\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"O grupo critica a construção sentimental, vista como calculada para arrancar lágrimas em vez de surgir de forma orgânica da história.\"},{\"tema\":\"visual e animação elogiados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews medianas destacam a riqueza cromática, a direção de arte e a fluidez da animação, com o mundo dos mortos sendo considerado o ponto mais forte do filme.\"},{\"tema\":\"burocracia e lógica do mundo dos mortos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews estranham a ideia de uma espécie de controle migratório entre os mundos e as incoerências nas regras que regem a existência após a morte.\"},{\"tema\":\"representação cultural e apropriação\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"O grupo questiona a abordagem de uma tradição mexicana por um estúdio estrangeiro, citando inclusive a tentativa de registro da data comemorativa como marca.\"},{\"tema\":\"trilha sonora e músicas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews medianas consideram a música agradável, mas parte delas sente que as canções poderiam ser mais marcantes para um filme tão centrado em música.\"}],\"observacao_geral\":\"As reviews medianas reconhecem o acabamento técnico e a beleza visual do filme, mas apontam um roteiro previsível e um sentimentalismo percebido como fabricado. Este grupo também demonstra reservas quanto à lógica interna do mundo dos mortos e à forma como a tradição cultural é retratada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6260,
+    "completion_tokens": 577
+   },
+   "ts": "2027-01-01T09:18:33+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

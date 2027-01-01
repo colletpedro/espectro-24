@@ -1,0 +1,116 @@
+{
+ "id": "ratatouille__positivas__o",
+ "slug": "ratatouille",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "834b7d1881a9870c3df3192fae0ec1d79eee9f6037d4402eeef239289dbd9b13",
+ "entrada_sha256": "6f6cadbb3e00e2e0d56cc9eb4391a02b35b3fe59905f3d6f99115ce12aa52ecd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Reviews falam do filme como parte da infância, reassistido com carinho e ligado a lembranças de família e da dublagem local.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam do filme como parte da infância, reassistido com carinho e ligado a lembranças de família e da dublagem local.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pixar e comparação com outros filmes do estúdio",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Comentários situam a obra entre as produções da Pixar, ora elogiando sua criatividade, ora considerando-a menos impactante que outros títulos do estúdio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem inspiradora sobre talento e origem",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "Reviews destacam a ideia de que o talento pode surgir de lugares inesperados e que a origem não deve limitar os sonhos de alguém.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade visual e animação",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "A animação e a beleza visual são elogiadas, inclusive por quem assistiu em baixa resolução e ainda assim achou as imagens impressionantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Gastronomia e a comida retratada",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "O apelo do filme para quem gosta de culinária aparece em comentários sobre pratos e receitas que despertam o interesse pela cozinha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de voz e elenco",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 17,
+    "exemplo_parafraseado": "A escalação de voz é elogiada, com destaque para o intérprete principal e sua adequação ao papel.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca a carga nostálgica, a mensagem inspiradora sobre talento e origem, e a qualidade da animação e da gastronomia retratada. Boa parte das avaliações também compara o filme a outras obras da Pixar, com elogios à criatividade do estúdio e à atuação de voz.",
+  "n_validas": 17,
+  "n_analisadas": 17,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "834b7d1881a9870c3df3192fae0ec1d79eee9f6037d4402eeef239289dbd9b13",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Várias reviews falam do filme como parte da infância, reassistido com carinho e ligado a lembranças de família e da dublagem local.\"},{\"tema\":\"Pixar e comparação com outros filmes do estúdio\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Comentários situam a obra entre as produções da Pixar, ora elogiando sua criatividade, ora considerando-a menos impactante que outros títulos do estúdio.\"},{\"tema\":\"Mensagem inspiradora sobre talento e origem\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"Reviews destacam a ideia de que o talento pode surgir de lugares inesperados e que a origem não deve limitar os sonhos de alguém.\"},{\"tema\":\"Qualidade visual e animação\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"A animação e a beleza visual são elogiadas, inclusive por quem assistiu em baixa resolução e ainda assim achou as imagens impressionantes.\"},{\"tema\":\"Gastronomia e a comida retratada\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"O apelo do filme para quem gosta de culinária aparece em comentários sobre pratos e receitas que despertam o interesse pela cozinha.\"},{\"tema\":\"Atuação de voz e elenco\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":17,\"exemplo_parafraseado\":\"A escalação de voz é elogiada, com destaque para o intérprete principal e sua adequação ao papel.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca a carga nostálgica, a mensagem inspiradora sobre talento e origem, e a qualidade da animação e da gastronomia retratada. Boa parte das avaliações também compara o filme a outras obras da Pixar, com elogios à criatividade do estúdio e à atuação de voz.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3565,
+    "completion_tokens": 569
+   },
+   "ts": "2027-01-01T09:23:56+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

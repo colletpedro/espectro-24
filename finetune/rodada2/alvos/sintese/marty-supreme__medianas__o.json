@@ -1,0 +1,131 @@
+{
+ "id": "marty-supreme__medianas__o",
+ "slug": "marty-supreme",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7a2e7bcc53105691ef3b986d2bbb283e62fe6879e3dc6826fa6d1084ac9ddaf3",
+ "entrada_sha256": "6ba07f5a2af19b05e94f404329b4f7b9a8df4aac79c0969c1a60f61f373c62a1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:05+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista irritante e egocêntrico",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o protagonista como narcisista, manipulador e difícil de acompanhar, a ponto de o desconforto com o personagem se tornar o sentimento dominante durante a exibição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme se estende demais e que o ritmo cansa, com trechos que parecem se prolongar além do necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Chalamet",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam o desempenho de Chalamet, reconhecendo seu talento mesmo quando o filme como um todo não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro disperso e sem identidade clara",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é descrito como confuso e errático, misturando elementos sem definir bem o que deseja ser.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O roteiro é descrito como confuso e errático, misturando muitos elementos sem definir bem o que deseja ser.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com Uncut Gems e estilo Safdie",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews traçam paralelos com Uncut Gems e com a filmografia dos Safdie, sugerindo que a fórmula já parece repetida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e escolhas técnicas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia agrada a este grupo, mas a trilha sonora é criticada por soar anacrônica ou intrusiva em relação à época retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente e sustentado pela atuação de Chalamet, mas que incomoda pelo protagonista egocêntrico, pelo roteiro disperso e pela duração excessiva. Este grupo destaca que a experiência funciona como entretenimento passageiro, sem alcançar a profundidade que esperava.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "7a2e7bcc53105691ef3b986d2bbb283e62fe6879e3dc6826fa6d1084ac9ddaf3",
+   "texto": "{\"bucket\":2019,\",12_FILTER\":184612,\"temas\":[{\"tema\":\"protagonista_antipático\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram o protagonista insuportável e narcisista, descrevendo o desconforto de acompanhar alguém tão egocêntrico e manipulador por toda a duração.\"},{\"tema\":\"atuação_de_chalamet\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo elogia o desempenho de Chalamet, notando que ele sustenta o filme e consegue tornar o personagem irritante de forma convincente, embora alguns achem que ele exagera.\"},{\"tema\":\"ritmo_e_duração\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama do ritmo acelerado e caótico e da duração excessiva, dizendo que a história se arrasta e que a montagem frenética cansa.\"},{\"tema\":\"roteiro_desordenado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam um roteiro disperso, que acumula subtramas e personagens sem foco, deixando a narrativa sem identidade clara.\"},{\"tema\":\"comparação_com_uncut_gems\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem o filme como uma versão inferior de Uncut Gems, repetindo a fórmula de protagonista obsessivo em ambientes caóticos.\"},{\"tema\":\"fotografia_e_estilo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo elogia a fotografia e a direção estilosa, ainda que considere que o visual não compensa os problemas de história.\"}],\"observacao_geral\":\"As reviews medianas apontam para um filme tecnicamente competente e bem atuado, mas que divide este grupo pela dificuldade de simpatizar com o protagonista e pela sensação de roteiro disperso e arrastado. Este recorte destaca sobretudo o incômodo com o personagem central e o ritmo excessivo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6028,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:22:10+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "7a2e7bcc53105691ef3b986d2bbb283e62fe6879e3dc6826fa6d1084ac9ddaf3",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Protagonista irritante e egocêntrico\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o protagonista como narcisista, manipulador e difícil de acompanhar, a ponto de o desconforto com o personagem se tornar o sentimento dominante durante a exibição.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme se estende demais e que o ritmo cansa, com trechos que parecem se prolongar além do necessário.\"},{\"tema\":\"Atuação de Chalamet\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam o desempenho de Chalamet, reconhecendo seu talento mesmo quando o filme como um todo não convence.\"},{\"tema\":\"Roteiro disperso e sem identidade clara\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é descrito como confuso e errático, misturando muitos elementos sem definir bem o que deseja ser.\"},{\"tema\":\"Comparação com Uncut Gems e estilo Safdie\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews traçam paralelos com Uncut Gems e com a filmografia dos Safdie, sugerindo que a fórmula já parece repetida.\"},{\"tema\":\"Trilha sonora e escolhas técnicas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia agrada a este grupo, mas a trilha sonora é criticada por soar anacrônica ou intrusiva em relação à época retratada.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente e sustentado pela atuação de Chalamet, mas que incomoda pelo protagonista egocêntrico, pelo roteiro disperso e pela duração excessiva. Este grupo destaca que a experiência funciona como entretenimento passageiro, sem alcançar a profundidade que esperava.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6155,
+    "completion_tokens": 565
+   },
+   "ts": "2027-01-01T09:22:14+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

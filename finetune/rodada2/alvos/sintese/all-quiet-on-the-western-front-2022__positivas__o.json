@@ -1,0 +1,116 @@
+{
+ "id": "all-quiet-on-the-western-front-2022__positivas__o",
+ "slug": "all-quiet-on-the-western-front-2022",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4abd902bfe54053a7404943057399d00fdb1405f91e745262c6084b33ae5b012",
+ "entrada_sha256": "107845a5888cb4b50c617b91736dda0328bad8f108d19cf071443fda60034689",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Retrato brutal e anti-guerra",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo destacam que o filme expõe a guerra como algo cruel e sem glória, reforçando uma mensagem antibélico contundente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a fotografia e a ambientação, descrevendo imagens marcantes que mergulham o espectador na atmosfera do conflito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a fotografia e a ambientação, descrevendo imagens marcantes que mergulham o espectador na atmosfera do conflito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os comentários enaltecem as atuações, em especial o desempenho do protagonista em sua estreia no cinema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desumanização e sofrimento psicológico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo observa como o filme mostra a transformação psicológica dos jovens soldados e a perda gradual de sua humanidade diante da violência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à propaganda e aos altos comandos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam o contraste entre os soldados nas trincheiras e os políticos e generais que decidem a guerra em ambientes confortáveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A banda sonora e o desenho de som são citados como elementos que criam uma atmosfera sombria e tensa ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas descreve o filme como um retrato impactante e tecnicamente cuidadoso da guerra, ressaltando a fotografia, as atuações e a mensagem antibélico, ainda que alguns apontem ritmo lento ou falta de aprofundamento dos personagens.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "4abd902bfe54053a7404943057399d00fdb1405f91e745262c6084b33ae5b012",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Retrato brutal e anti-guerra\",\"mencoes_aproximadas\":26,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo destacam que o filme expõe a guerra como algo cruel e sem glória, reforçando uma mensagem antibélico contundente.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a fotografia e a ambientação, descrevendo imagens marcantes que mergulham o espectador na atmosfera do conflito.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os comentários enaltecem as atuações, em especial o desempenho do protagonista em sua estreia no cinema.\"},{\"tema\":\"Desumanização e sofrimento psicológico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo observa como o filme mostra a transformação psicológica dos jovens soldados e a perda gradual de sua humanidade diante da violência.\"},{\"tema\":\"Crítica à propaganda e aos altos comandos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam o contraste entre os soldados nas trincheiras e os políticos e generais que decidem a guerra em ambientes confortáveis.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A banda sonora e o desenho de som são citados como elementos que criam uma atmosfera sombria e tensa ao longo do filme.\"}],\"observacao_geral\":\"Este grupo de reviews positivas descreve o filme como um retrato impactante e tecnicamente cuidadoso da guerra, ressaltando a fotografia, as atuações e a mensagem antibélico, ainda que alguns apontem ritmo lento ou falta de aprofundamento dos personagens.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7313,
+    "completion_tokens": 529
+   },
+   "ts": "2027-01-01T09:16:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

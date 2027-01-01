@@ -1,0 +1,131 @@
+{
+ "id": "spider-man-no-way-home__medianas__s",
+ "slug": "spider-man-no-way-home",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "8344ef28f553e21287a417c09feac344d7e7cb8de6158d1e5d9202411de0c9dc",
+ "entrada_sha256": "d79a393d8f8ed162e0fe3377ff4e7b0a6523f8b42742a38a4025c17c93690599",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "fan service e nostalgia",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o filme como construído em torno de referências e retornos de personagens antigos, soando como entretenimento vazio apoiado em memória afetiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e coerência",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam falhas de lógica e decisões convenientes dos personagens, com uma trama que se sustenta mal quando examinada de perto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "metade inicial versus segunda metade",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews dizem que a primeira parte parece arrastada e artificial, enquanto a segunda melhora bastante e concentra os momentos mais interessantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desempenho dos intérpretes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a atuação de Willem Dafoe e a química trazida por Tobey Maguire e Andrew Garfield, mas criticam o protagonista por repetir um comportamento infantil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "efeitos visuais e fotografia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews consideram os efeitos digitais fracos e a aparência do filme pouco inspirada, com a sensação de ter sido filmado em espaços limitados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor e diálogos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews reclamam de piadas desajeitadas e falas forçadas, que soam artificiais e quebram o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como um entretenimento apoiado em nostalgia, elogiando os reencontros e algumas atuações, mas apontando roteiro frágil, efeitos fracos e dependência excessiva de referências.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "8344ef28f553e21287a417c09feac344d7e7cb8de6158d1e5d9202411de0c9dc",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Uso excessivo de fan service e nostalgia\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se apoia em referências e no retorno de atores do passado para gerar entusiasmo, sem que a história sustente esse apelo, soando oco.\"},{\"tema\":\"Roteiro incoerente e conveniente\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica decisões de roteiro que dão errado de forma forçada, com furos lógicos e soluções que só existem para levar a cena seguinte adiante.\"},{\"tema\":\"Primeira metade fraca, segunda metade melhor\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que a parte inicial é arrastada e artificial, enquanto a reta final se salva e traz os melhores momentos.\"},{\"tema\":\"Cameos e a dinâmica dos três Homens-Aranha\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O encontro entre os três Homens-Aranha divide opiniões: é divertido e carismático para uns, mas desperdiçado e pouco substancial para outros.\"},{\"tema\":\"Atuação de Willem Dafoe como destaque\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação do vilão é citada como um dos poucos pontos realmente fortes, quase sempre salvando a experiência.\"},{\"tema\":\"Efeitos visuais e estética pobres\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual e o CGI são criticados por parecerem descuidados e pouco convincentes em vários trechos.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme que funciona como entretenimento nostálgico, mas cobra um preço alto em coerência de roteiro e originalidade. Este grupo destaca o apelo dos reencontros e a atuação de Dafoe, ao mesmo tempo que critica o fan service excessivo e a primeira metade arrastada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7009,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:29:46+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "8344ef28f553e21287a417c09feac344d7e7cb8de6158d1e5d9202411de0c9dc",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"fan service e nostalgia\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o filme como construído em torno de referências e retornos de personagens antigos, soando como entretenimento vazio apoiado em memória afetiva.\"},{\"tema\":\"roteiro e coerência\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam falhas de lógica e decisões convenientes dos personagens, com uma trama que se sustenta mal quando examinada de perto.\"},{\"tema\":\"metade inicial versus segunda metade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews dizem que a primeira parte parece arrastada e artificial, enquanto a segunda melhora bastante e concentra os momentos mais interessantes.\"},{\"tema\":\"desempenho dos intérpretes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a atuação de Willem Dafoe e a química trazida por Tobey Maguire e Andrew Garfield, mas criticam o protagonista por repetir um comportamento infantil.\"},{\"tema\":\"efeitos visuais e fotografia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews consideram os efeitos digitais fracos e a aparência do filme pouco inspirada, com a sensação de ter sido filmado em espaços limitados.\"},{\"tema\":\"humor e diálogos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews reclamam de piadas desajeitadas e falas forçadas, que soam artificiais e quebram o envolvimento com a história.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como um entretenimento apoiado em nostalgia, elogiando os reencontros e algumas atuações, mas apontando roteiro frágil, efeitos fracos e dependência excessiva de referências.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7136,
+    "completion_tokens": 538
+   },
+   "ts": "2027-01-01T09:29:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

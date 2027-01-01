@@ -1,0 +1,131 @@
+{
+ "id": "inglourious-basterds__medianas__o",
+ "slug": "inglourious-basterds",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9d09938d889f039d3b6628a0057b582fecfbae2acfbf441612f150aa95457669",
+ "entrada_sha256": "3dfda6377a98aa7eb01eff7bf3e3c7e1da038403cfb58649bcd241cdadc202db",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:43+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Christoph Waltz / personagem Hans Landa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam o vilão caçador de judeus como o grande destaque do filme, elogiando a presença e a atuação de Waltz, que sustentaria sozinha boa parte do interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas apontam o vilão caçador de judeus como o grande destaque do filme, elogiando a presença e a atuação de Waltz, que sustentaria sozinha boa parte do interesse.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ritmo arrastado e diálogos longos",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme se estende em conversas que parecem existir só para ocupar tempo, com o miolo da projeção ficando maçante e o ritmo oscilando bastante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom desigual entre o sério e o cômico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas destacam uma quebra de tom: cenas iniciais de tensão primorosa convivem com um humor pastelão e caricato que soa deslocado para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas destacam uma quebra de tom: cenas iniciais de tensão primorosa convivem com um humor pastelão e caricato que soa deslocado para parte do público.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fantasias de vingança e revisionismo histórico",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews tratam o filme como uma fantasia de vingança que reescreve a história de forma pouco convincente, soando mais como propaganda ufanista do que como cinema histórico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews tratam o filme como uma fantasia de vingança que reescreve a história de forma pouco convincente, soando mais como propaganda ufanista do que como cinema histórico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência estilizada e gratuito",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera a violência exagerada e quase cartunesca, com o choque visual tomando o lugar de uma conclusão consistente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e subtramas subaproveitados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas sentem falta de profundidade nos protagonistas, avaliam que o grupo de soldados tem pouco espaço e que subtramas ficam sem desfecho satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente competente e sustentado pela atuação do vilão, mas criticam o ritmo arrastado, o tom desigual e o revisionismo histórico tratado como fantasia de vingança. Este grupo destaca ainda personagens subaproveitados e uma violência estilizada que enfraquece o conjunto.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "9d09938d889f039d3b6628a0057b582fecfbae2acfbf441612f150aa95457669",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Atuação de Christoph Waltz / personagem Hans Landa\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas apontam o vilão caçador de judeus como o grande destaque do filme, elogiando a presença e a atuação de Waltz, que sustentaria sozinha boa parte do interesse.\"},{\"tema\":\"Ritmo arrastado e diálogos longos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme se estende em conversas que parecem existir só para ocupar tempo, com o miolo da projeção ficando maçante e o ritmo oscilando bastante.\"},{\"tema\":\"Tom desigual entre o sério e o cômico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam uma quebra de tom: cenas iniciais de tensão primorosa convivem com um humor pastelão e caricato que soa deslocado para parte do público.\"},{\"tema\":\"Fantasias de vingança e revisionismo histórico\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews tratam o filme como uma fantasia de vingança que reescreve a história de forma pouco convincente, soando mais como propaganda ufanista do que como cinema histórico.\"},{\"tema\":\"Violência estilizada e gratuito\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera a violência exagerada e quase cartunesca, com o choque visual tomando o lugar de uma conclusão consistente.\"},{\"tema\":\"Personagens e subtramas subaproveitados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas sentem falta de profundidade nos protagonistas, avaliam que o grupo de soldados tem pouco espaço e que subtramas ficam sem desfecho satisfatório.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente e sustentado pela atuação do vilão, mas criticam o ritmo arrastado, o tom desigual e o revisionismo histórico tratado como fantasia de vingança. Este grupo destaca ainda personagens subaproveitados e uma violência estilizada que enfraquece o conjunto.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7858,
+    "completion_tokens": 626
+   },
+   "ts": "2027-01-01T09:20:47+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "9d09938d889f039d3b6628a0057b582fecfbae2acfbf441612f150aa95457669",
+   "texto": "{\"bucket\":20,\"temas\":[{\"tema\":\"Atuação de Christoph Waltz\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogios ao trabalho do ator que interpreta o oficial caçador de judeus, apontado como o grande destaque e responsável por sustentar o interesse do filme.\"},{\"tema\":\"Ritmo arrastado e diálogos longos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas ao fato de o filme se estender em conversas prolongadas que não acrescentam tensão, com o miolo da projeção soando lento e cansativo.\"},{\"tema\":\"Tom de fantasia e violência estilizada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é vista como um exercício de vingança fantasiosa, com violência exagerada e cenas cômicas que soam infantis ou destoam do peso histórico.\"},{\"tema\":\"Personagens e subtramas pouco desenvolvidos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Queixa de que boa parte do elenco, inclusive o grupo de soldados que dá nome ao filme, recebe pouco tempo de tela e carece de profundidade.\"},{\"tema\":\"Desfecho e reviravoltas inverossímeis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Insatisfação com a forma como a trama se resolve, considerada conveniente demais ou incoerente com o comportamento esperado de certos personagens.\"},{\"tema\":\"Comparação desfavorável com outros filmes de Tarantino\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Avaliação de que a obra fica abaixo de outros trabalhos do diretor, sendo descrita como uma versão menos interessante de seus filmes anteriores.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma experiência mista: reconhecem a força das atuações e de cenas isoladas, mas apontam ritmo irregular, diálogos esticados e um desfecho pouco convincente. Este grupo demonstra respeito técnico pela produção, sem que isso se converta em entusiasmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7985,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:20:51+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

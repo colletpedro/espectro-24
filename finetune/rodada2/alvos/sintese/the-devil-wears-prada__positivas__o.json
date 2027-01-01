@@ -1,0 +1,116 @@
+{
+ "id": "the-devil-wears-prada__positivas__o",
+ "slug": "the-devil-wears-prada",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "832094334d45f4d318612ff05c69963466d9ac74fb7eebbb661b89465b870f97",
+ "entrada_sha256": "c09c0b85cda980b3d6f491b9297816b5532978892d825f5fe4d2282e8c393b8a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:07+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Meryl Streep e personagem Miranda",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews elogiam a construção de Miranda Priestly como uma figura de autoridade marcante e fascinante, com uma presença que domina as cenas e mistura rigor e vulnerabilidade de forma cativante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a construção de Miranda Priestly como uma figura de autoridade marcante e fascinante, com uma presença que domina as cenas e mistura rigor e vulnerabilidade de forma cativante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Figurino e universo da moda",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O visual do filme é bastante celebrado, com destaque para as roupas luxuosas e a forma como o figurino funciona como linguagem para expressar hierarquia e pertencimento dentro da indústria da moda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Anne Hathaway e a jornada de Andrea",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O carisma de Anne Hathaway e a transformação da protagonista ao longo da história são apontados como pontos fortes, com o público acompanhando com interesse a adaptação dela a um ambiente exigente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao ambiente de trabalho e à precarização",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "As reviews enxergam no filme uma reflexão sobre exploração, pressão e sacrifícios pessoais em nome da ambição profissional, questionando até que ponto vale a pena se moldar a esse sistema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e entretenimento",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O grupo considera o filme ágil e divertido, elogiando o equilíbrio entre leveza e momentos mais sérios, embora reviews mencionem trechos mais previsíveis ou menos envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo considera o filme ágil e divertido, elogiando o equilíbrio entre leveza e momentos mais sérios, embora algumas reviews mencionem trechos mais previsíveis ou menos envolventes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens coadjuvantes e relações",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Há comentários sobre os personagens ao redor da protagonista, com opiniões divididas sobre o namorado e colegas de trabalho, além de apreço pelas relações que se desenvolvem ao longo da trama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo a atuação de Meryl Streep, o universo visual da moda e a jornada da protagonista, tratando o filme como um clássico divertido e memorável. As críticas ao ambiente de trabalho e à pressão corporativa aparecem como leitura valorizada, sem comprometer o entusiasmo geral deste recorte.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "832094334d45f4d318612ff05c69963466d9ac74fb7eebbb661b89465b870f97",
+   "texto": "{\"bucket\":\". positivas\",\"temas\":[{\"tema\":\"Atuação de Meryl Streep e personagem Miranda\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Diversas reviews elogiam a construção de Miranda Priestly como uma figura de autoridade marcante e fascinante, com uma presença que domina as cenas e mistura rigor e vulnerabilidade de forma cativante.\"},{\"tema\":\"Figurino e universo da moda\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O visual do filme é bastante celebrado, com destaque para as roupas luxuosas e a forma como o figurino funciona como linguagem para expressar hierarquia e pertencimento dentro da indústria da moda.\"},{\"tema\":\"Anne Hathaway e a jornada de Andrea\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O carisma de Anne Hathaway e a transformação da protagonista ao longo da história são apontados como pontos fortes, com o público acompanhando com interesse a adaptação dela a um ambiente exigente.\"},{\"tema\":\"Crítica ao ambiente de trabalho e à precarização\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As reviews enxergam no filme uma reflexão sobre exploração, pressão e sacrifícios pessoais em nome da ambição profissional, questionando até que ponto vale a pena se moldar a esse sistema.\"},{\"tema\":\"Ritmo e entretenimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O grupo considera o filme ágil e divertido, elogiando o equilíbrio entre leveza e momentos mais sérios, embora algumas reviews mencionem trechos mais previsíveis ou menos envolventes.\"},{\"tema\":\"Personagens coadjuvantes e relações\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Há comentários sobre os personagens ao redor da protagonista, com opiniões divididas sobre o namorado e colegas de trabalho, além de apreço pelas relações que se desenvolvem ao longo da trama.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo a atuação de Meryl Streep, o universo visual da moda e a jornada da protagonista, tratando o filme como um clássico divertido e memorável. As críticas ao ambiente de trabalho e à pressão corporativa aparecem como leitura valorizada, sem comprometer o entusiasmo geral deste recorte.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5492,
+    "completion_tokens": 645
+   },
+   "ts": "2027-01-01T09:25:12+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "inglourious-basterds__negativas__o",
+ "slug": "inglourious-basterds",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "60b16cc0faa8e0d00636c651c2d5232b0a29aec7afd916597ef230e4eab8e0bf",
+ "entrada_sha256": "91c7b2f11ce989b37759dddad23bbe2fd71e03d9a4ae435c53ae68aac98a4e5d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende demais, com cenas prolongadas sem necessidade e trechos entediantes que tornam a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se estende demais, com cenas prolongadas sem necessidade e trechos entediantes que tornam a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Brad Pitt",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desempenho de Brad Pitt é criticado, sobretudo pelo sotaque considerado exagerado e artificial, que tira o espectador da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "propaganda e tom fantasioso sobre a guerra",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o tratamento da Segunda Guerra como fantasia estilizada e panfletária, transformando um tema sério em entretenimento raso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "excesso de estilo de Tarantino",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que a assinatura do diretor atrapalha, com maneirismos, humor fora de tom e uma busca constante por cenas icônicas que soa forçada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagem de Hans Landa desperdiçado",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção do personagem é elogiada, mas sua trajetória é vista como mal resolvida, com um desfecho considerado simplório diante do que foi construído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro fraco e histórias subdesenvolvidas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como raso, com tramas abertas e potencial desperdiçado, além de diálogos que soam prolixos em vez de mostrar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro pouco desenvolvido e o excesso de estilo de Tarantino, além de criticarem o sotaque de Brad Pitt e o tratamento fantasioso dado à guerra. Há elogios pontuais à atuação de Christoph Waltz, mas o conjunto é visto como decepcionante por quem esperava algo diferente do hype.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "60b16cc0faa8e0d00636c651c2d5232b0a29aec7afd916597ef230e4eab8e0bf",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"ritmo arrastado e longa duração\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se estende demais, com cenas prolongadas sem necessidade e trechos entediantes que tornam a experiência cansativa.\"},{\"tema\":\"atuação de Brad Pitt\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho de Brad Pitt é criticado, sobretudo pelo sotaque considerado exagerado e artificial, que tira o espectador da história.\"},{\"tema\":\"propaganda e tom fantasioso sobre a guerra\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o tratamento da Segunda Guerra como fantasia estilizada e panfletária, transformando um tema sério em entretenimento raso.\"},{\"tema\":\"excesso de estilo de Tarantino\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que a assinatura do diretor atrapalha, com maneirismos, humor fora de tom e uma busca constante por cenas icônicas que soa forçada.\"},{\"tema\":\"personagem de Hans Landa desperdiçado\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção do personagem é elogiada, mas sua trajetória é vista como mal resolvida, com um desfecho considerado simplório diante do que foi construído.\"},{\"tema\":\"roteiro fraco e histórias subdesenvolvidas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como raso, com tramas abertas e potencial desperdiçado, além de diálogos que soam prolixos em vez de mostrar.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro pouco desenvolvido e o excesso de estilo de Tarantino, além de criticarem o sotaque de Brad Pitt e o tratamento fantasioso dado à guerra. Há elogios pontuais à atuação de Christoph Waltz, mas o conjunto é visto como decepcionante por quem esperava algo diferente do hype.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6616,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:20:47+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

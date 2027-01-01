@@ -1,0 +1,116 @@
+{
+ "id": "arrival-2016__medianas__o",
+ "slug": "arrival-2016",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f6629d6be8aedd5ddb9b3b87c2fba8cbac23140cba42d47b45d2c87d870ecac9",
+ "entrada_sha256": "c1d14c6ab91392d4d9c3ebc1f0ac80a366f1dbe738c692e7a6a1c6100ba9c473",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:57+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que a primeira metade se arrasta e que a história demora a engatar, com espectadores admitindo que quase desistiram antes do interesse despertar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que a primeira metade se arrasta e que a história demora a engatar, com alguns espectadores admitindo que quase desistiram antes do interesse despertar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e execução decepcionante",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera a premissa interessante, mas avalia que o desenvolvimento e a resolução soam confusos, vagos ou pouco convincentes em relação ao potencial inicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, trilha e atmosfera elogiadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas medianas, reviews reconhecem mérito no visual, na trilha sonora e na construção de tensão atmosférica do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo nas críticas medianas, muitas reviews reconhecem mérito no visual, na trilha sonora e na construção de tensão atmosférica do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Propaganda geopolítica americana",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam incômodo com a forma como os Estados Unidos são retratados como os mais racionais e pacíficos, enquanto outras nações aparecem de modo estereotipado e hostil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam incômodo com a forma como os Estados Unidos são retratados como os mais racionais e pacíficos, enquanto outras nações aparecem de modo estereotipado e hostil.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e tom pretensioso",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o filme foi superestimado pela aclamação que recebeu e que a abordagem emocional parece forçada ou mais superficial do que profunda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o filme foi superestimado pela aclamação que recebeu e que a abordagem emocional parece forçada ou mais superficial do que profunda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ideia central sobre linguagem e tempo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Ainda que com ressalvas, reviews destacam como positivo o conceito de comunicação e de uma percepção não linear do tempo ligada ao aprendizado de outro idioma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Ainda que com ressalvas, várias reviews destacam como positivo o conceito de comunicação e de uma percepção não linear do tempo ligada ao aprendizado de outro idioma.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um grupo dividido: reconhecem a força visual, a trilha e a premissa sobre linguagem, mas criticam o ritmo arrastado, a execução confusa do roteiro e o excesso de propaganda geopolítica. Este recorte destaca sobretudo a sensação de potencial desperdiçado diante da aclamação que o filme recebeu.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "f6629d6be8aedd5ddb9b3b87c2fba8cbac23140cba42d47b45d2c87d870ecac9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas reclamam que a primeira metade se arrasta e que a história demora a engatar, com alguns espectadores admitindo que quase desistiram antes do interesse despertar.\"},{\"tema\":\"Roteiro confuso e execução decepcionante\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera a premissa interessante, mas avalia que o desenvolvimento e a resolução soam confusos, vagos ou pouco convincentes em relação ao potencial inicial.\"},{\"tema\":\"Fotografia, trilha e atmosfera elogiadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas medianas, muitas reviews reconhecem mérito no visual, na trilha sonora e na construção de tensão atmosférica do filme.\"},{\"tema\":\"Propaganda geopolítica americana\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam incômodo com a forma como os Estados Unidos são retratados como os mais racionais e pacíficos, enquanto outras nações aparecem de modo estereotipado e hostil.\"},{\"tema\":\"Expectativa frustrada e tom pretensioso\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme foi superestimado pela aclamação que recebeu e que a abordagem emocional parece forçada ou mais superficial do que profunda.\"},{\"tema\":\"Ideia central sobre linguagem e tempo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Ainda que com ressalvas, várias reviews destacam como positivo o conceito de comunicação e de uma percepção não linear do tempo ligada ao aprendizado de outro idioma.\"}],\"observacao_geral\":\"As reviews medianas apontam um grupo dividido: reconhecem a força visual, a trilha e a premissa sobre linguagem, mas criticam o ritmo arrastado, a execução confusa do roteiro e o excesso de propaganda geopolítica. Este recorte destaca sobretudo a sensação de potencial desperdiçado diante da aclamação que o filme recebeu.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7048,
+    "completion_tokens": 614
+   },
+   "ts": "2027-01-01T09:17:03+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "fight-club__negativas__o",
+ "slug": "fight-club",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b050fb2ace2c64535a8b2f4cb249f3d47f5648034cc0ff908bae39daf3e248cf",
+ "entrada_sha256": "c49e07ec56fd3ff1743099cb6ca7ec44bb998fb0cf364c5488d42fd661e965c4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Superestimado e hype excessivo",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Pessoas dizem que a fama do filme é muito maior do que seus méritos e que ele é tratado como obra-prima intocável sem realmente merecer esse status.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem que a fama do filme é muito maior do que seus méritos e que ele é tratado como obra-prima intocável sem realmente merecer esse status.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Relatos de que o filme é arrastado, com um início longo e trechos repetitivos que tornam a experiência cansativa e entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio isolado às atuações e ao visual (Brad Pitt e estética)",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Mesmo detratando o conjunto, reviews reconhecem que Brad Pitt está bonito e tem boa atuação, e que a fotografia e a estética do filme são marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo detratando o conjunto, algumas reviews reconhecem que Brad Pitt está bonito e tem boa atuação, e que a fotografia e a estética do filme são marcantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e anticapitalismo mal desenvolvidos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Críticas de que a proposta de discutir consumismo, alienação e capitalismo é abandonada em favor de um espetáculo de violência, sem argumento sólido ou aprofundamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Masculinidade tóxica e público que se identifica",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Comentários de que o filme parece feito para um público masculino e que seus fãs mais fervorosos são pessoas que veem a obra como lição de vida, o que gera incômodo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens desagradáveis e falta de identificação",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Avaliações de que os personagens são antipáticos e difíceis de acompanhar, e que a experiência emocional fica distante por falta de sensibilidade nas relações retratadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o tédio e o ritmo arrastado, a percepção de que o filme é superestimado e a insatisfação com o desenvolvimento das críticas sociais. Mesmo aqui, algumas pessoas reconhecem méritos isolados no visual e em Brad Pitt, mas consideram a obra aquém da fama.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b050fb2ace2c64535a8b2f4cb249f3d47f5648034cc0ff908bae39daf3e248cf",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Superestimado e hype excessivo\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Várias pessoas dizem que a fama do filme é muito maior do que seus méritos e que ele é tratado como obra-prima intocável sem realmente merecer esse status.\"},{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Relatos de que o filme é arrastado, com um início longo e trechos repetitivos que tornam a experiência cansativa e entediante.\"},{\"tema\":\"Elogio isolado às atuações e ao visual (Brad Pitt e estética)\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Mesmo detratando o conjunto, algumas reviews reconhecem que Brad Pitt está bonito e tem boa atuação, e que a fotografia e a estética do filme são marcantes.\"},{\"tema\":\"Crítica social e anticapitalismo mal desenvolvidos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Críticas de que a proposta de discutir consumismo, alienação e capitalismo é abandonada em favor de um espetáculo de violência, sem argumento sólido ou aprofundamento.\"},{\"tema\":\"Masculinidade tóxica e público que se identifica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Comentários de que o filme parece feito para um público masculino e que seus fãs mais fervorosos são pessoas que veem a obra como lição de vida, o que gera incômodo.\"},{\"tema\":\"Personagens desagradáveis e falta de identificação\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Avaliações de que os personagens são antipáticos e difíceis de acompanhar, e que a experiência emocional fica distante por falta de sensibilidade nas relações retratadas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o tédio e o ritmo arrastado, a percepção de que o filme é superestimado e a insatisfação com o desenvolvimento das críticas sociais. Mesmo aqui, algumas pessoas reconhecem méritos isolados no visual e em Brad Pitt, mas consideram a obra aquém da fama.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6653,
+    "completion_tokens": 612
+   },
+   "ts": "2027-01-01T09:19:39+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

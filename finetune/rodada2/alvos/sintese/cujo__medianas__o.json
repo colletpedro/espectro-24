@@ -1,0 +1,116 @@
+{
+ "id": "cujo__medianas__o",
+ "slug": "cujo",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a85ea0487694d2cf3d296e3d1797faee86cd08d7777c2585496039fe26982fcc",
+ "entrada_sha256": "786320d041f3fe1ba13d36e2f27c8468a74fe8e8144bb4a22b8702a5a5440081",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:30+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e estrutura desigual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a primeira metade demora a engatar, com um drama familiar arrastado que adia a ameaça central, e que o filme só ganha força quando a situação de tensão se instala.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a primeira metade demora a engatar, com um drama familiar arrastado que adia a ameaça central, e que o filme só ganha força quando a situação de tensão se instala.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "o cachorro como figura central",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o cão aparece pouco para um filme que leva seu nome, e ao mesmo tempo elogia as cenas de ataque como intensas e bem executadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "pena do animal e tom melancólico",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews expressam tristeza pelo cachorro antes dócil, lamentando que a doença o transforme em ameaça e que a negligência com a vacinação pudesse ter evitado tudo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews expressam tristeza pelo cachorro antes dócil, lamentando que a doença o transforme em ameaça e que a negligência com a vacinação pudesse ter evitado tudo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "claustrofobia e tensão na situação do carro",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A situação de confinamento é vista como o ponto mais eficaz, criando angústia e sensação de armadilha mesmo com recursos simples de encenação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Dee Wallace e do elenco infantil",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A protagonista é elogiada por transmitir desespero de forma convincente, enquanto a criança divide opiniões entre eficácia e irritação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "comparação com o livro e o final adaptado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews comparam a adaptação ao texto original, notando que o filme simplifica questões internas dos personagens e suaviza o desfecho, o que agrada uns e decepciona outros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas veem o filme como uma adaptação competente, mas arrastada, que demora a chegar ao ponto e se apoia na tensão da situação de confinamento. Este grupo destaca a atuação da protagonista e a força das cenas de ataque, ao mesmo tempo que lamenta o foco no drama familiar e a perda da profundidade do livro.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "a85ea0487694d2cf3d296e3d1797faee86cd08d7777c2585496039fe26982fcc",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"ritmo lento e estrutura desigual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a primeira metade demora a engatar, com um drama familiar arrastado que adia a ameaça central, e que o filme só ganha força quando a situação de tensão se instala.\"},{\"tema\":\"o cachorro como figura central\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o cão aparece pouco para um filme que leva seu nome, e ao mesmo tempo elogia as cenas de ataque como intensas e bem executadas.\"},{\"tema\":\"pena do animal e tom melancólico\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews expressam tristeza pelo cachorro antes dócil, lamentando que a doença o transforme em ameaça e que a negligência com a vacinação pudesse ter evitado tudo.\"},{\"tema\":\"claustrofobia e tensão na situação do carro\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A situação de confinamento é vista como o ponto mais eficaz, criando angústia e sensação de armadilha mesmo com recursos simples de encenação.\"},{\"tema\":\"atuação de Dee Wallace e do elenco infantil\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A protagonista é elogiada por transmitir desespero de forma convincente, enquanto a criança divide opiniões entre eficácia e irritação.\"},{\"tema\":\"comparação com o livro e o final adaptado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews comparam a adaptação ao texto original, notando que o filme simplifica questões internas dos personagens e suaviza o desfecho, o que agrada uns e decepciona outros.\"}],\"observacao_geral\":\"As reviews medianas veem o filme como uma adaptação competente, mas arrastada, que demora a chegar ao ponto e se apoia na tensão da situação de confinamento. Este grupo destaca a atuação da protagonista e a força das cenas de ataque, ao mesmo tempo que lamenta o foco no drama familiar e a perda da profundidade do livro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7852,
+    "completion_tokens": 612
+   },
+   "ts": "2027-01-01T09:18:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

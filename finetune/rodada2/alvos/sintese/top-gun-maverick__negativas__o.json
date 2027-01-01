@@ -1,0 +1,116 @@
+{
+ "id": "top-gun-maverick__negativas__o",
+ "slug": "top-gun-maverick",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "7bf02ec1e1f0c508879d5ca5305d62e5be885dcc7bdfcb70a7663c47e635ef63",
+ "entrada_sha256": "6704272aa52421627e740a367627e9c591eb60d8eaa433b72330d511395aeb1d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Propaganda militar e ufanismo",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como um longo anúncio de recrutamento militar, criticando a exaltação acrítica das forças armadas e o tom patriótico exagerado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o filme como um longo anúncio de recrutamento militar, criticando a exaltação acrítica das forças armadas e o tom patriótico exagerado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e genérico",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro é apontado como formulaico, sem originalidade e fácil de antecipar, com uma trama que não sustenta o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e referências ao original",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o excesso de acenos ao filme original, vistos como recurso preguiçoso que substitui ideias próprias por mera lembrança afetiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações fracas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam de personagens sem profundidade e de atuações consideradas apáticas, com elenco jovem visto como cópia sem carisma dos originais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História de amor dispensável",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O romance é descrito como desnecessário e sem química, ignorado pela própria narrativa e visto como pausa entediante entre as cenas de voo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O romance é descrito como desnecessário e sem química, muitas vezes ignorado pela própria narrativa e visto como pausa entediante entre as cenas de voo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme longo demais e lento, com trechos em que a atenção se dispersa até chegar às sequências aéreas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme longo demais e lento, com trechos em que a atenção se dispersa até chegar às sequências aéreas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a propaganda militar, o roteiro formulaico e a dependência de nostalgia, além de personagens e romance pouco envolventes. Mesmo reconhecendo competência nas cenas de voo, este recorte considera o conjunto previsível e arrastado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "7bf02ec1e1f0c508879d5ca5305d62e5be885dcc7bdfcb70a7663c47e635ef63",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Propaganda militar e ufanismo\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem o filme como um longo anúncio de recrutamento militar, criticando a exaltação acrítica das forças armadas e o tom patriótico exagerado.\"},{\"tema\":\"Roteiro previsível e genérico\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro é apontado como formulaico, sem originalidade e fácil de antecipar, com uma trama que não sustenta o interesse.\"},{\"tema\":\"Nostalgia e referências ao original\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica o excesso de acenos ao filme original, vistos como recurso preguiçoso que substitui ideias próprias por mera lembrança afetiva.\"},{\"tema\":\"Personagens e atuações fracas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam de personagens sem profundidade e de atuações consideradas apáticas, com elenco jovem visto como cópia sem carisma dos originais.\"},{\"tema\":\"História de amor dispensável\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O romance é descrito como desnecessário e sem química, muitas vezes ignorado pela própria narrativa e visto como pausa entediante entre as cenas de voo.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme longo demais e lento, com trechos em que a atenção se dispersa até chegar às sequências aéreas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a propaganda militar, o roteiro formulaico e a dependência de nostalgia, além de personagens e romance pouco envolventes. Mesmo reconhecendo competência nas cenas de voo, este recorte considera o conjunto previsível e arrastado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6356,
+    "completion_tokens": 572
+   },
+   "ts": "2027-01-01T09:26:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

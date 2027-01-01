@@ -1,0 +1,116 @@
+{
+ "id": "sinners-2025__negativas__o",
+ "slug": "sinners-2025",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "3a0e18e531a50f6a21afbb1ece7fc5ee7e1a6a0d11d9faf85c62c0b0f9c58138",
+ "entrada_sha256": "f898239cf5788cc849fb24a417205f5b7c7dfbc2ef703c633ae2e8b3041e6452",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a primeira metade se arrasta em cenas repetitivas de apresentação e que o filme demora demais para engatar, tornando a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a primeira metade se arrasta em cenas repetitivas de apresentação e que o filme demora demais para engatar, tornando a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de explicação sobre os vampiros",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme não explica a origem dos vampiros nem suas motivações, deixando o enredo sem coerência e cheio de pontas soltas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de hype e obra superestimada",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram a recepção calorosa exagerada e dizem não entender por que o filme é tão elogiado ou premiado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de gêneros mal resolvida",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a indecisão entre musical, horror e drama de época, avaliando que o filme não funciona bem em nenhum desses registros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Michael B. Jordan e personagens rasos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram a dupla de irmãos caricata e a atuação exagerada, com personagens bidimensionais que não despertam envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere a dupla de irmãos caricata e a atuação exagerada, com personagens bidimensionais que não despertam envolvimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Metáforas e crítica racial pouco sutis",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que os comentários sociais são apresentados de forma grosseira e óbvia, sem a sutileza que o tema exigiria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que os comentários sociais são apresentados de forma grosseira e óbvia, sem a sutileza que o tema exigiria.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro confuso e a mistura de gêneros que não se sustenta, com vários usuários questionando o hype em torno da obra. Este recorte é composto apenas por notas de 0.5 a 2 estrelas e não representa a recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3a0e18e531a50f6a21afbb1ece7fc5ee7e1a6a0d11d9faf85c62c0b0f9c58138",
+   "texto": "{\"bucket\":[\"negativas\"],\"temas\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a primeira metade se arrasta em cenas repetitivas de apresentação e que o filme demora demais para engatar, tornando a experiência cansativa.\"},{\"tema\":\"Roteiro confuso e falta de explicação sobre os vampiros\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme não explica a origem dos vampiros nem suas motivações, deixando o enredo sem coerência e cheio de pontas soltas.\"},{\"tema\":\"Excesso de hype e obra superestimada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram a recepção calorosa exagerada e dizem não entender por que o filme é tão elogiado ou premiado.\"},{\"tema\":\"Mistura de gêneros mal resolvida\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a indecisão entre musical, horror e drama de época, avaliando que o filme não funciona bem em nenhum desses registros.\"},{\"tema\":\"Atuação de Michael B. Jordan e personagens rasos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere a dupla de irmãos caricata e a atuação exagerada, com personagens bidimensionais que não despertam envolvimento.\"},{\"tema\":\"Metáforas e crítica racial pouco sutis\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que os comentários sociais são apresentados de forma grosseira e óbvia, sem a sutileza que o tema exigiria.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, o roteiro confuso e a mistura de gêneros que não se sustenta, com vários usuários questionando o hype em torno da obra. Este recorte é composto apenas por notas de 0.5 a 2 estrelas e não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7132,
+    "completion_tokens": 596
+   },
+   "ts": "2027-01-01T09:15:57+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

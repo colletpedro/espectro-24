@@ -1,0 +1,116 @@
+{
+ "id": "psycho__positivas__o",
+ "slug": "psycho",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cdddfef51a607bf3b7073fda907df5dfd6034bcd1b078dd9824e76974a3609fe",
+ "entrada_sha256": "677eae51e80619fe114b6bc65c3fd1b4c199e761cf95a5b319d6bd91c11cd34d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Anthony Perkins",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a performance de Anthony Perkins como algo muito à frente do elenco e da época, destacando expressões sutis e uma presença moderna que torna o personagem ao mesmo tempo simpático e inquietante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a performance de Anthony Perkins como algo muito à frente do elenco e da época, destacando expressões sutis e uma presença moderna que torna o personagem ao mesmo tempo simpático e inquietante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e construção de suspense de Hitchcock",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo enaltece a habilidade de Hitchcock em criar tensão a partir do silêncio e dos detalhes, com uma direção considerada impecável e um domínio de ritmo que prende o espectador do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e desenho de som",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e o som são citados como elementos que intensificam momentos-chave, com destaque para o tema original e para o impacto físico que o áudio provoca em cenas de tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trabalho de câmera",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam enquadramentos e movimentos de câmera que parecem impossíveis para a época, além de uma iluminação e composição em preto e branco muito elogiadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam enquadramentos e movimentos de câmera que parecem impossíveis para a época, além de uma iluminação e composição em preto e branco muito elogiadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Filme clássico e influente",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a obra como um marco que se mantém eficaz décadas depois, ressaltando sua influência sobre o cinema moderno e o quanto ela permanece enraizada no imaginário audiovisual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem Norman Bates e carisma",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O personagem é descrito como magnético e atraente para o público, com reviews admitindo torcer por ele mesmo diante de suas ações perturbadoras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O personagem é descrito como magnético e atraente para o público, com várias reviews admitindo torcer por ele mesmo diante de suas ações perturbadoras.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a atuação de Anthony Perkins, a direção de Hitchcock e os aspectos técnicos como som e fotografia, além de reconhecerem o filme como um clássico influente. Este grupo demonstra forte apreço pela obra, ainda que alguns apontem ressalvas pontuais sobre o ritmo ou a explicação final.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "cdddfef51a607bf3b7073fda907df5dfd6034bcd1b078dd9824e76974a3609fe",
+   "texto": "{\"bucket\":\":positivas\",\"temas\":[{\"tema\":\"Atuação de Anthony Perkins\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a performance de Anthony Perkins como algo muito à frente do elenco e da época, destacando expressões sutis e uma presença moderna que torna o personagem ao mesmo tempo simpático e inquietante.\"},{\"tema\":\"Direção e construção de suspense de Hitchcock\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enaltece a habilidade de Hitchcock em criar tensão a partir do silêncio e dos detalhes, com uma direção considerada impecável e um domínio de ritmo que prende o espectador do início ao fim.\"},{\"tema\":\"Trilha sonora e desenho de som\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o som são citados como elementos que intensificam momentos-chave, com destaque para o tema original e para o impacto físico que o áudio provoca em cenas de tensão.\"},{\"tema\":\"Fotografia e trabalho de câmera\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam enquadramentos e movimentos de câmera que parecem impossíveis para a época, além de uma iluminação e composição em preto e branco muito elogiadas.\"},{\"tema\":\"Filme clássico e influente\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a obra como um marco que se mantém eficaz décadas depois, ressaltando sua influência sobre o cinema moderno e o quanto ela permanece enraizada no imaginário audiovisual.\"},{\"tema\":\"Personagem Norman Bates e carisma\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O personagem é descrito como magnético e atraente para o público, com várias reviews admitindo torcer por ele mesmo diante de suas ações perturbadoras.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação de Anthony Perkins, a direção de Hitchcock e os aspectos técnicos como som e fotografia, além de reconhecerem o filme como um clássico influente. Este grupo demonstra forte apreço pela obra, ainda que alguns apontem ressalvas pontuais sobre o ritmo ou a explicação final.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5508,
+    "completion_tokens": 622
+   },
+   "ts": "2027-01-01T09:23:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

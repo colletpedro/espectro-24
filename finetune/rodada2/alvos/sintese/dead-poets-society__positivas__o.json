@@ -1,0 +1,116 @@
+{
+ "id": "dead-poets-society__positivas__o",
+ "slug": "dead-poets-society",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "05ee055b87e45eb1c36393c6ec8cb222728b4a902a6d660c684a0c7cb68abe43",
+ "entrada_sha256": "fd8073daa0977ff6247434994bbc3e76e58491f86030c84b5598890518456693",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/dead-poets-society__positivas.json",
+ "origem_sha256": "ab88b9f15426c1dfdc6a62fcc63f86e6c300277bc63f939bbdd87ad38b8a08e2",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Impacto emocional duradouro e inspirador",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews positivas destacam como o filme permanece na mente por dias, despertando reflexões e vontade de viver de forma mais autêntica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam como o filme permanece na mente por dias, despertando reflexões e vontade de viver de forma mais autêntica.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robin Williams",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A performance do ator é apontada como um dos pontos mais fortes, equilibrando humor, delicadeza e melancolia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ode à literatura e à arte",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As reviews elogiam a forma como o filme exalta a poesia e a arte como meios de transformar a percepção do mundo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à autoridade e ao conservadorismo",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A tensão entre liberdade individual e instituições rígidas é vista como o eixo central da narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ode à literatura e à arte",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A poesia como instrumento de descoberta existencial é mencionada com entusiasmo por comentários.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A poesia como instrumento de descoberta existencial é mencionada com entusiasmo por vários comentários.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cerveja e amizade",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O vínculo de amizade entre os personagens é celebrado como um dos pontos mais calorosos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o impacto emocional, a atuação de Robin Williams e a mensagem sobre arte, liberdade e individualidade. Este grupo enxerga o filme como inspirador e marcante, ainda que alguns apontem ressalvas pontuais.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "05ee055b87e45eb1c36393c6ec8cb222728b4a902a6d660c684a0c7cb68abe43",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":\">=4.5\",\"temas\":[{\"tema\":\"Impacto emocional duradouro e inspirador\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam como o filme permanece na mente por dias, despertando reflexões e vontade de viver de forma mais autêntica.\"},{\"tema\":\"Atuação de Robin Williams\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A performance do ator é apontada como um dos pontos mais fortes, equilibrando humor, delicadeza e melancolia.\"},{\"tema\":\"Ode à literatura e à arte\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o filme exalta a poesia e a arte como meios de transformar a percepção do mundo.\"},{\"tema\":\"Crítica à autoridade e ao conservadorismo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A tensão entre liberdade individual e instituições rígidas é vista como o eixo central da narrativa.\"},{\"tema\":\"Ode à literatura e à arte\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A poesia como instrumento de descoberta existencial é mencionada com entusiasmo por vários comentários.\"},{\"tema\":\"Cerveja e amizade\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O vínculo de amizade entre os personagens é celebrado como um dos pontos mais calorosos do filme.\"},{\"tema\":\"Comparação com o livro\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o filme inspira a leitura da obra original, mesmo para quem já conhece a história.\"},{\"tema\":\"Som e fotografia\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A trilha sonora e a fotografia recebem elogios pontuais por reforçarem o clima do filme.\"}],\"observacao_geral\":\"As reviews positivas destacam o impacto emocional, a atuação de Robin Williams e a mensagem sobre arte, liberdade e individualidade. Este grupo enxerga o filme como inspirador e marcante, ainda que alguns apontem ressalvas pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5326,
+    "completion_tokens": 632
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

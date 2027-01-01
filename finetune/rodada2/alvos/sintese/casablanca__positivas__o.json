@@ -1,0 +1,131 @@
+{
+ "id": "casablanca__positivas__o",
+ "slug": "casablanca",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "955fe58edcdec215bbc2d76e2f144b3b3312ea3f458d14fc7068fd24149187b4",
+ "entrada_sha256": "da6e1c2967ace6a2d4bf1a985be4a39ffc4909ec0f8a84411e8b990363f8ed41",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e iluminação",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores elogiam o jogo de luz e sombra, os enquadramentos criativos e o modo como a iluminação suave realça a presença da protagonista, criando uma atmosfera envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e presença de Bogart e Bergman",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários destacam o carisma magnético do protagonista masculino e a atuação sutil e expressiva da protagonista feminina, que se sobressai pela serenidade em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e a música como fio condutor",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é apontada como elemento central, seja pelo tema romântico que atravessa o filme, seja pelo uso de canções que ambientam o conflito e reforçam o clima emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o começo arrastado ou morno, mas avalia que o filme ganha força e coesão ao longo da projeção, com uma reta final mais envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o começo arrastado ou morno, mas avalia que o filme ganha força e coesão ao longo da projeção, com uma reta final mais envolvente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Contexto histórico da Segunda Guerra",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores valorizam o retrato do período em que o filme foi produzido e a forma como ele reflete o clima político e a resistência da época, o que dá peso à história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro, diálogos e frases marcantes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é elogiado pela construção precisa, pelas falas memoráveis e pela capacidade de misturar romance, tensão e humor em uma mesma cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a fotografia, a trilha sonora, o carisma das atuações e a força do contexto histórico como pontos altos, ainda que parte deste grupo aponte um ritmo inicial mais lento. O conjunto valoriza o filme como um clássico marcante e emocionalmente envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "955fe58edcdec215bbc2d76e2f144b3b3312ea3f458d14fc7068fd24149187b4",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e iluminação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam o jogo de luz e sombra, os enquadramentos criativos e o modo como a iluminação suave realça a presença da protagonista e reforça o clima emocional das cenas.\"},{\"tema\":\"Atuações e presença de elenco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca o carisma magnético do protagonista masculino e a atuação sutil e expressiva da atriz principal, com elogios também ao trio central.\"},{\"tema\":\"História de amor e sacrifício\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas valorizam o romance intenso e a escolha final do protagonista, vista como um gesto de amor que coloca a felicidade do outro acima da própria.\"},{\"tema\":\"Contexto histórico da Segunda Guerra\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo ressalta como o filme retrata o clima da guerra e o controle nazista, considerando que o conhecimento do contexto histórico torna a experiência mais significativa.\"},{\"tema\":\"Trilha sonora e música\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é muito elogiada, tanto o tema romântico recorrente quanto o uso simbólico das canções para expressar sentimento e resistência.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews acha o início lento ou arrastado, mas considera que o filme engrena na reta final e entrega um desfecho satisfatório e bem amarrado.\"}],\"observacao_geral\":\"As reviews positivas destacam a fotografia, as atuações e a força emocional do romance, além do peso do contexto histórico; várias ressalvam um começo mais lento, mas consideram que o conjunto compensa e confirmam o status de clássico.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7671,
+    "completion_tokens": 564
+   },
+   "ts": "2027-01-01T09:17:52+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "955fe58edcdec215bbc2d76e2f144b3b3312ea3f458d14fc7068fd24149187b4",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e iluminação\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores elogiam o jogo de luz e sombra, os enquadramentos criativos e o modo como a iluminação suave realça a presença da protagonista, criando uma atmosfera envolvente.\"},{\"tema\":\"Atuações e presença de Bogart e Bergman\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam o carisma magnético do protagonista masculino e a atuação sutil e expressiva da protagonista feminina, que se sobressai pela serenidade em cena.\"},{\"tema\":\"Trilha sonora e a música como fio condutor\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é apontada como elemento central, seja pelo tema romântico que atravessa o filme, seja pelo uso de canções que ambientam o conflito e reforçam o clima emocional.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o começo arrastado ou morno, mas avalia que o filme ganha força e coesão ao longo da projeção, com uma reta final mais envolvente.\"},{\"tema\":\"Contexto histórico da Segunda Guerra\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores valorizam o retrato do período em que o filme foi produzido e a forma como ele reflete o clima político e a resistência da época, o que dá peso à história.\"},{\"tema\":\"Roteiro, diálogos e frases marcantes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é elogiado pela construção precisa, pelas falas memoráveis e pela capacidade de misturar romance, tensão e humor em uma mesma cena.\"}],\"observacao_geral\":\"As reviews positivas destacam a fotografia, a trilha sonora, o carisma das atuações e a força do contexto histórico como pontos altos, ainda que parte deste grupo aponte um ritmo inicial mais lento. O conjunto valoriza o filme como um clássico marcante e emocionalmente envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7798,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:17:56+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

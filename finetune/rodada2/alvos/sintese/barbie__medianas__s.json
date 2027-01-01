@@ -1,0 +1,131 @@
+{
+ "id": "barbie__medianas__s",
+ "slug": "barbie",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "686652643d06d3492f59e04379ea29f1ee77f713ae9c7b8b597e7d741997938c",
+ "entrada_sha256": "a962fcdc2dd98e762daf9b3e64847e74a699e2e7aa95aca28c236578959d0226",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:41+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "mensagem feminista superficial ou contraditória",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que o discurso feminista e a crítica social soam rasos, didáticos ou até contraditórios com a própria natureza comercial da marca, e que o filme ora suaviza, ora exagera o tom sem encontrar equilíbrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que o discurso feminista e a crítica social soam rasos, didáticos ou até contraditórios com a própria natureza comercial da marca, e que o filme ora suaviza, ora exagera o tom sem encontrar equilíbrio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro didático e temas expostos em diálogo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam o hábito de explicar as ideias por meio de falas diretas em vez de encená-las, o que tornaria a mensagem óbvia e os personagens pouco convincentes em suas motivações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique o hábito de explicar as ideias por meio de falas diretas em vez de encená-las, o que tornaria a mensagem óbvia e os personagens pouco convincentes em suas motivações.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "design de produção e figurino elogiados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual é bastante destacado, com elogios aos cenários que recriam o universo de brinquedo, aos figurinos e ao capricho geral da produção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom inconsistente entre comédia e drama",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam que o filme oscila entre a paródia divertida e um discurso sério, e essa mistura nem sempre funciona bem, deixando o conjunto irregular.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações de Margot Robbie e Ryan Gosling",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As performances dos dois protagonistas são bastante lembradas, com destaque para o humor e o carisma de Gosling e para a presença de Robbie, mesmo quando o restante não agrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e excesso de duração",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam que o filme cansa depois de certo ponto, com trechos mornos e uma sensação de que a história se prolonga mais do que precisava.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas relatam que o filme cansa depois de certo ponto, com trechos mornos e uma sensação de que a história se prolonga mais do que precisava.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme que diverte e tem méritos visuais e de elenco, mas que costuma ser visto como raso ou didático na mensagem que tenta transmitir. Este grupo destaca principalmente a tensão entre a sátira e o discurso sério, nem sempre resolvida de forma convincente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "686652643d06d3492f59e04379ea29f1ee77f713ae9c7b8b597e7d741997938c",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"mensagem feminista superficial ou simplista\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que a crítica social e o discurso feminista ficam no nível da superfície, soando como lição introdutória ou etiqueta de marketing em vez de algo aprofundado.\"},{\"tema\":\"roteiro didático e expositivo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme explica suas ideias falando diretamente com o público, com personagens discursando e piadas descritas em vez de encenadas, o que soa artificial.\"},{\"tema\":\"design de produção e figurino elogiados\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam com frequência os cenários nostálgicos que imitam brinquedos reais e o trabalho de figurino, vistos como o ponto mais forte e prazeroso da produção.\"},{\"tema\":\"oscilação de tom entre comédia e seriedade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas apontam que o filme não equilibra bem o humor absurdo com o tom sério, alternando de forma brusca e deixando a experiência inconsistente.\"},{\"tema\":\"atuação de Ryan Gosling como destaque\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo elogia a performance cômica e exagerada de Gosling como o elemento mais memorável e divertido, às vezes ofuscando o resto do elenco.\"},{\"tema\":\"expectativa frustrada e tom inconsistente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews contam que esperavam algo diferente do que encontraram, seja pela campanha de divulgação ou pela proposta, e saíram com a sensação de que o resultado não correspondeu ao que prometia.\"}],\"observacao_geral\":\"As reviews medianas deste grupo reconhecem a força visual e o humor ocasional, mas criticam de forma recorrente a mensagem tratada de modo superficial e o roteiro excessivamente explicativo. Este grupo destaca ainda a oscilação de tom e a distância entre a expectativa criada e o que o filme efetivamente entrega.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9949,
+    "completion_tokens": 617
+   },
+   "ts": "2027-01-01T09:27:45+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "686652643d06d3492f59e04379ea29f1ee77f713ae9c7b8b597e7d741997938c",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"mensagem feminista superficial ou contraditória\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que o discurso feminista e a crítica social soam rasos, didáticos ou até contraditórios com a própria natureza comercial da marca, e que o filme ora suaviza, ora exagera o tom sem encontrar equilíbrio.\"},{\"tema\":\"roteiro didático e temas expostos em diálogo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique o hábito de explicar as ideias por meio de falas diretas em vez de encená-las, o que tornaria a mensagem óbvia e os personagens pouco convincentes em suas motivações.\"},{\"tema\":\"design de produção e figurino elogiados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual é bastante destacado, com elogios aos cenários que recriam o universo de brinquedo, aos figurinos e ao capricho geral da produção.\"},{\"tema\":\"tom inconsistente entre comédia e drama\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam que o filme oscila entre a paródia divertida e um discurso sério, e essa mistura nem sempre funciona bem, deixando o conjunto irregular.\"},{\"tema\":\"atuações de Margot Robbie e Ryan Gosling\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As performances dos dois protagonistas são bastante lembradas, com destaque para o humor e o carisma de Gosling e para a presença de Robbie, mesmo quando o restante não agrada.\"},{\"tema\":\"ritmo arrastado e excesso de duração\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas relatam que o filme cansa depois de certo ponto, com trechos mornos e uma sensação de que a história se prolonga mais do que precisava.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme que diverte e tem méritos visuais e de elenco, mas que costuma ser visto como raso ou didático na mensagem que tenta transmitir. Este grupo destaca principalmente a tensão entre a sátira e o discurso sério, nem sempre resolvida de forma convincente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10076,
+    "completion_tokens": 619
+   },
+   "ts": "2027-01-01T09:27:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

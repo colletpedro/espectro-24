@@ -1,0 +1,116 @@
+{
+ "id": "gravity-2013__positivas__o",
+ "slug": "gravity-2013",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1dd5a498d358ce99f171b788007063036b4cdaa42b591081ac83818e2bba025b",
+ "entrada_sha256": "21783384339275e66bb99ebf56ff043b3ad17aefe387dff3947083c8da6e4fd7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e efeitos visuais impressionantes",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews elogiam a qualidade da fotografia e dos efeitos visuais, descrevendo imagens de tirar o fôlego e uma sensação de realismo que faz parecer que o filme foi rodado no espaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a qualidade da fotografia e dos efeitos visuais, descrevendo imagens de tirar o fôlego e uma sensação de realismo que faz parecer que o filme foi rodado no espaço.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e planos-sequência de Cuarón",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O trabalho de direção é muito celebrado, especialmente os longos planos-sequência e a fluidez da câmera em ambientes sem gravidade, vistos como tecnicamente admiráveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e imersão sensorial",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Este grupo relata forte tensão durante a projeção, com pessoas dizendo que prenderam a respiração ou sentiram ansiedade diante da sensação de perigo constante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo relata forte tensão durante a projeção, com várias pessoas dizendo que prenderam a respiração ou sentiram ansiedade diante da sensação de perigo constante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Sandra Bullock",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A performance da protagonista é bastante elogiada pela carga emocional e pela capacidade de sustentar o filme praticamente sozinha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desenho de som e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O uso do som e da música é destacado por reforçar a imersão, inclusive pelo contraste entre silêncio e ruído em momentos de tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro simples e previsível",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews consideram a história básica ou previsível, com diálogos por vezes piegas, embora a execução técnica compense essas limitações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews considera a história básica ou previsível, com diálogos por vezes piegas, embora a execução técnica compense essas limitações.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a realização técnica do filme, com fotografia, efeitos visuais, som e direção descritos como impressionantes, além da tensão e imersão proporcionadas. Este grupo também aponta limitações no roteiro, considerado simples, mas em geral vê a execução como suficiente para tornar a experiência marcante.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "1dd5a498d358ce99f171b788007063036b4cdaa42b591081ac83818e2bba025b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e efeitos visuais impressionantes\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Diversas reviews elogiam a qualidade da fotografia e dos efeitos visuais, descrevendo imagens de tirar o fôlego e uma sensação de realismo que faz parecer que o filme foi rodado no espaço.\"},{\"tema\":\"Direção e planos-sequência de Cuarón\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O trabalho de direção é muito celebrado, especialmente os longos planos-sequência e a fluidez da câmera em ambientes sem gravidade, vistos como tecnicamente admiráveis.\"},{\"tema\":\"Tensão e imersão sensorial\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Este grupo relata forte tensão durante a projeção, com várias pessoas dizendo que prenderam a respiração ou sentiram ansiedade diante da sensação de perigo constante.\"},{\"tema\":\"Atuação de Sandra Bullock\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A performance da protagonista é bastante elogiada pela carga emocional e pela capacidade de sustentar o filme praticamente sozinha.\"},{\"tema\":\"Desenho de som e trilha sonora\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O uso do som e da música é destacado por reforçar a imersão, inclusive pelo contraste entre silêncio e ruído em momentos de tensão.\"},{\"tema\":\"Roteiro simples e previsível\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Parte das reviews considera a história básica ou previsível, com diálogos por vezes piegas, embora a execução técnica compense essas limitações.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a realização técnica do filme, com fotografia, efeitos visuais, som e direção descritos como impressionantes, além da tensão e imersão proporcionadas. Este grupo também aponta limitações no roteiro, considerado simples, mas em geral vê a execução como suficiente para tornar a experiência marcante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7214,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:20:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "perfect-days-2023__positivas__o",
+ "slug": "perfect-days-2023",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "8dd4d9581f10e1b479500005b2b6df1ca505bd261d55c1193e17181cd59af08a",
+ "entrada_sha256": "14ff99698a9df4c187935d91a07fc5ad749b995902ef59bb3213d485a0e9ad94",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Beleza e felicidade na rotina e nas pequenas coisas",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam como o filme encontra poesia na repetição e nos detalhes minúsculos do dia a dia, mostrando que uma vida comum pode ser significativa sem grandes acontecimentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam como o filme encontra poesia na repetição e nos detalhes minúsculos do dia a dia, mostrando que uma vida comum pode ser significativa sem grandes acontecimentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e contemplativo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia a cadência pausada, descrevendo a experiência como meditativa e imersiva, ainda que pessoas admitam certo incômodo inicial com a lentidão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo elogia a cadência pausada, descrevendo a experiência como meditativa e imersiva, ainda que algumas pessoas admitam certo incômodo inicial com a lentidão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e estética visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas enaltecem a paleta de cores, os enquadramentos e a forma como a luz é capturada, fazendo cada cena parecer um quadro delicado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Kōji Yakusho",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho do protagonista é muito elogiado por comunicar emoções profundas quase sem diálogo, com expressões e gestos que carregam a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e músicas em fita cassete",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A seleção musical é citada como um dos pontos altos, funcionando como extensão da personalidade do personagem e reforçando o clima da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Solidão, melancolia e coexistência de emoções",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme não idealiza a vida do protagonista, reconhecendo momentos de tristeza e solidão que convivem com a alegria de forma equilibrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme não idealiza a vida do protagonista, reconhecendo momentos de tristeza e solidão que convivem com a alegria de forma equilibrada.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem a obra como uma experiência contemplativa que valoriza a simplicidade, o silêncio e os pequenos prazeres cotidianos. Este grupo destaca a fotografia, a atuação contida e a trilha sonora como elementos que tornam o ritmo lento profundamente envolvente e emocionante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8dd4d9581f10e1b479500005b2b6df1ca505bd261d55c1193e17181cd59af08a",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7767,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:15:54+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8dd4d9581f10e1b479500005b2b6df1ca505bd261d55c1193e17181cd59af08a",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Beleza e felicidade na rotina e nas pequenas coisas\",\"mencoes_aproximadas\":30,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam como o filme encontra poesia na repetição e nos detalhes minúsculos do dia a dia, mostrando que uma vida comum pode ser significativa sem grandes acontecimentos.\"},{\"tema\":\"Ritmo lento e contemplativo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a cadência pausada, descrevendo a experiência como meditativa e imersiva, ainda que algumas pessoas admitam certo incômodo inicial com a lentidão.\"},{\"tema\":\"Fotografia e estética visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas enaltecem a paleta de cores, os enquadramentos e a forma como a luz é capturada, fazendo cada cena parecer um quadro delicado.\"},{\"tema\":\"Atuação de Kōji Yakusho\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho do protagonista é muito elogiado por comunicar emoções profundas quase sem diálogo, com expressões e gestos que carregam a narrativa.\"},{\"tema\":\"Trilha sonora e músicas em fita cassete\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A seleção musical é citada como um dos pontos altos, funcionando como extensão da personalidade do personagem e reforçando o clima da obra.\"},{\"tema\":\"Solidão, melancolia e coexistência de emoções\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme não idealiza a vida do protagonista, reconhecendo momentos de tristeza e solidão que convivem com a alegria de forma equilibrada.\"}],\"observacao_geral\":\"As reviews positivas descrevem a obra como uma experiência contemplativa que valoriza a simplicidade, o silêncio e os pequenos prazeres cotidianos. Este grupo destaca a fotografia, a atuação contida e a trilha sonora como elementos que tornam o ritmo lento profundamente envolvente e emocionante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7767,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:15:59+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

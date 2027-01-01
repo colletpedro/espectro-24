@@ -1,0 +1,116 @@
+{
+ "id": "my-neighbor-totoro__medianas__o",
+ "slug": "my-neighbor-totoro",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2d0578d28aa6e75faf28f924b7b03950fbaaa76598d87bc47f1de6fa80fdda9b",
+ "entrada_sha256": "12ef5882ec03b3b54377eefb139e5c7569e42908317ebf271369790a5c283b48",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:38+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro sem trama ou desenvolvimento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que quase não há acontecimentos, arco narrativo ou aprofundamento dos personagens, com uma sensação de vazio e história linear demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que quase não há acontecimentos, arco narrativo ou aprofundamento dos personagens, com uma sensação de vazio e história linear demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "animação e visual elogiados",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas medianas, a beleza da animação, das cores e dos cenários é amplamente reconhecida, tratada como o ponto mais forte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama do ritmo devagar, de momentos silenciosos que se prolongam e de trechos do meio que tédiam antes de algo mais interessante acontecer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fofo e reconfortante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo descrevem a experiência como adorável, aconchegante e boa para relaxar, ainda que sem grandes ambições narrativas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo descreve a experiência como adorável, aconchegante e boa para relaxar, ainda que sem grandes ambições narrativas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "pouco uso do Totoro e dos espíritos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam que o personagem título aparece pouco e que as criaturas fantásticas poderiam ser aproveitadas de forma mais interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews comentam que o personagem título aparece pouco e que as criaturas fantásticas poderiam ser aproveitadas de forma mais interessante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "expectativa frustrada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem ter entrado com expectativas altas por causa da fama e saído com a sensação de que o filme não correspondeu ao que esperavam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários dizem ter entrado com expectativas altas por causa da fama e saído com a sensação de que o filme não correspondeu ao que esperavam.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a qualidade visual e o tom afetuoso, mas criticam a falta de trama, o ritmo lento e o pouco espaço dado ao próprio Totoro. Este grupo parece ver o filme como agradável e bonito, porém aquém da reputação que o cerca.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2d0578d28aa6e75faf28f924b7b03950fbaaa76598d87bc47f1de6fa80fdda9b",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"roteiro sem trama ou desenvolvimento\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que quase não há acontecimentos, arco narrativo ou aprofundamento dos personagens, com uma sensação de vazio e história linear demais.\"},{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama do ritmo devagar, de momentos silenciosos que se prolongam e de trechos do meio que tédiam antes de algo mais interessante acontecer.\"},{\"tema\":\"animação e visual elogiados\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas medianas, a beleza da animação, das cores e dos cenários é amplamente reconhecida, tratada como o ponto mais forte do filme.\"},{\"tema\":\"pouco uso do Totoro e dos espíritos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews comentam que o personagem título aparece pouco e que as criaturas fantásticas poderiam ser aproveitadas de forma mais interessante.\"},{\"tema\":\"fofo e reconfortante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo descreve a experiência como adorável, aconchegante e boa para relaxar, ainda que sem grandes ambições narrativas.\"},{\"tema\":\"expectativa frustrada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Vários dizem ter entrado com expectativas altas por causa da fama e saído com a sensação de que o filme não correspondeu ao que esperavam.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a qualidade visual e o tom afetuoso, mas criticam a falta de trama, o ritmo lento e o pouco espaço dado ao próprio Totoro. Este grupo parece ver o filme como agradável e bonito, porém aquém da reputação que o cerca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8036,
+    "completion_tokens": 546
+   },
+   "ts": "2027-01-01T09:22:42+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

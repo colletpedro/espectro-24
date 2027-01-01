@@ -1,0 +1,131 @@
+{
+ "id": "malcolm-x-1992__medianas__n",
+ "slug": "malcolm-x-1992",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "7ea352b0e2e935c2acc00bb0f7e08d94c1c72fa9813f0842f1dd28ff0b32bc21",
+ "entrada_sha256": "e33e2510890955766624beb2fa2c74b2b5c88e80890ba5f3d923ed94299ea773",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:14+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é considerado longo demais, com trechos que se estendem sem necessidade e um ritmo que custa a engrenar, especialmente na parte inicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Denzel Washington",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance do protagonista é vista como o grande ponto forte, capaz de sustentar o interesse mesmo quando outras escolhas do filme não funcionam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem biográfica e foco narrativo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A crítica aponta que a tentativa de abarcar toda a trajetória do personagem dilui o foco, alternando entre registros distintos e perdendo coesão entre vida pessoal e atuação política.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento do conteúdo político e religioso",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que o filme suaviza ou deixa de lado dimensões mais radicais do pensamento retratado, privilegiando aspectos mais assimiláveis e um tom por vezes didático demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que o filme suaviza ou deixa de lado dimensões mais radicais do pensamento retratado, privilegiando aspectos mais assimiláveis e um tom por vezes didático demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo de Spike Lee",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A realização divide opiniões: espectadores elogiam a energia e o acabamento técnico, enquanto outros veem escolhas de encenação repetitivas e um estilo que não flui bem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A realização divide opiniões: há quem elogie a energia e o acabamento técnico, enquanto outros veem escolhas de encenação repetitivas e um estilo que não flui bem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto emocional e relevância histórica",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reconhece-se a importância do tema e certos momentos de força, embora se aponte que o conjunto carece do peso emocional que a figura central sugeriria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Reconhece-se a importância do tema e alguns momentos de força, embora se aponte que o conjunto carece do peso emocional que a figura central sugeriria.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação de Denzel Washington e a relevância do tema, mas concentram suas ressalvas na duração excessiva, no ritmo irregular e na falta de foco narrativo. Este grupo também questiona o modo como a abordagem biográfica trata o conteúdo político e religioso do personagem.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "7ea352b0e2e935c2acc00bb0f7e08d94c1c72fa9813f0842f1dd28ff0b32bc21",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais para o que conta, com trechos arrastados e um primeiro ato que poderia ser bem mais enxuto, afetando o envolvimento ao longo da projeção.\"},{\"tema\":\"Atuação de Denzel Washington\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia com frequência a performance do protagonista, tratada como o principal ponto forte e capaz de sustentar o interesse mesmo nos momentos mais arrastados.\"},{\"tema\":\"Roteiro dividido entre vida pessoal e trajetória política\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam que o filme tenta equilibrar a vida pessoal e o percurso político do protagonista sem conectá-los bem, o que fragmenta a narrativa e dilui o foco.\"},{\"tema\":\"Abordagem biográfica e fidelidade ao livro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo compara a obra à autobiografia em que se baseia e sente que o filme comprime ou deixa de lado dimensões importantes da evolução do personagem, priorizando o sensacional sobre o substantivo.\"},{\"tema\":\"Tratamento do tema religioso e político\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas acham a mensagem por vezes panfletária ou pesada, e outras criticam a diluição do viés anticapitalista e da dimensão política mais radical do protagonista.\"},{\"tema\":\"Direção e estilo de Spike Lee\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem admire a cinegrafia e a encenação de certos trechos, mas também quem considere o estilo do diretor disperso, indulgente ou pouco fluido para o espectador.\"}],\"observacao_geral\":\"As reviews medianas destacam a atuação do protagonista e alguns momentos isolados, mas criticam sobretudo a duração excessiva, o ritmo arrastado e a dificuldade de conciliar vida pessoal e trajetória política. Este grupo também questiona escolhas de adaptação e o tratamento dado ao tema religioso e político.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7453,
+    "completion_tokens": 624
+   },
+   "ts": "2027-01-01T09:29:19+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "7ea352b0e2e935c2acc00bb0f7e08d94c1c72fa9813f0842f1dd28ff0b32bc21",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é considerado longo demais, com trechos que se estendem sem necessidade e um ritmo que custa a engrenar, especialmente na parte inicial.\"},{\"tema\":\"Atuação de Denzel Washington\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é vista como o grande ponto forte, capaz de sustentar o interesse mesmo quando outras escolhas do filme não funcionam.\"},{\"tema\":\"Abordagem biográfica e foco narrativo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica aponta que a tentativa de abarcar toda a trajetória do personagem dilui o foco, alternando entre registros distintos e perdendo coesão entre vida pessoal e atuação política.\"},{\"tema\":\"Tratamento do conteúdo político e religioso\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que o filme suaviza ou deixa de lado dimensões mais radicais do pensamento retratado, privilegiando aspectos mais assimiláveis e um tom por vezes didático demais.\"},{\"tema\":\"Direção e estilo de Spike Lee\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A realização divide opiniões: há quem elogie a energia e o acabamento técnico, enquanto outros veem escolhas de encenação repetitivas e um estilo que não flui bem.\"},{\"tema\":\"Impacto emocional e relevância histórica\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reconhece-se a importância do tema e alguns momentos de força, embora se aponte que o conjunto carece do peso emocional que a figura central sugeriria.\"}],\"observacao_geral\":\"As reviews medianas destacam a atuação de Denzel Washington e a relevância do tema, mas concentram suas ressalvas na duração excessiva, no ritmo irregular e na falta de foco narrativo. Este grupo também questiona o modo como a abordagem biográfica trata o conteúdo político e religioso do personagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7580,
+    "completion_tokens": 584
+   },
+   "ts": "2027-01-01T09:29:24+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

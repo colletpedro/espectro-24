@@ -1,0 +1,131 @@
+{
+ "id": "interstellar__medianas__o",
+ "slug": "interstellar",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ee89d8cc74b8868df2b9d6e3e90743b74ab9ce9948154b4cc158e4fe6ecd458d",
+ "entrada_sha256": "9b7670367b0addbc07fd1b0faf02fbd511ff291a47217742e94bf2cd38077420",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se torna lento e cansativo em boa parte da projeção, com trechos que testam a paciência antes de prender a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se torna lento e cansativo em boa parte da projeção, com trechos que testam a paciência antes de prender a atenção.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Efeito visual e fotografia impressionantes",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a qualidade técnica e o espetáculo visual como o ponto mais forte, elogiando a fotografia e as cenas no espaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e explicações científicas frágeis",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o roteiro inconsistente, com explicações científicas confusas e soluções convenientes que comprometem a credibilidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas consideram o roteiro inconsistente, com explicações científicas confusas e soluções convenientes que comprometem a credibilidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de sentimentalismo e poder do amor",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso ao amor como força que resolve a trama é visto como piegas e destoa da proposta científica, soando pouco convincente para espectadores do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O recurso ao amor como força que resolve a trama é visto como piegas e destoa da proposta científica, soando pouco convincente para parte do grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza emocional e dificuldade de conexão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam não se envolver emocionalmente com a história, sentindo o filme mais como um espetáculo visual do que como uma experiência sensível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas relatam não se envolver emocionalmente com a história, sentindo o filme mais como um espetáculo visual do que como uma experiência sensível.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e sensação de superestimado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que a obra não corresponde ao hype acumulado, parecendo menos marcante do que o discurso em torno dela sugere.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre admiração técnica e frustração narrativa: este grupo elogia o visual e a ambição do conceito, mas critica o ritmo longo, o roteiro frágil e o excesso de sentimentalismo. A percepção de que o filme não sustenta a expectativa criada em torno dele é recorrente neste recorte.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "ee89d8cc74b8868df2b9d6e3e90743b74ab9ce9948154b4cc158e4fe6ecd458d",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se torna lento e cansativo em boa parte da projeção, com trechos que testam a paciência antes de prender a atenção.\"},{\"tema\":\"Efeito visual e fotografia impressionantes\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a qualidade técnica e o espetáculo visual como o ponto mais forte, elogiando a fotografia e as cenas no espaço.\"},{\"tema\":\"Roteiro e explicações científicas frágeis\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas consideram o roteiro inconsistente, com explicações científicas confusas e soluções convenientes que comprometem a credibilidade.\"},{\"tema\":\"Excesso de sentimentalismo e poder do amor\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso ao amor como força que resolve a trama é visto como piegas e destoa da proposta científica, soando pouco convincente para parte do grupo.\"},{\"tema\":\"Frieza emocional e dificuldade de conexão\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas relatam não se envolver emocionalmente com a história, sentindo o filme mais como um espetáculo visual do que como uma experiência sensível.\"},{\"tema\":\"Expectativa frustrada e sensação de superestimado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews destacam que a obra não corresponde ao hype acumulado, parecendo menos marcante do que o discurso em torno dela sugere.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração técnica e frustração narrativa: este grupo elogia o visual e a ambição do conceito, mas critica o ritmo longo, o roteiro frágil e o excesso de sentimentalismo. A percepção de que o filme não sustenta a expectativa criada em torno dele é recorrente neste recorte.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5185,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:21:06+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "ee89d8cc74b8868df2b9d6e3e90743b74ab9ce9948154b4cc158e4fe6ecd458d",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A percepção é de que o filme se estende demais e a atenção oscila, com trechos que prendem e outros que dispersam ao longo da longa projeção.\"},{\"tema\":\"Frieza emocional e dificuldade de conexão\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra impressiona pelo espetáculo visual, mas a emoção não chega a envolver, e o espectador sente que o impacto fica apenas na superfície.\"},{\"tema\":\"Elogio ao visual e à fotografia\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenho de produção e as imagens do espaço são considerados impressionantes e caprichados, sendo o ponto mais celebrado.\"},{\"tema\":\"Roteiro e explicações científicas confusas\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ciência apresentada soa mal explicada ou pouco convincente, e parte do público se perde em meio aos termos técnicos e aos conceitos.\"},{\"tema\":\"Desfecho apelativo e pouco crível\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A conclusão é vista como piegas e dependente de uma ideia de amor que resolve tudo, o que abala a credibilidade do conjunto.\"},{\"tema\":\"Expectativa frustrada e sensação de superestimação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fama prévia gera expectativas altas que não se confirmam, e o resultado é classificado como sobrevalorizado apesar dos bons elementos.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração técnica e frustração narrativa: este grupo exalta a fotografia e o espetáculo visual, mas cobra um roteiro mais coerente e um envolvimento emocional que não se concretiza. Este recorte destaca ainda o ritmo longo e o desfecho pouco convincente como os principais pontos de ressalva.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5312,
+    "completion_tokens": 569
+   },
+   "ts": "2027-01-01T09:21:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

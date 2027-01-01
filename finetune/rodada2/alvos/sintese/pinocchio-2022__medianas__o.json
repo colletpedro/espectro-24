@@ -1,0 +1,116 @@
+{
+ "id": "pinocchio-2022__medianas__o",
+ "slug": "pinocchio-2022",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6320826c32d36b469643868d9e9598e7e40ce77515958beb452a638ad7b971f4",
+ "entrada_sha256": "d5f56347a02f42ec2bc183dcd8825491c3fae8b71e8de1a87c39d173e797c784",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Refilmagem desnecessária e sem alma",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o remake desprovido de propósito, uma recriação fiel porém sem a magia ou o coração do original, vista como produto comercial vazio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o remake desprovido de propósito, uma recriação fiel porém sem a magia ou o coração do original, vista como produto comercial vazio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e CGI irregulares",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia cenas visualmente impressionantes, mas aponta inconsistência no CGI, com momentos bem executados e outros aquém do esperado para o estúdio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desempenho de Tom Hanks",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Tom Hanks divide opiniões entre os usuários: espectadores a acham encantadora e adequada ao papel, outros criticam as escolhas do ator e seu pouco tempo em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Tom Hanks divide opiniões entre os usuários: alguns a acham encantadora e adequada ao papel, outros criticam as escolhas do ator e seu pouco tempo em cena.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mudanças em relação ao original",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas discutem alterações de enredo e canções, julgando que certas adições de personagens e modificações enfraquecem o impacto emocional da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e envolvimento emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que a narrativa corre demais ou não consegue engajar, descrevendo o filme como morno e sem a centelha que faria torcer pela jornada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que a narrativa corre demais ou não consegue engajar, descrevendo o filme como morno e sem a centelha que faria torcer pela jornada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e números musicais",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música original e a trilha são lembradas com carinho por espectadores, mas os números musicais do remake são vistos como fracos em comparação ao clássico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A música original e a trilha são lembradas com carinho por alguns, mas os números musicais do remake são vistos como fracos em comparação ao clássico.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas deste grupo enxergam o filme como uma refilmagem tecnicamente competente em partes, porém desprovida da magia do original, com CGI irregular e mudanças que não convencem. Este conjunto destaca também a atuação de Tom Hanks de forma dividida e um ritmo que raramente desperta envolvimento emocional.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6320826c32d36b469643868d9e9598e7e40ce77515958beb452a638ad7b971f4",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Refilmagem desnecessária e sem alma\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o remake desprovido de propósito, uma recriação fiel porém sem a magia ou o coração do original, vista como produto comercial vazio.\"},{\"tema\":\"Efeitos visuais e CGI irregulares\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia cenas visualmente impressionantes, mas aponta inconsistência no CGI, com momentos bem executados e outros aquém do esperado para o estúdio.\"},{\"tema\":\"Desempenho de Tom Hanks\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de Tom Hanks divide opiniões entre os usuários: alguns a acham encantadora e adequada ao papel, outros criticam as escolhas do ator e seu pouco tempo em cena.\"},{\"tema\":\"Mudanças em relação ao original\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas discutem alterações de enredo e canções, julgando que certas adições de personagens e modificações enfraquecem o impacto emocional da história.\"},{\"tema\":\"Ritmo e envolvimento emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que a narrativa corre demais ou não consegue engajar, descrevendo o filme como morno e sem a centelha que faria torcer pela jornada.\"},{\"tema\":\"Trilha sonora e números musicais\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música original e a trilha são lembradas com carinho por alguns, mas os números musicais do remake são vistos como fracos em comparação ao clássico.\"}],\"observacao_geral\":\"As reviews medianas deste grupo enxergam o filme como uma refilmagem tecnicamente competente em partes, porém desprovida da magia do original, com CGI irregular e mudanças que não convencem. Este conjunto destaca também a atuação de Tom Hanks de forma dividida e um ritmo que raramente desperta envolvimento emocional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6445,
+    "completion_tokens": 599
+   },
+   "ts": "2027-01-01T09:23:14+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "cidade-de-deus__medianas__n",
+ "slug": "cidade-de-deus",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "04cffc8712a1a7d5530850074b3a694ff766afdc4483775a791e091d18b31918",
+ "entrada_sha256": "d7d02911e6a0c3d4dd32d13b3147dd720a86efb233a2aac1e821b09c2691aeaf",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo acham o filme longo demais e com trechos que se arrastam, principalmente no miolo, perdendo o fôlego antes de terminar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo acham o filme longo demais e com trechos que se arrastam, principalmente no miolo, perdendo o fôlego antes de terminar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estilo visual chamativo e edição frenética",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo comenta o visual estilizado, com cortes rápidos, câmera tremida e telas divididas; espectadores elogiam a ousadia da fotografia e da montagem, outros acham o excesso de estilo cansativo ou deslocado do tom.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo comenta o visual estilizado, com cortes rápidos, câmera tremida e telas divididas; alguns elogiam a ousadia da fotografia e da montagem, outros acham o excesso de estilo cansativo ou deslocado do tom.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "excesso de personagens e trama difícil de acompanhar",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam da quantidade de figuras apresentadas e da dificuldade de se lembrar quem é quem, o que atrapalha o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas reclamam da quantidade de figuras apresentadas e da dificuldade de se lembrar quem é quem, o que atrapalha o envolvimento com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista apagado frente aos coadjuvantes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo sente que o narrador principal não tem carisma nem agência, enquanto personagens secundários despertam mais interesse e atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "sensação de obra superestimada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas consideram que o filme não corresponde à fama que tem e que a nota média elevada parece exagerada diante da experiência que tiveram.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Boa parte das reviews medianas considera que o filme não corresponde à fama que tem e que a nota média elevada parece exagerada diante da experiência que tiveram.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "violência excessiva e repetitiva",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca que a brutalidade constante acaba anestesiando o espectador e tornando os momentos dramáticos menos impactantes com o passar do tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento técnico do filme, mas destacam ritmo arrastado, estilo visual cansativo e dificuldade de se apegar aos personagens. Este grupo específico considera a obra competente porém superestimada, com vários pontos de desengajamento ao longo da projeção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "04cffc8712a1a7d5530850074b3a694ff766afdc4483775a791e091d18b31918",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"ritmo arrastado e longa duração\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews deste grupo acham o filme longo demais e com trechos que se arrastam, principalmente no miolo, perdendo o fôlego antes de terminar.\"},{\"tema\":\"estilo visual chamativo e edição frenética\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo comenta o visual estilizado, com cortes rápidos, câmera tremida e telas divididas; alguns elogiam a ousadia da fotografia e da montagem, outros acham o excesso de estilo cansativo ou deslocado do tom.\"},{\"tema\":\"excesso de personagens e trama difícil de acompanhar\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas reclamam da quantidade de figuras apresentadas e da dificuldade de se lembrar quem é quem, o que atrapalha o envolvimento com a história.\"},{\"tema\":\"protagonista apagado frente aos coadjuvantes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo sente que o narrador principal não tem carisma nem agência, enquanto personagens secundários despertam mais interesse e atenção.\"},{\"tema\":\"sensação de obra superestimada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte das reviews medianas considera que o filme não corresponde à fama que tem e que a nota média elevada parece exagerada diante da experiência que tiveram.\"},{\"tema\":\"violência excessiva e repetitiva\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca que a brutalidade constante acaba anestesiando o espectador e tornando os momentos dramáticos menos impactantes com o passar do tempo.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento técnico do filme, mas destacam ritmo arrastado, estilo visual cansativo e dificuldade de se apegar aos personagens. Este grupo específico considera a obra competente porém superestimada, com vários pontos de desengajamento ao longo da projeção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6499,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:28:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "speak-no-evil-2022__negativas__o",
+ "slug": "speak-no-evil-2022",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0bc5b5dda77cae67740156f659701794cb7ddec089160638af5097f3d5ded4e3",
+ "entrada_sha256": "f06afad2ad0d0fde97198b811136b8f2b7fcd754f59e0897ed09333a3e25b507",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens sem instinto de sobrevivência e decisões ilógicas",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que os protagonistas tomam decisões absurdas e não reagem diante do perigo, tornando a trama difícil de acreditar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro forçado para sustentar a premissa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a história só avança porque a escrita empilha escolhas convenientes e burras, em vez de consequências naturais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Final insatisfatório e previsível",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram o desfecho previsível, chocante de forma gratuita ou sem explicação suficiente para as motivações dos antagonistas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e subtexto sem sutileza",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica o comentário social entregue de forma óbvia e panfletária, com a moral escancarada em vez de sugerida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ausência de tensão ou medo eficaz",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Para as reviews negativas, a espera e as situações ambíguas não geram tensão real, soando apenas arrastadas ou entediantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com a versão original ou remake",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo dizem preferir a refilmagem ou a versão original, achando esta versão menos brutal ou menos convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews deste grupo dizem preferir a refilmagem ou a versão original, achando esta versão menos brutal ou menos convincente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas concentram-se na frustração com protagonistas que agem de forma ilógica e sem instinto de sobrevivência, o que faz boa parte deste grupo considerar a trama inverossímil. Também aparecem críticas ao desfecho previsível e à mensagem entregue sem sutileza.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0bc5b5dda77cae67740156f659701794cb7ddec089160638af5097f3d5ded4e3",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens sem instinto de sobrevivência e decisões ilógicas\",\"mencoes_aproximadas\":30,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que os protagonistas tomam decisões absurdas e não reagem diante do perigo, tornando a trama difícil de acreditar.\"},{\"tema\":\"Roteiro forçado para sustentar a premissa\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a história só avança porque a escrita empilha escolhas convenientes e burras, em vez de consequências naturais.\"},{\"tema\":\"Final insatisfatório e previsível\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram o desfecho previsível, chocante de forma gratuita ou sem explicação suficiente para as motivações dos antagonistas.\"},{\"tema\":\"Mensagem e subtexto sem sutileza\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica o comentário social entregue de forma óbvia e panfletária, com a moral escancarada em vez de sugerida.\"},{\"tema\":\"Ausência de tensão ou medo eficaz\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Para as reviews negativas, a espera e as situações ambíguas não geram tensão real, soando apenas arrastadas ou entediantes.\"},{\"tema\":\"Comparação desfavorável com a versão original ou remake\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews deste grupo dizem preferir a refilmagem ou a versão original, achando esta versão menos brutal ou menos convincente.\"}],\"observacao_geral\":\"As reviews negativas concentram-se na frustração com protagonistas que agem de forma ilógica e sem instinto de sobrevivência, o que faz boa parte deste grupo considerar a trama inverossímil. Também aparecem críticas ao desfecho previsível e à mensagem entregue sem sutileza.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6153,
+    "completion_tokens": 562
+   },
+   "ts": "2027-01-01T09:24:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

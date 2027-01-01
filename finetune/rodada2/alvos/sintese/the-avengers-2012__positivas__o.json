@@ -1,0 +1,116 @@
+{
+ "id": "the-avengers-2012__positivas__o",
+ "slug": "the-avengers-2012",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "def4236e1582325d61c89ec44c85f4c3b7001ca8d5f1de7f4a99847b21a69279",
+ "entrada_sha256": "fb931570cf5067b0d32343c256229b320d4154738c29433c5e7b02b0375dd1b7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:41+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e memória afetiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews relatam que rever o filme desperta lembranças da infância e da adolescência, funcionando como uma cápsula do tempo que reconecta o espectador com o entusiasmo que sentiu na primeira vez.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam que rever o filme desperta lembranças da infância e da adolescência, funcionando como uma cápsula do tempo que reconecta o espectador com o entusiasmo que sentiu na primeira vez.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e reunião do elenco",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O grupo elogia como os personagens se integram na tela, destacando a sintonia entre os atores e a sensação de que cada um recebe seu momento para brilhar dentro do conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diversão e ritmo ágil",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "As reviews positivas descrevem a obra como uma experiência leve e envolvente, na qual o tempo passa rápido graças ao humor e a um ritmo que mantém o interesse do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Impacto cultural e legado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Comentários apontam que o filme mudou a indústria e o gênero de super-heróis, sendo lembrado como um marco que influenciou a forma como blockbusters passaram a ser pensados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Loki e o vilão carismático",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews destacam a atuação de Tom Hiddleston como um dos grandes trunfos, elogiando o carisma e a complexidade que ele confere ao antagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam a atuação de Tom Hiddleston como um dos grandes trunfos, elogiando o carisma e a complexidade que ele confere ao antagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "O tema principal composto por Alan Silvestri é citado como memorável e icônico, contribuindo para a grandiosidade das cenas de ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo a nostalgia, a química do elenco e o impacto cultural do filme, tratando-o como um marco afetivo e divertido. As críticas dentro desta faixa elogiam o ritmo, o humor e a trilha sonora, ainda que algumas ressalvas pontuais sobre efeitos visuais apareçam de forma secundária.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "def4236e1582325d61c89ec44c85f4c3b7001ca8d5f1de7f4a99847b21a69279",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Nostalgia e memória afetiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Várias reviews relatam que rever o filme desperta lembranças da infância e da adolescência, funcionando como uma cápsula do tempo que reconecta o espectador com o entusiasmo que sentiu na primeira vez.\"},{\"tema\":\"Química e reunião do elenco\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O grupo elogia como os personagens se integram na tela, destacando a sintonia entre os atores e a sensação de que cada um recebe seu momento para brilhar dentro do conjunto.\"},{\"tema\":\"Diversão e ritmo ágil\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"As reviews positivas descrevem a obra como uma experiência leve e envolvente, na qual o tempo passa rápido graças ao humor e a um ritmo que mantém o interesse do início ao fim.\"},{\"tema\":\"Impacto cultural e legado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Comentários apontam que o filme mudou a indústria e o gênero de super-heróis, sendo lembrado como um marco que influenciou a forma como blockbusters passaram a ser pensados.\"},{\"tema\":\"Loki e o vilão carismático\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Diversas reviews destacam a atuação de Tom Hiddleston como um dos grandes trunfos, elogiando o carisma e a complexidade que ele confere ao antagonista.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"O tema principal composto por Alan Silvestri é citado como memorável e icônico, contribuindo para a grandiosidade das cenas de ação.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo a nostalgia, a química do elenco e o impacto cultural do filme, tratando-o como um marco afetivo e divertido. As críticas dentro desta faixa elogiam o ritmo, o humor e a trilha sonora, ainda que algumas ressalvas pontuais sobre efeitos visuais apareçam de forma secundária.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4733,
+    "completion_tokens": 626
+   },
+   "ts": "2027-01-01T09:24:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "toy-story__positivas__o",
+ "slug": "toy-story",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "36b1a0f80d62545e625c59b4ffeba928d8eb85514d65c52b17f33beaff80d212",
+ "entrada_sha256": "919f5283eda71aab0d15a58ff1319d24c1c172ca2072ddd52b2417c45d4a1754",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Nostalgia e valor afetivo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews falam do prazer de revisitar o filme e reencontrar a infância, descrevendo a experiência como reconfortante e emocionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam do prazer de revisitar o filme e reencontrar a infância, descrevendo a experiência como reconfortante e emocionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e roteiro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "O grupo elogia a densidade de piadas e os diálogos com dupla leitura, que funcionam tanto para crianças quanto para adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações de voz",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "As reviews destacam a dupla central como icônica e elogiam a escalação de voz, considerada perfeita para cada personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e pioneirismo técnico",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Comentam o marco que foi o primeiro longa inteiramente em animação computadorizada e como isso abriu caminho para a indústria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amizade, ciúme e identidade",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Apontam que, por trás da premissa de brinquedos, o filme trata de temas humanos como amizade, possessividade e crise de identidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens marcantes e divertidos",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews mencionam o garoto vizinho e suas criações bizarras como destaques de diversão e humor sombrio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam o garoto vizinho e suas criações bizarras como destaques de diversão e humor sombrio.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o humor inteligente, o carisma dos personagens e a força nostálgica do filme, além de reconhecerem seu papel pioneiro na animação. Este grupo trata a obra como um clássico afetivo e divertido, ainda que alguns apontem limitações técnicas da época.",
+  "n_validas": 21,
+  "n_analisadas": 21,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "36b1a0f80d62545e625c59b4ffeba928d8eb85514d65c52b17f33beaff80d212",
+   "texto": "{\"bucket\":\". positivas\",\"temas\":[{\"tema\":\"Nostalgia e valor afetivo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Várias reviews falam do prazer de revisitar o filme e reencontrar a infância, descrevendo a experiência como reconfortante e emocionante.\"},{\"tema\":\"Humor e roteiro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"O grupo elogia a densidade de piadas e os diálogos com dupla leitura, que funcionam tanto para crianças quanto para adultos.\"},{\"tema\":\"Personagens e atuações de voz\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"As reviews destacam a dupla central como icônica e elogiam a escalação de voz, considerada perfeita para cada personagem.\"},{\"tema\":\"Animação e pioneirismo técnico\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Comentam o marco que foi o primeiro longa inteiramente em animação computadorizada e como isso abriu caminho para a indústria.\"},{\"tema\":\"Amizade, ciúme e identidade\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Apontam que, por trás da premissa de brinquedos, o filme trata de temas humanos como amizade, possessividade e crise de identidade.\"},{\"tema\":\"Personagens marcantes e divertidos\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Algumas reviews mencionam o garoto vizinho e suas criações bizarras como destaques de diversão e humor sombrio.\"}],\"observacao_geral\":\"As reviews positivas destacam o humor inteligente, o carisma dos personagens e a força nostálgica do filme, além de reconhecerem seu papel pioneiro na animação. Este grupo trata a obra como um clássico afetivo e divertido, ainda que alguns apontem limitações técnicas da época.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5121,
+    "completion_tokens": 539
+   },
+   "ts": "2027-01-01T09:26:55+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

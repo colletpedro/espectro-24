@@ -1,0 +1,116 @@
+{
+ "id": "happy-hour-2015-1__positivas__o",
+ "slug": "happy-hour-2015-1",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "551c33a831a300e68d2ac6a590934b0314aa076a8bf7c9ec09cd7e9537cff4d0",
+ "entrada_sha256": "5a3a5290e5f5e61d02973dd15d84a5a8c48ddcbe452f642156d33863e6610594",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews do grupo comentam que, apesar das mais de cinco horas, o filme raramente parece arrastado; pessoas relatam que o tempo passou rápido e que gostariam que durasse ainda mais, enquanto outras ressalvam que certas cenas poderiam ser enxugadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews do grupo comentam que, apesar das mais de cinco horas, o filme raramente parece arrastado; várias pessoas relatam que o tempo passou rápido e que gostariam que durasse ainda mais, enquanto outras ressalvam que algumas cenas poderiam ser enxugadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Profundidade das personagens femininas",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca repetidamente o quão complexas, humanas e críveis são as quatro protagonistas, com pessoas dizendo que se reconheceram nelas ou que ficaram fascinadas pela forma cuidadosa como cada uma é construída.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo destaca repetidamente o quão complexas, humanas e críveis são as quatro protagonistas, com várias pessoas dizendo que se reconheceram nelas ou que ficaram fascinadas pela forma cuidadosa como cada uma é construída.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diálogos e comunicação",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam os diálogos escritos com naturalidade e camadas, tratando a comunicação entre as personagens como o eixo temático do filme, com silêncios e conversas carregando tanto peso quanto os acontecimentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amizade feminina",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o vínculo entre as quatro amigas como o coração do filme, descrevendo essa amizade como uma forma de amor e de apoio mútuo que sustenta as personagens ao longo da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam o vínculo entre as quatro amigas como o coração do filme, descrevendo essa amizade como uma forma de amor e de apoio mútuo que sustenta as personagens ao longo da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Casamento e divórcio",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reflete sobre como o filme examina casamento, divórcio e as instituições sociais japonesas, com comentários sobre a frieza ou o desgaste das relações heterossexuais retratadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Naturalismo e humanismo da direção",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews desta faixa descrevem a obra como um retrato naturalista e humanista, com elogios à direção de Hamaguchi por tratar o cotidiano com a seriedade que ele merece e por fazer o espectador se sentir imerso na vida das personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews desta faixa frequentemente descrevem a obra como um retrato naturalista e humanista, com elogios à direção de Hamaguchi por tratar o cotidiano com a seriedade que ele merece e por fazer o espectador se sentir imerso na vida das personagens.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte destacam sobretudo a duração longa que se sustenta, a profundidade das protagonistas e o tratamento cuidadoso dos diálogos sobre amizade e casamento, com vários elogios ao naturalismo da direção. Este conjunto valoriza a experiência imersiva proporcionada pelo filme, ainda que pontue hesitações pontuais quanto ao ritmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "551c33a831a300e68d2ac6a590934b0314aa076a8bf7c9ec09cd7e9537cff4d0",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews do grupo comentam que, apesar das mais de cinco horas, o filme raramente parece arrastado; várias pessoas relatam que o tempo passou rápido e que gostariam que durasse ainda mais, enquanto outras ressalvam que algumas cenas poderiam ser enxugadas.\"},{\"tema\":\"Profundidade das personagens femininas\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca repetidamente o quão complexas, humanas e críveis são as quatro protagonistas, com várias pessoas dizendo que se reconheceram nelas ou que ficaram fascinadas pela forma cuidadosa como cada uma é construída.\"},{\"tema\":\"Diálogos e comunicação\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam os diálogos escritos com naturalidade e camadas, tratando a comunicação entre as personagens como o eixo temático do filme, com silêncios e conversas carregando tanto peso quanto os acontecimentos.\"},{\"tema\":\"Amizade feminina\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o vínculo entre as quatro amigas como o coração do filme, descrevendo essa amizade como uma forma de amor e de apoio mútuo que sustenta as personagens ao longo da obra.\"},{\"tema\":\"Casamento e divórcio\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reflete sobre como o filme examina casamento, divórcio e as instituições sociais japonesas, com comentários sobre a frieza ou o desgaste das relações heterossexuais retratadas.\"},{\"tema\":\"Naturalismo e humanismo da direção\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews desta faixa frequentemente descrevem a obra como um retrato naturalista e humanista, com elogios à direção de Hamaguchi por tratar o cotidiano com a seriedade que ele merece e por fazer o espectador se sentir imerso na vida das personagens.\"}],\"observacao_geral\":\"As reviews positivas deste recorte destacam sobretudo a duração longa que se sustenta, a profundidade das protagonistas e o tratamento cuidadoso dos diálogos sobre amizade e casamento, com vários elogios ao naturalismo da direção. Este conjunto valoriza a experiência imersiva proporcionada pelo filme, ainda que pontue hesitações pontuais quanto ao ritmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8687,
+    "completion_tokens": 684
+   },
+   "ts": "2027-01-01T09:20:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

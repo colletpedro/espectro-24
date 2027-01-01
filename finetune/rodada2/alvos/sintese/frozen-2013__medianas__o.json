@@ -1,0 +1,131 @@
+{
+ "id": "frozen-2013__medianas__o",
+ "slug": "frozen-2013",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "730b84872b79bf5338f90548acb73c148ef8f0b7d1cd677989bcd1aa48e6ef5c",
+ "entrada_sha256": "048dece771666e3c8c108f025b85d6bbfeed49360334ce106e86e38b4b524600",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "trilha sonora marcante",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "As canções são lembradas como o ponto mais forte do filme, ainda que parte do público as considere desgastadas de tanto serem repetidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "personagem Olaf",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "O boneco de neve divide opiniões: para espectadores é engraçado e carismático, para outra é irritante e compromete a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O boneco de neve divide opiniões: para parte do público é engraçado e carismático, para outra é irritante e compromete a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e furos de lógica",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "O enredo é visto como pouco elaborado, com soluções fáceis e pontos que não se sustentam quando analisados com atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "nostalgia e infância",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "A ligação afetiva com a infância pesa bastante na avaliação, ainda que a revisão adulta traga ressalvas ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "relação entre as irmãs",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "O vínculo fraternal é apontado como a base mais significativa da história, tratando o amor familiar como algo central.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "animação e visual",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "A estética é elogiada pela riqueza das paisagens geladas, embora parte do público critique o estilo de animação como datado ou repetitivo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre afeto nostálgico e ressalvas: este grupo destaca a força das canções e do vínculo entre as irmãs, mas critica o roteiro pouco elaborado e o ritmo. A avaliação deste grupo é a de um filme competente em apresentação, porém aquém do impacto que sua reputação sugere.",
+  "n_validas": 38,
+  "n_analisadas": 38,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "730b84872b79bf5338f90548acb73c148ef8f0b7d1cd677989bcd1aa48e6ef5c",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"trilha sonora marcante\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Várias reviews medianas reconhecem que as canções são memoráveis e grudentas, ainda que algumas soem desgastadas de tanto serem repetidas; para parte do grupo, o excesso de música chega a incomodar.\"},{\"tema\":\"roteiro frágil e ritmo irregular\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Este grupo aponta furos de roteiro, soluções fáceis e uma sensação de arrastamento, com a história parecendo pouco desenvolvida em certos pontos.\"},{\"tema\":\"personagens secundários e alívio cômico\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"As reviews medianas se dividem sobre os personagens de apoio: algumas acham o boneco de neve e a dupla de irmãs encantadores, enquanto outras consideram vários deles irritantes.\"},{\"tema\":\"amadurecimento da mensagem sobre amor\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Parte do grupo valoriza a ideia de que o amor verdadeiro não se limita ao romance e inclui laços familiares, embora alguns considerem essa mensagem ainda ingênua.\"},{\"tema\":\"nostalgia e revisionismo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Muitas reviews contam que reassistiram o filme anos depois de vê-lo na infância e notaram que a percepção mudou com o tempo, entre afeto nostálgico e desencanto.\"},{\"tema\":\"estilo visual e animação datados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Algumas pessoas do grupo elogiam a identidade visual das paisagens geladas, enquanto outras criticam o traço como envelhecido ou responsável por um padrão repetitivo na animação atual.\"}],\"observacao_geral\":\"As reviews medianas equilibram elogios à trilha sonora, à mensagem sobre laços familiares e ao visual das paisagens geladas com críticas ao roteiro pouco desenvolvido, ao ritmo irregular e ao excesso de musicalidade. Este grupo destaca ainda a nostalgia de reassistir ao filme na vida adulta, com opiniões divididas sobre os personagens secundários.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5042,
+    "completion_tokens": 627
+   },
+   "ts": "2027-01-01T09:19:53+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "730b84872b79bf5338f90548acb73c148ef8f0b7d1cd677989bcd1aa48e6ef5c",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"trilha sonora marcante\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"As canções são lembradas como o ponto mais forte do filme, ainda que parte do público as considere desgastadas de tanto serem repetidas.\"},{\"tema\":\"personagem Olaf\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"O boneco de neve divide opiniões: para parte do público é engraçado e carismático, para outra é irritante e compromete a experiência.\"},{\"tema\":\"roteiro e furos de lógica\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"O enredo é visto como pouco elaborado, com soluções fáceis e pontos que não se sustentam quando analisados com atenção.\"},{\"tema\":\"nostalgia e infância\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"A ligação afetiva com a infância pesa bastante na avaliação, ainda que a revisão adulta traga ressalvas ao filme.\"},{\"tema\":\"relação entre as irmãs\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"O vínculo fraternal é apontado como a base mais significativa da história, tratando o amor familiar como algo central.\"},{\"tema\":\"animação e visual\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"A estética é elogiada pela riqueza das paisagens geladas, embora parte do público critique o estilo de animação como datado ou repetitivo.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre afeto nostálgico e ressalvas: este grupo destaca a força das canções e do vínculo entre as irmãs, mas critica o roteiro pouco elaborado e o ritmo. A avaliação deste grupo é a de um filme competente em apresentação, porém aquém do impacto que sua reputação sugere.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5169,
+    "completion_tokens": 540
+   },
+   "ts": "2027-01-01T09:19:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

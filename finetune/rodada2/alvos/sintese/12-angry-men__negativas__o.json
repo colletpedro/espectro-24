@@ -1,0 +1,147 @@
+{
+ "id": "12-angry-men__negativas__o",
+ "slug": "12-angry-men",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6ed30b2542796f8a97330d2f595a4b5c50a554e929f2fb4dea4f2529d9756a3f",
+ "entrada_sha256": "32de866d3d72ba9f381d45f58e6d8b6f20dcda7a51c1ac07986bf53f7be330ab",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e monótono",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam tédio e cochilos durante a projeção, descrevendo a experiência como arrastada e repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam tédio e cochilos durante a projeção, descrevendo a experiência como arrastada e repetitiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ambientação única e falta de dinamismo visual",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O fato de tudo se passar numa sala fechada, apenas com diálogos, é apontado como limitante e cansativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de gritos e barulho",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O volume das discussões e o vaivém dos personagens incomodam, chegando a causar dor de cabeça em parte do grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Fotografia em preto e branco",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A escolha do preto e branco é criticada como visualmente desagradável ou difícil de tolerar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e argumentos fracos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews consideram os argumentos do debate frágeis e o desenrolar previsível, sem grandes surpresas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e temática datados",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo veem o filme como uma relíquia envelhecida, com figuras pouco desenvolvidas e discussões que já não soam transgressoras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo vê o filme como uma relíquia envelhecida, com figuras pouco desenvolvidas e discussões que já não soam transgressoras.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra-se no tédio provocado pelo ritmo arrastado, na claustrofobia da sala única e no incômodo com o preto e branco e os gritos constantes. Também aparecem críticas ao roteiro previsível e à sensação de que o filme envelheceu mal.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_erro_chamada",
+ "chamada_extra": "resposta_quebrada_duas_vezes",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "6ed30b2542796f8a97330d2f595a4b5c50a554e929f2fb4dea4f2529d9756a3f",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam tédio e cochilos durante a projeção, descrevendo a experiência como arrastada e repetitiva.\"},{\"tema\":\"Ambientação única e falta de dinamismo visual\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O fato de tudo se passar numa sala fechada, apenas com diálogos, é apontado como limitante e cansativo.\"},{\"tema\":\"Excesso de gritos e barulho\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O volume das discussões e o vaivém dos personagens incomodam, chegando a causar dor de cabeça em parte do grupo.\"},{\"tema\":\"Fotografia em preto e branco\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A escolha do preto e branco é criticada como visualmente desagradável ou difícil de tolerar.\"},{\"tema\":\"Roteiro previsível e argumentos fracos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews consideram os argumentos do debate frágeis e o desenrolar previsível, sem grandes surpresas.\"},{\"tema\":\"Personagens e temática datados\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo vê o filme como uma relíquia envelhecida, com figuras pouco desenvolvidas e discussões que já não soam transgressoras.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra-se no tédio provocado pelo ritmo arrastado, na claustrofobia da sala única e no incômodo com o preto e branco e os gritos constantes. Também aparecem críticas ao roteiro previsível e à sensação de que o filme envelheceu mal.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6176,
+    "completion_tokens": 532
+   },
+   "ts": "2027-01-01T09:16:19+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "6ed30b2542796f8a97330d2f595a4b5c50a554e929f2fb4dea4f2529d9756a3f",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e monótono\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como parado e repetitivo, com a sensação de que a duração se arrasta e o espectador perde o interesse ou chega a cochilar.\"},{\"tema\":\"Ambientação única e falta de dinamismo visual\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A crítica recai sobre passar quase tudo dentro de uma só sala, com os personagens apenas conversando e se movimentando sem variação, o que torna a experiência cansativa.\"},{\"tema\":\"Diálogo excessivo e gritaria\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O excesso de fala e de discussão exaltada é apontado como algo que irrita e cansa em vez de envolver.\"},{\"tema\":\"Previsibilidade do roteiro\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenvolvimento é visto como óbvio e sem surpresas, com as conclusões parecendo fáceis de antecipar.\"},{\"tema\":\"Fotografia em preto e branco\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ausência de cor é citada como incômodo estético ou motivo de desconforto, afastando parte do público.\"},{\"tema\":\"Personagens e argumentos pouco convincentes\",\"mencoes_aproximadas\":5,\"n_reviews_parafraseado\":\"As figuras em cena são descritas como rasas ou irritantes, e a linha de raciocínio do enredo é vista como frágil e forçada.\"}],\"observacao_geral\":\"As reviews negativas destacam sobretudo o tédio diante da ambientação única e do ritmo arrastado, além do incômodo com o excesso de diálogo e gritaria. Este grupo também considera a proposta previsível e os argumentos apresentados frágeis, ainda que reconheça qualidade técnica e de atuação em alguns casos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6303,
+    "completion_tokens": 548
+   },
+   "ts": "2027-01-01T09:16:24+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "6ed30b2542796f8a97330d2f595a4b5c50a554e929f2fb4dea4f2529d9756a3f",
+   "texto": "{\"bucket\":\": \"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6303,
+    "completion_tokens": 7
+   },
+   "ts": "2027-01-01T09:16:26+00:00",
+   "recusada": "menos de 6 temas"
+  }
+ ],
+ "n_chamadas": 3
+}

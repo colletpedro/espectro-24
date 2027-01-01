@@ -1,0 +1,116 @@
+{
+ "id": "goodfellas__medianas__o",
+ "slug": "goodfellas",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "21b7d2c5de303b9acd652e10697b1731c485d4305db4278640ab733e1c64180a",
+ "entrada_sha256": "934cc22329de8979b9873eeb6e733d9c8c7590c292ff68ad3a5a3934306f8017",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo e tedioso, com trechos em que a atenção se dispersa e o ritmo parece se arrastar sem que muita coisa concreta aconteça.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme longo e tedioso, com trechos em que a atenção se dispersa e o ritmo parece se arrastar sem que muita coisa concreta aconteça.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional com os personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata dificuldade em se envolver com a história e com as figuras da tela, descrevendo um distanciamento que impede qualquer investimento afetivo no que é mostrado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Técnica e estilo visual elogiados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo sem entusiasmo, as reviews reconhecem mérito na direção, na fotografia, na montagem e no uso da música, tratando o acabamento formal como o ponto mais forte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa excessiva e repetitiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narração constante e os saltos de tempo são vistos como recursos que cansam e tornam a experiência repetitiva, com a sensação de já se saber para onde a história caminha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e masculinidade tóxica pouco carismáticos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a natureza desagradável e imatura dos homens retratados, a forma rasa como as mulheres aparecem e a ausência de figuras realmente cativantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada diante do status de clássico",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o filme não corresponde à fama que o cerca, soando superestimado ou aquém da reputação de obra-prima que costuma acompanhá-lo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem que o filme não corresponde à fama que o cerca, soando superestimado ou aquém da reputação de obra-prima que costuma acompanhá-lo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento técnico do filme, mas descrevem distanciamento emocional, ritmo arrastado e excesso de narração como entraves ao envolvimento. Este grupo também questiona o status de clássico diante da falta de carisma dos personagens e da sensação de repetição.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "21b7d2c5de303b9acd652e10697b1731c485d4305db4278640ab733e1c64180a",
+   "texto": "{\"bucket\":\",medianas\",\"temas\":[{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo e tedioso, com trechos em que a atenção se dispersa e o ritmo parece se arrastar sem que muita coisa concreta aconteça.\"},{\"tema\":\"Falta de conexão emocional com os personagens\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata dificuldade em se envolver com a história e com as figuras da tela, descrevendo um distanciamento que impede qualquer investimento afetivo no que é mostrado.\"},{\"tema\":\"Técnica e estilo visual elogiados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo sem entusiasmo, as reviews reconhecem mérito na direção, na fotografia, na montagem e no uso da música, tratando o acabamento formal como o ponto mais forte do filme.\"},{\"tema\":\"Narrativa excessiva e repetitiva\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narração constante e os saltos de tempo são vistos como recursos que cansam e tornam a experiência repetitiva, com a sensação de já se saber para onde a história caminha.\"},{\"tema\":\"Personagens e masculinidade tóxica pouco carismáticos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a natureza desagradável e imatura dos homens retratados, a forma rasa como as mulheres aparecem e a ausência de figuras realmente cativantes.\"},{\"tema\":\"Expectativa frustrada diante do status de clássico\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que o filme não corresponde à fama que o cerca, soando superestimado ou aquém da reputação de obra-prima que costuma acompanhá-lo.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento técnico do filme, mas descrevem distanciamento emocional, ritmo arrastado e excesso de narração como entraves ao envolvimento. Este grupo também questiona o status de clássico diante da falta de carisma dos personagens e da sensação de repetição.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9676,
+    "completion_tokens": 613
+   },
+   "ts": "2027-01-01T09:15:41+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

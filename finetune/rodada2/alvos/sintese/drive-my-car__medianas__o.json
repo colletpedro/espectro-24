@@ -1,0 +1,131 @@
+{
+ "id": "drive-my-car__medianas__o",
+ "slug": "drive-my-car",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "aec97e0d79360bf958448e75f8c9797b855b6eefb9bb349cbfd1f65582c676b4",
+ "entrada_sha256": "4f92ccd278af735321ab1821e36fb37277dc99db82fb81e7edf3ba45f8beeadc",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:04+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews deste grupo consideram que o filme se arrasta por três horas sem justificar a extensão, com trechos contemplativos que tornam a sessão cansativa e às vezes quase sonolenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews deste grupo consideram que o filme se arrasta por três horas sem justificar a extensão, com trechos contemplativos que tornam a sessão cansativa e às vezes quase sonolenta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conexão emocional limitada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Boa parte do grupo relata que, apesar de reconhecer qualidades, não conseguiu se envolver com o sofrimento dos personagens nem sentir o impacto pretendido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Fotografia e estética elogiadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas costumam destacar a beleza dos enquadramentos, a paleta limpa e o uso marcante do carro vermelho como elemento visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e diálogos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza a qualidade das atuações e a profundidade de certos diálogos, embora ache que o texto nem sempre sustenta a duração.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo valoriza a qualidade das atuações e a profundidade de alguns diálogos, embora ache que o texto nem sempre sustenta a duração.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação com a obra de Tchekhov e a peça dentro do filme",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o material teatral funciona bem em certos momentos, mas que as cenas em torno da peça se alongam e exigem familiaridade prévia com a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o material teatral funciona bem em certos momentos, mas que as cenas em torno da peça se alongam e exigem familiaridade prévia com a obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Luto e melancolia como tema central",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo reconhece que o filme aborda o luto e a melancolia de forma sincera, mas reviews sentem que a reflexão se perde em cenas longas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O grupo reconhece que o filme aborda o luto e a melancolia de forma sincera, mas parte das reviews sente que a reflexão se perde em cenas longas.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a beleza visual e a qualidade das atuações, mas apontam de forma recorrente a duração excessiva, o ritmo lento e a dificuldade de se conectar emocionalmente com a história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "aec97e0d79360bf958448e75f8c9797b855b6eefb9bb349cbfd1f65582c676b4",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews deste grupo consideram que o filme se arrasta por três horas sem justificar a extensão, com trechos contemplativos que tornam a sessão cansativa e às vezes quase sonolenta.\"},{\"tema\":\"Conexão emocional limitada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo relata que, apesar de reconhecer qualidades, não conseguiu se envolver com o sofrimento dos personagens nem sentir o impacto pretendido.\"},{\"tema\":\"Fotografia e estética elogiadas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas costumam destacar a beleza dos enquadramentos, a paleta limpa e o uso marcante do carro vermelho como elemento visual.\"},{\"tema\":\"Atuações e diálogos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a qualidade das atuações e a profundidade de alguns diálogos, embora ache que o texto nem sempre sustenta a duração.\"},{\"tema\":\"Relação com a obra de Tchekhov e a peça dentro do filme\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam que o material teatral funciona bem em certos momentos, mas que as cenas em torno da peça se alongam e exigem familiaridade prévia com a obra.\"},{\"tema\":\"Luto e melancolia como tema central\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo reconhece que o filme aborda o luto e a melancolia de forma sincera, mas parte das reviews sente que a reflexão se perde em cenas longas.\"}],\"observacao_geral\":\"As reviews medianas destacam a beleza visual e a qualidade das atuações, mas apontam de forma recorrente a duração excessiva, o ritmo lento e a dificuldade de se conectar emocionalmente com a história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6273,
+    "completion_tokens": 571
+   },
+   "ts": "2027-01-01T09:19:09+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "aec97e0d79360bf958448e75f8c9797b855b6eefb9bb349cbfd1f65582c676b4",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Duas horas e meia (duração)\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensão de três horas é vista como excessiva; a percepção é de que boa parte da projeção poderia ser encurtada sem prejuízo do que o filme pretende dizer.\"},{\"tema\":\"Ritmo lento e contemplativo\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é apontado como um obstáculo; a experiência é descrita como contemplativa a ponto de provocar sono e dispersão em parte do público.\"},{\"tema\":\"Fotografia e estética\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As imagens e a paleta visual são elogiadas pela beleza e pelo cuidado, com destaque para o carro vermelho como elemento que embeleza os enquadramentos.\"},{\"tema\":\"Falta de conexão emocional\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme não consegue envolver emocionalmente parte do público, que descreve distanciamento dos personagens e falta de identificação com o que é narrado.\"},{\"tema\":\"Atuações\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações são elogiadas pela contenção e pela sensibilidade, especialmente a do protagonista e a da motorista.\"},{\"tema\":\"Ganchos narrativos e adaptação literária\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A relação com o texto de Tchékhov e com a obra de Murakami é discutida; parte do público sente que a costura entre as fontes gera situações artificiais ou pouco focadas.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração pela estética, pelas atuações e por certos momentos, e frustração com a duração e o ritmo arrastado. Este grupo destaca dificuldade de conexão emocional e percepção de que o filme se alonga além do necessário.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6400,
+    "completion_tokens": 561
+   },
+   "ts": "2027-01-01T09:19:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

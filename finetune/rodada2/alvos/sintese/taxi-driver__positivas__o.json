@@ -1,0 +1,130 @@
+{
+ "id": "taxi-driver__positivas__o",
+ "slug": "taxi-driver",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9bd4a33b3cc2fe1a0c215a1d19ed0ca1a3d8d156e9fa5ef142f48f7cc544b697",
+ "entrada_sha256": "a5686062fd85f01691de044d919d421efbafa0e50e791ad5da6c5dbfa9b79b33",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/taxi-driver__positivas.json",
+ "origem_sha256": "c0ef06c993d8cbf609db896738c827e765cd6437edcc3d5da0b9db7ac443a412",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Solidão e alienação",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como um estudo sobre o isolamento de um homem rodeado de gente, mas incapaz de criar vínculos verdadeiros, destacando a solidão urbana como eixo central.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a obra como um estudo sobre o isolamento de um homem rodeado de gente, mas incapaz de criar vínculos verdadeiros, destacando a solidão urbana como eixo central.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Robert De Niro",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas elogiam a performance do protagonista, apontando a expressividade, os silêncios e a construção de um personagem inquietante e humano.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas elogiam a performance do protagonista, apontando a expressividade, os silêncios e a construção de um personagem inquietante e humano.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera de Nova York",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a Nova York noturna, suja e neon, com uma fotografia crua que transmite a tensão e o desconforto do personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e jazz",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comentário é sobre a trilha de jazz que cria a ambientação e acompanha o estado emocional do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comentário recorrente é sobre a trilha de jazz que cria a ambientação e acompanha o estado emocional do protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram o ritmo arrastado em certos momentos, o que pode afastar parte do público, embora outras valorizem justamente essa lentidão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews consideram o ritmo arrastado em certos momentos, o que pode afastar parte do público, embora outras valorizem justamente essa lentidão.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Personagem moralmente complexo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo debate a ambiguidade moral do protagonista, ora visto como alguém perturbado, ora como produto de uma sociedade violenta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força da atuação, a fotografia e a atmosfera opressiva de Nova York como os principais méritos do filme. Este grupo também valoriza a profundidade do estudo de personagem sobre solidão e alienação, embora parte das reviews mencione o ritmo lento como um ponto de atenção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "9bd4a33b3cc2fe1a0c215a1d19ed0ca1a3d8d156e9fa5ef142f48f7cc544b697",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Solidão e alienação\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a obra como um estudo sobre o isolamento de um homem rodeado de gente, mas incapaz de criar vínculos verdadeiros, destacando a solidão urbana como eixo central.\"},{\"tema\":\"Atuação de Robert De Niro\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas elogiam a performance do protagonista, apontando a expressividade, os silêncios e a construção de um personagem inquietante e humano.\"},{\"tema\":\"Fotografia e atmosfera de Nova York\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a Nova York noturna, suja e neon, com uma fotografia crua que transmite a tensão e o desconforto do personagem.\"},{\"tema\":\"Trilha sonora e jazz\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comentário recorrente é sobre a trilha de jazz que cria a ambientação e acompanha o estado emocional do protagonista.\"},{\"tema\":\"Ritmo lento\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews consideram o ritmo arrastado em certos momentos, o que pode afastar parte do público, embora outras valorizem justamente essa lentidão.\"},{\"tema\":\"Personagem moralmente complexo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo debate a ambiguidade moral do protagonista, ora visto como alguém perturbado, ora como produto de uma sociedade violenta.\"}],\"observacao_geral\":\"As reviews positivas destacam a força da atuação, a fotografia e a atmosfera opressiva de Nova York como os principais méritos do filme. Este grupo também valoriza a profundidade do estudo de personagem sobre solidão e alienação, embora parte das reviews mencione o ritmo lento como um ponto de atenção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6847,
+    "completion_tokens": 545
+   },
+   "recusada": null
+  },
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "9bd4a33b3cc2fe1a0c215a1d19ed0ca1a3d8d156e9fa5ef142f48f7cc544b697",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Solidão e alienação urbana\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como um retrato da solidão de quem está cercado de gente, mas incapaz de criar vínculos genuínos, associando esse vazio à vida noturna na cidade grande.\"},{\"tema\":\"Atuação de Robert De Niro\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho do protagonista é elogiado como magnético e detalhista, com destaque para gestos, silêncios e para a construção de um personagem emocionalmente fechado.\"},{\"tema\":\"Nova York como personagem\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A cidade aparece filmada de modo sujo, neon e chuvoso, e esse visual é apontado como parte essencial da atmosfera desconfortável do filme.\"},{\"tema\":\"Fotografia e estética\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam enquadramentos, câmera e tratamento visual cru como pontos de excelência, com elogios à forma como a imagem reforça o clima psicológico.\"},{\"tema\":\"Trilha sonora e jazz\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música jazz é lembrada como elemento que sustenta a ambientação e acompanha com precisão o estado interior do protagonista ao longo do filme.\"},{\"tema\":\"Ritmo lento e incômodo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo arrastado é tratado como característica deliberada que provoca desconforto e reflexão, embora também seja visto como um fator que pode afastar parte do público.\"}],\"observacao_geral\":\"As reviews positivas destacam a força da atuação, da fotografia e da atmosfera sonora e visual, além de valorizarem o retrato da solidão e da deterioração psicológica do protagonista. Este grupo também reconhece o ritmo lento e o desconforto como parte da proposta do filme, frequentemente associando essa experiência a reflexões sobre isolamento urbano.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6974,
+    "completion_tokens": 588
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "dead-poets-society__negativas__o",
+ "slug": "dead-poets-society",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2650301e8dd32a9afaadb6a2f2b1d77ede9bd9c56f9eafcbccdb13340191839e",
+ "entrada_sha256": "b9b632e496b9d966de40e172582f0e6855f49c40d657f904754085113a7fde09",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/dead-poets-society__negativas.json",
+ "origem_sha256": "11af93c2b03c32bef8f64d4c2e180dfaff23360bfea54401c32f461f77e71788",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como arrastada e entediante, com longos trechos sem interesse e vontade de pular cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como arrastada e entediante, com longos trechos sem interesse e vontade de pular cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e hype excessivo",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem que a obra é supervalorizada e não corresponde à fama que tem entre o público e nas redes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem que a obra é supervalorizada e não corresponde à fama que tem entre o público e nas redes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações insuportáveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam personagens irritantes e difíceis de gostar, além de atuações consideradas fracas e pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem vazia ou mal transmitida",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme não consegue comunicar bem seu tema nem gerar o impacto emocional que promete.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que o filme não consegue comunicar bem seu tema nem gerar o impacto emocional que promete.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao elitismo e ao recorte social",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores criticam o foco em uma elite privilegiada e a ausência de representatividade, tratando o humanismo retratado como mero ornamento de classe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique o foco em uma elite privilegiada e a ausência de representatividade, tratando o humanismo retratado como mero ornamento de classe.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visão moralmente problemática",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o subtexto moralmente problemático ao romantizar a rebeldia sem consequências e caricaturar toda autoridade como opressora.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o subtexto moralmente problemático ao romantizar a rebeldia sem consequências e caricaturar toda autoridade como opressora.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo tédio, ritmo arrastado e a percepção de que o filme é superestimado em relação ao seu hype. Também aparecem críticas aos personagens, à condução emocional e ao viés elitista da obra, sempre como leitura deste recorte específico.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "2650301e8dd32a9afaadb6a2f2b1d77ede9bd9c56f9eafcbccdb13340191839e",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como arrastada e entediante, com longos trechos sem interesse e vontade de pular cenas.\"},{\"tema\":\"Superestimado e hype excessivo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem que a obra é supervalorizada e não corresponde à fama que tem entre o público e nas redes.\"},{\"tema\":\"Personagens e atuações insuportáveis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas apontam personagens irritantes e difíceis de gostar, além de atuações consideradas fracas e pouco convincentes.\"},{\"tema\":\"Mensagem vazia ou mal transmitida\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que o filme não consegue comunicar bem seu tema nem gerar o impacto emocional que promete.\"},{\"tema\":\"Crítica ao elitismo e ao recorte social\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem critique o foco em uma elite privilegiada e a ausência de representatividade, tratando o humanismo retratado como mero ornamento de classe.\"},{\"tema\":\"Visão moralmente problemática\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o subtexto moralmente problemático ao romantizar a rebeldia sem consequências e caricaturar toda autoridade como opressora.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo tédio, ritmo arrastado e a percepção de que o filme é superestimado em relação ao seu hype. Também aparecem críticas aos personagens, à condução emocional e ao viés elitista da obra, sempre como leitura deste recorte específico.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6318,
+    "completion_tokens": 541
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

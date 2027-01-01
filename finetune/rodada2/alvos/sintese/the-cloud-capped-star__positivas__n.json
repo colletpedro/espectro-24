@@ -1,0 +1,116 @@
+{
+ "id": "the-cloud-capped-star__positivas__n",
+ "slug": "the-cloud-capped-star",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "8e6f84bbbcc3d2b5e17dcd4f765c6d7ff0ea9ac23e82dd0cd21b41b275523ed0",
+ "entrada_sha256": "2ef1be0b15771186ad36df6ee1fafd7489e471ccb5871b48198e44bfa12fcbd6",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Supriya Choudhury",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a performance da protagonista, descrevendo-a como contida e expressiva, capaz de transmitir o desgaste e a fragilidade da personagem sem soar teatral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a performance da protagonista, descrevendo-a como contida e expressiva, capaz de transmitir o desgaste e a fragilidade da personagem sem soar teatral.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sacrifício e dinâmica familiar",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca como o filme retrata a protagonista abrindo mão dos próprios desejos para sustentar a família, e como os parentes se aproveitam dela de forma egoísta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição visual",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam os enquadramentos cuidadosos, o jogo de luz e sombra e o uso expressivo do espaço, tratando a imagem como um dos grandes trunfos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e trilha sonora",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenho de som é descrito como inventivo para a época, com efeitos e música usados para traduzir o estado emocional da protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desenho de som é frequentemente descrito como inventivo para a época, com efeitos e música usados para traduzir o estado emocional da protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Melodrama e carga emocional",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews classificam o filme como um melodrama intenso e devastador, que emociona profundamente e às vezes incomoda pela crueza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews classificam o filme como um melodrama intenso e devastador, que emociona profundamente e às vezes incomoda pela crueza.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e previsibilidade do roteiro",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram a história simples e um tanto previsível, e sente que falta impulso narrativo em certos trechos, ainda que o conjunto permaneça envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera a história simples e um tanto previsível, e sente que falta impulso narrativo em certos trechos, ainda que o conjunto permaneça envolvente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem este grupo como fortemente tocado pela carga emocional do filme, pela atuação da protagonista e pela força da fotografia e do som. Mesmo quando apontam ritmo lento ou previsibilidade, essas críticas tratam a obra como marcante e digna de ser vista.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8e6f84bbbcc3d2b5e17dcd4f765c6d7ff0ea9ac23e82dd0cd21b41b275523ed0",
+   "texto": "{\"bucket\":\">=3.5 estrelas\",\"temas\":[{\"tema\":\"Atuação de Supriya Choudhury\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a performance da protagonista, descrevendo-a como contida e expressiva, capaz de transmitir o desgaste e a fragilidade da personagem sem soar teatral.\"},{\"tema\":\"Sacrifício e dinâmica familiar\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca como o filme retrata a protagonista abrindo mão dos próprios desejos para sustentar a família, e como os parentes se aproveitam dela de forma egoísta.\"},{\"tema\":\"Fotografia e composição visual\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam os enquadramentos cuidadosos, o jogo de luz e sombra e o uso expressivo do espaço, tratando a imagem como um dos grandes trunfos do filme.\"},{\"tema\":\"Som e trilha sonora\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenho de som é frequentemente descrito como inventivo para a época, com efeitos e música usados para traduzir o estado emocional da protagonista.\"},{\"tema\":\"Melodrama e carga emocional\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews classificam o filme como um melodrama intenso e devastador, que emociona profundamente e às vezes incomoda pela crueza.\"},{\"tema\":\"Ritmo e previsibilidade do roteiro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a história simples e um tanto previsível, e sente que falta impulso narrativo em certos trechos, ainda que o conjunto permaneça envolvente.\"}],\"observacao_geral\":\"As reviews positivas descrevem este grupo como fortemente tocado pela carga emocional do filme, pela atuação da protagonista e pela força da fotografia e do som. Mesmo quando apontam ritmo lento ou previsibilidade, essas críticas tratam a obra como marcante e digna de ser vista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11273,
+    "completion_tokens": 595
+   },
+   "ts": "2027-01-01T09:29:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

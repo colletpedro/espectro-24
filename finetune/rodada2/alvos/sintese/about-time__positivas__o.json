@@ -1,0 +1,131 @@
+{
+ "id": "about-time__positivas__o",
+ "slug": "about-time",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "80e18bd2e9b3afa2d1029a40788e2ee16155a8e1220c07868fe26fa419e05a64",
+ "entrada_sha256": "22aa24425a90db12cd0875284241eb7c0cf7dc5e8226ecb1838c89afc6326bb9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Reflexão sobre aproveitar o presente",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews destacam que o filme funciona como um lembrete para valorizar o agora e perceber a beleza nas pequenas coisas do cotidiano, em vez de tentar controlar o passado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam que o filme funciona como um lembrete para valorizar o agora e perceber a beleza nas pequenas coisas do cotidiano, em vez de tentar controlar o passado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Conexão emocional e tom afetivo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Pessoas descrevem a obra como acolhedora e capaz de deixar o coração leve, comparando-a a um abraço caloroso e saindo da sessão genuinamente felizes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas descrevem a obra como acolhedora e capaz de deixar o coração leve, comparando-a a um abraço caloroso e saindo da sessão genuinamente felizes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação entre pai e filho",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "O vínculo familiar, especialmente entre o protagonista e seu pai, é apontado como a parte mais tocante, com relatos de que a história ganha profundidade ao ser revisitada com mais maturidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de romance e comédia dramática",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "Reviews comentam que, embora haja uma trama romântica central, o filme surpreende por ser mais sobre viver do que sobre romance, equilibrando humor e emoção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que, embora haja uma trama romântica central, o filme surpreende por ser mais sobre viver do que sobre romance, equilibrando humor e emoção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Viagem no tempo como recurso narrativo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "O conceito de voltar ao passado é visto como divertido e bem explorado, ainda que pessoas considerem o uso do poder um tanto repetitivo ou questionável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O conceito de voltar ao passado é visto como divertido e bem explorado, ainda que algumas pessoas considerem o uso do poder um tanto repetitivo ou questionável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amadurecimento do protagonista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 29,
+    "exemplo_parafraseado": "O arco de crescimento do personagem principal é elogiado, com destaque para como ele passa a compreender melhor a vida e a usar seu dom de forma mais consciente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca o tom afetivo e a mensagem sobre valorizar o presente, além da força do vínculo familiar e do amadurecimento do protagonista. As críticas favoráveis também mencionam a mistura de romance e comédia dramática e o uso criativo da viagem no tempo como recurso narrativo.",
+  "n_validas": 29,
+  "n_analisadas": 29,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "80e18bd2e9b3afa2d1029a40788e2ee16155a8e1220c07868fe26fa419e05a64",
+   "texto": "{\"bucket\":\"]\\n\\n```json\\n{\\n  \\\"bucket\\\": \\\"positivas\\\",\\n  \\\"temas\\\": [\\n    {\\n      \\\"tema\\\": \\\"Reflexão sobre viver o presente\\\",\\n      \\\"mencoes_aproximadas\\\": 18,\\n      \\\"n_reviews_analisadas\\\": 29,\\n      \\\"exemplo_parafraseado\\\": \\\"O filme é descrito como um convite a aproveitar o agora e enxergar beleza nas pequenas coisas, soando mais como uma lição de vida do que como um romance convencional.\\\"\\n    },\\n    {\\n      \\\"tema\\\": \\\"Emoção e final reconfortante\\\",\\n      \\\"mencoes_aproximadas\\\": 11,\\n      \\\"n_reviews_analisadas\\\": 29,\\n      \\\"exemplo_parafraseado\\\": \\\"Quem gostou relata sair do filme com o coração leve e considera o arco de encerramento profundamente tocante e satisfatório.\\\"\\n    },\\n    {\\n      \\\"tema\\\": \\\"Tom acolhedor e clima de aconchego\\\",\\n      \\\"mencoes_aproximadas\\\": 9,\\n      \\\"n_reviews_analisadas\\\": 29,\\n      \\\"exemplo_parafraseado\\\": \\\"O longa é comparado a um abraço quentinho, daqueles que dão vontade de morar dentro da própria história.\\\"\\n    },\\n    {\\n      \\\"tema\\\": \\\"Laços familiares e relação pai e filho\\\",\\n      \\\"mencoes_aproximadas\\\": 8,\\n      \\\"n_reviews_analisadas\\\": 29,\\n      \\\"exemplo_parafraseado\\\": \\\"Muitos dizem que o vínculo entre pai e filho é o coração do filme, mais comovente do que a própria trama romântica.\\\"\\n    },\\n    {\\n      \\\"tema\\\": \\\"Conceito de viagem no tempo\\\",\\n      \\\"mencoes_aproximadas\\\": 7,\\n      \\\"n_reviews_analisadas\\\": 29,\\n      \\\"exemplo_parafraseado\\\": \\\"A premissa é vista como divertida e bem aproveitada, ainda que alguns a considerem um tanto repetitiva em certos momentos.\\\"\\n    },\\n    {\\n      \\\"tema\\\": \\\"Química entre o elenco\\\",\\n      \\\"mencoes_aproximadas\\\": 5,\\n      \\\"n_reviews_analisadas\\\": 29,\\n      \\\"exemplo_parafraseado\\\": \\\"As atuações e a química do elenco tornam os relacionamentos retratados bastante críveis e envolventes.\\\"\\n    }\\n  ],\\n  \\\"observacao_geral\\\": \\\"Este grupo de reviews positivas destaca sobretudo a mensagem sobre viver o presente e valorizar os pequenos momentos, além do tom afetuoso e da forte carga emocional das relações familiares. A viagem no tempo e o elenco também aparecem como pontos elogiados, ainda que com ressalvas pontuais sobre ritmo e repetição.\\\"\\n}\\n```\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4056,
+    "completion_tokens": 725
+   },
+   "ts": "2027-01-01T09:16:37+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "80e18bd2e9b3afa2d1029a40788e2ee16155a8e1220c07868fe26fa419e05a64",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Reflexão sobre aproveitar o presente\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Diversas reviews destacam que o filme funciona como um lembrete para valorizar o agora e perceber a beleza nas pequenas coisas do cotidiano, em vez de tentar controlar o passado.\"},{\"tema\":\"Conexão emocional e tom afetivo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Muitas pessoas descrevem a obra como acolhedora e capaz de deixar o coração leve, comparando-a a um abraço caloroso e saindo da sessão genuinamente felizes.\"},{\"tema\":\"Relação entre pai e filho\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O vínculo familiar, especialmente entre o protagonista e seu pai, é apontado como a parte mais tocante, com relatos de que a história ganha profundidade ao ser revisitada com mais maturidade.\"},{\"tema\":\"Mistura de romance e comédia dramática\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"Várias reviews comentam que, embora haja uma trama romântica central, o filme surpreende por ser mais sobre viver do que sobre romance, equilibrando humor e emoção.\"},{\"tema\":\"Viagem no tempo como recurso narrativo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O conceito de voltar ao passado é visto como divertido e bem explorado, ainda que algumas pessoas considerem o uso do poder um tanto repetitivo ou questionável.\"},{\"tema\":\"Amadurecimento do protagonista\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":29,\"exemplo_parafraseado\":\"O arco de crescimento do personagem principal é elogiado, com destaque para como ele passa a compreender melhor a vida e a usar seu dom de forma mais consciente.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca o tom afetivo e a mensagem sobre valorizar o presente, além da força do vínculo familiar e do amadurecimento do protagonista. As críticas favoráveis também mencionam a mistura de romance e comédia dramática e o uso criativo da viagem no tempo como recurso narrativo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4056,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:16:42+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

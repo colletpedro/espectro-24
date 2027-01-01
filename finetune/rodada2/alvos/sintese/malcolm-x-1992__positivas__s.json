@@ -1,0 +1,131 @@
+{
+ "id": "malcolm-x-1992__positivas__s",
+ "slug": "malcolm-x-1992",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "7375ceb8a97eb462894e3d547529db05b2fbcf100a8705b415249d95c8efefc4",
+ "entrada_sha256": "3e7543ca40f4bff20467fbfe71287191a05f4cfd4e43875f76079e88a195558f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:14+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Denzel Washington",
+    "mencoes_aproximadas": 30,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Denzel Washington é descrito como monumental, entregando o que espectadores consideram a melhor atuação de sua carreira, capturando as maneiras, os discursos e as diferentes fases do protagonista com total imersão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Denzel Washington é descrito como monumental, entregando o que muitos consideram a melhor atuação de sua carreira, capturando as maneiras, os discursos e as diferentes fases do protagonista com total imersão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo visual de Spike Lee",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção de Spike Lee é elogiada pela ousadia visual, pelo uso de cores, preto e branco, imagens de arquivo e enquadramentos marcantes que dão identidade e atmosfera ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A longa duração é tema recorrente: parte do grupo sente que o filme justifica cada minuto e passa voando, enquanto outros consideram certas partes arrastadas e desiguais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Retrato complexo e humano do protagonista",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam que o filme evita transformar o protagonista em herói perfeito ou vilão, mostrando contradições, erros e uma evolução intelectual genuína ao longo da vida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tema racial e relevância histórica",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam a força da discussão sobre racismo e justiça social, considerando o filme atemporal e ainda profundamente relevante para o presente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam a força da discussão sobre racismo e justiça social, considerando o filme atemporal e ainda profundamente relevante para o presente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Biografia e aprendizado histórico",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Parte do grupo valoriza o quanto aprendeu sobre a trajetória e as ideias do protagonista, embora alguns sintam que certos aspectos políticos e aliados ficaram de fora.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas concentra elogios à atuação de Denzel Washington e à direção visual de Spike Lee, além de valorizar o retrato humano e histórico do protagonista. As ressalvas pontuais recaem sobre a longa duração e o ritmo irregular, sem comprometer a avaliação geral entusiástica deste recorte.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "7375ceb8a97eb462894e3d547529db05b2fbcf100a8705b415249d95c8efefc4",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Denzel Washington\",\"mencoes_aproximadas\":30,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Denzel Washington é descrito como monumental, entregando o que muitos consideram a melhor atuação de sua carreira, capturando as maneiras, os discursos e as diferentes fases do protagonista com total imersão.\"},{\"tema\":\"Direção e estilo visual de Spike Lee\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de Spike Lee é elogiada pela ousadia visual, pelo uso de cores, preto e branco, imagens de arquivo e enquadramentos marcantes que dão identidade e atmosfera ao filme.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A longa duração é tema recorrente: parte do grupo sente que o filme justifica cada minuto e passa voando, enquanto outros consideram certas partes arrastadas e desiguais.\"},{\"tema\":\"Retrato complexo e humano do protagonista\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam que o filme evita transformar o protagonista em herói perfeito ou vilão, mostrando contradições, erros e uma evolução intelectual genuína ao longo da vida.\"},{\"tema\":\"Tema racial e relevância histórica\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam a força da discussão sobre racismo e justiça social, considerando o filme atemporal e ainda profundamente relevante para o presente.\"},{\"tema\":\"Biografia e aprendizado histórico\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza o quanto aprendeu sobre a trajetória e as ideias do protagonista, embora alguns sintam que certos aspectos políticos e aliados ficaram de fora.\"}],\"observacao_geral\":\"Este grupo de reviews positivas concentra elogios à atuação de Denzel Washington e à direção visual de Spike Lee, além de valorizar o retrato humano e histórico do protagonista. As ressalvas pontuais recaem sobre a longa duração e o ritmo irregular, sem comprometer a avaliação geral entusiástica deste recorte.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7946,
+    "completion_tokens": 608
+   },
+   "ts": "2027-01-01T09:29:19+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "7375ceb8a97eb462894e3d547529db05b2fbcf100a8705b415249d95c8efefc4",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Denzel Washington\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Denzel Washington é descrito como monumental, com uma performance que acompanha as sucessivas transformações do personagem e domina a tela em praticamente todas as cenas.\"},{\"tema\":\"Direção e estilo visual de Spike Lee\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de Spike Lee é elogiada pela ousadia visual, pelo uso de cores, enquadramentos e imagens de arquivo que dão amplitude e identidade própria ao relato.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A longa duração é vista como justificada pela amplitude da história, ainda que parte do público sinta que certos trechos poderiam ser mais enxutos.\"},{\"tema\":\"Retrato complexo e humano do biografado\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews valorizam que o filme não transforme o protagonista em herói idealizado, mostrando contradições, erros e uma evolução intelectual ao longo da vida.\"},{\"tema\":\"Peso histórico e relevância social\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como um retrato histórico contundente sobre racismo e movimentos sociais, cuja atualidade continua a provocar reflexão no espectador.\"},{\"tema\":\"Roteiro e estrutura de biopic\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A estrutura é elogiada por construir a trajetória em etapas distintas e coerentes, embora haja quem sinta que a abordagem de uma vida inteira obrigue a condensar alguns períodos.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a atuação de Denzel Washington e a realização visual de Spike Lee, combinando admiração pela profundidade do retrato humano com elogios à relevância histórica do filme. As ressalvas deste grupo recaem sobre a longa duração e a condensação de certos períodos do roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8073,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:29:24+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

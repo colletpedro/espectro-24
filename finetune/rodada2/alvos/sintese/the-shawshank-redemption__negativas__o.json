@@ -1,0 +1,116 @@
+{
+ "id": "the-shawshank-redemption__negativas__o",
+ "slug": "the-shawshank-redemption",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "13f42e26b3007449ba30b0bff90b7515b534465ba5725ffe8d30e2606faf16ca",
+ "entrada_sha256": "1bc130ad4ac198127d0c1d5875bd80175028521ed4c71b814c5628c1359cfebe",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Superestimado / hype exagerado",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews negativas dizem que a obra é superestimada e que a fama de melhor filme de todos os tempos criou expectativas altas demais, tornando a experiência decepcionante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews negativas dizem que a obra é superestimada e que a fama de melhor filme de todos os tempos criou expectativas altas demais, tornando a experiência decepcionante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração excessiva",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama do ritmo arrastado e da longa duração, afirmando que a história se alonga demais e que em certos momentos desejaram que o filme terminasse logo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reclama do ritmo arrastado e da longa duração, afirmando que a história se alonga demais e que em vários momentos desejaram que o filme terminasse logo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e óbvio",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram a trama previsível, com reviravoltas óbvias e revelações fáceis de antecipar desde o começo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom melodramático e sentimental",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam o excesso de sentimentalismo e a tentativa forçada de emocionar, achando a mensagem artificial e apelativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica o excesso de sentimentalismo e a tentativa forçada de emocionar, achando a mensagem artificial e apelativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visão diluída ou despolitizada do sistema prisional",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme trata o ambiente carcerário de forma rasa e despolitizada, suavizando a violência institucional e apostando em uma visão simplista de bem contra o mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam que o filme trata o ambiente carcerário de forma rasa e despolitizada, suavizando a violência institucional e apostando em uma visão simplista de bem contra o mal.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e vilões pouco críveis",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera os antagonistas caricatos e as situações inverossímeis, o que faz o filme parecer artificial e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o hype exagerado, o ritmo lento e a previsibilidade da trama, além de criticarem o sentimentalismo e a abordagem suavizada do sistema prisional. Mesmo reconhecendo qualidades pontuais, essas avaliações consideram a obra aquém da reputação que ela carrega.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "13f42e26b3007449ba30b0bff90b7515b534465ba5725ffe8d30e2606faf16ca",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Superestimado / hype exagerado\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews negativas dizem que a obra é superestimada e que a fama de melhor filme de todos os tempos criou expectativas altas demais, tornando a experiência decepcionante.\"},{\"tema\":\"Ritmo lento e duração excessiva\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama do ritmo arrastado e da longa duração, afirmando que a história se alonga demais e que em vários momentos desejaram que o filme terminasse logo.\"},{\"tema\":\"Roteiro previsível e óbvio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram a trama previsível, com reviravoltas óbvias e revelações fáceis de antecipar desde o começo.\"},{\"tema\":\"Tom melodramático e sentimental\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica o excesso de sentimentalismo e a tentativa forçada de emocionar, achando a mensagem artificial e apelativa.\"},{\"tema\":\"Visão diluída ou despolitizada do sistema prisional\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam que o filme trata o ambiente carcerário de forma rasa e despolitizada, suavizando a violência institucional e apostando em uma visão simplista de bem contra o mal.\"},{\"tema\":\"Personagens e vilões pouco críveis\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera os antagonistas caricatos e as situações inverossímeis, o que faz o filme parecer artificial e pouco convincente.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o hype exagerado, o ritmo lento e a previsibilidade da trama, além de criticarem o sentimentalismo e a abordagem suavizada do sistema prisional. Mesmo reconhecendo qualidades pontuais, essas avaliações consideram a obra aquém da reputação que ela carrega.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5545,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:25:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

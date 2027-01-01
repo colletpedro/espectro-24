@@ -1,0 +1,131 @@
+{
+ "id": "the-wolf-of-wall-street__positivas__o",
+ "slug": "the-wolf-of-wall-street",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f959aef502d91ce9c8ac124f342309b225a6daf64ebaadb1159b4c3ddef3ffcc",
+ "entrada_sha256": "d0f811dd14a48da5c216e2c1627921b70ed81a759e7321b39a4c3c151344479b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:38+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Leonardo DiCaprio",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores elogiam a entrega intensa e carismática do ator principal, descrevendo o trabalho como uma aula de atuação e um dos pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso e desregramento como espetáculo",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo comenta que a sequência de festas, dinheiro e drogas é exagerada e repetitiva, mas ao mesmo tempo divertida e memorável de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores dizem que as três horas passam voando, enquanto outros sentem o peso da duração e acham que o filme poderia ser mais enxuto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem diga que as três horas passam voando, enquanto outros sentem o peso da duração e acham que o filme poderia ser mais enxuto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Martin Scorsese",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção é descrita como magistral, com estilo consolidado do cineasta e domínio total do tom caótico da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao capitalismo e à ganância",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores leem o filme como uma sátira da ganância e do estilo de vida dos homens do mercado financeiro, ainda que espectadores temam que a mensagem seja mal interpretada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Espectadores leem o filme como uma sátira da ganância e do estilo de vida dos homens do mercado financeiro, ainda que alguns temam que a mensagem seja mal interpretada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e cenas marcantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O humor é apontado como acerto, com situações absurdas e diálogos que ficam na memória, citando-se uma sequência específica como destaque cômico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o carisma de Leonardo DiCaprio, a energia caótica e o humor do filme, além da direção segura de Scorsese. Este grupo também pondera sobre a duração e o excesso das cenas, e lê a obra como uma sátira da ganância, alertando para interpretações equivocadas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "f959aef502d91ce9c8ac124f342309b225a6daf64ebaadb1159b4c3ddef3ffcc",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Leonardo DiCaprio\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas exaltam a performance de DiCaprio como o grande destaque do filme, descrevendo-a como intensa, carismática e digna de prêmio.\"},{\"tema\":\"Excesso e desregramento como espetáculo\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma sequência quase ininterrupta de festas, dinheiro e drogas, algo que diverte justamente por ser tão exagerado e caótico.\"},{\"tema\":\"Direção de Martin Scorsese\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam o domínio de Scorsese na condução do ritmo, afirmando que ele transforma um material absurdamente excessivo em cinema envolvente.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o longa arrastado em certos trechos, ainda que o ritmo geral seja elogiado por fazer as quase três horas passarem de forma envolvente.\"},{\"tema\":\"Sátira e crítica ao capitalismo\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o tom satírico do filme, lendo-o como uma advertência sobre ganância e excesso, e lamentam que parte do público interprete a história como apologia.\"},{\"tema\":\"Humor e entretenimento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca o humor do filme, citando cenas cômicas e a energia constante como fatores que tornam a experiência divertida e memorável.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma de DiCaprio, a direção vigorosa de Scorsese e a energia excessiva e cômica do filme como seus maiores atrativos. Mesmo neste grupo, há ressalvas quanto à duração e à repetição do ciclo de excessos, além do receio de que a sátira seja lida como celebração.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4926,
+    "completion_tokens": 591
+   },
+   "ts": "2027-01-01T09:26:43+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "f959aef502d91ce9c8ac124f342309b225a6daf64ebaadb1159b4c3ddef3ffcc",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Leonardo DiCaprio\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores elogiam a entrega intensa e carismática do ator principal, descrevendo o trabalho como uma aula de atuação e um dos pontos mais fortes do filme.\"},{\"tema\":\"Excesso e desregramento como espetáculo\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo comenta que a sequência de festas, dinheiro e drogas é exagerada e repetitiva, mas ao mesmo tempo divertida e memorável de assistir.\"},{\"tema\":\"Duração e ritmo\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem diga que as três horas passam voando, enquanto outros sentem o peso da duração e acham que o filme poderia ser mais enxuto.\"},{\"tema\":\"Direção de Martin Scorsese\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção é descrita como magistral, com estilo consolidado do cineasta e domínio total do tom caótico da história.\"},{\"tema\":\"Crítica ao capitalismo e à ganância\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores leem o filme como uma sátira da ganância e do estilo de vida dos homens do mercado financeiro, ainda que alguns temam que a mensagem seja mal interpretada.\"},{\"tema\":\"Humor e cenas marcantes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O humor é apontado como acerto, com situações absurdas e diálogos que ficam na memória, citando-se uma sequência específica como destaque cômico.\"}],\"observacao_geral\":\"As reviews positivas destacam o carisma de Leonardo DiCaprio, a energia caótica e o humor do filme, além da direção segura de Scorsese. Este grupo também pondera sobre a duração e o excesso das cenas, e lê a obra como uma sátira da ganância, alertando para interpretações equivocadas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5053,
+    "completion_tokens": 574
+   },
+   "ts": "2027-01-01T09:26:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

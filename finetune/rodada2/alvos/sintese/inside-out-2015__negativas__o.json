@@ -1,0 +1,116 @@
+{
+ "id": "inside-out-2015__negativas__o",
+ "slug": "inside-out-2015",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4c8d49c32dc15c5aa9307ee9fe9d694794d206c1ecc822f6c1192cced8387e1a",
+ "entrada_sha256": "410e2012bda1f9ab0a72eea6e4958dad8f9ab6a579892fd5bb0eaf0251f960d4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:54+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens e emoções irritantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Reviews relatam que as emoções personificadas, em especial a alegria e a tristeza, são insuportáveis e fazem o espectador querer parar de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam que as emoções personificadas, em especial a alegria e a tristeza, são insuportáveis e fazem o espectador querer parar de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Simplicidade e visão simplista da mente",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "O filme é acusado de reduzir emoções e comportamento humano a conceitos básicos, como se fossem explicações de cartilha, sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cansaço por reassistir e obrigação externa",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Pessoas dizem ter visto o filme por imposição de escola ou família, o que alimentou o desprezo pela obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas pessoas dizem ter visto o filme muitas vezes por imposição de escola ou família, o que alimentou o desprezo pela obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e experiência entediante",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "A experiência é descrita como arrastada e enfadonha, comparada a uma tarefa cansativa e sem envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e mensagem forçada",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "O roteiro é criticado por parecer montar a mensagem sobre tristeza de forma artificial, deixando lacunas na lógica da analogia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Exagero e tom inadequado para adultos",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 20,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme exagerado e infantil, sem graça para espectadores adultos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme exagerado e infantil, sem graça para espectadores adultos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam irritação com os personagens de emoções, cansaço por reassistir ao filme e críticas à abordagem simplista da mente e do roteiro. Este recorte reúne opiniões de quem rejeitou a obra, sem representar a recepção geral.",
+  "n_validas": 20,
+  "n_analisadas": 20,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "4c8d49c32dc15c5aa9307ee9fe9d694794d206c1ecc822f6c1192cced8387e1a",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Personagens e emoções irritantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Várias reviews relatam que as emoções personificadas, em especial a alegria e a tristeza, são insuportáveis e fazem o espectador querer parar de assistir.\"},{\"tema\":\"Simplicidade e visão simplista da mente\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"O filme é acusado de reduzir emoções e comportamento humano a conceitos básicos, como se fossem explicações de cartilha, sem profundidade.\"},{\"tema\":\"Cansaço por reassistir e obrigação externa\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Diversas pessoas dizem ter visto o filme muitas vezes por imposição de escola ou família, o que alimentou o desprezo pela obra.\"},{\"tema\":\"Ritmo arrastado e experiência entediante\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"A experiência é descrita como arrastada e enfadonha, comparada a uma tarefa cansativa e sem envolvimento.\"},{\"tema\":\"Roteiro raso e mensagem forçada\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"O roteiro é criticado por parecer montar a mensagem sobre tristeza de forma artificial, deixando lacunas na lógica da analogia.\"},{\"tema\":\"Exagero e tom inadequado para adultos\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":20,\"exemplo_parafraseado\":\"Parte do grupo considera o filme exagerado e infantil, sem graça para espectadores adultos.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam irritação com os personagens de emoções, cansaço por reassistir ao filme e críticas à abordagem simplista da mente e do roteiro. Este recorte reúne opiniões de quem rejeitou a obra, sem representar a recepção geral.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4405,
+    "completion_tokens": 548
+   },
+   "ts": "2027-01-01T09:20:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

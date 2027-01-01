@@ -1,0 +1,116 @@
+{
+ "id": "neighboring-sounds__positivas__n",
+ "slug": "neighboring-sounds",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "b5fef1ee7f847f5822215153354ff174b536db05050032cc710b52b8cbce13f7",
+ "entrada_sha256": "fd4a911884452a1347a4a2b438e7f667c84f42c39cd5d10ec8c9d947e8787f95",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:25+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Crítica social e desigualdade de classe",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam como o filme expõe as relações de poder entre patrões e empregados e a naturalização de privilégios, tratando a herança escravocrata como algo que segue vivo no cotidiano urbano.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "O som como elemento narrativo e simbólico",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a construção sonora, notando que ruídos cotidianos criam tensão e funcionam como metáfora dos conflitos sociais que atravessam o bairro retratado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews elogiam a construção sonora, notando que ruídos cotidianos criam tensão e funcionam como metáfora dos conflitos sociais que atravessam o bairro retratado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e assinatura autoral de Kleber Mendonça Filho",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enaltece a condução do diretor, apontando um olhar atento ao cotidiano e um estilo que já anuncia a força de seus trabalhos posteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atmosfera de tensão e desconforto",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas descrevem uma sensação de ameaça constante, com o filme construindo um clima inquietante que permanece após o término.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e estrutura fragmentada",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo mencionam a lentidão e a multiplicidade de núcleos como características que exigem paciência, embora reconheçam que isso integra a proposta da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo menciona a lentidão e a multiplicidade de núcleos como características que exigem paciência, embora reconheçam que isso integra a proposta da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica à classe média e ao medo do outro",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews observam como o filme retrata o medo burguês do outro e a obsessão por segurança, expondo a lógica de vigilância que acaba corroendo quem a adota.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas valorizam sobretudo a dimensão crítica e formal da obra, com elogios à construção sonora, à abordagem das desigualdades sociais e à direção autoral de Kleber Mendonça Filho. Este grupo reconhece também o ritmo lento e a fragmentação como parte da proposta, ainda que isso divida as opiniões internas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "b5fef1ee7f847f5822215153354ff174b536db05050032cc710b52b8cbce13f7",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Crítica social e desigualdade de classe\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam como o filme expõe as relações de poder entre patrões e empregados e a naturalização de privilégios, tratando a herança escravocrata como algo que segue vivo no cotidiano urbano.\"},{\"tema\":\"O som como elemento narrativo e simbólico\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews elogiam a construção sonora, notando que ruídos cotidianos criam tensão e funcionam como metáfora dos conflitos sociais que atravessam o bairro retratado.\"},{\"tema\":\"Direção e assinatura autoral de Kleber Mendonça Filho\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enaltece a condução do diretor, apontando um olhar atento ao cotidiano e um estilo que já anuncia a força de seus trabalhos posteriores.\"},{\"tema\":\"Atmosfera de tensão e desconforto\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas descrevem uma sensação de ameaça constante, com o filme construindo um clima inquietante que permanece após o término.\"},{\"tema\":\"Ritmo lento e estrutura fragmentada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo menciona a lentidão e a multiplicidade de núcleos como características que exigem paciência, embora reconheçam que isso integra a proposta da obra.\"},{\"tema\":\"Crítica à classe média e ao medo do outro\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews observam como o filme retrata o medo burguês do outro e a obsessão por segurança, expondo a lógica de vigilância que acaba corroendo quem a adota.\"}],\"observacao_geral\":\"As reviews positivas valorizam sobretudo a dimensão crítica e formal da obra, com elogios à construção sonora, à abordagem das desigualdades sociais e à direção autoral de Kleber Mendonça Filho. Este grupo reconhece também o ritmo lento e a fragmentação como parte da proposta, ainda que isso divida as opiniões internas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10502,
+    "completion_tokens": 628
+   },
+   "ts": "2027-01-01T09:29:30+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

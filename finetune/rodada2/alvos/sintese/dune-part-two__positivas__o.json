@@ -1,0 +1,131 @@
+{
+ "id": "dune-part-two__positivas__o",
+ "slug": "dune-part-two",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e7488a9c139806051705efa714843736ca30e63ea46bf1ef398b3d34b14722bf",
+ "entrada_sha256": "f38d62e92fe573327800c12f150b853ee8f175acdddc894e96a29c50884dd0c5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiam a fotografia e a escala visual, com composições marcantes e sequências que impressionam pela grandiosidade e pelo cuidado técnico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Timothée Chalamet",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Destacam a atuação de Timothée Chalamet como um dos pontos altos, elogiando a forma como ele conduz as camadas e transformações do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trilha de Hans Zimmer e o desenho de som são exaltados, com referências ao impacto sensorial e à forma como a música sustenta a tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Denis Villeneuve",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Enaltecem a direção de Villeneuve, vista como uma visão própria e ambiciosa que une espetáculo e sofisticação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e montagem",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentam o ritmo, elogiando a capacidade de manter a atenção ao longo da longa duração, embora uma parte observe momentos de aceleração abrupta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens coadjuvantes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Citam as atuações do elenco de apoio e as novas adições ao elenco como reforços que elevam o conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o espetáculo visual, a trilha sonora e a atuação do protagonista como os grandes atrativos, além de elogiarem a ambição da direção. Este grupo também aponta o ritmo e parte do elenco coadjuvante como pontos de atenção, mas prevalece a percepção de uma experiência cinematográfica marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e7488a9c139806051705efa714843736ca30e63ea46bf1ef398b3d34b14722bf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"fotografia e visuais impressionantes\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a fotografia e a escala visual do filme, com destaque para a composição das cenas no planeta dos vilões e para a grandiosidade da paisagem desértica.\"},{\"tema\":\"atuação de Timothée Chalamet\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam o ator principal como um dos pontos mais fortes, descrevendo seu trabalho como digno de prêmio e capaz de transmitir com o rosto o peso e a transformação do personagem.\"},{\"tema\":\"trilha sonora de Hans Zimmer\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha e o desenho de som são exaltados por este grupo, com comentários sobre a potência do trabalho de Hans Zimmer e sobre a experiência sonora em formatos como IMAX e Dolby.\"},{\"tema\":\"direção de Denis Villeneuve\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A condução do diretor é celebrada, inclusive por quem leu o livro, que valoriza as liberdades criativas tomadas em relação à obra original sem perder a essência.\"},{\"tema\":\"ritmo e duração\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo é descrito como envolvente, com parte do grupo afirmando que as mais de duas horas e meia passam sem que se sinta o tempo; outros comentam uma construção mais lenta que compensa na sequência.\"},{\"tema\":\"cenas de ação e batalhas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As sequências de combate e as lutas são lembradas como momentos de destaque, com elogios à tensão construída e à coreografia das cenas de confronto.\"}],\"observacao_geral\":\"Este grupo de reviews positivas trata o filme como uma experiência cinematográfica de grande escala, destacando fotografia, som, direção e atuações como seus principais atrativos. Entre as ressalvas pontuais, aparecem opiniões sobre o ritmo, o desenvolvimento de personagens e o papel de alguns coadjuvantes.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7289,
+    "completion_tokens": 608
+   },
+   "ts": "2027-01-01T09:19:25+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "e7488a9c139806051705efa714843736ca30e63ea46bf1ef398b3d34b14722bf",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiam a fotografia e a escala visual, com composições marcantes e sequências que impressionam pela grandiosidade e pelo cuidado técnico.\"},{\"tema\":\"Atuação de Timothée Chalamet\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Destacam a atuação de Timothée Chalamet como um dos pontos altos, elogiando a forma como ele conduz as camadas e transformações do protagonista.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trilha de Hans Zimmer e o desenho de som são exaltados, com referências ao impacto sensorial e à forma como a música sustenta a tensão.\"},{\"tema\":\"Direção de Denis Villeneuve\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Enaltecem a direção de Villeneuve, vista como uma visão própria e ambiciosa que une espetáculo e sofisticação.\"},{\"tema\":\"Ritmo e montagem\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentam o ritmo, elogiando a capacidade de manter a atenção ao longo da longa duração, embora uma parte observe momentos de aceleração abrupta.\"},{\"tema\":\"Elenco e personagens coadjuvantes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Citam as atuações do elenco de apoio e as novas adições ao elenco como reforços que elevam o conjunto.\"}],\"observacao_geral\":\"As reviews positivas destacam o espetáculo visual, a trilha sonora e a atuação do protagonista como os grandes atrativos, além de elogiarem a ambição da direção. Este grupo também aponta o ritmo e parte do elenco coadjuvante como pontos de atenção, mas prevalece a percepção de uma experiência cinematográfica marcante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7416,
+    "completion_tokens": 553
+   },
+   "ts": "2027-01-01T09:19:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

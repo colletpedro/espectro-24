@@ -1,0 +1,116 @@
+{
+ "id": "parasite-2019__medianas__o",
+ "slug": "parasite-2019",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "11fc39e8e613edecb001e6ca30dc16239db38cfb292b9a30e8c075c65bf2acd5",
+ "entrada_sha256": "1500b363aa0686dd60bef856085de2975ad06401fc60cde7c7a58c3bf31eec59",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:00+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "expectativa frustrada / superestimação",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que o filme foi tão hypado que a experiência acabou não correspondendo ao que esperavam, considerando-o bom mas longe da obra-prima que ouviram dizer.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews dizem que o filme foi tão hypado que a experiência acabou não correspondendo ao que esperavam, considerando-o bom mas longe da obra-prima que ouviram dizer.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica social e simbolismo de classe",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a metáfora da desigualdade entre ricos e pobres, elogiando a construção visual dessa hierarquia, ainda que espectadores a considerem didática demais ou simplista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece a metáfora da desigualdade entre ricos e pobres, elogiando a construção visual dessa hierarquia, ainda que alguns a considerem didática demais ou simplista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desfecho pouco convincente",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o desfecho soa exagerado, apressado ou incoerente com o que foi construído antes, deixando a sensação de que faltou algo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas apontam que o desfecho soa exagerado, apressado ou incoerente com o que foi construído antes, deixando a sensação de que faltou algo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens rasos / caricaturais",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam a falta de nuances dos personagens, vistos mais como representantes de suas classes do que como pessoas complexas com as quais se envolver.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica a falta de nuances dos personagens, vistos mais como representantes de suas classes do que como pessoas complexas com as quais se envolver.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo irregular",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews mencionam um começo lento ou arrastado, com a sensação de que a história demora a engatar, antes de acelerar de forma mais intensa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam um começo lento ou arrastado, com a sensação de que a história demora a engatar, antes de acelerar de forma mais intensa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e direção elogiadas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo sem se empolgar totalmente, este grupo destaca a qualidade visual, o enquadramento e a direção caprichada como pontos fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem virtudes técnicas e a crítica social do filme, mas frequentemente apontam expectativa frustrada, desfecho pouco convincente e personagens vistos como rasos. Este grupo tende a considerá-lo bom sem chegar a compartilhar o entusiasmo que diz ter encontrado em outros lugares.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "11fc39e8e613edecb001e6ca30dc16239db38cfb292b9a30e8c075c65bf2acd5",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"expectativa frustrada / superestimação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews dizem que o filme foi tão hypado que a experiência acabou não correspondendo ao que esperavam, considerando-o bom mas longe da obra-prima que ouviram dizer.\"},{\"tema\":\"crítica social e simbolismo de classe\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a metáfora da desigualdade entre ricos e pobres, elogiando a construção visual dessa hierarquia, ainda que alguns a considerem didática demais ou simplista.\"},{\"tema\":\"desfecho pouco convincente\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas apontam que o desfecho soa exagerado, apressado ou incoerente com o que foi construído antes, deixando a sensação de que faltou algo.\"},{\"tema\":\"personagens rasos / caricaturais\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica a falta de nuances dos personagens, vistos mais como representantes de suas classes do que como pessoas complexas com as quais se envolver.\"},{\"tema\":\"ritmo irregular\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam um começo lento ou arrastado, com a sensação de que a história demora a engatar, antes de acelerar de forma mais intensa.\"},{\"tema\":\"fotografia e direção elogiadas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo sem se empolgar totalmente, este grupo destaca a qualidade visual, o enquadramento e a direção caprichada como pontos fortes do filme.\"}],\"observacao_geral\":\"As reviews medianas reconhecem virtudes técnicas e a crítica social do filme, mas frequentemente apontam expectativa frustrada, desfecho pouco convincente e personagens vistos como rasos. Este grupo tende a considerá-lo bom sem chegar a compartilhar o entusiasmo que diz ter encontrado em outros lugares.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8240,
+    "completion_tokens": 579
+   },
+   "ts": "2027-01-01T09:23:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

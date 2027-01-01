@@ -1,0 +1,131 @@
+{
+ "id": "hereditary__medianas__o",
+ "slug": "hereditary",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "157f0a2b02135dcfb37c8ea29fdf52f5c27f51ffe893e2d3b55605416b20ba43",
+ "entrada_sha256": "251019f27bd8d8b9ffc48054f5b13b504ba01f494e590d377af0c4d4feb98f4e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:25+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Final confuso ou decepcionante",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o desfecho não convence, soa apressado ou sem explicação suficiente, e que a mitologia apresentada fica mal amarrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o desfecho não convence, soa apressado ou sem explicação suficiente, e que a mitologia apresentada fica mal amarrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações elogiadas",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca o trabalho do elenco, sobretudo a atuação principal, descrita como intensa e digna de nota, mesmo quando o filme como um todo não agrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração longa",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reclamam que a primeira parte demora a engatar, com cenas que se estendem e fazem a atenção oscilar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Hype não correspondido",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo sente que a expectativa criada em torno do filme foi alta demais e que o resultado ficou abaixo do que se prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Terror climático e atmosfera",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Ainda que com ressalvas, reviews reconhecem uma construção de tensão eficiente e imagens perturbadoras, com fotografia e som cuidados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Ainda que com ressalvas, algumas reviews reconhecem uma construção de tensão eficiente e imagens perturbadoras, com fotografia e som cuidados.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tropas de culto e sobrenatural",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o elemento de culto e possessão um recurso previsível que enfraquece o drama familiar inicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o elemento de culto e possessão um recurso previsível que enfraquece o drama familiar inicial.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem méritos técnicos e de atuação, mas criticam sobretudo o ritmo arrastado, o hype exagerado e um desfecho que lhes parece confuso ou mal resolvido. Este grupo demonstra uma recepção dividida, com elogios pontuais convivendo com frustração em relação à narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "157f0a2b02135dcfb37c8ea29fdf52f5c27f51ffe893e2d3b55605416b20ba43",
+   "texto": "{\"bucket\":12,\"temas\":[{\"tema\":12,\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":12,\"exemplo_parafraseado\":\"Diz que o desfecho é confuso e mal explicado, deixando fios soltos e soando apressado, o que prejudica a experiência geral.\"},{\"tema\":7,\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":7,\"exemplo_parafraseado\":\"Afirma que o filme tem boas ideias e talento, mas que o resultado final não se sustenta e se perde em exageros.\"},{\"tema\":6,\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":6,\"exemplo_parafraseado\":\"Elogia a atuação, especialmente a de Toni Collette, como o ponto mais forte do elenco.\"},{\"tema\":5,\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":5,\"exemplo_parafraseado\":\"Considera a obra superestimada e abaixo das expectativas criadas pela repercussão.\"},{\"tema\":4,\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":4,\"exemplo_parafraseado\":\"Elogia a fotografia e a produção, reconhecendo qualidades técnicas e visuais.\"},{\"tema\":3,\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":3,\"exemplo_parafraseado\":\"Diz que o ritmo é lento em parte considerável da projeção, o que dispersa a atenção.\"}],\"observacao_geral\":14}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5114,
+    "completion_tokens": 381
+   },
+   "ts": "2027-01-01T09:20:29+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "157f0a2b02135dcfb37c8ea29fdf52f5c27f51ffe893e2d3b55605416b20ba43",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Final confuso ou decepcionante\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o desfecho não convence, soa apressado ou sem explicação suficiente, e que a mitologia apresentada fica mal amarrada.\"},{\"tema\":\"Atuações elogiadas\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca o trabalho do elenco, sobretudo a atuação principal, descrita como intensa e digna de nota, mesmo quando o filme como um todo não agrada.\"},{\"tema\":\"Ritmo arrastado e duração longa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reclamam que a primeira parte demora a engatar, com cenas que se estendem e fazem a atenção oscilar.\"},{\"tema\":\"Hype não correspondido\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo sente que a expectativa criada em torno do filme foi alta demais e que o resultado ficou abaixo do que se prometia.\"},{\"tema\":\"Terror climático e atmosfera\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Ainda que com ressalvas, algumas reviews reconhecem uma construção de tensão eficiente e imagens perturbadoras, com fotografia e som cuidados.\"},{\"tema\":\"Tropas de culto e sobrenatural\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o elemento de culto e possessão um recurso previsível que enfraquece o drama familiar inicial.\"}],\"observacao_geral\":\"As reviews medianas reconhecem méritos técnicos e de atuação, mas criticam sobretudo o ritmo arrastado, o hype exagerado e um desfecho que lhes parece confuso ou mal resolvido. Este grupo demonstra uma recepção dividida, com elogios pontuais convivendo com frustração em relação à narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5114,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:20:34+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

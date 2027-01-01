@@ -1,0 +1,116 @@
+{
+ "id": "elite-squad-the-enemy-within__negativas__o",
+ "slug": "elite-squad-the-enemy-within",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "ad7fea49da181480e599044ed94530fcb1d15d358aea3416236ccef75558ff87",
+ "entrada_sha256": "f49a24374f8428f1a5c682554355bc15f6ce249cc0fe8aecfff2f160de263da3",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/elite-squad-the-enemy-within__negativas.json",
+ "origem_sha256": "409549402bb640d98cfec61986afc05ea40ce21e04f5d829a19ba72c58ad6034",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tentativa de corrigir o primeiro filme",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que a sequência existe como um pedido de desculpas pelo primeiro filme, tentando se reposicionar ideologicamente para agradar a outro público sem, no entanto, abandonar a mesma lógica de antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a sequência existe como um pedido de desculpas pelo primeiro filme, tentando se reposicionar ideologicamente para agradar a outro público sem, no entanto, abandonar a mesma lógica de antes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narração em voz off didática",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso da narração é descrito como professoral e repetitivo, como se o diretor explicasse ao espectador a todo momento quem é o mocinho e quem é o vilão, mastigando a mensagem em vez de confiar na encenação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Discurso vago sobre o sistema",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A insistência na palavra sistema é vista como uma abstração esvaziada, usada como justificativa genérica que não nomeia culpados concretos e neutraliza qualquer reflexão mais consequente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem e roteiro caricatos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é criticado como mal desenvolvido, sempre colocado como vítima e isentado de responsabilidade, enquanto os demais personagens soam como estereótipos rasos que servem apenas ao argumento do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Didatismo e perda de ambiguidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Diz-se que a sequência troca a ambiguidade do original por uma tese explícita e organizada demais, perdendo o atrito que tornava o primeiro filme instigante e soando mais como editorial dramatizado do que como cinema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom político e leitura lavajatista",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é associado a uma leitura política conservadora e moralizante, sendo descrito como produto alinhado ao imaginário antipolítica e ao discurso de combate à corrupção típico de determinado período.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas descreve a sequência como uma tentativa malsucedida de se redimir do primeiro filme, marcada por narração didática, personagens caricatos e um discurso vago sobre o sistema. As críticas também recaem sobre a perda da ambiguidade do original e sobre o alinhamento político que este grupo considera explícito e problemático.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "ad7fea49da181480e599044ed94530fcb1d15d358aea3416236ccef75558ff87",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Tentativa de corrigir o primeiro filme\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a sequência existe como um pedido de desculpas pelo primeiro filme, tentando se reposicionar ideologicamente para agradar a outro público sem, no entanto, abandonar a mesma lógica de antes.\"},{\"tema\":\"Narração em voz off didática\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso da narração é descrito como professoral e repetitivo, como se o diretor explicasse ao espectador a todo momento quem é o mocinho e quem é o vilão, mastigando a mensagem em vez de confiar na encenação.\"},{\"tema\":\"Discurso vago sobre o sistema\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A insistência na palavra sistema é vista como uma abstração esvaziada, usada como justificativa genérica que não nomeia culpados concretos e neutraliza qualquer reflexão mais consequente.\"},{\"tema\":\"Personagem e roteiro caricatos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é criticado como mal desenvolvido, sempre colocado como vítima e isentado de responsabilidade, enquanto os demais personagens soam como estereótipos rasos que servem apenas ao argumento do filme.\"},{\"tema\":\"Didatismo e perda de ambiguidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diz-se que a sequência troca a ambiguidade do original por uma tese explícita e organizada demais, perdendo o atrito que tornava o primeiro filme instigante e soando mais como editorial dramatizado do que como cinema.\"},{\"tema\":\"Tom político e leitura lavajatista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é associado a uma leitura política conservadora e moralizante, sendo descrito como produto alinhado ao imaginário antipolítica e ao discurso de combate à corrupção típico de determinado período.\"}],\"observacao_geral\":\"Este grupo de reviews negativas descreve a sequência como uma tentativa malsucedida de se redimir do primeiro filme, marcada por narração didática, personagens caricatos e um discurso vago sobre o sistema. As críticas também recaem sobre a perda da ambiguidade do original e sobre o alinhamento político que este grupo considera explícito e problemático.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7646,
+    "completion_tokens": 666
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

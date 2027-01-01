@@ -1,0 +1,116 @@
+{
+ "id": "spider-man-2__medianas__o",
+ "slug": "spider-man-2",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "06f2d66bb1249c2663d4fbaba454b9b4f4518c3ec8165b9b538757897a9f5eeb",
+ "entrada_sha256": "1aa609b90df1ca191789cfe8756f641477c1e93112ead375e5a70db3ce23b965",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:22+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Relação Peter/MJ",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o romance entre Peter e MJ a parte mais fraca, achando a personagem de MJ irritante e sem química com o protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o romance entre Peter e MJ a parte mais fraca, achando a personagem de MJ irritante e sem química com o protagonista.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Tobey Maguire",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a performance de Tobey Maguire como Peter Parker, julgando-a fraca ou pouco carismática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam CGI datado e uso excessivo de tela verde, com exceção elogiada para os tentáculos do Doutor Octopus.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Doutor Octopus",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vilão é elogiado como um dos melhores do gênero, com Alfred Molina trazendo humanidade ao personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cena do trem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sequência de ação no trem é citada como o momento mais marcante e emocionante do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A sequência de ação no trem é frequentemente citada como o momento mais marcante e emocionante do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e montagem",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas acham o filme arrastado ou com transições bruscas, apontando ritmo irregular.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas acham o filme arrastado ou com transições bruscas, apontando ritmo irregular.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam pontos fortes isolados, como o vilão e a cena do trem, mas criticam a química do casal central, a atuação do protagonista e os efeitos visuais. Este grupo demonstra respeito pela direção de Raimi, porém sem grande envolvimento emocional com o filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "06f2d66bb1249c2663d4fbaba454b9b4f4518c3ec8165b9b538757897a9f5eeb",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Relação Peter/MJ\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o romance entre Peter e MJ a parte mais fraca, achando a personagem de MJ irritante e sem química com o protagonista.\"},{\"tema\":\"Atuação de Tobey Maguire\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a performance de Tobey Maguire como Peter Parker, julgando-a fraca ou pouco carismática.\"},{\"tema\":\"Efeitos visuais\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews medianas apontam CGI datado e uso excessivo de tela verde, com exceção elogiada para os tentáculos do Doutor Octopus.\"},{\"tema\":\"Doutor Octopus\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vilão é elogiado como um dos melhores do gênero, com Alfred Molina trazendo humanidade ao personagem.\"},{\"tema\":\"Cena do trem\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência de ação no trem é frequentemente citada como o momento mais marcante e emocionante do filme.\"},{\"tema\":\"Ritmo e montagem\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas acham o filme arrastado ou com transições bruscas, apontando ritmo irregular.\"}],\"observacao_geral\":\"As reviews medianas destacam pontos fortes isolados, como o vilão e a cena do trem, mas criticam a química do casal central, a atuação do protagonista e os efeitos visuais. Este grupo demonstra respeito pela direção de Raimi, porém sem grande envolvimento emocional com o filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6753,
+    "completion_tokens": 508
+   },
+   "ts": "2027-01-01T09:24:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "pride-prejudice__positivas__o",
+ "slug": "pride-prejudice",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2a244c13497e216762317d03f9ead085d775a43c13605b6d6c3d24b8a23ebb2a",
+ "entrada_sha256": "2ad20e4e2141c8e0c940f7e6d87398f9f92aaeec1f281f8839368c310e99afaa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:23+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "química e tensão romântica do casal",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "O grupo enaltece a forma como o relacionamento central se constrói em pequenos detalhes, olhares e silêncios, criando uma tensão romântica que prende a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação e carisma do protagonista masculino",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As reviews positivas destacam o charme e a sinceridade do protagonista, com comentários sobre seu olhar e gestos que se tornaram marcantes para o público.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "direção de arte, figurinos e paisagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Este grupo elogia a beleza visual do filme, citando cores, cenários naturais, figurinos e uma fotografia que transmite sensação de calma e elegância.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "química entre Elizabeth e Darcy versus desenvolvimento do romance",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "Reviews positivas apontam que o romance entre os protagonistas poderia ter mais profundidade ou intensidade, ainda que a construção gradual dos sentimentos seja valorizada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews positivas aponta que o romance entre os protagonistas poderia ter mais profundidade ou intensidade, ainda que a construção gradual dos sentimentos seja valorizada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica social e diferenças de classe",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "As reviews comentam que o filme retrata tensões sociais, pressões da época e a crítica de Jane Austen à sociedade, com espectadores se interessando mais por esse pano de fundo do que pelo romance em si.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagem Elizabeth e sua independência",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 33,
+    "exemplo_parafraseado": "A protagonista é descrita como forte, independente e dona das próprias escolhas, sendo um dos pontos mais admirados neste grupo de reviews.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a beleza visual, a tensão romântica e o carisma do protagonista masculino, além de valorizarem a protagonista feminina e a crítica social presente na história. Este grupo também aponta ressalvas pontuais sobre o ritmo ou a profundidade do romance, mas em geral demonstra forte apego afetivo ao filme.",
+  "n_validas": 33,
+  "n_analisadas": 33,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "2a244c13497e216762317d03f9ead085d775a43c13605b6d6c3d24b8a23ebb2a",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"química e tensão romântica do casal\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Diversas reviews elogiam a construção gradual dos sentimentos entre os protagonistas, a tensão nos olhares e o modo como o casal supera os próprios preconceitos aos poucos.\"},{\"tema\":\"atuação e carisma do protagonista masculino\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Várias pessoas comentam o quanto o personagem de Darcy se torna mais atraente ao longo do filme, com uma atuação sincera que conquista mesmo quando o início não empolga.\"},{\"tema\":\"fotografia, figurinos e direção de arte\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O grupo enaltece a beleza visual do filme, citando cores, paisagens, cenários de época e enquadramentos que transmitem calma e elegância.\"},{\"tema\":\"ritmo e desenvolvimento do roteiro\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Algumas reviews apontam lentidão no começo e uma relação central que poderia ser mais bem desenvolvida, enquanto outras valorizam os diálogos ágeis e afiados.\"},{\"tema\":\"tema de classe social e julgamentos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Há quem destaque o peso das diferenças sociais e da pressão coletiva na história, às vezes mais interessante que o próprio romance, além da reflexão sobre orgulho e preconceito.\"},{\"tema\":\"protagonista feminina independente\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Fãs exaltam a personagem de Elizabeth por sua firmeza e autonomia, resistindo às expectativas alheias e mantendo suas próprias escolhas.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a tensão romântica do casal, o charme do protagonista masculino e o esplendor visual da produção, com pequenas ressalvas pontuais sobre ritmo e aprofundamento. Este grupo demonstra forte apego afetivo ao filme e o trata como uma referência do gênero.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4547,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:23:27+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "2a244c13497e216762317d03f9ead085d775a43c13605b6d6c3d24b8a23ebb2a",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"química e tensão romântica do casal\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"O grupo enaltece a forma como o relacionamento central se constrói em pequenos detalhes, olhares e silêncios, criando uma tensão romântica que prende a atenção.\"},{\"tema\":\"atuação e carisma do protagonista masculino\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"As reviews positivas destacam o charme e a sinceridade do protagonista, com comentários sobre seu olhar e gestos que se tornaram marcantes para o público.\"},{\"tema\":\"direção de arte, figurinos e paisagens\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Este grupo elogia a beleza visual do filme, citando cores, cenários naturais, figurinos e uma fotografia que transmite sensação de calma e elegância.\"},{\"tema\":\"química entre Elizabeth e Darcy versus desenvolvimento do romance\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"Parte das reviews positivas aponta que o romance entre os protagonistas poderia ter mais profundidade ou intensidade, ainda que a construção gradual dos sentimentos seja valorizada.\"},{\"tema\":\"crítica social e diferenças de classe\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"As reviews comentam que o filme retrata tensões sociais, pressões da época e a crítica de Jane Austen à sociedade, com espectadores se interessando mais por esse pano de fundo do que pelo romance em si.\"},{\"tema\":\"personagem Elizabeth e sua independência\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":33,\"exemplo_parafraseado\":\"A protagonista é descrita como forte, independente e dona das próprias escolhas, sendo um dos pontos mais admirados neste grupo de reviews.\"}],\"observacao_geral\":\"As reviews positivas destacam a beleza visual, a tensão romântica e o carisma do protagonista masculino, além de valorizarem a protagonista feminina e a crítica social presente na história. Este grupo também aponta ressalvas pontuais sobre o ritmo ou a profundidade do romance, mas em geral demonstra forte apego afetivo ao filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4674,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:23:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "zama__medianas__o",
+ "slug": "zama",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "223e0958bcd494c433bc94c8e86d822e99d45f0f56ba4d251deccb5d47924e72",
+ "entrada_sha256": "ead5e7bf87bdca8678a08483ddd15bb94f197aae6192e07013dc531afa124e16",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 26,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o ritmo excessivamente lento, com passagens que parecem estáticas, fazendo a duração real parecer bem maior do que é.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas consideram o ritmo excessivamente lento, com passagens que parecem estáticas, fazendo a duração real parecer bem maior do que é.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual elogiados",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca a beleza das imagens, o cuidado na composição dos planos e a recriação de época como pontos fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconexão emocional com o protagonista",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas relatam distanciamento afetivo em relação ao personagem central, sem conseguir se envolver com sua trajetória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas relatam distanciamento afetivo em relação ao personagem central, sem conseguir se envolver com sua trajetória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e desenho sonoro marcantes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O trabalho de som é citado como um dos elementos mais interessantes, criando uma atmosfera opressiva e imersiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O trabalho de som é frequentemente citado como um dos elementos mais interessantes, criando uma atmosfera opressiva e imersiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao colonialismo como tema",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a abordagem satírica das estruturas coloniais e da burocracia, ainda que espectadores considerem que o tema não se desenvolve plenamente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece a abordagem satírica das estruturas coloniais e da burocracia, ainda que alguns considerem que o tema não se desenvolve plenamente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Daniel Giménez Cacho",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A interpretação contida do protagonista é elogiada por transmitir desgaste e patetismo com intensidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem amplamente o rigor técnico, a fotografia e o desenho sonoro, mas apontam de forma recorrente o ritmo lento e a dificuldade de conexão emocional como os principais obstáculos à experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "223e0958bcd494c433bc94c8e86d822e99d45f0f56ba4d251deccb5d47924e72",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":26,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram o ritmo excessivamente lento, com passagens que parecem estáticas, fazendo a duração real parecer bem maior do que é.\"},{\"tema\":\"Fotografia e visual elogiados\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca a beleza das imagens, o cuidado na composição dos planos e a recriação de época como pontos fortes do filme.\"},{\"tema\":\"Desconexão emocional com o protagonista\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas relatam distanciamento afetivo em relação ao personagem central, sem conseguir se envolver com sua trajetória.\"},{\"tema\":\"Som e desenho sonoro marcantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O trabalho de som é frequentemente citado como um dos elementos mais interessantes, criando uma atmosfera opressiva e imersiva.\"},{\"tema\":\"Crítica ao colonialismo como tema\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a abordagem satírica das estruturas coloniais e da burocracia, ainda que alguns considerem que o tema não se desenvolve plenamente.\"},{\"tema\":\"Atuação de Daniel Giménez Cacho\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação contida do protagonista é elogiada por transmitir desgaste e patetismo com intensidade.\"}],\"observacao_geral\":\"As reviews medianas reconhecem amplamente o rigor técnico, a fotografia e o desenho sonoro, mas apontam de forma recorrente o ritmo lento e a dificuldade de conexão emocional como os principais obstáculos à experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8525,
+    "completion_tokens": 525
+   },
+   "ts": "2027-01-01T09:16:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

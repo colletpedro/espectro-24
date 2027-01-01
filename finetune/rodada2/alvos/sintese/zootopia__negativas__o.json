@@ -1,0 +1,116 @@
+{
+ "id": "zootopia__negativas__o",
+ "slug": "zootopia",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2343053647eed34ad58719297839740789635205169bd2d697762025cb80ccaf",
+ "entrada_sha256": "1cee6e1365d5e57db1767d3b4520a0782eac485015ff60b27ac1fe07603dfcaa",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Alegoria racial problemática",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews apontam que a metáfora sobre preconceito é mal construída, pois os grupos retratados têm diferenças biológicas que o filme não resolve e que tornariam o preconceito, em parte, justificado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a metáfora sobre preconceito é mal construída, pois os grupos retratados têm diferenças biológicas que o filme não resolve e que tornariam o preconceito, em parte, justificado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e trama fracos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Pessoas consideram a investigação artificial, com a trama conduzindo os personagens às locações de forma forçada em vez de fazer o mistério avançar naturalmente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas consideram a investigação artificial, com a trama conduzindo os personagens às locações de forma forçada em vez de fazer o mistério avançar naturalmente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Policial como heroína e propaganda",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Espectadores criticam a exaltação da figura policial, vista como visão simplista e acrítica do papel da polícia na sociedade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem critique a exaltação da figura policial, vista como visão simplista e acrítica do papel da polícia na sociedade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Enredo previsível e óbvio",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Espectadores acham a mensagem e a estrutura narrativa por demais explícitas e pouco sutis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certos espectadores acham a mensagem e a estrutura narrativa por demais explícitas e pouco sutis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Terceiro ato e desfecho decepcionantes",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Espectadores relatam que o filme se perde na reta final, com um desfecho artificial e concessões de estúdio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Alguns relatam que o filme se perde na reta final, com um desfecho artificial e concessões de estúdio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual bonito, mas vazio",
+    "mencoes_aproximadas": 2,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "A animação é elogiada pela qualidade técnica, porém espectadores a consideram sem alma ou pouco expressiva em relação ao conceito original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A animação é elogiada pela qualidade técnica, porém alguns a consideram sem alma ou pouco expressiva em relação ao conceito original.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas aqui analisadas concentram-se na alegoria racial considerada falha e no tratamento acrítico da figura policial, além de apontarem roteiro previsível e desfecho insatisfatório. Este grupo também destaca problemas de coerência interna e certa frieza emocional, mesmo reconhecendo méritos visuais pontuais.",
+  "n_validas": 21,
+  "n_analisadas": 21,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "2343053647eed34ad58719297839740789635205169bd2d697762025cb80ccaf",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Alegoria racial problemática\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Várias reviews apontam que a metáfora sobre preconceito é mal construída, pois os grupos retratados têm diferenças biológicas que o filme não resolve e que tornariam o preconceito, em parte, justificado.\"},{\"tema\":\"Roteiro e trama fracos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Algumas pessoas consideram a investigação artificial, com a trama conduzindo os personagens às locações de forma forçada em vez de fazer o mistério avançar naturalmente.\"},{\"tema\":\"Policial como heroína e propaganda\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Há quem critique a exaltação da figura policial, vista como visão simplista e acrítica do papel da polícia na sociedade.\"},{\"tema\":\"Enredo previsível e óbvio\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Certos espectadores acham a mensagem e a estrutura narrativa por demais explícitas e pouco sutis.\"},{\"tema\":\"Terceiro ato e desfecho decepcionantes\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Alguns relatam que o filme se perde na reta final, com um desfecho artificial e concessões de estúdio.\"},{\"tema\":\"Visual bonito, mas vazio\",\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"A animação é elogiada pela qualidade técnica, porém alguns a consideram sem alma ou pouco expressiva em relação ao conceito original.\"}],\"observacao_geral\":\"As reviews negativas aqui analisadas concentram-se na alegoria racial considerada falha e no tratamento acrítico da figura policial, além de apontarem roteiro previsível e desfecho insatisfatório. Este grupo também destaca problemas de coerência interna e certa frieza emocional, mesmo reconhecendo méritos visuais pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6830,
+    "completion_tokens": 558
+   },
+   "ts": "2027-01-01T09:27:16+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

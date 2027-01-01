@@ -1,0 +1,116 @@
+{
+ "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__positivas__o",
+ "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "faacad28e9b010ebe307ab73c5716999a7bd8d26d61c7860f9d0c84551ae5a74",
+ "entrada_sha256": "6abad419f2e254db841108445502943dcfbe72e4b2af678e0cc25ece7116c726",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/pirates-of-the-caribbean-the-curse-of-the-black-pearl__positivas.json",
+ "origem_sha256": "0adb83e1b7f92147bb40dd12caa86864697bffbb6eb8042a9e66eb5bf5ec92b9",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Johnny Depp como Jack Sparrow",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews positivas destacam o carisma e a presença de cena do protagonista, considerando o trabalho de Depp o grande trunfo do filme e o motivo pelo qual o personagem se tornou tão marcante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam o carisma e a presença de cena do protagonista, considerando o trabalho de Depp o grande trunfo do filme e o motivo pelo qual o personagem se tornou tão marcante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diversão e tom de aventura descompromissada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma aventura divertida e leve, que mistura ação, humor e fantasia sobrenatural de forma equilibrada e mantém o espectador entretido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As reviews elogiam a música épica e reconhecível, apontada como responsável por tornar as cenas de ação mais memoráveis e por dar energia ao longa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e prática que envelheceram bem",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews comentam que os efeitos especiais, os cenários e as lutas de espada continuam convincentes mesmo anos depois, com qualidade comparável ou superior à de produções mais recentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que os efeitos especiais, os cenários e as lutas de espada continuam convincentes mesmo anos depois, com qualidade comparável ou superior à de produções mais recentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e valor de revisitação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Espectadores do grupo associam o filme à infância e relata que revê-lo ainda proporciona prazer, mantendo o charme e a diversão da primeira vez.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo associa o filme à infância e relata que revê-lo ainda proporciona prazer, mantendo o charme e a diversão da primeira vez.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco de apoio e vilão",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As reviews elogiam a química entre os coadjuvantes e consideram o antagonista ameaçador e ao mesmo tempo muito divertido, o que sustenta o filme além do protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a diversão descomprometida, o carisma de Johnny Depp como Jack Sparrow e a trilha sonora marcante, com vários elogios aos efeitos visuais e ao elenco de apoio. Este grupo enxerga o filme como um blockbuster de aventura eficiente e rewatchável, ainda que reconheça limitações de ritmo e de roteiro.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "faacad28e9b010ebe307ab73c5716999a7bd8d26d61c7860f9d0c84551ae5a74",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Johnny Depp como Jack Sparrow\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam o carisma e a presença de cena do protagonista, considerando o trabalho de Depp o grande trunfo do filme e o motivo pelo qual o personagem se tornou tão marcante.\"},{\"tema\":\"Diversão e tom de aventura descompromissada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma aventura divertida e leve, que mistura ação, humor e fantasia sobrenatural de forma equilibrada e mantém o espectador entretido.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"As reviews elogiam a música épica e reconhecível, apontada como responsável por tornar as cenas de ação mais memoráveis e por dar energia ao longa.\"},{\"tema\":\"Efeitos visuais e prática que envelheceram bem\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Várias reviews comentam que os efeitos especiais, os cenários e as lutas de espada continuam convincentes mesmo anos depois, com qualidade comparável ou superior à de produções mais recentes.\"},{\"tema\":\"Nostalgia e valor de revisitação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Parte do grupo associa o filme à infância e relata que revê-lo ainda proporciona prazer, mantendo o charme e a diversão da primeira vez.\"},{\"tema\":\"Elenco de apoio e vilão\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"As reviews elogiam a química entre os coadjuvantes e consideram o antagonista ameaçador e ao mesmo tempo muito divertido, o que sustenta o filme além do protagonista.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a diversão descomprometida, o carisma de Johnny Depp como Jack Sparrow e a trilha sonora marcante, com vários elogios aos efeitos visuais e ao elenco de apoio. Este grupo enxerga o filme como um blockbuster de aventura eficiente e rewatchável, ainda que reconheça limitações de ritmo e de roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 11674,
+    "completion_tokens": 635
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

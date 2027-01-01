@@ -1,0 +1,131 @@
+{
+ "id": "the-cloud-capped-star__medianas__o",
+ "slug": "the-cloud-capped-star",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b0c9d2626fe24e573ae0b5075dff33be316c7925896719e83dee48fd8629150f",
+ "entrada_sha256": "6933179192b00e3f9b2e89bdfb36eb811d27c80e9f77f85a98b3a6181abfe776",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Melodrama e sofrimento excessivo",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam um acúmulo de infortúnios sobre a protagonista que, em vez de comover, cansa; a insistência no martírio é vista como recurso pouco sutil para arrancar pena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e enquadramentos",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual é elogiada: composições elaboradas, iluminação marcante e closes expressivos são citados como o ponto mais forte do filme por quem o avaliou nessa faixa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários indicam um andamento arrastado e uma duração percebida como longa demais, com trechos em que a história parece não avançar, o que torna a sessão tediosa para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Comentários indicam um andamento arrastado e uma duração percebida como longa demais, com trechos em que a história parece não avançar, o que torna a sessão tediosa para parte do público.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e trilha sonora",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenho de som expressivo e as canções são notados, mas a relação entre música e narrativa soa descompassada para espectadores, e os números musicais chegam a incomodar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desenho de som expressivo e as canções são notados, mas a relação entre música e narrativa soa descompassada para parte do público, e os números musicais chegam a incomodar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Família ingrata e crítica social",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A leitura sobre a exploração da protagonista pela família e sobre as condições materiais após a Partição é reconhecida, mas tida como repetitiva ou apresentada de forma pouco criativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação teatral e personagens unidimensionais",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A interpretação é descrita como teatral demais para o cinema, e a protagonista é vista como figura sem nuances, definida apenas pela resignação e pelo sofrimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem virtudes técnicas na fotografia e no som, mas criticam o melodrama insistente, o ritmo lento e a dificuldade de se conectar emocionalmente com a história. Este grupo demonstra respeito pelo filme como marco histórico sem, no entanto, demonstrar entusiasmo pela experiência de assisti-lo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b0c9d2626fe24e573ae0b5075dff33be316c7925896719e83dee48fd8629150f",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme arrastado e tedioso, com longos trechos em que pouco parece acontecer e uma duração que pesa.\"},{\"tema\":\"Melodrama e sofrimento excessivo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a insistência no martírio da protagonista e no acúmulo de sofrimento, sentido como repetitivo e quase sádico em vez de comovente.\"},{\"tema\":\"Fotografia e enquadramentos elogiados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas destacam a beleza das composições e da luz, com planos e closes frequentemente descritos como visualmente marcantes.\"},{\"tema\":\"Atuação teatral e personagens unidimensionais\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação é vista como excessivamente teatral por parte deste grupo, e a protagonista é percebida como sem arco ou profundidade, reduzida ao papel de vítima.\"},{\"tema\":\"Falta de conexão emocional\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo reconhecendo qualidades técnicas e temáticas, várias reviews medianas relatam não terem se envolvido com a história nem sentido emoção diante do drama.\"},{\"tema\":\"Trilha sonora e desenho de som\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o som dividem opiniões: alguns elogiam as canções e o uso expressivo do áudio, enquanto outros acham a trilha desalinhada ou intrusiva em certos momentos.\"}],\"observacao_geral\":\"As reviews medianas reconhecem virtudes técnicas, sobretudo na fotografia e em certos recursos sonoros, mas criticam com frequência o ritmo lento e a insistência no martírio da protagonista. Este grupo destaca ainda a atuação teatral e a dificuldade de se envolver emocionalmente com o melodrama.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6951,
+    "completion_tokens": 584
+   },
+   "ts": "2027-01-01T09:24:57+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "b0c9d2626fe24e573ae0b5075dff33be316c7925896719e83dee48fd8629150f",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Melodrama e sofrimento excessivo\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam um acúmulo de infortúnios sobre a protagonista que, em vez de comover, cansa; a insistência no martírio é vista como recurso pouco sutil para arrancar pena.\"},{\"tema\":\"Ritmo lento e duração\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários indicam um andamento arrastado e uma duração percebida como longa demais, com trechos em que a história parece não avançar, o que torna a sessão tediosa para parte do público.\"},{\"tema\":\"Fotografia e enquadramentos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual é elogiada: composições elaboradas, iluminação marcante e closes expressivos são citados como o ponto mais forte do filme por quem o avaliou nessa faixa.\"},{\"tema\":\"Atuação teatral e personagens unidimensionais\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A interpretação é descrita como teatral demais para o cinema, e a protagonista é vista como figura sem nuances, definida apenas pela resignação e pelo sofrimento.\"},{\"tema\":\"Som e trilha sonora\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenho de som expressivo e as canções são notados, mas a relação entre música e narrativa soa descompassada para parte do público, e os números musicais chegam a incomodar.\"},{\"tema\":\"Família ingrata e crítica social\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A leitura sobre a exploração da protagonista pela família e sobre as condições materiais após a Partição é reconhecida, mas tida como repetitiva ou apresentada de forma pouco criativa.\"}],\"observacao_geral\":\"As reviews medianas reconhecem virtudes técnicas na fotografia e no som, mas criticam o melodrama insistente, o ritmo lento e a dificuldade de se conectar emocionalmente com a história. Este grupo demonstra respeito pelo filme como marco histórico sem, no entanto, demonstrar entusiasmo pela experiência de assisti-lo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7078,
+    "completion_tokens": 616
+   },
+   "ts": "2027-01-01T09:25:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

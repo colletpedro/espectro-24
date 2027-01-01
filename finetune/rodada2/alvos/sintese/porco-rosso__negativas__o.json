@@ -1,0 +1,116 @@
+{
+ "id": "porco-rosso__negativas__o",
+ "slug": "porco-rosso",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6d27a392bd365988237d6d840969ba057137f680705bb9571c7626659b555856",
+ "entrada_sha256": "944de7f175f885881613dd46ce88642902272afaae1f4ce59487d52189e981e9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "sexualização de personagem menor de idade",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam o desconforto causado por homens adultos demonstrarem interesse romântico por uma garota de 17 anos, considerando a dinâmica inadequada e sem tratamento crítico por parte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews criticam o desconforto causado por homens adultos demonstrarem interesse romântico por uma garota de 17 anos, considerando a dinâmica inadequada e sem tratamento crítico por parte do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "misoginia e tratamento das personagens femininas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo apontam que o protagonista e outros personagens masculinos têm falas e comportamentos sexistas, o que gera incômodo mesmo quando o filme parece condenar esse tipo de conduta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo aponta que o protagonista e outros personagens masculinos têm falas e comportamentos sexistas, o que gera incômodo mesmo quando o filme parece condenar esse tipo de conduta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro raso e mal desenvolvido",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à sensação de que o filme acumula ideias e cenas sem aproveitá-las bem, deixando elementos sem explicação e a narrativa pouco consistente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e entediante",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam tédio ao longo da projeção, mencionando sono e dificuldade de manter o interesse, com o ritmo sendo descrito como lento ou irregular.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews relatam tédio ao longo da projeção, mencionando sono e dificuldade de manter o interesse, com o ritmo sendo descrito como lento ou irregular.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "relação romântica entre protagonista e adolescente",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vínculo afetivo entre o protagonista e a jovem é visto como desnecessário e mal conduzido, com o grupo preferindo que a história tivesse investido em outro par romântico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "final pouco satisfatório ou confuso",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho é descrito como morno, aberto demais ou pouco esclarecedor, deixando a impressão de que a história não chega a uma conclusão substancial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o desconforto com a sexualização de uma personagem adolescente e com falas misóginas que, segundo elas, não são criticadas de forma suficiente. Também aparecem queixas sobre roteiro raso, ritmo arrastado e um desfecho pouco convincente, ofuscando qualidades reconhecidas na animação e na trilha sonora.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "6d27a392bd365988237d6d840969ba057137f680705bb9571c7626659b555856",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"sexualização de personagem menor de idade\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews criticam o desconforto causado por homens adultos demonstrarem interesse romântico por uma garota de 17 anos, considerando a dinâmica inadequada e sem tratamento crítico por parte do filme.\"},{\"tema\":\"misoginia e tratamento das personagens femininas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo aponta que o protagonista e outros personagens masculinos têm falas e comportamentos sexistas, o que gera incômodo mesmo quando o filme parece condenar esse tipo de conduta.\"},{\"tema\":\"roteiro raso e mal desenvolvido\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas à sensação de que o filme acumula ideias e cenas sem aproveitá-las bem, deixando elementos sem explicação e a narrativa pouco consistente.\"},{\"tema\":\"ritmo arrastado e entediante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews relatam tédio ao longo da projeção, mencionando sono e dificuldade de manter o interesse, com o ritmo sendo descrito como lento ou irregular.\"},{\"tema\":\"relação romântica entre protagonista e adolescente\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo afetivo entre o protagonista e a jovem é visto como desnecessário e mal conduzido, com o grupo preferindo que a história tivesse investido em outro par romântico.\"},{\"tema\":\"final pouco satisfatório ou confuso\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é descrito como morno, aberto demais ou pouco esclarecedor, deixando a impressão de que a história não chega a uma conclusão substancial.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o desconforto com a sexualização de uma personagem adolescente e com falas misóginas que, segundo elas, não são criticadas de forma suficiente. Também aparecem queixas sobre roteiro raso, ritmo arrastado e um desfecho pouco convincente, ofuscando qualidades reconhecidas na animação e na trilha sonora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7786,
+    "completion_tokens": 627
+   },
+   "ts": "2027-01-01T09:23:17+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

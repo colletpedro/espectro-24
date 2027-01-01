@@ -1,0 +1,131 @@
+{
+ "id": "the-hateful-eight__positivas__s",
+ "slug": "the-hateful-eight",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "339b265f06436743aeda111f5dc0702967d145fee0ef9b64d7a4077d2b749bb4",
+ "entrada_sha256": "f2c1016b5e1fcee89cd1fe4f2894b99fa34f4c5fae5d0ca9811efb5ea5174881",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Diálogos afiados e roteiro de Tarantino",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a construção dos diálogos e a escrita de Tarantino como o grande atrativo, destacando como conversas longas e bem afiadas sustentam o interesse mesmo em cenas sem ação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a construção dos diálogos e a escrita de Tarantino como o grande atrativo, destacando como conversas longas e bem afiadas sustentam o interesse mesmo em cenas sem ação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é exaltado, com menções entusiasmadas a Samuel L. Jackson e Walton Goggins e elogios à entrega de todo o grupo de atores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O elenco é frequentemente exaltado, com menções entusiasmadas a Samuel L. Jackson e Walton Goggins e elogios à entrega de todo o grupo de atores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão crescente e clima de suspense",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o filme como uma panela de pressão, com desconfiança e alianças instáveis construindo uma tensão que prende a atenção do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura de mistério e investigação",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas gostaram do formato de mistério com suspeitos e reviravoltas, comentando o prazer de tentar descobrir quem mente e quais são as motivações de cada personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas gostaram do formato de mistério com suspeitos e reviravoltas, comentando o prazer de tentar descobrir quem mente e quais são as motivações de cada personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e ambientação no inverno",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A beleza visual do filme é elogiada, com destaque para as paisagens nevadas e a fotografia caprichada mesmo com quase tudo acontecendo em um único cenário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar do gosto geral pelo filme, este grupo reclama do tamanho e da lentidão, apontando que a longa duração e o ritmo deliberado cansam em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar do gosto geral pelo filme, este grupo frequentemente reclama do tamanho e da lentidão, apontando que a longa duração e o ritmo deliberado cansam em certos momentos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam os diálogos afiados, o elenco forte e a tensão construída em ambiente claustrofóbico, sendo o formato de mistério um ponto de entusiasmo. Mesmo neste grupo, críticas recorrentes à duração e à lentidão aparecem com frequência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "339b265f06436743aeda111f5dc0702967d145fee0ef9b64d7a4077d2b749bb4",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\".\",\"mencoes_aproximadas\":0,\"n_reviews_analisadas\":0,\"exemplo_parafraseado\":\".\"}],\"observacao_geral\":\".\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6456,
+    "completion_tokens": 54
+   },
+   "ts": "2027-01-01T09:29:54+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "339b265f06436743aeda111f5dc0702967d145fee0ef9b64d7a4077d2b749bb4",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Diálogos afiados e roteiro de Tarantino\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a construção dos diálogos e a escrita de Tarantino como o grande atrativo, destacando como conversas longas e bem afiadas sustentam o interesse mesmo em cenas sem ação.\"},{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é frequentemente exaltado, com menções entusiasmadas a Samuel L. Jackson e Walton Goggins e elogios à entrega de todo o grupo de atores.\"},{\"tema\":\"Tensão crescente e clima de suspense\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o filme como uma panela de pressão, com desconfiança e alianças instáveis construindo uma tensão que prende a atenção do começo ao fim.\"},{\"tema\":\"Estrutura de mistério e investigação\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas gostaram do formato de mistério com suspeitos e reviravoltas, comentando o prazer de tentar descobrir quem mente e quais são as motivações de cada personagem.\"},{\"tema\":\"Fotografia e ambientação no inverno\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A beleza visual do filme é elogiada, com destaque para as paisagens nevadas e a fotografia caprichada mesmo com quase tudo acontecendo em um único cenário.\"},{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar do gosto geral pelo filme, este grupo frequentemente reclama do tamanho e da lentidão, apontando que a longa duração e o ritmo deliberado cansam em certos momentos.\"}],\"observacao_geral\":\"As reviews positivas destacam os diálogos afiados, o elenco forte e a tensão construída em ambiente claustrofóbico, sendo o formato de mistério um ponto de entusiasmo. Mesmo neste grupo, críticas recorrentes à duração e à lentidão aparecem com frequência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6456,
+    "completion_tokens": 614
+   },
+   "ts": "2027-01-01T09:29:59+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

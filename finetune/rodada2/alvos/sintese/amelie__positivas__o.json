@@ -1,0 +1,116 @@
+{
+ "id": "amelie__positivas__o",
+ "slug": "amelie",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "cf09eaeb8ef2d7c5c20c29ec9441cfa9f35454e774242ba0bef5e2e5f92f8267",
+ "entrada_sha256": "64da9cba877b1b14eedd506ac5abe95208156cd947ddad40fe0b38be4846ba87",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Estética visual e fotografia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews elogiam a paleta de cores quente e o cuidado pictórico de cada plano, que faz Paris parecer um quadro ou um conto de fadas, e destacam a originalidade cromática como parte central da identidade do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a paleta de cores quente e o cuidado pictórico de cada plano, que faz Paris parecer um quadro ou um conto de fadas, e destacam a originalidade cromática como parte central da identidade do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Charme e aconchego",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como acolhedora e reconfortante, comparando o filme a um abraço ou a um cartão-postal e ressaltando a sensação boa que deixa ao espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas descrevem a experiência como acolhedora e reconfortante, comparando o filme a um abraço ou a um cartão-postal e ressaltando a sensação boa que deixa ao espectador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e narração",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "A música é apontada como marcante e tipicamente parisiense, e a narração em voz over é elogiada por embalar a história e definir o tom da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e elenco",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O trabalho de Audrey Tautou é destacado, assim como a construção carinhosa dos personagens secundários, cujas pequenas histórias e excentricidades despertam interesse e simpatia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e excentricidade",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O grupo valoriza o absurdo leve e o humor contido, considerando que o estranhamento é justamente o que torna o filme encantador sem soar exagerado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Altruísmo e autoconhecimento",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews leem a obra como uma reflexão sobre ajudar os outros em segredo para evitar a própria solidão, discutindo altruísmo, timidez e a necessidade de se escolher e se deixar ver.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews leem a obra como uma reflexão sobre ajudar os outros em segredo para evitar a própria solidão, discutindo altruísmo, timidez e a necessidade de se escolher e se deixar ver.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo a beleza visual, o aconchego e o humor excêntrico do filme, além de uma leitura afetiva sobre altruísmo e autoconhecimento. As ressalvas pontuais ficam por conta de um ritmo considerado lento e de um certo estranhamento inicial.",
+  "n_validas": 26,
+  "n_analisadas": 26,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "cf09eaeb8ef2d7c5c20c29ec9441cfa9f35454e774242ba0bef5e2e5f92f8267",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Estética visual e fotografia\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Diversas reviews elogiam a paleta de cores quente e o cuidado pictórico de cada plano, que faz Paris parecer um quadro ou um conto de fadas, e destacam a originalidade cromática como parte central da identidade do filme.\"},{\"tema\":\"Charme e aconchego\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Muitas descrevem a experiência como acolhedora e reconfortante, comparando o filme a um abraço ou a um cartão-postal e ressaltando a sensação boa que deixa ao espectador.\"},{\"tema\":\"Trilha sonora e narração\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"A música é apontada como marcante e tipicamente parisiense, e a narração em voz over é elogiada por embalar a história e definir o tom da obra.\"},{\"tema\":\"Personagens e elenco\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"O trabalho de Audrey Tautou é destacado, assim como a construção carinhosa dos personagens secundários, cujas pequenas histórias e excentricidades despertam interesse e simpatia.\"},{\"tema\":\"Humor e excentricidade\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"O grupo valoriza o absurdo leve e o humor contido, considerando que o estranhamento é justamente o que torna o filme encantador sem soar exagerado.\"},{\"tema\":\"Altruísmo e autoconhecimento\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Algumas reviews leem a obra como uma reflexão sobre ajudar os outros em segredo para evitar a própria solidão, discutindo altruísmo, timidez e a necessidade de se escolher e se deixar ver.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo a beleza visual, o aconchego e o humor excêntrico do filme, além de uma leitura afetiva sobre altruísmo e autoconhecimento. As ressalvas pontuais ficam por conta de um ritmo considerado lento e de um certo estranhamento inicial.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4769,
+    "completion_tokens": 615
+   },
+   "ts": "2027-01-01T09:16:59+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

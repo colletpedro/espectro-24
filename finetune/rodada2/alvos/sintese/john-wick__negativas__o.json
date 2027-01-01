@@ -1,0 +1,116 @@
+{
+ "id": "john-wick__negativas__o",
+ "slug": "john-wick",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4ac2164fb2aa4e375200378075c2d7374eaa639ff1a088e81b311034f1c9e6c5",
+ "entrada_sha256": "b66daee3ba1b98ea34054df48d30e65a70c9ce7b69d931d420248c2fc12e41c8",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:22+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Roteiro fraco e história banal",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews descrevem a trama como rasa, previsível e simplória, comparando o roteiro a algo que um adolescente imaginaria, sem profundidade ou desenvolvimento digno de nota.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a trama como rasa, previsível e simplória, comparando o roteiro a algo que um adolescente imaginaria, sem profundidade ou desenvolvimento digno de nota.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações ruins",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O elenco é criticado por atuações apáticas e sem expressão, com destaque para a falta de carisma do protagonista e a impressão de que os atores parecem não se esforçar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ação entediante e repetitiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "As sequências de ação são vistas como longas, monótonas e pouco críveis, com coreografias que se arrastam e perdem o impacto por excesso de repetição.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal sem carisma",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O protagonista é descrito como uma máquina de matar invencível e sem personalidade, cuja mitificação soa forçada e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de clichês e glamourização da violência",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "O filme é acusado de se apoiar em tropos desgastados do gênero, com uma violência niilista e gratuita que não acrescenta significado, apenas cansaço.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e estilo datados",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "A música é considerada irritante e genérica, enquanto a estética geral é vista como envelhecida e pouco atraente, com filtros de cor duvidosos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas destaca sobretudo o roteiro raso, as atuações fracas e a ação repetitiva, tratando o filme como um produto superestimado e sem substância. A impressão dominante é de tédio e de que a obra não justifica a fama que conquistou.",
+  "n_validas": 26,
+  "n_analisadas": 26,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "4ac2164fb2aa4e375200378075c2d7374eaa639ff1a088e81b311034f1c9e6c5",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Roteiro fraco e história banal\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Diversas reviews descrevem a trama como rasa, previsível e simplória, comparando o roteiro a algo que um adolescente imaginaria, sem profundidade ou desenvolvimento digno de nota.\"},{\"tema\":\"Atuações ruins\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"O elenco é criticado por atuações apáticas e sem expressão, com destaque para a falta de carisma do protagonista e a impressão de que os atores parecem não se esforçar.\"},{\"tema\":\"Ação entediante e repetitiva\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"As sequências de ação são vistas como longas, monótonas e pouco críveis, com coreografias que se arrastam e perdem o impacto por excesso de repetição.\"},{\"tema\":\"Personagem principal sem carisma\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"O protagonista é descrito como uma máquina de matar invencível e sem personalidade, cuja mitificação soa forçada e pouco convincente.\"},{\"tema\":\"Excesso de clichês e glamourização da violência\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"O filme é acusado de se apoiar em tropos desgastados do gênero, com uma violência niilista e gratuita que não acrescenta significado, apenas cansaço.\"},{\"tema\":\"Trilha sonora e estilo datados\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"A música é considerada irritante e genérica, enquanto a estética geral é vista como envelhecida e pouco atraente, com filtros de cor duvidosos.\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo o roteiro raso, as atuações fracas e a ação repetitiva, tratando o filme como um produto superestimado e sem substância. A impressão dominante é de tédio e de que a obra não justifica a fama que conquistou.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3726,
+    "completion_tokens": 592
+   },
+   "ts": "2027-01-01T09:21:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "zama__negativas__o",
+ "slug": "zama",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "26befe61d7d85f3e279ca664bf9738019ae56708ee4b48bd389f8e32f1a6085f",
+ "entrada_sha256": "16790783387bd52811215768c2261d4552d02ffb040c34eaf6c5bda3dd85872b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:10+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como arrastada e enfadonha, com espectadores relatando cochilos e vontade de sair da sessão antes do fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como arrastada e enfadonha, com espectadores relatando cochilos e vontade de sair da sessão antes do fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa confusa e difícil de acompanhar",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas afirmam não ter entendido o que se passava na tela, citando diálogos obscuros e uma trama que parece não levar a lugar algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas afirmam não ter entendido o que se passava na tela, citando diálogos obscuros e uma trama que parece não levar a lugar algum.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal desinteressante e irritante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O protagonista é descrito como alguém sem carisma, por quem é difícil sentir empatia ou interesse, o que torna a jornada ainda mais penosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e ambientação de época elogiadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo nas críticas negativas, o visual é reconhecido como belo, com figurinos e cenários que reconstroem bem o período retratado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e adaptação fracos",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam falhas na construção da história e na transposição da obra literária, resultando em algo monocórdio e sem força dramática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam falhas na construção da história e na transposição da obra literária, resultando em algo monocórdio e sem força dramática.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento do tema colonial percebido como pretensioso",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram que a abordagem do colonialismo soa artificiosa e autoindulgente, mais preocupada em exibir estilo do que em dizer algo relevante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera que a abordagem do colonialismo soa artificiosa e autoindulgente, mais preocupada em exibir estilo do que em dizer algo relevante.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o tédio e a dificuldade de acompanhar a história, com vários relatos de cochilos e abandono da sessão, além de críticas ao protagonista pouco envolvente. Mesmo assim, reconhecem qualidades no visual e na reconstrução de época, embora considerem que isso não sustenta o interesse do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "26befe61d7d85f3e279ca664bf9738019ae56708ee4b48bd389f8e32f1a6085f",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como arrastada e enfadonha, com espectadores relatando cochilos e vontade de sair da sessão antes do fim.\"},{\"tema\":\"Narrativa confusa e difícil de acompanhar\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas afirmam não ter entendido o que se passava na tela, citando diálogos obscuros e uma trama que parece não levar a lugar algum.\"},{\"tema\":\"Personagem principal desinteressante e irritante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O protagonista é descrito como alguém sem carisma, por quem é difícil sentir empatia ou interesse, o que torna a jornada ainda mais penosa.\"},{\"tema\":\"Fotografia e ambientação de época elogiadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas negativas, o visual é reconhecido como belo, com figurinos e cenários que reconstroem bem o período retratado.\"},{\"tema\":\"Roteiro e adaptação fracos\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam falhas na construção da história e na transposição da obra literária, resultando em algo monocórdio e sem força dramática.\"},{\"tema\":\"Tratamento do tema colonial percebido como pretensioso\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que a abordagem do colonialismo soa artificiosa e autoindulgente, mais preocupada em exibir estilo do que em dizer algo relevante.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o tédio e a dificuldade de acompanhar a história, com vários relatos de cochilos e abandono da sessão, além de críticas ao protagonista pouco envolvente. Mesmo assim, reconhecem qualidades no visual e na reconstrução de época, embora considerem que isso não sustenta o interesse do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8506,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:16:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

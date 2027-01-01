@@ -1,0 +1,131 @@
+{
+ "id": "inside-out-2-2024__medianas__o",
+ "slug": "inside-out-2-2024",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "86a0f8edbea4a2c77ba36cff8266f59427bcb06c84c45d0785cda97577bbd020",
+ "entrada_sha256": "65589e5df5d50f69627e35019287fcf8500441721d0893e5e3a1a261582ba458",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Comparação desfavorável com o primeiro filme",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews sentem que a continuação fica abaixo do original, repetindo a fórmula sem alcançar a mesma originalidade e profundidade emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews sentem que a continuação fica abaixo do original, repetindo a fórmula sem alcançar a mesma originalidade e profundidade emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação da ansiedade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "A ansiedade é elogiada por sua representação sensível e pela sequência de crise bem realizada, embora parte do grupo considere o retrato raso ou excessivamente central.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Sensação de fórmula repetida e falta de risco",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "O grupo critica a impressão de que o estúdio não arriscou, reaproveitando a estrutura do primeiro filme e soando previsível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Introdução de novas emoções na adolescência",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "A chegada de novas emoções ligadas à puberdade é vista como boa ideia, mas com desenvolvimento aquém do potencial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews mencionam tédio ao longo da projeção e trechos que se arrastam, com a sensação de que o filme se alonga demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam tédio ao longo da projeção e trechos que se arrastam, com a sensação de que o filme se alonga demais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e humor pouco eficaz",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "O humor é descrito como pesado e infantilizado, afastando o público adolescente que o filme parecia querer atingir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme que agrada pela sensibilidade ao tratar de ansiedade e adolescência, mas que decepciona pela repetição da fórmula do original e por um desenvolvimento que fica aquém do potencial. Este grupo destaca ainda ritmo arrastado e tom excessivamente infantil como pontos fracos.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "86a0f8edbea4a2c77ba36cff8266f59427bcb06c84c45d0785cda97577bbd020",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Comparação desfavorável com o primeiro filme\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Várias reviews sentem que a continuação fica abaixo do original, repetindo a fórmula sem alcançar a mesma originalidade e profundidade emocional.\"},{\"tema\":\"Representação da ansiedade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"A ansiedade é elogiada por sua representação sensível e pela sequência de crise bem realizada, embora parte do grupo considere o retrato raso ou excessivamente central.\"},{\"tema\":\"Sensação de fórmula repetida e falta de risco\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O grupo critica a impressão de que o estúdio não arriscou, reaproveitando a estrutura do primeiro filme e soando previsível.\"},{\"tema\":\"Introdução de novas emoções na adolescência\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"A chegada de novas emoções ligadas à puberdade é vista como boa ideia, mas com desenvolvimento aquém do potencial.\"},{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Algumas reviews mencionam tédio ao longo da projeção e trechos que se arrastam, com a sensação de que o filme se alonga demais.\"},{\"tema\":\"Tom infantil e humor pouco eficaz\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O humor é descrito como pesado e infantilizado, afastando o público adolescente que o filme parecia querer atingir.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme que agrada pela sensibilidade ao tratar de ansiedade e adolescência, mas que decepciona pela repetição da fórmula do original e por um desenvolvimento que fica aquém do potencial. Este grupo destaca ainda ritmo arrastado e tom excessivamente infantil como pontos fracos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3328,
+    "completion_tokens": 547
+   },
+   "ts": "2027-01-01T09:20:54+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "86a0f8edbea4a2c77ba36cff8266f59427bcb06c84c45d0785cda97577bbd020",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Comparação com o primeiro filme\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews deste grupo dizem que a sequência fica abaixo do original, repetindo a fórmula sem alcançar a mesma originalidade, e que a primeira obra já bastava por si.\"},{\"tema\":\"Representação da ansiedade\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Este grupo elogia a forma sensível e precisa como a ansiedade é retratada, com destaque para a cena da crise de pânico, embora parte das reviews considere o tema tratado de modo raso diante do protagonismo que recebe.\"},{\"tema\":\"Introdução de novas emoções\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews medianas veem potencial na chegada de novas emoções ligadas à adolescência, mas avaliam que o desenvolvimento não aproveita bem essa ideia.\"},{\"tema\":\"Ritmo e entretenimento\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Parte deste grupo relata tédio e sensação de arraste em trechos do filme, enquanto outra parte o considera agradável de assistir, ainda que sem grande impacto.\"},{\"tema\":\"Roteiro previsível e superficial\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews apontam escrita fraca, enredo previsível e tom excessivamente infantil, com a sensação de que o filme não se aprofunda nas ideias que propõe.\"},{\"tema\":\"Mensagem e tom educativo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Esta faixa de notas reconhece uma mensagem positiva sobre amadurecimento e emoções, vista como válida sobretudo para adultos, apesar das ressalvas quanto à execução.\"}],\"observacao_geral\":\"As reviews medianas apontam uma sequência que agrada pela sensibilidade ao retratar a ansiedade e as novas emoções da adolescência, mas que fica aquém do primeiro filme em originalidade e profundidade. Este grupo destaca tom por vezes infantil, ritmo irregular e roteiro previsível como os principais limitadores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3455,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:20:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

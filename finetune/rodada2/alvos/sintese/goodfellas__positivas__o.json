@@ -1,0 +1,116 @@
+{
+ "id": "goodfellas__positivas__o",
+ "slug": "goodfellas",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "84a2b793760ef76919fc1ebdcf9d7a38fb0348d0ddb4a8be84834f5b270588f3",
+ "entrada_sha256": "a18d4b7880dfad9abf5c494803d0cf6661b8b56b5883ace40f9f7342347be216",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia repetidamente o trio principal, destacando a intensidade imprevisível de Joe Pesci e a presença de Ray Liotta e Robert De Niro como pilares do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e montagem de Scorsese",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas exaltam o trabalho de câmera, os planos sequência e a edição ágil, vistos como marcas de um cineasta no auge do domínio técnico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e fluidez narrativa",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam que o filme passa rápido apesar da longa duração, sem momentos de tédio e com uma cadência envolvente do início ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam que o filme passa rápido apesar da longa duração, sem momentos de tédio e com uma cadência envolvente do início ao fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e uso da música",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A seleção musical é citada como um dos pontos altos, com canções que se integram às cenas de forma natural e memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narração em voz off",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso da narração é apontado como eficaz e divertido, ajudando a conduzir a história sem soar excessivo ou cansativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da vida no crime e da ambição",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga no filme um estudo sobre o fascínio e a degradação de um estilo de vida movido por poder, lealdade e excessos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas tratam o filme como um marco do gênero, elogiando sobretudo a direção, as atuações e a montagem. Este grupo também aponta pequenas ressalvas pontuais, mas em geral descreve a obra como envolvente e repleta de cenas memoráveis.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "84a2b793760ef76919fc1ebdcf9d7a38fb0348d0ddb4a8be84834f5b270588f3",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia repetidamente o trio principal, destacando a intensidade imprevisível de Joe Pesci e a presença de Ray Liotta e Robert De Niro como pilares do filme.\"},{\"tema\":\"Direção e montagem de Scorsese\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas exaltam o trabalho de câmera, os planos sequência e a edição ágil, vistos como marcas de um cineasta no auge do domínio técnico.\"},{\"tema\":\"Ritmo e fluidez narrativa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam que o filme passa rápido apesar da longa duração, sem momentos de tédio e com uma cadência envolvente do início ao fim.\"},{\"tema\":\"Trilha sonora e uso da música\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A seleção musical é citada como um dos pontos altos, com canções que se integram às cenas de forma natural e memorável.\"},{\"tema\":\"Narração em voz off\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso da narração é apontado como eficaz e divertido, ajudando a conduzir a história sem soar excessivo ou cansativo.\"},{\"tema\":\"Retrato da vida no crime e da ambição\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga no filme um estudo sobre o fascínio e a degradação de um estilo de vida movido por poder, lealdade e excessos.\"}],\"observacao_geral\":\"As reviews positivas tratam o filme como um marco do gênero, elogiando sobretudo a direção, as atuações e a montagem. Este grupo também aponta pequenas ressalvas pontuais, mas em geral descreve a obra como envolvente e repleta de cenas memoráveis.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7743,
+    "completion_tokens": 567
+   },
+   "ts": "2027-01-01T09:15:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

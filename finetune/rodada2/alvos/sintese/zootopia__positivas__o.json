@@ -1,0 +1,116 @@
+{
+ "id": "zootopia__positivas__o",
+ "slug": "zootopia",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8421c8712e2d15d5dfeafa79f4a911bc7d138b3fe3586bb88a6ce578ef99a140",
+ "entrada_sha256": "1cb38a4ec3e6191573461608c8261f95492c0714b55fcaa7bfd8c52d8220ceba",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:16+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Construção de mundo e riqueza de detalhes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews elogiam a minúcia do universo criado, com ambientação viva e colorida e detalhes que demonstram grande imaginação da equipe de criação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a minúcia do universo criado, com ambientação viva e colorida e detalhes que demonstram grande imaginação da equipe de criação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens carismáticos e dupla protagonista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O grupo destaca o carisma dos protagonistas e a química entre os dois, com elogios frequentes à personalidade marcante da raposa e ao entusiasmo da coelha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas sociais e crítica ao preconceito",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "As reviews valorizam a abordagem de preconceito, estereótipos e autoafirmação, tratados com leveza sem abrir mão da profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A qualidade da animação é bastante elogiada, com menções ao design dos personagens e à estética caprichada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor e entretenimento",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Comentários apontam diversão do início ao fim e destacam sequências cômicas que arrancaram gargalhadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom inspirador e mensagem motivacional",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Espectadores do grupo ressaltam o caráter inspirador da obra, vista como estímulo para perseguir sonhos e reconhecer os próprios erros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo ressalta o caráter inspirador da obra, vista como estímulo para perseguir sonhos e reconhecer os próprios erros.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a construção de mundo detalhada, o carisma da dupla protagonista e a forma leve com que o filme trata temas sociais como preconceito e autoafirmação. Este grupo também valoriza o humor, a qualidade da animação e o tom inspirador da obra.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "8421c8712e2d15d5dfeafa79f4a911bc7d138b3fe3586bb88a6ce578ef99a140",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Construção de mundo e riqueza de detalhes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Diversas reviews elogiam a minúcia do universo criado, com ambientação viva e colorida e detalhes que demonstram grande imaginação da equipe de criação.\"},{\"tema\":\"Personagens carismáticos e dupla protagonista\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O grupo destaca o carisma dos protagonistas e a química entre os dois, com elogios frequentes à personalidade marcante da raposa e ao entusiasmo da coelha.\"},{\"tema\":\"Temas sociais e crítica ao preconceito\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As reviews valorizam a abordagem de preconceito, estereótipos e autoafirmação, tratados com leveza sem abrir mão da profundidade.\"},{\"tema\":\"Animação e visual\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A qualidade da animação é bastante elogiada, com menções ao design dos personagens e à estética caprichada.\"},{\"tema\":\"Humor e entretenimento\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Comentários apontam diversão do início ao fim e destacam sequências cômicas que arrancaram gargalhadas.\"},{\"tema\":\"Tom inspirador e mensagem motivacional\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Parte do grupo ressalta o caráter inspirador da obra, vista como estímulo para perseguir sonhos e reconhecer os próprios erros.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a construção de mundo detalhada, o carisma da dupla protagonista e a forma leve com que o filme trata temas sociais como preconceito e autoafirmação. Este grupo também valoriza o humor, a qualidade da animação e o tom inspirador da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3127,
+    "completion_tokens": 551
+   },
+   "ts": "2027-01-01T09:27:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,49 @@
+{
+ "id": "the-hangover__positivas__o",
+ "slug": "the-hangover",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "739da6e1129491a9cf3ccc9dd70e367ea8ac63684d51415de8ed57626974836d",
+ "entrada_sha256": "1b92f7aefd991c4c8a73cf9cd81f450e5ae00983f0a3058c7830d29e4e728d25",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:22+00:00",
+ "estado": "sem_alvo",
+ "erros_anteriores": [],
+ "motivo": "resposta_quebrada",
+ "detalhe": "resposta quebrada duas vezes: campo de tema que não é texto",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "739da6e1129491a9cf3ccc9dd70e367ea8ac63684d51415de8ed57626974836d",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 1765,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:25:24+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "739da6e1129491a9cf3ccc9dd70e367ea8ac63684d51415de8ed57626974836d",
+   "texto": "{\"bucket\":388,\"temas\":[{\"tema\":388,\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":8,\"exemplo_parafraseado\":388},{\"tema\":388,\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":8,\"exemplo_parafraseado\":388},{\"tema\":388,\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":8,\"exemplo_parafraseado\":388},{\"tema\":388,\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":8,\"exemplo_parafraseado\":388},{\"tema\":388,\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":8,\"exemplo_parafraseado\":388},{\"tema\":388,\"mencoes_aproximadas\":2,\"n_reviews_analisadas\":8,\"exemplo_parafraseado\":388}],\"observacao_geral\":388}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 1765,
+    "completion_tokens": 229
+   },
+   "ts": "2027-01-01T09:25:27+00:00",
+   "recusada": "campo de tema que não é texto"
+  }
+ ],
+ "n_chamadas": 2
+}

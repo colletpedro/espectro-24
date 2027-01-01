@@ -1,0 +1,116 @@
+{
+ "id": "wonka__negativas__o",
+ "slug": "wonka",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "220748fa58fc7a80938ad614823e4c6d3d1ac7a5f9a2598efe03dfe2fc722212",
+ "entrada_sha256": "01414967d43554358ae77659c70878df5c855a650773a2a0a9f25e9a685dcef4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:05+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tom musical e canções fracas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é um musical cansativo, com números que se arrastam e canções que não grudam, e que a opção de fazer os atores quase falarem ao invés de cantarem compromete o resultado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é um musical cansativo, com números que se arrastam e canções que não grudam, e que a opção de fazer os atores quase falarem ao invés de cantarem compromete o resultado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de alma e de ousadia do personagem",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Este grupo sente que o protagonista perdeu a malícia e o lado imprevisível que definia o personagem, resultando em uma versão excessivamente doce e sem personalidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual artificial e efeitos ruins",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "As críticas apontam CGI e telas verdes de qualidade duvidosa, cenários que parecem baratos e um tratamento de cor que deixa tudo cinzento e sem vida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História desnecessária e previsível",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Espectadores consideram a origem do personagem uma expansão dispensável, com roteiro básico, arrastado e desconectado do espírito das versões anteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere a origem do personagem uma expansão dispensável, com roteiro básico, arrastado e desconectado do espírito das versões anteriores.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como entediante e longa demais, com a sensação de que quase nada acontece ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem a experiência como entediante e longa demais, com a sensação de que quase nada acontece ao longo da projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com versões anteriores",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 32,
+    "exemplo_parafraseado": "O grupo compara o filme negativamente com as adaptações antigas, dizendo que a nova versão não chega perto do carisma e da estranheza das anteriores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem um musical cansativo, com canções pouco marcantes, visual artificial e uma história de origem considerada dispensável e sem a ousadia do personagem clássico. Este recorte destaca ainda ritmo arrastado e comparações desfavoráveis com versões anteriores.",
+  "n_validas": 32,
+  "n_analisadas": 32,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "220748fa58fc7a80938ad614823e4c6d3d1ac7a5f9a2598efe03dfe2fc722212",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Tom musical e canções fracas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme é um musical cansativo, com números que se arrastam e canções que não grudam, e que a opção de fazer os atores quase falarem ao invés de cantarem compromete o resultado.\"},{\"tema\":\"Falta de alma e de ousadia do personagem\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Este grupo sente que o protagonista perdeu a malícia e o lado imprevisível que definia o personagem, resultando em uma versão excessivamente doce e sem personalidade.\"},{\"tema\":\"Visual artificial e efeitos ruins\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"As críticas apontam CGI e telas verdes de qualidade duvidosa, cenários que parecem baratos e um tratamento de cor que deixa tudo cinzento e sem vida.\"},{\"tema\":\"História desnecessária e previsível\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Há quem considere a origem do personagem uma expansão dispensável, com roteiro básico, arrastado e desconectado do espírito das versões anteriores.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"Muitas reviews descrevem a experiência como entediante e longa demais, com a sensação de que quase nada acontece ao longo da projeção.\"},{\"tema\":\"Comparação desfavorável com versões anteriores\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":32,\"exemplo_parafraseado\":\"O grupo compara o filme negativamente com as adaptações antigas, dizendo que a nova versão não chega perto do carisma e da estranheza das anteriores.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem um musical cansativo, com canções pouco marcantes, visual artificial e uma história de origem considerada dispensável e sem a ousadia do personagem clássico. Este recorte destaca ainda ritmo arrastado e comparações desfavoráveis com versões anteriores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3788,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:27:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

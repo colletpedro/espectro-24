@@ -1,0 +1,131 @@
+{
+ "id": "all-quiet-on-the-western-front-2022__negativas__o",
+ "slug": "all-quiet-on-the-western-front-2022",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "67c27aa9e3f817d7945433eb1c75d0912b9711f1daa2d067051700711e2952ac",
+ "entrada_sha256": "f2470d5e1ca028208db0e9973622e5bb3cb6c70be2719c3598e1dbb9a8fbe811",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:42+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fidelidade ao livro e perda de temas centrais",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo de reviews considera que a adaptação descarta partes essenciais da obra original, como o retorno do protagonista ao lar e seu confronto com o ambiente civil, trocando a reflexão do livro por sequências de combate.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Espectacularização e estética da violência",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o filme transforma a guerra em espetáculo visual, com enquadramentos cuidadosamente compostos que estetizam justamente a brutalidade que deveria denunciar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens vazios e falta de envolvimento emocional",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que os soldados soam como figuras genéricas e pouco desenvolvidas, o que impede qualquer vínculo afetivo e faz com que as tragédias não provoquem comoção real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora excessiva e intrusiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música constante e grandiosa é descrita como ruído que sufoca a contemplação e empurra o espectador para uma emoção artificial e melodramática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e trama dispersa",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas relatam tédio ao longo da projeção, com uma narrativa que parece sem fluxo e subtramas que não despertam interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem antibélica óbvia e choque fácil",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que o filme repete de forma didática e explícita a ideia de que a guerra é destrutiva, sem oferecer nuance ou algo além do choque superficial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste recorte apontam sobretudo para um descompasso entre a potência técnica da produção e aquilo que o grupo enxerga como ausência de profundidade emocional e de fidelidade à obra original. Os destaques deste grupo recaem sobre a estetização da violência, a trilha sonora invasiva e personagens percebidos como rasos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "67c27aa9e3f817d7945433eb1c75d0912b9711f1daa2d067051700711e2952ac",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Fidelidade ao livro e perda de seus temas centrais\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews acusam a adaptação de esvaziar o sentido do romance original, trocando o olhar íntimo e filosófico sobre os soldados por sequências de combate grandiosas que não dizem nada de novo sobre a guerra.\"},{\"tema\":\"Espectador entediado e ritmo arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata tédio e sensação de duração excessiva, descrevendo o filme como lento, sem fluidez e difícil de acompanhar até o fim.\"},{\"tema\":\"Personagens sem profundidade e sem vínculo emocional\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas dizem que os soldados soam como figuras de papelão, pouco distinguíveis entre si, e que o filme não constrói afeto ou cumplicidade suficiente para que o sofrimento deles comova.\"},{\"tema\":\"Estética publicitária que embeleza a violência\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia e a produção são elogiadas tecnicamente, mas criticadas por transformar a brutalidade em espetáculo caprichado, mais preocupado em impressionar do que em sustentar um discurso antiguerra.\"},{\"tema\":\"Trilha sonora e som excessivos e genéricos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O uso constante de música orquestral pesada e de efeitos sonoros altos é apontado como recurso cansativo que sufoca a contemplação e empurra a emoção de forma artificial.\"},{\"tema\":\"Leitura política e propaganda\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo enxerga o filme como uma narrativa que desvia a responsabilidade histórica alemã ou que tenta despertar simpatia pelos soldados de modo politicamente problemático, soando mais como propaganda do que como reflexão.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na distância em relação ao romance original, no tédio provocado pelo ritmo e na frieza dos personagens, mesmo quando reconhecem competência técnica. A crítica recorrente é que o filme opta pelo espetáculo visual e sonoro em vez de sustentar uma reflexão emocional e temática sobre a guerra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7799,
+    "completion_tokens": 667
+   },
+   "ts": "2027-01-01T09:16:48+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "67c27aa9e3f817d7945433eb1c75d0912b9711f1daa2d067051700711e2952ac",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Fidelidade ao livro e perda de temas centrais\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo de reviews considera que a adaptação descarta partes essenciais da obra original, como o retorno do protagonista ao lar e seu confronto com o ambiente civil, trocando a reflexão do livro por sequências de combate.\"},{\"tema\":\"Espectacularização e estética da violência\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que o filme transforma a guerra em espetáculo visual, com enquadramentos cuidadosamente compostos que estetizam justamente a brutalidade que deveria denunciar.\"},{\"tema\":\"Personagens vazios e falta de envolvimento emocional\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que os soldados soam como figuras genéricas e pouco desenvolvidas, o que impede qualquer vínculo afetivo e faz com que as tragédias não provoquem comoção real.\"},{\"tema\":\"Trilha sonora excessiva e intrusiva\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música constante e grandiosa é descrita como ruído que sufoca a contemplação e empurra o espectador para uma emoção artificial e melodramática.\"},{\"tema\":\"Ritmo arrastado e trama dispersa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas relatam tédio ao longo da projeção, com uma narrativa que parece sem fluxo e subtramas que não despertam interesse.\"},{\"tema\":\"Mensagem antibélica óbvia e choque fácil\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que o filme repete de forma didática e explícita a ideia de que a guerra é destrutiva, sem oferecer nuance ou algo além do choque superficial.\"}],\"observacao_geral\":\"As reviews negativas deste recorte apontam sobretudo para um descompasso entre a potência técnica da produção e aquilo que o grupo enxerga como ausência de profundidade emocional e de fidelidade à obra original. Os destaques deste grupo recaem sobre a estetização da violência, a trilha sonora invasiva e personagens percebidos como rasos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7926,
+    "completion_tokens": 629
+   },
+   "ts": "2027-01-01T09:16:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

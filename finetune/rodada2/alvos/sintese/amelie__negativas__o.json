@@ -1,0 +1,116 @@
+{
+ "id": "amelie__negativas__o",
+ "slug": "amelie",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1ef15cb2a74ffb0d46cdb3c3401469e698d7d6a071ea16fa40c105e6d812a039",
+ "entrada_sha256": "1fa5540ef31da3f37f1448ee7e5e36bfa7149644d9084e05fc59894fa3a9b706",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "tédio e ritmo lento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews relatam que o filme é arrastado e entediante, com trechos em que parece que nada acontece, chegando a levar dias para conseguir terminar de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme é arrastado e entediante, com trechos em que parece que nada acontece, chegando a levar dias para conseguir terminar de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista irritante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A personagem principal é descrita como insuportável e forçada, e sua forma de agir e falar é apontada como motivo de incômodo em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A personagem principal é descrita como insuportável e forçada, e sua forma de agir e falar é apontada como motivo de incômodo em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "excesso de excentricidade forçada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Este grupo critica a tentativa constante e artificial de criar cenas excêntricas e charmosas, como se o filme pedisse insistentemente para ser amado a cada cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro sem desenvolvimento",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As reviews apontam ausência de uma trama envolvente, com situações que não levam a lugar nenhum e uma história considerada fraca e pouco cativante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "romance artificial",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "A relação romântica é vista como um conjunto de jogos e pistas sem conexão emocional genuína, soando estranha e exagerada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e estética elogiadas apesar das críticas",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Mesmo entre as avaliações negativas, espectadores reconhecem que a fotografia é bonita e que a paleta de cores e a estética são agradáveis, ainda que isso não baste para sustentar o filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre as avaliações negativas, alguns reconhecem que a fotografia é bonita e que a paleta de cores e a estética são agradáveis, ainda que isso não baste para sustentar o filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo tédio, ritmo arrastado e uma protagonista que consideram irritante, além de criticarem o excesso de excentricidade como algo forçado. A beleza visual é reconhecida por parte do grupo, mas vista como insuficiente para tornar a história envolvente.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "1ef15cb2a74ffb0d46cdb3c3401469e698d7d6a071ea16fa40c105e6d812a039",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"tédio e ritmo lento\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme é arrastado e entediante, com trechos em que parece que nada acontece, chegando a levar dias para conseguir terminar de assistir.\"},{\"tema\":\"protagonista irritante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A personagem principal é descrita como insuportável e forçada, e sua forma de agir e falar é apontada como motivo de incômodo em vários momentos.\"},{\"tema\":\"excesso de excentricidade forçada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Este grupo critica a tentativa constante e artificial de criar cenas excêntricas e charmosas, como se o filme pedisse insistentemente para ser amado a cada cena.\"},{\"tema\":\"roteiro sem desenvolvimento\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"As reviews apontam ausência de uma trama envolvente, com situações que não levam a lugar nenhum e uma história considerada fraca e pouco cativante.\"},{\"tema\":\"romance artificial\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"A relação romântica é vista como um conjunto de jogos e pistas sem conexão emocional genuína, soando estranha e exagerada.\"},{\"tema\":\"fotografia e estética elogiadas apesar das críticas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Mesmo entre as avaliações negativas, alguns reconhecem que a fotografia é bonita e que a paleta de cores e a estética são agradáveis, ainda que isso não baste para sustentar o filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo tédio, ritmo arrastado e uma protagonista que consideram irritante, além de criticarem o excesso de excentricidade como algo forçado. A beleza visual é reconhecida por parte do grupo, mas vista como insuficiente para tornar a história envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4238,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:16:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

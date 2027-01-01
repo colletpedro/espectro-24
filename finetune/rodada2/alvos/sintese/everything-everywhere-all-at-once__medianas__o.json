@@ -1,0 +1,116 @@
+{
+ "id": "everything-everywhere-all-at-once__medianas__o",
+ "slug": "everything-everywhere-all-at-once",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6dcfda4a34306381c64dbca4db52682369351fd2013885913b67e959afaf5788",
+ "entrada_sha256": "4102d129c9f8d542d68d2c8cbc6e6037208858ee6a5e977ac61e1fd2500a41fd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:30+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor excessivo e sem graça",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram que o humor absurdo e repleto de referências de internet tira o espectador da experiência, com piadas que soam forçadas ou constrangedoras e acabam canibalizando o potencial dramático da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que o humor absurdo e repleto de referências de internet tira o espectador da experiência, com piadas que soam forçadas ou constrangedoras e acabam canibalizando o potencial dramático da história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastados",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme se estende demais e se torna cansativo, com conversas e sequências que parecem não acabar, levando a uma sensação de esgotamento ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro sobrecarregado e desorganizado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam um roteiro que tenta abraçar coisas demais ao mesmo tempo, perdendo coerência e foco, com explicações excessivas e reviravoltas que não se sustentam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e execução técnica elogiados",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar das ressalvas, reviews medianas reconhecem a fotografia, a montagem, os figurinos e a direção de arte como impressionantes e inventivos, destacando a ambição visual do projeto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar das ressalvas, muitas reviews medianas reconhecem a fotografia, a montagem, os figurinos e a direção de arte como impressionantes e inventivos, destacando a ambição visual do projeto.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Michelle Yeoh",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance da protagonista é elogiada como o ponto mais forte do filme, mesmo por quem não se conectou com o restante da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A performance da protagonista é frequentemente elogiada como o ponto mais forte do filme, mesmo por quem não se conectou com o restante da obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e emoção pouco convincentes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o lado emocional e as lições sobre a vida soam forçados ou óbvios, sem que o arco familiar gere o impacto pretendido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o lado emocional e as lições sobre a vida soam forçados ou óbvios, sem que o arco familiar gere o impacto pretendido.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma experiência dividida: admiram a ambição visual e a atuação principal, mas criticam o humor excessivo, a duração arrastada e um roteiro sobrecarregado. Este grupo destaca que o filme tem bons momentos, porém soa cansativo e pouco coeso em sua proposta.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6dcfda4a34306381c64dbca4db52682369351fd2013885913b67e959afaf5788",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Humor excessivo e sem graça\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que o humor absurdo e repleto de referências de internet tira o espectador da experiência, com piadas que soam forçadas ou constrangedoras e acabam canibalizando o potencial dramático da história.\"},{\"tema\":\"Duração e ritmo arrastados\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme se estende demais e se torna cansativo, com conversas e sequências que parecem não acabar, levando a uma sensação de esgotamento ao longo da projeção.\"},{\"tema\":\"Roteiro sobrecarregado e desorganizado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam um roteiro que tenta abraçar coisas demais ao mesmo tempo, perdendo coerência e foco, com explicações excessivas e reviravoltas que não se sustentam.\"},{\"tema\":\"Visual e execução técnica elogiados\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar das ressalvas, muitas reviews medianas reconhecem a fotografia, a montagem, os figurinos e a direção de arte como impressionantes e inventivos, destacando a ambição visual do projeto.\"},{\"tema\":\"Atuação de Michelle Yeoh\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance da protagonista é frequentemente elogiada como o ponto mais forte do filme, mesmo por quem não se conectou com o restante da obra.\"},{\"tema\":\"Mensagem e emoção pouco convincentes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o lado emocional e as lições sobre a vida soam forçados ou óbvios, sem que o arco familiar gere o impacto pretendido.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida: admiram a ambição visual e a atuação principal, mas criticam o humor excessivo, a duração arrastada e um roteiro sobrecarregado. Este grupo destaca que o filme tem bons momentos, porém soa cansativo e pouco coeso em sua proposta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6107,
+    "completion_tokens": 621
+   },
+   "ts": "2027-01-01T09:19:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

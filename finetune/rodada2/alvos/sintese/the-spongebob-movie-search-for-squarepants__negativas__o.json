@@ -1,0 +1,131 @@
+{
+ "id": "the-spongebob-movie-search-for-squarepants__negativas__o",
+ "slug": "the-spongebob-movie-search-for-squarepants",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "34ef53eebdbe3b836edf5241564cc3b259f19efa3e9282a75dd2ec1663e65ff2",
+ "entrada_sha256": "371115e50c0e5340540accbd2b8c5d3822cad06d9ba957c6d94560578be34a9c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:54+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor excessivo sobre partes do corpo e piadas escatológicas",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam da repetição de piadas envolvendo nádegas e do humor escatológico, considerando esse tipo de gag cansativo e de mau gosto para o público infantil.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo de animação 3D rejeitado",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a troca do visual 2D tradicional por uma animação 3D que soa artificial, comparando o resultado a algo gerado por computador ou com aparência de plástico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e repetitivo",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam uma trama arrastada e pouco clara, com estruturas que retomam elementos do primeiro filme sem acrescentar novidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de produto comercial sem alma",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma produção feita para lucrar, sem cuidado com a qualidade, e questiona a decisão de continuar a franquia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Participações e escolhas de elenco questionadas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas estranham a presença de celebridades e a substituição de dubladores tradicionais, avaliando essas escolhas como desnecessárias ou mal executadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens descaracterizados e versão 3D do visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que os protagonistas foram simplificados e que o novo visual tridimensional destoa do que a série construiu, deixando os personagens sem o charme original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam descontentamento com o humor repetitivo, o visual 3D e a percepção de uma produção comercial sem cuidado, sempre em comparação com o material original da franquia. Este grupo específico demonstra frustração com escolhas criativas e de elenco, sem representar a recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "34ef53eebdbe3b836edf5241564cc3b259f19efa3e9282a75dd2ec1663e65ff2",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Humor repetitivo e apelativo (piadas de traseiro e escatologia)\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam da insistência em piadas de bumbum e de um gag escatológico que se repete até cansar, dizendo que o humor forçado e repetitivo torna a experiência incômoda em vez de engraçada.\"},{\"tema\":\"Estilo de animação 3D rejeitado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo estranha a troca do traço 2D pelo 3D, descrevendo o resultado como asséptico, artificial e até assustador, com aparência de filtro automático.\"},{\"tema\":\"Roteiro fraco e reciclado do original\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam uma trama arrastada e pouco clara, com batidas narrativas que repetem o filme de 2004 e o bordão do protagonista querer ser visto como grandão.\"},{\"tema\":\"Sensação de produto corporativo e oportunista\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews enxergam o filme como uma jogada comercial sem alma, feita para faturar com uma marca conhecida, com participações e escolhas de elenco que soam gratuitas.\"},{\"tema\":\"Participação de Ice Spice e canções criticadas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A presença da rapper e a música-tema são vistas como desnecessárias e inadequadas para um público infantil, gerando estranheza em boa parte do grupo.\"},{\"tema\":\"Personagens descaracterizados e dublagem inferior\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há queixas de que os protagonistas ficaram mais bobos do que o normal e de que trocas na dublagem, como a do vilão, soam equivocadas e sem a energia da série.\"}],\"observacao_geral\":\"Este grupo de reviews negativas descreve o filme como um produto sem graça e cansativo, centrado em humor repetitivo, animação 3D pouco atraente e uma trama reciclada do original. As críticas destacam ainda a impressão de oportunismo comercial e escolhas de elenco e dublagem mal recebidas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5484,
+    "completion_tokens": 654
+   },
+   "ts": "2027-01-01T09:26:00+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "34ef53eebdbe3b836edf5241564cc3b259f19efa3e9282a75dd2ec1663e65ff2",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Humor excessivo sobre partes do corpo e piadas escatológicas\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam da repetição de piadas envolvendo nádegas e do humor escatológico, considerando esse tipo de gag cansativo e de mau gosto para o público infantil.\"},{\"tema\":\"Estilo de animação 3D rejeitado\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a troca do visual 2D tradicional por uma animação 3D que soa artificial, comparando o resultado a algo gerado por computador ou com aparência de plástico.\"},{\"tema\":\"Roteiro fraco e repetitivo\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam uma trama arrastada e pouco clara, com estruturas que retomam elementos do primeiro filme sem acrescentar novidade.\"},{\"tema\":\"Sensação de produto comercial sem alma\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma produção feita para lucrar, sem cuidado com a qualidade, e questiona a decisão de continuar a franquia.\"},{\"tema\":\"Participações e escolhas de elenco questionadas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas estranham a presença de celebridades e a substituição de dubladores tradicionais, avaliando essas escolhas como desnecessárias ou mal executadas.\"},{\"tema\":\"Personagens descaracterizados e versão 3D do visual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que os protagonistas foram simplificados e que o novo visual tridimensional destoa do que a série construiu, deixando os personagens sem o charme original.\"}],\"observacao_geral\":\"As reviews negativas destacam descontentamento com o humor repetitivo, o visual 3D e a percepção de uma produção comercial sem cuidado, sempre em comparação com o material original da franquia. Este grupo específico demonstra frustração com escolhas criativas e de elenco, sem representar a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5611,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:26:05+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

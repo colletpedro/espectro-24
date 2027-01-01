@@ -1,0 +1,131 @@
+{
+ "id": "get-out-2017__negativas__o",
+ "slug": "get-out-2017",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "93711478e0947887391a34e0abfeb36a3d99efa325170b21811c614df6f9eea7",
+ "entrada_sha256": "6a3ec2404ab62ce76335a74c5efbc59c3866dbbb9dcaf757928b90b7d74b87df",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:52+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro previsível e óbvio",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que a história é fácil de antecipar desde os primeiros minutos, com reviravoltas que se anunciam de longe e um desenvolvimento que não surpreende em momento algum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme demora a engatar, com uma introdução excessivamente longa e trechos que fazem a duração ser sentida, deixando o espectador entediado antes de qualquer tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "filme superestimado",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram a obra exageradamente elogiada, dizendo que a fama e o prestígio recebidos não correspondem ao que o filme entrega em tela.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "falta de medo e tensão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica a classificação como terror, afirmando que o filme não provoca sustos nem constrói clima de tensão, parecendo mais um thriller morno do que um horror.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mensagem social rasa e maniqueísta",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas questionam a abordagem do tema racial, dizendo que a crítica é simplista, panfletária ou mal conduzida, sem profundidade no que se propõe a discutir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações e execução técnica fracas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama da qualidade das atuações e dos efeitos, descrevendo a produção como barata, sem identidade visual e com um elenco que parece desconfortável em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas descrevem a obra como previsível, lenta e superestimada, com uma abordagem social considerada rasa ou mal executada. Este grupo destaca que o filme não cumpre a expectativa de terror e que a fama recebida não se sustenta na experiência de assistir.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "93711478e0947887391a34e0abfeb36a3d99efa325170b21811c614df6f9eea7",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme demora a engatar, com uma introdução longa demais e trechos em que a história parece estagnada, tornando a experiência arrastada apesar de boas ideias.\"},{\"tema\":\"Roteiro previsível e óbvio\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas afirmam que dá para antecipar o rumo da história logo nos primeiros minutos, e que o filme explica as coisas de forma tão óbvia que não sobra nenhuma surpresa.\"},{\"tema\":\"Superestimado / expectativa frustrada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews dizem que a obra é supervalorizada e não corresponde ao que se comenta dela, deixando a sensação de que se esperava bem mais do que foi entregue.\"},{\"tema\":\"Falha como filme de terror\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o longa não assusta nem gera tensão real, soando mais como thriller ou ficção científica do que como horror propriamente dito.\"},{\"tema\":\"Crítica à abordagem do racismo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews considera o discurso social simplista, panfletário ou mal conduzido, com algumas chegando a acusar o próprio filme de ter uma mensagem racista ou separatista.\"},{\"tema\":\"Atuações e diálogos fracos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas elogiam o protagonista, mas criticam o restante do elenco e a condução das falas, que soam artificiais ou pouco convincentes.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a previsibilidade do roteiro e a sensação de que o filme é superestimado. Também aparece com força a insatisfação com a abordagem do tema racial e com a eficácia do longa como terror.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5957,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:19:57+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "93711478e0947887391a34e0abfeb36a3d99efa325170b21811c614df6f9eea7",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"roteiro previsível e óbvio\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que a história é fácil de antecipar desde os primeiros minutos, com reviravoltas que se anunciam de longe e um desenvolvimento que não surpreende em momento algum.\"},{\"tema\":\"ritmo lento e arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o filme demora a engatar, com uma introdução excessivamente longa e trechos que fazem a duração ser sentida, deixando o espectador entediado antes de qualquer tensão.\"},{\"tema\":\"filme superestimado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram a obra exageradamente elogiada, dizendo que a fama e o prestígio recebidos não correspondem ao que o filme entrega em tela.\"},{\"tema\":\"falta de medo e tensão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica a classificação como terror, afirmando que o filme não provoca sustos nem constrói clima de tensão, parecendo mais um thriller morno do que um horror.\"},{\"tema\":\"mensagem social rasa e maniqueísta\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas questionam a abordagem do tema racial, dizendo que a crítica é simplista, panfletária ou mal conduzida, sem profundidade no que se propõe a discutir.\"},{\"tema\":\"atuações e execução técnica fracas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama da qualidade das atuações e dos efeitos, descrevendo a produção como barata, sem identidade visual e com um elenco que parece desconfortável em cena.\"}],\"observacao_geral\":\"As reviews negativas descrevem a obra como previsível, lenta e superestimada, com uma abordagem social considerada rasa ou mal executada. Este grupo destaca que o filme não cumpre a expectativa de terror e que a fama recebida não se sustenta na experiência de assistir.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6084,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:20:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,131 @@
+{
+ "id": "soul-2020__positivas__o",
+ "slug": "soul-2020",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "57b99e0a3c7ab7bf696c6ed61c588d945aeeda8eb9442b5c303a1fc6ed1121ec",
+ "entrada_sha256": "9c60e201afda088434e1e45f729f115846a64d05bf9648993651f800e2b69491",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:14+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Viver o presente e valorizar os pequenos momentos",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas destacam que a obra convida a apreciar o cotidiano e as pequenas coisas, em vez de depositar todo o sentido da vida em uma grande conquista futura.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas destacam que a obra convida a apreciar o cotidiano e as pequenas coisas, em vez de depositar todo o sentido da vida em uma grande conquista futura.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Propósito e paixão não definem uma vida",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas comentam que o filme questiona a ideia de que é preciso encontrar uma vocação única, sugerindo que a vida não é um fracasso por não se realizar um sonho grandioso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas comentam que o filme questiona a ideia de que é preciso encontrar uma vocação única, sugerindo que a vida não é um fracasso por não se realizar um sonho grandioso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reflexão existencial e impacto emocional",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata ter saído do filme pensando na própria vida, certos emocionados até as lágrimas, descrevendo a experiência como um lembrete reconfortante em momentos difíceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo relata ter saído do filme pensando na própria vida, alguns emocionados até as lágrimas, descrevendo a experiência como um lembrete reconfortante em momentos difíceis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e o jazz",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a música e o papel central do jazz, mencionando o quanto a trilha reforça a emoção e chegou a inspirar espectadores a voltar a tocar um instrumento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários destacam a qualidade da animação e a criatividade visual ao representar ideias abstratas de forma inventiva e bonita.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem 22 e identificação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem se identificar com a personagem 22 e com sua forma de redescobrir o encanto pelas coisas simples, achando-a divertida e comovente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas dizem se identificar com a personagem 22 e com sua forma de redescobrir o encanto pelas coisas simples, achando-a divertida e comovente.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas descrevem a obra como uma experiência tocante e visualmente inventiva, que usa o jazz e uma premissa existencial para refletir sobre propósito, cotidiano e prazer de estar vivo. Este grupo relata forte identificação emocional com os personagens e destaca a mensagem como o principal motivo do entusiasmo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "57b99e0a3c7ab7bf696c6ed61c588d945aeeda8eb9442b5c303a1fc6ed1121ec",
+   "texto": "{\"bucket\":\":\",\"positivas\":\",\",\":\":\",\",\",\":\",\",\",\":\",\",\",\":\"},\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6127,
+    "completion_tokens": 27
+   },
+   "ts": "2027-01-01T09:24:16+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "57b99e0a3c7ab7bf696c6ed61c588d945aeeda8eb9442b5c303a1fc6ed1121ec",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Viver o presente e valorizar os pequenos momentos\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas destacam que a obra convida a apreciar o cotidiano e as pequenas coisas, em vez de depositar todo o sentido da vida em uma grande conquista futura.\"},{\"tema\":\"Propósito e paixão não definem uma vida\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas comentam que o filme questiona a ideia de que é preciso encontrar uma vocação única, sugerindo que a vida não é um fracasso por não se realizar um sonho grandioso.\"},{\"tema\":\"Reflexão existencial e impacto emocional\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata ter saído do filme pensando na própria vida, alguns emocionados até as lágrimas, descrevendo a experiência como um lembrete reconfortante em momentos difíceis.\"},{\"tema\":\"Trilha sonora e o jazz\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a música e o papel central do jazz, mencionando o quanto a trilha reforça a emoção e chegou a inspirar espectadores a voltar a tocar um instrumento.\"},{\"tema\":\"Animação e visual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários destacam a qualidade da animação e a criatividade visual ao representar ideias abstratas de forma inventiva e bonita.\"},{\"tema\":\"Personagem 22 e identificação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas dizem se identificar com a personagem 22 e com sua forma de redescobrir o encanto pelas coisas simples, achando-a divertida e comovente.\"}],\"observacao_geral\":\"As reviews positivas descrevem a obra como uma experiência tocante e visualmente inventiva, que usa o jazz e uma premissa existencial para refletir sobre propósito, cotidiano e prazer de estar vivo. Este grupo relata forte identificação emocional com os personagens e destaca a mensagem como o principal motivo do entusiasmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6127,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:24:21+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

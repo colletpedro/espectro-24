@@ -1,0 +1,116 @@
+{
+ "id": "frozen-2013__negativas__o",
+ "slug": "frozen-2013",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "8cc5f2fd19c328b259cd468453789088d86ddfcccecb78c58f6c6c496ab75bb5",
+ "entrada_sha256": "88e5f4fc8480dc90593f0f713012de49242c9bb82885925846f4d0810e23f292",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Músicas e números musicais irritantes",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews reclamam que o filme interrompe a todo momento para cantar e que a canção principal se tornou insuportavelmente onipresente e difícil de tolerar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme interrompe a todo momento para cantar e que a canção principal se tornou insuportavelmente onipresente e difícil de tolerar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e mal construído",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo considera a história mal amarrada, com decisões de personagens que servem só para mover a trama e um desfecho apressado que não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem carisma",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews negativas criticam o elenco de personagens por ser irritante, genérico ou sem profundidade, com destaque para o boneco de neve e para as irmãs protagonistas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e supercomercializado",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews descrevem o filme como um produto sobrevalorizado e saturado de marketing, cuja fama não se sustenta na qualidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem o filme como um produto sobrevalorizado e saturado de marketing, cuja fama não se sustenta na qualidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Vilão e reviravolta previsíveis",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo aponta que a guinada do antagonista é óbvia ou mal preparada, soando forçada e sem pistas que a justifiquem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de magia e originalidade",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews lamentam que o filme não tenha o encanto típico da Disney, parecendo sem graça e derivativo, sem alma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na irritação com as músicas, no roteiro frouxo e na percepção de um filme superestimado e sem o encanto esperado da Disney. Este recorte representa apenas a faixa de notas mais baixas e não deve ser lido como a recepção geral da obra.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "8cc5f2fd19c328b259cd468453789088d86ddfcccecb78c58f6c6c496ab75bb5",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Músicas e números musicais irritantes\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme interrompe a todo momento para cantar e que a canção principal se tornou insuportavelmente onipresente e difícil de tolerar.\"},{\"tema\":\"Roteiro fraco e mal construído\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Este grupo considera a história mal amarrada, com decisões de personagens que servem só para mover a trama e um desfecho apressado que não convence.\"},{\"tema\":\"Personagens sem carisma\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"As reviews negativas criticam o elenco de personagens por ser irritante, genérico ou sem profundidade, com destaque para o boneco de neve e para as irmãs protagonistas.\"},{\"tema\":\"Superestimado e supercomercializado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Muitas reviews descrevem o filme como um produto sobrevalorizado e saturado de marketing, cuja fama não se sustenta na qualidade.\"},{\"tema\":\"Vilão e reviravolta previsíveis\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Este grupo aponta que a guinada do antagonista é óbvia ou mal preparada, soando forçada e sem pistas que a justifiquem.\"},{\"tema\":\"Falta de magia e originalidade\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"As reviews lamentam que o filme não tenha o encanto típico da Disney, parecendo sem graça e derivativo, sem alma.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na irritação com as músicas, no roteiro frouxo e na percepção de um filme superestimado e sem o encanto esperado da Disney. Este recorte representa apenas a faixa de notas mais baixas e não deve ser lido como a recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6619,
+    "completion_tokens": 571
+   },
+   "ts": "2027-01-01T09:19:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

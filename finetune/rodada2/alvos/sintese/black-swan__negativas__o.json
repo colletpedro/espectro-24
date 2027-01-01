@@ -1,0 +1,131 @@
+{
+ "id": "black-swan__negativas__o",
+ "slug": "black-swan",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "419bc5a365a6895239976cbc5fcb2cac97c8d6f62d08bf1cd03e577ec1a34912",
+ "entrada_sha256": "1384e0111cea32850ad3c15dc34afe57a24e50b55e6e53180ec74b9884b6edf4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:20+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso de cenas íntimas e conteúdo sexual",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme abusa de cenas íntimas e de teor sexual que soam gratuitas, sugerindo que a obra apela a imagens explícitas em vez de construir tensão de forma genuína.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de desconforto e repulsa",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo descreve a experiência como perturbadora e enjoativa, afirmando que o clima do filme causa incômodo em vez de envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado em relação à nota alta",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews negativas consideram a nota média do filme inflada e dizem não entender por que ele é tão elogiado, tratando o prestígio como injustificado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e confuso",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Este grupo aponta que a narrativa se arrasta e que a montagem confusa torna difícil acompanhar o fio da história, deixando a experiência entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e fotografia criticadas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews negativas reclamam da câmera inquieta e dos enquadramentos fechados, que atrapalham a construção de tensão e prejudicam a filmagem das cenas de dança.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio isolado à atuação de Natalie Portman",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Mesmo detratando o conjunto, este grupo reconhece o desempenho da protagonista como o ponto mais forte, ainda que isso não baste para salvar o filme na avaliação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem a obra como desconfortável, repleta de cenas íntimas tidas como gratuitas e com ritmo arrastado, considerando-a superestimada apesar do desempenho elogiado da protagonista. Este recorte destaca sobretudo a repulsa ao tom perturbador e à direção, sem representar a recepção geral do filme.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "419bc5a365a6895239976cbc5fcb2cac97c8d6f62d08bf1cd03e577ec1a34912",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Excesso de cenas íntimas e conteúdo sexual gratuito\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme abusa de cenas de teor sexual e toques entre personagens sem que isso contribua para a história, soando gratuito e desconfortável.\"},{\"tema\":\"Superestimado (overrated)\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Uma parte do grupo considera que a nota alta do filme não se justifica e que ele é superestimado, sem corresponder à fama que tem.\"},{\"tema\":\"Ritmo arrastado e confuso\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o filme se arrasta demais, com uma progressão ruim e momentos confusos, deixando a sensação de tédio.\"},{\"tema\":\"Personagens e relações sem identificação\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Há críticas à escrita das personagens, consideradas pouco críveis, e à dificuldade de se identificar com suas motivações ao longo da história.\"},{\"tema\":\"Direção e montagem com planos trêmulos e cortes rápidos\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"O grupo reclama da câmera que muda de posição a todo momento e dos muitos closes trêmulos, o que prejudica a construção de tensão e o visual.\"},{\"tema\":\"Sensação de desconforto e bizarrices em excesso\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Várias reviews relatam que o filme é perturbador e bizarro de forma exagerada, provocando repulsa em vez de envolvimento.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o excesso de cenas íntimas, a sensação de que o filme é superestimado e o desconforto causado por um tom exageradamente bizarro. Este recorte também critica o ritmo arrastado, a dificuldade de se identificar com as personagens e escolhas de direção e montagem.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5149,
+    "completion_tokens": 581
+   },
+   "ts": "2027-01-01T09:17:25+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "419bc5a365a6895239976cbc5fcb2cac97c8d6f62d08bf1cd03e577ec1a34912",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Excesso de cenas íntimas e conteúdo sexual\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme abusa de cenas íntimas e de teor sexual que soam gratuitas, sugerindo que a obra apela a imagens explícitas em vez de construir tensão de forma genuína.\"},{\"tema\":\"Sensação de desconforto e repulsa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Este grupo descreve a experiência como perturbadora e enjoativa, afirmando que o clima do filme causa incômodo em vez de envolvimento.\"},{\"tema\":\"Superestimado em relação à nota alta\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"As reviews negativas consideram a nota média do filme inflada e dizem não entender por que ele é tão elogiado, tratando o prestígio como injustificado.\"},{\"tema\":\"Ritmo arrastado e confuso\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Este grupo aponta que a narrativa se arrasta e que a montagem confusa torna difícil acompanhar o fio da história, deixando a experiência entediante.\"},{\"tema\":\"Direção e fotografia criticadas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"As reviews negativas reclamam da câmera inquieta e dos enquadramentos fechados, que atrapalham a construção de tensão e prejudicam a filmagem das cenas de dança.\"},{\"tema\":\"Elogio isolado à atuação de Natalie Portman\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Mesmo detratando o conjunto, este grupo reconhece o desempenho da protagonista como o ponto mais forte, ainda que isso não baste para salvar o filme na avaliação.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem a obra como desconfortável, repleta de cenas íntimas tidas como gratuitas e com ritmo arrastado, considerando-a superestimada apesar do desempenho elogiado da protagonista. Este recorte destaca sobretudo a repulsa ao tom perturbador e à direção, sem representar a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5276,
+    "completion_tokens": 615
+   },
+   "ts": "2027-01-01T09:17:30+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

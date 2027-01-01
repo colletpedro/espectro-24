@@ -1,0 +1,131 @@
+{
+ "id": "cats-2019__positivas__o",
+ "slug": "cats-2019",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d2ef2a00b8406d476420bfd131b990883720674d8e6aaa9b75497db988ffd756",
+ "entrada_sha256": "a52146b7d7df8eb5643cb33eb2ee249633b9d59c760c22c72d2ac8dad94f56eb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "CGI e design dos gatos (uncanny valley)",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews comentam que o visual digital dos gatos causa estranheza, com corpos híbridos de felino e humano que beiram o assustador, embora pessoas digam que esse exagero é justamente o que torna o filme fascinante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que o visual digital dos gatos causa estranheza, com corpos híbridos de felino e humano que beiram o assustador, embora algumas pessoas digam que esse exagero é justamente o que torna o filme fascinante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diversão camp e experiência coletiva",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve sessões com plateia cheia como uma festa, com risadas, reações coletivas e uma energia contagiante que transforma a exibição em um evento social memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Coreografia, dança e números musicais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a fluidez dos movimentos, o balé e a encenação dos números, considerando a dança uma das partes mais impressionantes e bem executadas do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e canções",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam as músicas como boas e marcantes, mencionam canções específicas do musical e elogiam o elenco vocal, ainda que reviews achem certos números apenas razoáveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews destacam as músicas como boas e marcantes, mencionam canções específicas do musical e elogiam o elenco vocal, ainda que algumas achem certos números apenas razoáveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações (elogios e críticas)",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há elogios entusiasmados a uma atriz em particular, tratada como estrela, enquanto outras reviews consideram certas atuações cômicas sofríveis e deslocadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há elogios entusiasmados a uma atriz em particular, tratada como estrela, enquanto outras reviews consideram algumas atuações cômicas sofríveis e deslocadas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amor por filmes ruins / charme do absurdo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Boa parte do grupo assume gostar do filme justamente por ele ser um desastre incompreensível, tratando o absurdo e as decisões estranhas como parte do prazer de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o prazer camp e coletivo, a dança e as canções, ao mesmo tempo que reconhecem o visual digital estranho e o roteiro confuso como parte do fascínio. Este grupo parece abraçar o absurdo do filme em vez de rejeitá-lo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "d2ef2a00b8406d476420bfd131b990883720674d8e6aaa9b75497db988ffd756",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"CGI e design dos gatos (uncanny valley)\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews comentam que o visual digital dos gatos causa estranheza, com corpos híbridos de felino e humano que beiram o assustador, embora algumas pessoas digam que esse exagero é justamente o que torna o filme fascinante.\"},{\"tema\":\"Diversão camp e experiência coletiva\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve sessões com plateia cheia como uma festa, com risadas, reações coletivas e uma energia contagiante que transforma a exibição em um evento social memorável.\"},{\"tema\":\"Coreografia, dança e números musicais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a fluidez dos movimentos, o balé e a encenação dos números, considerando a dança uma das partes mais impressionantes e bem executadas do filme.\"},{\"tema\":\"Trilha sonora e canções\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews destacam as músicas como boas e marcantes, mencionam canções específicas do musical e elogiam o elenco vocal, ainda que algumas achem certos números apenas razoáveis.\"},{\"tema\":\"Atuações (elogios e críticas)\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios entusiasmados a uma atriz em particular, tratada como estrela, enquanto outras reviews consideram algumas atuações cômicas sofríveis e deslocadas.\"},{\"tema\":\"Amor por filmes ruins / charme do absurdo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo assume gostar do filme justamente por ele ser um desastre incompreensível, tratando o absurdo e as decisões estranhas como parte do prazer de assistir.\"}],\"observacao_geral\":\"As reviews positivas destacam o prazer camp e coletivo, a dança e as canções, ao mesmo tempo que reconhecem o visual digital estranho e o roteiro confuso como parte do fascínio. Este grupo parece abraçar o absurdo do filme em vez de rejeitá-lo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7996,
+    "completion_tokens": 635
+   },
+   "ts": "2027-01-01T09:18:06+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "d2ef2a00b8406d476420bfd131b990883720674d8e6aaa9b75497db988ffd756",
+   "texto": "{\"bucket\":[\"positivas\"],\"temas\":[{\"tema\":\"Prazer culpável e experiência de culto\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews tratam o filme como um marco de diversão absurda, apreciado justamente por ser caótico e inadequado, com sessões coletivas barulhentas e uma devoção que beira o ritual.\"},{\"tema\":\"Efeitos visuais e design dos gatos\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O CGI dos corpos felinos é descrito como inquietante e perturbador, e a escala dos personagens gera confusão, mas há quem veja nesse estranhamento um atrativo estético.\"},{\"tema\":\"Coreografia, dança e números musicais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A dança é elogiada pela fluidez e pelo impacto visual, e as canções, vindas do teatro, são apontadas como um dos pontos mais fortes do filme.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco famoso divide opiniões: algumas atuações são exaltadas como brilhantes, enquanto outras são consideradas constrangedoras e fora de tom.\"},{\"tema\":\"Roteiro e estrutura narrativa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama é vista como confusa e fragmentada, parecendo uma sequência de apresentações de personagens sem fio condutor, embora parte do público considere isso parte do charme.\"},{\"tema\":\"Fotografia, cenários e estética\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os cenários e o uso de luz e cor recebem elogios, com a direção de arte sendo descrita como visualmente marcante e original.\"}],\"observacao_geral\":\"As reviews positivas descrevem o filme como uma experiência absurda e fascinante, valorizada pela dança, pela música e pelo estranhamento visual; este grupo enxerga charme justamente nas escolhas que costumam ser criticadas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8123,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:18:11+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

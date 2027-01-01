@@ -1,0 +1,116 @@
+{
+ "id": "the-shawshank-redemption__positivas__o",
+ "slug": "the-shawshank-redemption",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e02b9d5a41c60aba86d1572acd94d1fe307450565acce497d325ead6cc063b89",
+ "entrada_sha256": "50c3ba01e64beaefd86068bba164ee4fd7af9628bd0a21e990bb1f45544ce0c7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Esperança como força motriz",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como uma celebração da esperança, vista como resistência silenciosa e ferramenta para atravessar injustiças e sofrimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem a obra como uma celebração da esperança, vista como resistência silenciosa e ferramenta para atravessar injustiças e sofrimento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Amizade entre os protagonistas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A relação construída ao longo dos anos entre os dois personagens centrais é apontada como uma das representações mais bonitas de companheirismo no cinema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações de Morgan Freeman e Tim Robbins",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As interpretações da dupla principal são elogiadas como impecáveis, com destaque para a narração calorosa e sábia de um deles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Narrativa e ritmo envolventes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O roteiro e a condução da história são descritos como envolventes, fazendo a longa duração passar sem que o espectador sinta o tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e impacto emocional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam choro, catarse e comoção, descrevendo a experiência como transformadora e memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews relatam choro, catarse e comoção, descrevendo a experiência como transformadora e memorável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas de aprisionamento institucional e liberdade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é lido como reflexão sobre o que aprisiona uma pessoa por dentro e sobre a liberdade de existir, indo além da história de prisão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas trata a obra como um clássico atemporal, destacando a mensagem de esperança, a amizade central e as atuações, com forte carga emocional. As críticas pontuais recaem sobre previsibilidade e certo exagero nas expectativas criadas em torno do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e02b9d5a41c60aba86d1572acd94d1fe307450565acce497d325ead6cc063b89",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Esperança como força motriz\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem a obra como uma celebração da esperança, vista como resistência silenciosa e ferramenta para atravessar injustiças e sofrimento.\"},{\"tema\":\"Amizade entre os protagonistas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A relação construída ao longo dos anos entre os dois personagens centrais é apontada como uma das representações mais bonitas de companheirismo no cinema.\"},{\"tema\":\"Atuações de Morgan Freeman e Tim Robbins\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As interpretações da dupla principal são elogiadas como impecáveis, com destaque para a narração calorosa e sábia de um deles.\"},{\"tema\":\"Narrativa e ritmo envolventes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O roteiro e a condução da história são descritos como envolventes, fazendo a longa duração passar sem que o espectador sinta o tempo.\"},{\"tema\":\"Emoção e impacto emocional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews relatam choro, catarse e comoção, descrevendo a experiência como transformadora e memorável.\"},{\"tema\":\"Temas de aprisionamento institucional e liberdade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é lido como reflexão sobre o que aprisiona uma pessoa por dentro e sobre a liberdade de existir, indo além da história de prisão.\"}],\"observacao_geral\":\"Este grupo de reviews positivas trata a obra como um clássico atemporal, destacando a mensagem de esperança, a amizade central e as atuações, com forte carga emocional. As críticas pontuais recaem sobre previsibilidade e certo exagero nas expectativas criadas em torno do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5817,
+    "completion_tokens": 548
+   },
+   "ts": "2027-01-01T09:25:57+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

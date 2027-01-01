@@ -1,0 +1,116 @@
+{
+ "id": "coco-2017__positivas__o",
+ "slug": "coco-2017",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b05dcd4093f19b1852a044e7634984e09f467cbb1a5cd83767e4328ad0cfe869",
+ "entrada_sha256": "c9d8f1d197279b85740e962f17e41d38cc64ac330fe1590cb14f2528d3f26a87",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:25+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Impacto emocional e choro",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews relatam que o filme provoca emoção intensa e lágrimas, com espectadores dizendo que choram do início ao fim ou que se emocionam só de pensar em determinada canção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que o filme provoca emoção intensa e lágrimas, com espectadores dizendo que choram do início ao fim ou que se emocionam só de pensar em determinada canção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "História sobre família e memória",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "O grupo valoriza como o filme trata laços familiares, lembranças e a ideia de que quem é lembrado permanece presente, considerando essa mensagem o coração da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e músicas marcantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "As reviews elogiam as canções cativantes e o papel da música na narrativa, destacando que a faixa central ganha novo peso depois de assistir ao filme completo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Beleza visual e animação",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "A animação é descrita como deslumbrante e cheia de cor, com destaque para a construção visual do mundo dos mortos e para a atmosfera vibrante que o filme cria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reviravoltas e roteiro",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Comentam que a trama tem reviravoltas bem construídas e conseguem surpreender, mesmo sendo um filme infantil, mantendo o interesse do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cultura mexicana e Dia dos Mortos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 21,
+    "exemplo_parafraseado": "Reviews apreciam como o filme apresenta de forma leve e respeitosa a cultura mexicana em torno do Dia dos Mortos, valorizando o modo colorido e afetuoso de encarar a morte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apreciam como o filme apresenta de forma leve e respeitosa a cultura mexicana em torno do Dia dos Mortos, valorizando o modo colorido e afetuoso de encarar a morte.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o forte impacto emocional da obra, sobretudo no tratamento de família, memória e música, além do visual vibrante e das reviravoltas do roteiro. Este grupo demonstra apego afetivo ao filme, frequentemente associando-o a experiências pessoais e a lágrimas.",
+  "n_validas": 21,
+  "n_analisadas": 21,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "b05dcd4093f19b1852a044e7634984e09f467cbb1a5cd83767e4328ad0cfe869",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Impacto emocional e choro\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Diversas reviews relatam que o filme provoca emoção intensa e lágrimas, com espectadores dizendo que choram do início ao fim ou que se emocionam só de pensar em determinada canção.\"},{\"tema\":\"História sobre família e memória\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"O grupo valoriza como o filme trata laços familiares, lembranças e a ideia de que quem é lembrado permanece presente, considerando essa mensagem o coração da obra.\"},{\"tema\":\"Trilha sonora e músicas marcantes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"As reviews elogiam as canções cativantes e o papel da música na narrativa, destacando que a faixa central ganha novo peso depois de assistir ao filme completo.\"},{\"tema\":\"Beleza visual e animação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"A animação é descrita como deslumbrante e cheia de cor, com destaque para a construção visual do mundo dos mortos e para a atmosfera vibrante que o filme cria.\"},{\"tema\":\"Reviravoltas e roteiro\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Comentam que a trama tem reviravoltas bem construídas e conseguem surpreender, mesmo sendo um filme infantil, mantendo o interesse do começo ao fim.\"},{\"tema\":\"Cultura mexicana e Dia dos Mortos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":21,\"exemplo_parafraseado\":\"Algumas reviews apreciam como o filme apresenta de forma leve e respeitosa a cultura mexicana em torno do Dia dos Mortos, valorizando o modo colorido e afetuoso de encarar a morte.\"}],\"observacao_geral\":\"As reviews positivas destacam o forte impacto emocional da obra, sobretudo no tratamento de família, memória e música, além do visual vibrante e das reviravoltas do roteiro. Este grupo demonstra apego afetivo ao filme, frequentemente associando-o a experiências pessoais e a lágrimas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4645,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:18:30+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

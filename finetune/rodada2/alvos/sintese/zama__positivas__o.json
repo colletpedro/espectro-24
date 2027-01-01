@@ -1,0 +1,116 @@
+{
+ "id": "zama__positivas__o",
+ "slug": "zama",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "2cb806ceae40b20ddba8a96655136be06981cc7e715826c0d55c196590419c68",
+ "entrada_sha256": "d80d06024c00a96f9987e8a18fa137bc9361c90473bbeb1b23a157e47eb2ccf0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e hipnótico",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas apontam que o filme caminha em ritmo lento e deliberado, e que isso funciona como parte da experiência proposta pela diretora, ainda que pessoas tenham achado o ritmo arrastado em certos trechos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas apontam que o filme caminha em ritmo lento e deliberado, e que isso funciona como parte da experiência proposta pela diretora, ainda que algumas pessoas tenham achado o ritmo arrastado em certos trechos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica ao colonialismo",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo enxerga no filme uma crítica mordaz ao colonialismo, expondo o ridículo e o vazio da burocracia colonial e retratando a crueldade do sistema escravista de forma naturalizada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e direção de arte",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a fotografia, os figurinos e a recriação de época, destacando a riqueza visual e a forma meticulosa como o período histórico é reconstruído.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "som e trilha sonora",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desenho de som é citado como um dos pontos mais marcantes, criando uma sensação de desconforto e imersão por meio de ruídos ambientes e sons que vêm de fora do enquadramento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desenho de som é frequentemente citado como um dos pontos mais marcantes, criando uma sensação de desconforto e imersão por meio de ruídos ambientes e sons que vêm de fora do enquadramento.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atmosfera opressiva e desorientação",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a obra como uma experiência opressiva e desorientadora, comparando-a a um pesadelo ou uma febre, com enquadramentos claustrofóbicos que reforçam a sensação de estar perdido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews descrevem a obra como uma experiência opressiva e desorientadora, comparando-a a um pesadelo ou uma febre, com enquadramentos claustrofóbicos que reforçam a sensação de estar perdido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor seco e absurdo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo classificam o filme como uma comédia sombria e absurda, cujo humor sutil e irônico pode passar despercebido em uma primeira assistida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo classifica o filme como uma comédia sombria e absurda, cujo humor sutil e irônico pode passar despercebido em uma primeira assistida.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a maestria visual e sonora de Lucrecia Martel na recriação do período colonial, além de sua crítica mordaz ao sistema colonial embalada em um humor seco e absurdo; a lentidão e a atmosfera desorientadora dividem opiniões dentro deste próprio grupo, sendo para uns parte essencial da experiência e para outros um obstáculo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "2cb806ceae40b20ddba8a96655136be06981cc7e715826c0d55c196590419c68",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"ritmo lento e hipnótico\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas apontam que o filme caminha em ritmo lento e deliberado, e que isso funciona como parte da experiência proposta pela diretora, ainda que algumas pessoas tenham achado o ritmo arrastado em certos trechos.\"},{\"tema\":\"crítica ao colonialismo\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo enxerga no filme uma crítica mordaz ao colonialismo, expondo o ridículo e o vazio da burocracia colonial e retratando a crueldade do sistema escravista de forma naturalizada.\"},{\"tema\":\"fotografia e direção de arte\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam a fotografia, os figurinos e a recriação de época, destacando a riqueza visual e a forma meticulosa como o período histórico é reconstruído.\"},{\"tema\":\"som e trilha sonora\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desenho de som é frequentemente citado como um dos pontos mais marcantes, criando uma sensação de desconforto e imersão por meio de ruídos ambientes e sons que vêm de fora do enquadramento.\"},{\"tema\":\"atmosfera opressiva e desorientação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem a obra como uma experiência opressiva e desorientadora, comparando-a a um pesadelo ou uma febre, com enquadramentos claustrofóbicos que reforçam a sensação de estar perdido.\"},{\"tema\":\"humor seco e absurdo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo classifica o filme como uma comédia sombria e absurda, cujo humor sutil e irônico pode passar despercebido em uma primeira assistida.\"}],\"observacao_geral\":\"As reviews positivas destacam a maestria visual e sonora de Lucrecia Martel na recriação do período colonial, além de sua crítica mordaz ao sistema colonial embalada em um humor seco e absurdo; a lentidão e a atmosfera desorientadora dividem opiniões dentro deste próprio grupo, sendo para uns parte essencial da experiência e para outros um obstáculo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7350,
+    "completion_tokens": 650
+   },
+   "ts": "2027-01-01T09:16:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

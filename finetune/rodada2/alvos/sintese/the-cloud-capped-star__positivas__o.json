@@ -1,0 +1,116 @@
+{
+ "id": "the-cloud-capped-star__positivas__o",
+ "slug": "the-cloud-capped-star",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "59cc3b823c43d274ad92a922aa46a3c2ac3007137fb8f580ebafe9bb5fb82cad",
+ "entrada_sha256": "a764481636256e82bb6ad0341385122e65f09f5c166922dc55ab518e3a9a71e0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Som e trilha sonora marcantes",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam o desenho de som expressivo, com efeitos abruptos e a música tradicional indiana usada como estrutura rítmica, tornando-se parte central da experiência emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam o desenho de som expressivo, com efeitos abruptos e a música tradicional indiana usada como estrutura rítmica, tornando-se parte central da experiência emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e composição visual",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo destaca imagens em preto e branco de grande beleza, enquadramentos cuidadosos e um uso expressivo de luz e sombra que emoldura o drama.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Melodrama intenso e trágico",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a obra como um melodrama devastador e comovente, que emociona profundamente e às vezes beira o excesso, mas é conduzido com maestria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sacrifício e exploração da mulher",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Análises apontam o retrato da protagonista que se doa à família e acaba consumida por quem deveria protegê-la, lido como crítica à opressão de gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias análises apontam o retrato da protagonista que se doa à família e acaba consumida por quem deveria protegê-la, lido como crítica à opressão de gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Deslocamento e trauma da partição",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo enxerga a história familiar como alegoria da Bengala dividida, conectando a experiência dos refugiados ao sofrimento coletivo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação da protagonista",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a performance central como contida e poderosa, capaz de transmitir a dor e a dignidade da personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo a força do som, da fotografia e do melodrama trágico, vendo na protagonista um retrato comovente de sacrifício e opressão. Este grupo trata a obra como um clássico marcante, ainda que aponte ocasionais excessos melodramáticos e certa irregularidade técnica.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "59cc3b823c43d274ad92a922aa46a3c2ac3007137fb8f580ebafe9bb5fb82cad",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Som e trilha sonora marcantes\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam o desenho de som expressivo, com efeitos abruptos e a música tradicional indiana usada como estrutura rítmica, tornando-se parte central da experiência emocional.\"},{\"tema\":\"Fotografia e composição visual\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo destaca imagens em preto e branco de grande beleza, enquadramentos cuidadosos e um uso expressivo de luz e sombra que emoldura o drama.\"},{\"tema\":\"Melodrama intenso e trágico\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a obra como um melodrama devastador e comovente, que emociona profundamente e às vezes beira o excesso, mas é conduzido com maestria.\"},{\"tema\":\"Sacrifício e exploração da mulher\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias análises apontam o retrato da protagonista que se doa à família e acaba consumida por quem deveria protegê-la, lido como crítica à opressão de gênero.\"},{\"tema\":\"Deslocamento e trauma da partição\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo enxerga a história familiar como alegoria da Bengala dividida, conectando a experiência dos refugiados ao sofrimento coletivo.\"},{\"tema\":\"Atuação da protagonista\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a performance central como contida e poderosa, capaz de transmitir a dor e a dignidade da personagem.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a força do som, da fotografia e do melodrama trágico, vendo na protagonista um retrato comovente de sacrifício e opressão. Este grupo trata a obra como um clássico marcante, ainda que aponte ocasionais excessos melodramáticos e certa irregularidade técnica.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10521,
+    "completion_tokens": 578
+   },
+   "ts": "2027-01-01T09:24:57+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

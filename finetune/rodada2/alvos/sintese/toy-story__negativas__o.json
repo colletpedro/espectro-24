@@ -1,0 +1,116 @@
+{
+ "id": "toy-story__negativas__o",
+ "slug": "toy-story",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "5cc7e5499245d6c3d88bd8d006def2180a3837dd4d746590703d62a3cb91e4bc",
+ "entrada_sha256": "b6c6fc5b53af1346c29ad700b191fb6c2b5756b4cdcc4ad1881d8c1f6cb02efb",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:48+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação datada e visual desagradável",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews consideram a animação feia e envelhecida, com aparência esquisita que chega a causar incômodo em quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews consideram a animação feia e envelhecida, com aparência esquisita que chega a causar incômodo em quem assiste.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Toy Story 3/5, franquia e Oscar",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews criticam a existência de continuações e premiações da franquia, questionando decisões de premiações de animação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews criticam a existência de continuações e premiações da franquia, questionando decisões de premiações de animação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal narcisista e irritante",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O protagonista é descrito como egocêntrico, inseguro e mimado, o que torna a experiência desagradável para espectadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O protagonista é descrito como egocêntrico, inseguro e mimado, o que torna a experiência desagradável para parte do público.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom assustador, inadequado para crianças",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O filme é visto como assustador e até perturbador para o público infantil, com elementos que remetem a terror.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem e valores problemáticos",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "As reviews questionam a moral da história, apontando normalização de comportamentos egoístas e falta de representatividade feminina.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tédio e ritmo lento",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme entediante, com desenvolvimento morno e dificuldade em prender a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme entediante, com desenvolvimento morno e dificuldade em prender a atenção.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o visual datado, o protagonista visto como irritante e um tom considerado assustador ou inadequado para crianças, além de questionarem a mensagem e o ritmo do filme.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "5cc7e5499245d6c3d88bd8d006def2180a3837dd4d746590703d62a3cb91e4bc",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Animação datada e visual desagradável\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Diversas reviews consideram a animação feia e envelhecida, com aparência esquisita que chega a causar incômodo em quem assiste.\"},{\"tema\":\"Toy Story 3/5, franquia e Oscar\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Algumas reviews criticam a existência de continuações e premiações da franquia, questionando decisões de premiações de animação.\"},{\"tema\":\"Personagem principal narcisista e irritante\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O protagonista é descrito como egocêntrico, inseguro e mimado, o que torna a experiência desagradável para parte do público.\"},{\"tema\":\"Tom assustador, inadequado para crianças\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O filme é visto como assustador e até perturbador para o público infantil, com elementos que remetem a terror.\"},{\"tema\":\"Mensagem e valores problemáticos\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"As reviews questionam a moral da história, apontando normalização de comportamentos egoístas e falta de representatividade feminina.\"},{\"tema\":\"Tédio e ritmo lento\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Parte do grupo considera o filme entediante, com desenvolvimento morno e dificuldade em prender a atenção.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o visual datado, o protagonista visto como irritante e um tom considerado assustador ou inadequado para crianças, além de questionarem a mensagem e o ritmo do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4782,
+    "completion_tokens": 510
+   },
+   "ts": "2027-01-01T09:26:53+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

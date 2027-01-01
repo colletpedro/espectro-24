@@ -1,0 +1,131 @@
+{
+ "id": "the-hateful-eight__medianas__s",
+ "slug": "the-hateful-eight",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "6936db8d9f0c4831fbf3d85e932f96a402fecf5bac70fce0ff525960d86516ab",
+ "entrada_sha256": "f7a111d15aa96fbe60b7d8b300964f92f419b6721ab3a56871aa371013541369",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:51+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme se arrasta demais e que boa parte da primeira metade poderia ser encurtada sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme se arrasta demais e que boa parte da primeira metade poderia ser encurtada sem prejuízo.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Diálogos e conversa excessiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo elogiam os diálogos, enquanto outra parte os considera forçados, repetitivos ou cansativos, especialmente na parte inicial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo elogia os diálogos, enquanto outra parte os considera forçados, repetitivos ou cansativos, especialmente na parte inicial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Samuel L. Jackson e Walton Goggins são os nomes mais citados como destaques, enquanto outras atuações dividem opiniões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A paisagem nevada e a fotografia são bastante elogiadas, embora espectadores considerem que a beleza visual não sustenta o restante do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A paisagem nevada e a fotografia são bastante elogiadas, embora alguns considerem que a beleza visual não sustenta o restante do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outros filmes de Tarantino",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo compara a obra a outros títulos do diretor, considerando-a abaixo do padrão habitual dele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo frequentemente compara a obra a outros títulos do diretor, considerando-a abaixo do padrão habitual dele.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Violência e gore excessivos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O excesso de violência e sangue é mencionado como algo que incomoda ou parece desnecessário para reviews.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O excesso de violência e sangue é mencionado como algo que incomoda ou parece desnecessário para parte das reviews.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a fotografia e algumas atuações, mas criticam sobretudo a duração arrastada, o ritmo lento e o excesso de conversa e violência. Este grupo tende a considerar o filme inferior a outras obras do diretor, ainda que reconheça qualidades técnicas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6936db8d9f0c4831fbf3d85e932f96a402fecf5bac70fce0ff525960d86516ab",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme se arrasta demais e que boa parte da primeira metade poderia ser encurtada sem prejuízo.\"},{\"tema\":\"Diálogos e conversa excessiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo elogia os diálogos, enquanto outra parte os considera forçados, repetitivos ou cansativos, especialmente na parte inicial.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Samuel L. Jackson e Walton Goggins são os nomes mais citados como destaques, enquanto outras atuações dividem opiniões.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A paisagem nevada e a fotografia são bastante elogiadas, embora alguns considerem que a beleza visual não sustenta o restante do filme.\"},{\"tema\":\"Comparação com outros filmes de Tarantino\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo frequentemente compara a obra a outros títulos do diretor, considerando-a abaixo do padrão habitual dele.\"},{\"tema\":\"Violência e gore excessivos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O excesso de violência e sangue é mencionado como algo que incomoda ou parece desnecessário para parte das reviews.\"}],\"observacao_geral\":\"As reviews medianas destacam a fotografia e algumas atuações, mas criticam sobretudo a duração arrastada, o ritmo lento e o excesso de conversa e violência. Este grupo tende a considerar o filme inferior a outras obras do diretor, ainda que reconheça qualidades técnicas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5620,
+    "completion_tokens": 519
+   },
+   "ts": "2027-01-01T09:29:55+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "6936db8d9f0c4831fbf3d85e932f96a402fecf5bac70fce0ff525960d86516ab",
+   "texto": "{\"bucket\":\"> medianas\",\"temas\":[{\"tema\":\"duração longa e ritmo lento\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme se arrasta e que a duração é excessiva, com partes iniciais que parecem se prolongar sem necessidade até o interesse despertar.\"},{\"tema\":\"atores e atuações\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam o trabalho do elenco, citando nomes como Samuel L. Jackson e Walton Goggins como os pontos altos, embora uma voz critique especificamente a atuação de Kurt Russell.\"},{\"tema\":\"diálogos de Tarantino\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto reconhece o estilo característico de diálogo do diretor, mas parte do grupo o considera forçado ou cansativo, enquanto outra parte o destaca como o melhor do filme.\"},{\"tema\":\"violência e gore excessivos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a violência gráfica e o exagero sangrento incomodam e soam desnecessários, deixando um gosto ruim em parte da experiência.\"},{\"tema\":\"fotografia e visual\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a beleza das imagens, o formato e a fotografia das paisagens nevadas, mas observam que o apelo visual não sustenta o interesse sozinho.\"},{\"tema\":\"roteiro e história pouco envolventes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama é descrita como previsível ou sem força, com a sensação de que o material renderia mais nas mãos de outro diretor ou em um formato mais enxuto.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam o visual caprichado e as atuações, sobretudo de Samuel L. Jackson e Walton Goggins, mas criticam a duração prolongada, o ritmo arrastado e o excesso de violência. Este recorte vê o filme como competente em ofício, porém pouco envolvente como experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5747,
+    "completion_tokens": 595
+   },
+   "ts": "2027-01-01T09:30:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

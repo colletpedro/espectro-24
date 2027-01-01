@@ -1,0 +1,116 @@
+{
+ "id": "spider-man-2__negativas__o",
+ "slug": "spider-man-2",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "712eb31ed77615de44d93b32a0775243f7fe16eeb8941feaba7fc99a9df08af7",
+ "entrada_sha256": "12fed2e22ec8d42b878ec61c15895e57a5ef615a251b6b35458b43e7c80e57a0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:21+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro e coerência",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews apontam que o roteiro força situações convenientes e que a lógica interna é fraca.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews apontam que o roteiro força situações convenientes e que a lógica interna é fraca.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Tobey Maguire",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o protagonista apático e sem expressão, o que prejudica os momentos emocionais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o protagonista apático e sem expressão, o que prejudica os momentos emocionais.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "romance entre Peter e MJ",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "A trama amorosa é vista como arrastada e irritante, com indecisão e idas e vindas que cansam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações e diálogos",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "As reviews criticam a atuação de forma geral e diálogos considerados vergonhosos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom excessivamente piegas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "O grupo reclama de um tom melodramático e exageradamente sentimental que incomoda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 30,
+    "exemplo_parafraseado": "Reviews mencionam que a duração se arrasta e que a história demora a engatar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que a duração se arrasta e que a história demora a engatar.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam roteiro forçado, atuações apáticas e uma trama amorosa arrastada, além de considerarem o tom excessivamente piegas. Para este recorte, a experiência foi decepcionante.",
+  "n_validas": 30,
+  "n_analisadas": 30,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "712eb31ed77615de44d93b32a0775243f7fe16eeb8941feaba7fc99a9df08af7",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"roteiro e coerência\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Diversas reviews apontam que o roteiro força situações convenientes e que a lógica interna é fraca.\"},{\"tema\":\"atuação de Tobey Maguire\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Parte do grupo considera o protagonista apático e sem expressão, o que prejudica os momentos emocionais.\"},{\"tema\":\"romance entre Peter e MJ\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"A trama amorosa é vista como arrastada e irritante, com indecisão e idas e vindas que cansam.\"},{\"tema\":\"atuações e diálogos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"As reviews criticam a atuação de forma geral e diálogos considerados vergonhosos.\"},{\"tema\":\"tom excessivamente piegas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"O grupo reclama de um tom melodramático e exageradamente sentimental que incomoda.\"},{\"tema\":\"ritmo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":30,\"exemplo_parafraseado\":\"Algumas reviews mencionam que a duração se arrasta e que a história demora a engatar.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam roteiro forçado, atuações apáticas e uma trama amorosa arrastada, além de considerarem o tom excessivamente piegas. Para este recorte, a experiência foi decepcionante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5304,
+    "completion_tokens": 448
+   },
+   "ts": "2027-01-01T09:24:24+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

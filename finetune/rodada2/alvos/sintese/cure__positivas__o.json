@@ -1,0 +1,131 @@
+{
+ "id": "cure__positivas__o",
+ "slug": "cure",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e147f514a03ecbf4c078a0b285235289cccd8948ddce8f61aec420718651c835",
+ "entrada_sha256": "2f6e1c730c9df85e5bc9384225b76a91f4c0ecaca97484aba19dae434f1eef88",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atmosfera e construção de tensão",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a forma como o filme cria desconforto pela calma e pelo vazio, sem recorrer a sustos fáceis, usando silêncio e ambiência para manter o espectador em estado de alerta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "O vilão e sua atuação",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O antagonista é descrito como original e assustador em sua tranquilidade, com uma atuação que provoca arrepios e domina boa parte do interesse do público.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Direção e mise-en-scène de Kiyoshi Kurosawa",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção é muito elogiada pelo domínio de enquadramentos, planos longos e uso de som e luz, com cada plano parecendo ter uma intenção clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e hipnótico",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O ritmo cadenciado é visto como hipnotizante por parte do grupo, embora reviews admitam que a lentidão pode afastar espectadores menos pacientes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O ritmo cadenciado é visto como hipnotizante por parte do grupo, embora algumas reviews admitam que a lentidão pode afastar espectadores menos pacientes.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Mistério, investigação e simbolismo",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam a trama de investigação e a quantidade de camadas simbólicas, que exigem atenção e pedem uma revisão para serem plenamente compreendidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews destacam a trama de investigação e a quantidade de camadas simbólicas, que exigem atenção e frequentemente pedem uma revisão para serem plenamente compreendidas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Temas psicológicos e a natureza do mal",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza a reflexão sobre pulsões reprimidas, perda de controle e a banalidade do mal, tratada de forma perturbadora e sem respostas fáceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a atmosfera opressiva, a atuação do vilão e a direção precisa de Kurosawa, com vários elogios ao caráter hipnótico e perturbador da experiência. Este grupo também valoriza as camadas psicológicas e simbólicas do filme, ainda que parte das reviews admita que o ritmo lento ou o desfecho podem não agradar a todos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e147f514a03ecbf4c078a0b285235289cccd8948ddce8f61aec420718651c835",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera e construção de tensão\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma como o filme cria desconforto pela calma e pelo vazio, sem recorrer a sustos fáceis, usando silêncio e ambiência para manter o espectador em estado de alerta.\"},{\"tema\":\"O vilão e sua atuação\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O antagonista é descrito como original e assustador em sua tranquilidade, com uma atuação que provoca arrepios e domina boa parte do interesse do público.\"},{\"tema\":\"Direção e mise-en-scène de Kiyoshi Kurosawa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção é muito elogiada pelo domínio de enquadramentos, planos longos e uso de som e luz, com cada plano parecendo ter uma intenção clara.\"},{\"tema\":\"Ritmo lento e hipnótico\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O ritmo cadenciado é visto como hipnotizante por parte do grupo, embora algumas reviews admitam que a lentidão pode afastar espectadores menos pacientes.\"},{\"tema\":\"Mistério, investigação e simbolismo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam a trama de investigação e a quantidade de camadas simbólicas, que exigem atenção e frequentemente pedem uma revisão para serem plenamente compreendidas.\"},{\"tema\":\"Temas psicológicos e a natureza do mal\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a reflexão sobre pulsões reprimidas, perda de controle e a banalidade do mal, tratada de forma perturbadora e sem respostas fáceis.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a atmosfera opressiva, a atuação do vilão e a direção precisa de Kurosawa, com vários elogios ao caráter hipnótico e perturbador da experiência. Este grupo também valoriza as camadas psicológicas e simbólicas do filme, ainda que parte das reviews admita que o ritmo lento ou o desfecho podem não agradar a todos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5964,
+    "completion_tokens": 623
+   },
+   "ts": "2027-01-01T09:18:45+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "e147f514a03ecbf4c078a0b285235289cccd8948ddce8f61aec420718651c835",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atmosfera e tensão psicológica\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a construção de um clima sufocante e desconfortável, que gera inquietação sem recorrer a sustos fáceis, apostando em silêncio, repetição e planos que deixam o espectador em estado de alerta.\"},{\"tema\":\"O vilão e sua presença inquietante\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O antagonista é descrito como alguém calmo e enigmático, cuja frieza causa mais medo do que qualquer violência explícita, e a atuação é apontada como um dos pontos mais marcantes.\"},{\"tema\":\"Ritmo lento e hipnótico\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O andamento cadenciado é visto como parte da experiência, prendendo a atenção em vez de afastá-la, embora parte do grupo sinta que a lentidão pode cansar em certos momentos.\"},{\"tema\":\"Fotografia e mise-en-scène\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual é enaltecida, com planos longos, enquadramentos precisos e um trabalho de luz e sombra que reforça o tom perturbador da obra.\"},{\"tema\":\"Ambiguidade e interpretação aberta\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa deixa pontas soltas e simbolismos que convidam a múltiplas leituras, o que leva parte do público a desejar uma revisão para captar melhor as camadas do filme.\"},{\"tema\":\"Tema do mal e da natureza humana\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é lida como uma reflexão sobre impulsos reprimidos, a fragilidade da moral e a banalidade do mal, sugerindo que a violência pode habitar qualquer pessoa.\"}],\"observacao_geral\":\"As reviews positivas destacam o clima sufocante, a construção do antagonista e a fotografia como pontos fortes, além de valorizarem a ambiguidade que convida a rever o filme. Este grupo enxerga a lentidão como parte da experiência hipnótica, ainda que parte dele sinalize que o ritmo pode cansar.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6091,
+    "completion_tokens": 630
+   },
+   "ts": "2027-01-01T09:18:49+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

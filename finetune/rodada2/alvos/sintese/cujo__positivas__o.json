@@ -1,0 +1,116 @@
+{
+ "id": "cujo__positivas__o",
+ "slug": "cujo",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "da6f17c7111501b609814d3d41e24563ab81446667887086ff8f12e50bb606af",
+ "entrada_sha256": "50d80abb62c1e4daacc5e838771fca85fa3342ffc6647c58e68c848187c57d6a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:33+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Dee Wallace",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas exaltam a atuação da protagonista, considerada o coração do filme e capaz de transmitir com intensidade o desespero e as pressões domésticas da personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas exaltam a atuação da protagonista, considerada o coração do filme e capaz de transmitir com intensidade o desespero e as pressões domésticas da personagem.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cachorro como vilão eficaz",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca o quanto o cão foi tornado genuinamente assustador, com efeitos práticos e maquiagem que convenceram, e a escolha de uma raça normalmente dócil aumentando o impacto e a carga emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Claustrofobia e tensão do cerco",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a tensão sufocante da situação de confinamento, descrevendo o ambiente fechado como um recurso que faz o espectador sentir o desespero dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Drama familiar inicial",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção do drama familiar antes do horror dividiu opiniões: parte considera que aprofunda os personagens e intensifica o impacto, outra acha o subplot de infidelidade arrastado e excessivamente melodramático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos práticos e trabalho com animais",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O uso de cães reais, fantoches e truques práticos é bastante elogiado, sendo visto como mais eficaz e crível do que efeitos digitais, com destaque para o trabalho dos treinadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura da trama",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários apontam um contraste entre uma primeira metade mais lenta e uma segunda metade intensa, com espectadores achando o ritmo eficaz e outros considerando o arranque demorado demais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Comentários apontam um contraste entre uma primeira metade mais lenta e uma segunda metade intensa, com alguns achando o ritmo eficaz e outros considerando o arranque demorado demais.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a força da atuação de Dee Wallace, a eficácia do cão como ameaça e a tensão claustrofóbica da situação de sobrevivência. Este grupo também divide opiniões sobre o peso do drama familiar inicial, que ora é visto como preparação envolvente, ora como arrastado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "da6f17c7111501b609814d3d41e24563ab81446667887086ff8f12e50bb606af",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuação de Dee Wallace\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas exaltam a atuação da protagonista, considerada o coração do filme e capaz de transmitir com intensidade o desespero e as pressões domésticas da personagem.\"},{\"tema\":\"Cachorro como vilão eficaz\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca o quanto o cão foi tornado genuinamente assustador, com efeitos práticos e maquiagem que convenceram, e a escolha de uma raça normalmente dócil aumentando o impacto e a carga emocional.\"},{\"tema\":\"Claustrofobia e tensão do cerco\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a tensão sufocante da situação de confinamento, descrevendo o ambiente fechado como um recurso que faz o espectador sentir o desespero dos personagens.\"},{\"tema\":\"Drama familiar inicial\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção do drama familiar antes do horror dividiu opiniões: parte considera que aprofunda os personagens e intensifica o impacto, outra acha o subplot de infidelidade arrastado e excessivamente melodramático.\"},{\"tema\":\"Efeitos práticos e trabalho com animais\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O uso de cães reais, fantoches e truques práticos é bastante elogiado, sendo visto como mais eficaz e crível do que efeitos digitais, com destaque para o trabalho dos treinadores.\"},{\"tema\":\"Ritmo e estrutura da trama\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários apontam um contraste entre uma primeira metade mais lenta e uma segunda metade intensa, com alguns achando o ritmo eficaz e outros considerando o arranque demorado demais.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força da atuação de Dee Wallace, a eficácia do cão como ameaça e a tensão claustrofóbica da situação de sobrevivência. Este grupo também divide opiniões sobre o peso do drama familiar inicial, que ora é visto como preparação envolvente, ora como arrastado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7590,
+    "completion_tokens": 630
+   },
+   "ts": "2027-01-01T09:18:41+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

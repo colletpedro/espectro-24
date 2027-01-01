@@ -1,0 +1,116 @@
+{
+ "id": "about-time__negativas__o",
+ "slug": "about-time",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "06176afdc7571037fd326ea5f0eed83be3ca9560d89577d4366a42befa1cce84",
+ "entrada_sha256": "29819cbc542b9a1eeb11124899b70197781c42af8f06a8af4ca15dc6268adba4",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:27+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Protagonista manipulador e antiético",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o protagonista usa a viagem no tempo para moldar situações e conduzir a vida da pessoa amada conforme os próprios interesses, o que torna a premissa romântica desconfortável em vez de encantadora.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o protagonista usa a viagem no tempo para moldar situações e conduzir a vida da pessoa amada conforme os próprios interesses, o que torna a premissa romântica desconfortável em vez de encantadora.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Romance problemático e personagens femininas frágeis",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a construção da relação central por ser pouco natural e por tratar a parceira como coadjuvante sem interioridade, com interesse afetivo surgindo mais da esperteza do protagonista do que de uma troca genuína.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e narrativa arrastada",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam da duração excessiva, de sequências repetitivas e de uma sensação de estagnação que torna a experiência entediante em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas reclamam da duração excessiva, de sequências repetitivas e de uma sensação de estagnação que torna a experiência entediante em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de consequências para as ações do protagonista",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas destacam que o personagem central escapa ileso de decisões duvidosas, sem arcar com qualquer repercussão real, o que enfraquece a mensagem pretendida e soa como recompensa indevida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas destacam que o personagem central escapa ileso de decisões duvidosas, sem arcar com qualquer repercussão real, o que enfraquece a mensagem pretendida e soa como recompensa indevida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro clichê e mensagem contraditória",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como previsível e superficial, especialmente por defender uma lição de vida que entra em choque com a própria mecânica da trama, soando artificial ou sem profundidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom excessivamente açucarado e asséptico",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas do grupo consideram o filme esterilizado e meloso em excesso, com uma leveza forçada que apaga qualquer conflito ou emoção mais autêntica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas do grupo consideram o filme esterilizado e meloso em excesso, com uma leveza forçada que apaga qualquer conflito ou emoção mais autêntica.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se na percepção de que o protagonista manipula a vida alheia sem consequências e em críticas à construção pouco desenvolvida das personagens femininas. Este recorte também destaca ritmo arrastado, roteiro previsível e um tom excessivamente adocicado que soa artificial.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "06176afdc7571037fd326ea5f0eed83be3ca9560d89577d4366a42befa1cce84",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Protagonista manipulador e antiético\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o protagonista usa a viagem no tempo para moldar situações e conduzir a vida da pessoa amada conforme os próprios interesses, o que torna a premissa romântica desconfortável em vez de encantadora.\"},{\"tema\":\"Romance problemático e personagens femininas frágeis\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a construção da relação central por ser pouco natural e por tratar a parceira como coadjuvante sem interioridade, com interesse afetivo surgindo mais da esperteza do protagonista do que de uma troca genuína.\"},{\"tema\":\"Ritmo lento e narrativa arrastada\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam da duração excessiva, de sequências repetitivas e de uma sensação de estagnação que torna a experiência entediante em vários momentos.\"},{\"tema\":\"Falta de consequências para as ações do protagonista\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas destacam que o personagem central escapa ileso de decisões duvidosas, sem arcar com qualquer repercussão real, o que enfraquece a mensagem pretendida e soa como recompensa indevida.\"},{\"tema\":\"Roteiro clichê e mensagem contraditória\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como previsível e superficial, especialmente por defender uma lição de vida que entra em choque com a própria mecânica da trama, soando artificial ou sem profundidade.\"},{\"tema\":\"Tom excessivamente açucarado e asséptico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas do grupo consideram o filme esterilizado e meloso em excesso, com uma leveza forçada que apaga qualquer conflito ou emoção mais autêntica.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se na percepção de que o protagonista manipula a vida alheia sem consequências e em críticas à construção pouco desenvolvida das personagens femininas. Este recorte também destaca ritmo arrastado, roteiro previsível e um tom excessivamente adocicado que soa artificial.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7284,
+    "completion_tokens": 651
+   },
+   "ts": "2027-01-01T09:16:33+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

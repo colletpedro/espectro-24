@@ -1,0 +1,116 @@
+{
+ "id": "get-out-2017__medianas__o",
+ "slug": "get-out-2017",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "27de6c01fe00b84355d7a4d83deed75f39117249d535502deefdd2272b2254e5",
+ "entrada_sha256": "bc20fd461b8837b9d6ad7891f6dc13056bcb3be8d6a175c1a98f4b23d4fa791b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "previsibilidade e reviravolta fraca",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que a reviravolta central é fácil de adivinhar e que o filme não surpreende como esperavam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas dizem que a reviravolta central é fácil de adivinhar e que o filme não surpreende como esperavam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo irregular e cenas arrastadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama de um começo interessante que se perde, de cenas alongadas e de um fluxo que não sustenta o interesse até o fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "boas atuações",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam o elenco, destacando a atuação do protagonista como um dos pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mensagem social e simbolismo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece a crítica social e as metáforas do roteiro, embora espectadores digam que a mensagem não compensa a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo reconhece a crítica social e as metáforas do roteiro, embora alguns digam que a mensagem não compensa a experiência.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom de comédia que não funciona",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o alívio cômico soa deslocado e enfraquece a tensão do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews medianas aponta que o alívio cômico soa deslocado e enfraquece a tensão do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desfecho aquém das expectativas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Opiniões medianas consideram o desfecho apressado ou anticlimático em relação ao que o restante do filme prometia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias opiniões medianas consideram o desfecho apressado ou anticlimático em relação ao que o restante do filme prometia.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme com boa premissa, elenco competente e mensagem relevante, mas que costuma ser visto como previsível, irregular no ritmo e com um desfecho que não corresponde às expectativas. Este grupo reconhece qualidades, porém sente que a execução não entrega uma experiência marcante.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "27de6c01fe00b84355d7a4d83deed75f39117249d535502deefdd2272b2254e5",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"previsibilidade e reviravolta fraca\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que a reviravolta central é fácil de adivinhar e que o filme não surpreende como esperavam.\"},{\"tema\":\"ritmo irregular e cenas arrastadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama de um começo interessante que se perde, de cenas alongadas e de um fluxo que não sustenta o interesse até o fim.\"},{\"tema\":\"boas atuações\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam o elenco, destacando a atuação do protagonista como um dos pontos mais fortes do filme.\"},{\"tema\":\"mensagem social e simbolismo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece a crítica social e as metáforas do roteiro, embora alguns digam que a mensagem não compensa a experiência.\"},{\"tema\":\"tom de comédia que não funciona\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews medianas aponta que o alívio cômico soa deslocado e enfraquece a tensão do filme.\"},{\"tema\":\"desfecho aquém das expectativas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias opiniões medianas consideram o desfecho apressado ou anticlimático em relação ao que o restante do filme prometia.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme com boa premissa, elenco competente e mensagem relevante, mas que costuma ser visto como previsível, irregular no ritmo e com um desfecho que não corresponde às expectativas. Este grupo reconhece qualidades, porém sente que a execução não entrega uma experiência marcante.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6115,
+    "completion_tokens": 542
+   },
+   "ts": "2027-01-01T09:19:58+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

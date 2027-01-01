@@ -1,0 +1,131 @@
+{
+ "id": "neighboring-sounds__positivas__o",
+ "slug": "neighboring-sounds",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "33210f21fe2d57a573176d65035dd54060a09d989065311d639f2aeec71be1bb",
+ "entrada_sha256": "138916f789de91b60a9dabf614b51e5f556bc3ae8c0cb8269375e4638c29fad7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:46+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desenho de som e tensão sonora",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam como ruídos cotidianos, latidos e sons ambientes são usados para construir uma tensão constante, transformando o som quase em um personagem da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e desigualdade de classe",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme retrata as relações de classe, o privilégio e a herança de estruturas antigas de poder de forma sutil, por meio de gestos e situações do cotidiano.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que o filme retrata as relações de classe, o privilégio e a herança de estruturas antigas de poder de forma sutil, por meio de gestos e situações do cotidiano.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de ameaça e desconforto",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo descreve uma inquietação permanente, com a impressão de que algo ruim está sempre prestes a acontecer, sustentada por uma atmosfera de suspense que percorre toda a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e autoria de Kleber Mendonça Filho",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a assinatura do diretor, sua ambientação calculada e a coerência de suas preocupações recorrentes, vistas já nesta que é uma das primeiras obras de ficção dele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Retrato do cotidiano e da rotina de bairro",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews valorizam o modo observacional com que o filme acompanha a vida de moradores de uma rua, entrelaçando núcleos e pequenos eventos comuns em vez de uma trama central única.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews valorizam o modo observacional com que o filme acompanha a vida de moradores de uma rua, entrelaçando núcleos e pequenos eventos comuns em vez de uma trama central única.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e duração",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o ritmo arrastado e a duração longa, mencionando dificuldade de manter o interesse em certos trechos, ainda que reconheça qualidade no conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o ritmo arrastado e a duração longa, mencionando dificuldade de manter o interesse em certos trechos, ainda que reconheça qualidade no conjunto.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam sobretudo o trabalho de som, a crítica social embutida no cotidiano e a direção de Kleber Mendonça Filho, valorizando a atmosfera de desconforto e o retrato de classe. Mesmo neste grupo, há ressalvas quanto ao ritmo lento e à duração, além de alguma frustração com o desenvolvimento da resolução.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "33210f21fe2d57a573176d65035dd54060a09d989065311d639f2aeec71be1bb",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Desenho de som e tensão sonora\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam como ruídos cotidianos, latidos e sons ambientes são usados para construir uma tensão constante, transformando o som quase em um personagem da história.\"},{\"tema\":\"Crítica social e desigualdade de classe\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam que o filme retrata as relações de classe, o privilégio e a herança de estruturas antigas de poder de forma sutil, por meio de gestos e situações do cotidiano.\"},{\"tema\":\"Sensação de ameaça e desconforto\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo descreve uma inquietação permanente, com a impressão de que algo ruim está sempre prestes a acontecer, sustentada por uma atmosfera de suspense que percorre toda a obra.\"},{\"tema\":\"Direção e autoria de Kleber Mendonça Filho\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a assinatura do diretor, sua ambientação calculada e a coerência de suas preocupações recorrentes, vistas já nesta que é uma das primeiras obras de ficção dele.\"},{\"tema\":\"Retrato do cotidiano e da rotina de bairro\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews valorizam o modo observacional com que o filme acompanha a vida de moradores de uma rua, entrelaçando núcleos e pequenos eventos comuns em vez de uma trama central única.\"},{\"tema\":\"Ritmo lento e duração\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o ritmo arrastado e a duração longa, mencionando dificuldade de manter o interesse em certos trechos, ainda que reconheça qualidade no conjunto.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo o trabalho de som, a crítica social embutida no cotidiano e a direção de Kleber Mendonça Filho, valorizando a atmosfera de desconforto e o retrato de classe. Mesmo neste grupo, há ressalvas quanto ao ritmo lento e à duração, além de alguma frustração com o desenvolvimento da resolução.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10423,
+    "completion_tokens": 637
+   },
+   "ts": "2027-01-01T09:22:50+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "33210f21fe2d57a573176d65035dd54060a09d989065311d639f2aeec71be1bb",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Uso expressivo do som e do desenho sonoro\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a forma como os ruídos cotidianos, latidos e barulhos de obras constroem a atmosfera e funcionam como fio condutor da narrativa.\"},{\"tema\":\"Tensão e desconforto constantes\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como inquietante do começo ao fim, criando a impressão persistente de que algo ruim está por vir sem necessariamente entregar isso de forma explícita.\"},{\"tema\":\"Crítica social e desigualdade de classe\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam o retrato das relações entre patrões e empregados e das hierarquias sociais enraizadas, tratadas com sutileza no cotidiano.\"},{\"tema\":\"Retrato do cotidiano e da rotina de um bairro\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é visto como uma observação da vida comum de uma vizinhança, acompanhando vários moradores sem eleger um protagonista único.\"},{\"tema\":\"Ritmo lento e estrutura fragmentada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews comenta que a duração e o ritmo arrastado tornam a experiência cansativa em certos momentos, enquanto outras veem essa lentidão como parte da proposta.\"},{\"tema\":\"Direção e autoria de Kleber Mendonça Filho\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A realização do diretor é elogiada pela ambientação calculada, pela coerência de suas preocupações recorrentes e pela habilidade de transformar o espaço em personagem.\"}],\"observacao_geral\":\"As reviews positivas destacam sobretudo a força do som e da atmosfera na construção de tensão, além da crítica social embutida no retrato cotidiano de uma vizinhança. Este grupo também sinaliza reservas quanto ao ritmo e ao desenvolvimento de certas tramas, sem deixar de reconhecer a identidade autoral do diretor.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 10550,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:22:56+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

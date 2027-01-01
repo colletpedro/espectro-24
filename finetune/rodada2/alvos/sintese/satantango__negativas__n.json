@@ -1,0 +1,131 @@
+{
+ "id": "satantango__negativas__n",
+ "slug": "satantango",
+ "bucket": "negativas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "20f80348592398948e9c38e40e504c68e503117df750b9c148edc194b3f12106",
+ "entrada_sha256": "8cccaba4aa6e2f4a3ae9dee93fc72224e61233ac9fef430e8a00af552ce62325",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:34+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 32,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A extensão desmedida torna a experiência penosa, com sequências que se estendem sem necessidade e um ritmo que transforma a projeção em teste de resistência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas longas e vazias",
+    "mencoes_aproximadas": 21,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Planos estáticos e prolongados que mostram pouco ou nada acontecer são vistos como preenchimento sem propósito, mais próximos de tédio do que de elaboração artística.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crueldade contra animais em cena",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A sequência com um gato real é repudiada como abuso animal, com alegações de que o desconforto do bicho é visível e que nenhuma justificativa artística compensa o ocorrido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro vago e sem substância",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narrativa é percebida como hermética e pouco conectada, com episódios dispersos que não se encaixam e um desfecho que deixa a sensação de que nada foi dito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Pretensão e público que se autoengana",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como exercício de vaidade do diretor, e os elogios que recebe são atribuídos a uma tentativa de parecer sofisticado ou a um esforço de justificar o tempo investido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e planos-sequência como único mérito",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual e o domínio técnico dos planos são reconhecidos, mas vistos como insuficientes para sustentar a obra, que não justifica a duração com esses atributos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem a obra como um exercício excessivamente longo e arrastado, cujos méritos visuais não compensam o tédio e a frieza da experiência. Este grupo também condena a sequência com o animal e classifica o conjunto como pretensioso e vazio em termos de roteiro.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "20f80348592398948e9c38e40e504c68e503117df750b9c148edc194b3f12106",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo reclamam que o filme se estende por mais de sete horas com cenas que não avançam a história, transformando a experiência em um teste de paciência.\"},{\"tema\":\"Cenas vazias e planos intermináveis\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que a câmera permanece parada por longos períodos em situações cotidianas sem que nada relevante aconteça, o que gera tédio.\"},{\"tema\":\"Uso de abuso animal real\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Uma parte do grupo critica duramente a presença de uma sequência com maus-tratos a um animal real, considerando essa escolha eticamente condenável.\"},{\"tema\":\"Roteiro vago e sem propósito claro\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews mencionam que o roteiro não oferece um fio condutor definido e que o sentido geral do filme permanece obscuro.\"},{\"tema\":\"Percepção de pretensão artística\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo enxerga o filme como uma obra que se leva a sério demais e usa o estilo lento para parecer profunda sem realmente entregar conteúdo.\"},{\"tema\":\"Personagens e atuações pouco envolventes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que os personagens são apáticos e que as atuações não conseguem despertar interesse ao longo da projeção.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo arrastado e a percepção de vazio narrativo como os principais motivos de insatisfação. Há também críticas éticas contundentes ao tratamento dado a um animal em cena e à sensação de que o filme se apoia em uma pretensão artística que não se sustenta.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 12929,
+    "completion_tokens": 584
+   },
+   "ts": "2027-01-01T09:29:40+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "20f80348592398948e9c38e40e504c68e503117df750b9c148edc194b3f12106",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":32,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensão desmedida torna a experiência penosa, com sequências que se estendem sem necessidade e um ritmo que transforma a projeção em teste de resistência.\"},{\"tema\":\"Cenas longas e vazias\",\"mencoes_aproximadas\":21,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Planos estáticos e prolongados que mostram pouco ou nada acontecer são vistos como preenchimento sem propósito, mais próximos de tédio do que de elaboração artística.\"},{\"tema\":\"Crueldade contra animais em cena\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A sequência com um gato real é repudiada como abuso animal, com alegações de que o desconforto do bicho é visível e que nenhuma justificativa artística compensa o ocorrido.\"},{\"tema\":\"Roteiro vago e sem substância\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa é percebida como hermética e pouco conectada, com episódios dispersos que não se encaixam e um desfecho que deixa a sensação de que nada foi dito.\"},{\"tema\":\"Pretensão e público que se autoengana\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como exercício de vaidade do diretor, e os elogios que recebe são atribuídos a uma tentativa de parecer sofisticado ou a um esforço de justificar o tempo investido.\"},{\"tema\":\"Fotografia e planos-sequência como único mérito\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual e o domínio técnico dos planos são reconhecidos, mas vistos como insuficientes para sustentar a obra, que não justifica a duração com esses atributos.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem a obra como um exercício excessivamente longo e arrastado, cujos méritos visuais não compensam o tédio e a frieza da experiência. Este grupo também condena a sequência com o animal e classifica o conjunto como pretensioso e vazio em termos de roteiro.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 13056,
+    "completion_tokens": 620
+   },
+   "ts": "2027-01-01T09:29:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "cats-2019__negativas__o",
+ "slug": "cats-2019",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "933cf46abb3aab4221b3199ff4c9e18fdb064d4ecc2b851e3ab81e0c4ffd6d70",
+ "entrada_sha256": "582f15e66d91e6c5f3355497c3e207cb5f0568b760600a22b92977f1474f36ac",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:57+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "CGI e visual perturbador dos gatos humanoides",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem os corpos felinos digitais com rostos humanos como profundamente desconfortáveis, chegando a causar estranhamento e até repulsa em quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco estelar desperdiçado e atuações ruins",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica que nomes consagrados do elenco parecem não ter material para trabalhar e soam deslocados ou mal dirigidos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro inexistente e narrativa incoerente",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o filme não tem trama real, apenas uma sequência de apresentações sem fio condutor ou lógica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desrespeito ao musical original da Broadway",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Fãs da produção teatral lamentam que a adaptação tenha destruído o material de origem e tirado o sentido das personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom esquisito e desconforto ao assistir",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo relata uma sensação constante de vergonha alheia e mal-estar, descrevendo a experiência como difícil de suportar até o fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e decisões de produção equivocadas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews culpam a direção e as escolhas de produção, dizendo que praticamente toda decisão criativa saiu errada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem um espetáculo visual perturbador, sem trama coerente e com forte sensação de desconforto, tratando o filme como um desastre de adaptação. Este recorte destaca sobretudo o CGI bizarro e o desperdício do elenco, sem que isso represente a recepção geral da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "933cf46abb3aab4221b3199ff4c9e18fdb064d4ecc2b851e3ab81e0c4ffd6d70",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"CGI e visual perturbador dos gatos humanoides\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem os corpos felinos digitais com rostos humanos como profundamente desconfortáveis, chegando a causar estranhamento e até repulsa em quem assiste.\"},{\"tema\":\"Elenco estelar desperdiçado e atuações ruins\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica que nomes consagrados do elenco parecem não ter material para trabalhar e soam deslocados ou mal dirigidos.\"},{\"tema\":\"Roteiro inexistente e narrativa incoerente\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que o filme não tem trama real, apenas uma sequência de apresentações sem fio condutor ou lógica.\"},{\"tema\":\"Desrespeito ao musical original da Broadway\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Fãs da produção teatral lamentam que a adaptação tenha destruído o material de origem e tirado o sentido das personagens.\"},{\"tema\":\"Tom esquisito e desconforto ao assistir\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo relata uma sensação constante de vergonha alheia e mal-estar, descrevendo a experiência como difícil de suportar até o fim.\"},{\"tema\":\"Direção e decisões de produção equivocadas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews culpam a direção e as escolhas de produção, dizendo que praticamente toda decisão criativa saiu errada.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem um espetáculo visual perturbador, sem trama coerente e com forte sensação de desconforto, tratando o filme como um desastre de adaptação. Este recorte destaca sobretudo o CGI bizarro e o desperdício do elenco, sem que isso represente a recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7517,
+    "completion_tokens": 571
+   },
+   "ts": "2027-01-01T09:18:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

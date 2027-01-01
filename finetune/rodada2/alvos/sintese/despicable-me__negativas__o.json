@@ -1,0 +1,116 @@
+{
+ "id": "despicable-me__negativas__o",
+ "slug": "despicable-me",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "d14abc68c432686b20fcdaa9020608d8efdac39d4681d4f8e15ea150e98eedb6",
+ "entrada_sha256": "933efa99d2bd3f3a21d4d71fb94bd1aae269b90ecd5c549970bc6991489c1af9",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro raso e sem substância",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews consideram a história vazia e previsível, sustentada por uma sequência de acontecimentos sem lógica interna e por um arco de redenção que soa fabricado e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews consideram a história vazia e previsível, sustentada por uma sequência de acontecimentos sem lógica interna e por um arco de redenção que soa fabricado e pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor que não funciona",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Este grupo aponta que as piadas e o pastelão raramente acertam, soando forçados e repetitivos, e que os momentos de alívio cômico cansam em vez de divertir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "minions irritantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "As criaturinhas amarelas são descritas como barulhentas, caóticas e sem função narrativa, vistas mais como produto de merchandising do que como personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "animação datada e feia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Reviews criticam o visual como enferrujado, com movimentos rígidos e modelos estranhos, achando-o abaixo do padrão de outras animações da mesma época.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews criticam o visual como enferrujado, com movimentos rígidos e modelos estranhos, achando-o abaixo do padrão de outras animações da mesma época.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens sem carisma",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "O protagonista é visto como chapado e sem graça, e as atuações de voz são descritas como exageradas ou irritantes, sem profundidade genuína.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tom morno e comercial",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 27,
+    "exemplo_parafraseado": "Este grupo sente que o filme é excessivamente seguro e mercadológico, apostando em fofura calculada e numa redenção sentimental previsível em vez de ideias mais ousadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo um roteiro raso, humor que não funciona e animação datada, com os minions sendo apontados como irritantes e sem propósito narrativo. A maioria descreve a experiência como morna e comercial, com poucos pontos positivos isolados, como a trilha sonora.",
+  "n_validas": 27,
+  "n_analisadas": 27,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "d14abc68c432686b20fcdaa9020608d8efdac39d4681d4f8e15ea150e98eedb6",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"roteiro raso e sem substância\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Diversas reviews consideram a história vazia e previsível, sustentada por uma sequência de acontecimentos sem lógica interna e por um arco de redenção que soa fabricado e pouco convincente.\"},{\"tema\":\"humor que não funciona\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Este grupo aponta que as piadas e o pastelão raramente acertam, soando forçados e repetitivos, e que os momentos de alívio cômico cansam em vez de divertir.\"},{\"tema\":\"minions irritantes\",\"mencoes_aproximadas\":10,\"n_review_analisadas\":27,\"exemplo_parafraseado\":\"As criaturinhas amarelas são descritas como barulhentas, caóticas e sem função narrativa, vistas mais como produto de merchandising do que como personagens.\"},{\"tema\":\"animação datada e feia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"Várias reviews criticam o visual como enferrujado, com movimentos rígidos e modelos estranhos, achando-o abaixo do padrão de outras animações da mesma época.\"},{\"tema\":\"personagens sem carisma\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":27,\"exemplo_parafraseado\":\"O protagonista é visto como chapado e sem graça, e as atuações de voz são descritas como exageradas ou irritantes, sem profundidade genuína.\"},{\"tema\":\"tom morno e comercial\",\"mencoes_aproximadas\":7,\"n_review_analisadas\":27,\"exemplo_parafraseado\":\"Este grupo sente que o filme é excessivamente seguro e mercadológico, apostando em fofura calculada e numa redenção sentimental previsível em vez de ideias mais ousadas.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo um roteiro raso, humor que não funciona e animação datada, com os minions sendo apontados como irritantes e sem propósito narrativo. A maioria descreve a experiência como morna e comercial, com poucos pontos positivos isolados, como a trilha sonora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6605,
+    "completion_tokens": 584
+   },
+   "ts": "2027-01-01T09:18:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

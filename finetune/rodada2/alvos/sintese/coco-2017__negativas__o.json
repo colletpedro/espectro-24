@@ -1,0 +1,131 @@
+{
+ "id": "coco-2017__negativas__o",
+ "slug": "coco-2017",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "127d30052b1ecc007d8ff07b1de8e49def091ee9848369964b86d27cab2b778b",
+ "entrada_sha256": "79e4e75823a52248011ccde2c25d98e4330c199921c3821ead669fde319d3121",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:16+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Apropriação cultural e estereótipos mexicanos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews negativas acusam o filme de se apropriar do Dia dos Mortos e de retratar a cultura mexicana com estereótipos racistas, tratando a tradição como produto lucrativo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza mercadológica e história previsível",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Este grupo descreve o roteiro como comercial e previsível, com apelo emocional forçado e recursos para arrancar lágrimas de forma calculada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visão colonialista e disputa de propriedade cultural",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As críticas apontam que o filme foi feito para o público estrangeiro e que se sente como um produto estadunidense se apropriando de uma festa mexicana, reforçando uma visão colonialista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Obrigação escolar e desgaste por reassistir",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews reclamam de terem sido forçadas a assistir ao filme repetidas vezes na escola, gerando aversão ao título.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cansaço pela repetição e manipulação emocional",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "As reviews negativas dizem que a trilha se repete e que o filme usa a mesma música de forma apelativa para induzir emoção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação fantasiosa da morte e da tradição",
+    "mencoes_aproximadas": 3,
+    "n_reviews_analisadas": 22,
+    "exemplo_parafraseado": "Este grupo considera que o além retratado traz hierarquias, fronteiras e elementos que não correspondem à tradição mexicana, incluindo alebrijes como guias espirituais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas apontam para uma reação centrada na acusação de apropriação cultural, na previsibilidade do roteiro e no uso calculado do apelo emocional, além de queixas sobre a obrigação de reassistir ao filme na escola. Este grupo expressa que o retrato do Dia dos Mortos e do além foi tratado de forma comercial e distorcida.",
+  "n_validas": 22,
+  "n_analisadas": 22,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "127d30052b1ecc007d8ff07b1de8e49def091ee9848369964b86d27cab2b778b",
+   "texto": "{\"bucket\":\">negativas\",\"temas\":[{\"tema\":\"Apropriação cultural e estereótipos sobre o México\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Várias reviews acusam o filme de se apropriar do Dia dos Mortos e de retratar a cultura mexicana com estereótipos racistas, criticando Hollywood por lucrar com uma tradição alheia.\"},{\"tema\":\"Roteiro previsível e raso\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"O roteiro é descrito como óbvio e sem surpresas, com revelações que se tornam claras desde o início, deixando a história vazia e infantilizada.\"},{\"tema\":\"Manipulação emocional forçada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews afirmam que o filme apela para lágrimas fáceis, usando recursos como uma canção triste repetida e personagens frágeis para extrair emoção de forma artificial.\"},{\"tema\":\"Lógica interna e furos na trama\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Críticas apontam inconsistências na lógica do enredo, como a presença de fronteiras e classes sociais no mundo dos mortos, além de pontos sobre a motivação dos personagens que não se sustentam.\"},{\"tema\":\"Cansaço por reassistir e obrigatoriedade escolar\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Parte do grupo relata saturação por ter visto o filme inúmeras vezes, muitas delas em contexto escolar, o que reforça a rejeição à obra.\"},{\"tema\":\"Elementos culturais mal representados\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Há críticas à mistura incorreta de referências, como alebrijes tratados como guias espirituais, e à falta de respeito com a tradição asteca.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se em acusações de apropriação cultural, estereótipos e manipulação emocional, além de apontarem roteiro previsível e furos de lógica. Este recorte é composto apenas por notas de 0,5 a 2 estrelas e não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3167,
+    "completion_tokens": 622
+   },
+   "ts": "2027-01-01T09:18:21+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "127d30052b1ecc007d8ff07b1de8e49def091ee9848369964b86d27cab2b778b",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Apropriação cultural e estereótipos mexicanos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews negativas acusam o filme de se apropriar do Dia dos Mortos e de retratar a cultura mexicana com estereótipos racistas, tratando a tradição como produto lucrativo.\"},{\"tema\":\"Frieza mercadológica e história previsível\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Este grupo descreve o roteiro como comercial e previsível, com apelo emocional forçado e recursos para arrancar lágrimas de forma calculada.\"},{\"tema\":\"Visão colonialista e disputa de propriedade cultural\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As críticas apontam que o filme foi feito para o público estrangeiro e que se sente como um produto estadunidense se apropriando de uma festa mexicana, reforçando uma visão colonialista.\"},{\"tema\":\"Obrigação escolar e desgaste por reassistir\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews reclamam de terem sido forçadas a assistir ao filme repetidas vezes na escola, gerando aversão ao título.\"},{\"tema\":\"Cansaço pela repetição e manipulação emocional\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"As reviews negativas dizem que a trilha se repete e que o filme usa a mesma música de forma apelativa para induzir emoção.\"},{\"tema\":\"Representação fantasiosa da morte e da tradição\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":22,\"exemplo_parafraseado\":\"Este grupo considera que o além retratado traz hierarquias, fronteiras e elementos que não correspondem à tradição mexicana, incluindo alebrijes como guias espirituais.\"}],\"observacao_geral\":\"As reviews negativas apontam para uma reação centrada na acusação de apropriação cultural, na previsibilidade do roteiro e no uso calculado do apelo emocional, além de queixas sobre a obrigação de reassistir ao filme na escola. Este grupo expressa que o retrato do Dia dos Mortos e do além foi tratado de forma comercial e distorcida.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3294,
+    "completion_tokens": 625
+   },
+   "ts": "2027-01-01T09:18:25+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

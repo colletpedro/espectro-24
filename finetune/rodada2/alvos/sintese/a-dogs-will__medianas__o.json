@@ -1,0 +1,116 @@
+{
+ "id": "a-dogs-will__medianas__o",
+ "slug": "a-dogs-will",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b954779ca1976d22c787ed4478fbc144b77fbd20b42930bfb17f22ac3c5fdff9",
+ "entrada_sha256": "a0d09013df9ef7b682411019daf9070a13c7f1086c1299c3ab9c6049fb8affe7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor datado ou pouco engraçado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram as piadas ultrapassadas ou bobas e dizem que riram pouco, embora reconheçam que o humor funciona melhor para quem tem o repertório cultural brasileiro.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram as piadas ultrapassadas ou bobas e dizem que riram pouco, embora reconheçam que o humor funciona melhor para quem tem o repertório cultural brasileiro.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e montagem acelerados ou irregulares",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A montagem é criticada por ser picotada e desorientadora, com cortes rápidos demais, e pessoas sentem que a narrativa se arrasta em certos trechos e perde o tom.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A montagem é criticada por ser picotada e desorientadora, com cortes rápidos demais, e algumas pessoas sentem que a narrativa se arrasta em certos trechos e perde o tom.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Xenofilia e contexto cultural",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores de fora do Brasil dizem que muita coisa se perde sem o conhecimento da cultura e do português, e que as referências e o humor ficam parcialmente inacessíveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e personagens",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A química entre os dois protagonistas é elogiada, mas espectadores do grupo criticam o sotaque artificial e o tom teatral das atuações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A química entre os dois protagonistas é elogiada, mas parte do grupo critica o sotaque artificial e o tom teatral das atuações.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sátira social e religiosa",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza a crítica à ganância, à hipocrisia e à manipulação da fé, mas espectadores acham a moral excessivamente explícita ou o viés religioso muito presente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo valoriza a crítica à ganância, à hipocrisia e à manipulação da fé, mas alguns acham a moral excessivamente explícita ou o viés religioso muito presente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e superestimação",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que esperavam mais por ser um clássico nacional e consideram o filme superestimado, ainda que reconheçam seus méritos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem que esperavam mais por ser um clássico nacional e consideram o filme superestimado, ainda que reconheçam seus méritos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um humor visto como datado ou exagerado e uma montagem acelerada que incomoda parte do grupo, além da barreira cultural para quem não é brasileiro. Ainda assim, este grupo reconhece qualidades na sátira social, no elenco e na energia teatral, mesmo considerando o filme superestimado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "b954779ca1976d22c787ed4478fbc144b77fbd20b42930bfb17f22ac3c5fdff9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Humor datado ou pouco engraçado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram as piadas ultrapassadas ou bobas e dizem que riram pouco, embora reconheçam que o humor funciona melhor para quem tem o repertório cultural brasileiro.\"},{\"tema\":\"Ritmo e montagem acelerados ou irregulares\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem é criticada por ser picotada e desorientadora, com cortes rápidos demais, e algumas pessoas sentem que a narrativa se arrasta em certos trechos e perde o tom.\"},{\"tema\":\"Xenofilia e contexto cultural\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores de fora do Brasil dizem que muita coisa se perde sem o conhecimento da cultura e do português, e que as referências e o humor ficam parcialmente inacessíveis.\"},{\"tema\":\"Elenco e personagens\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A química entre os dois protagonistas é elogiada, mas parte do grupo critica o sotaque artificial e o tom teatral das atuações.\"},{\"tema\":\"Sátira social e religiosa\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza a crítica à ganância, à hipocrisia e à manipulação da fé, mas alguns acham a moral excessivamente explícita ou o viés religioso muito presente.\"},{\"tema\":\"Expectativa frustrada e superestimação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que esperavam mais por ser um clássico nacional e consideram o filme superestimado, ainda que reconheçam seus méritos.\"}],\"observacao_geral\":\"As reviews medianas apontam um humor visto como datado ou exagerado e uma montagem acelerada que incomoda parte do grupo, além da barreira cultural para quem não é brasileiro. Ainda assim, este grupo reconhece qualidades na sátira social, no elenco e na energia teatral, mesmo considerando o filme superestimado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8137,
+    "completion_tokens": 598
+   },
+   "ts": "2027-01-01T09:16:31+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

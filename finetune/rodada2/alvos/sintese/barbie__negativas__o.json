@@ -1,0 +1,116 @@
+{
+ "id": "barbie__negativas__o",
+ "slug": "barbie",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e539e7fa106f9268253e76f3c394028c46cd1f4bb2cac81a22bfd7fbd426c8d3",
+ "entrada_sha256": "542cebe7272df1eb8ff6db3cf246ed2cec933a68d5ef5bd8ccdb7da74c997a70",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:08+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Feminismo panfletário e falta de sutileza",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que a mensagem feminista é repetida em todos os diálogos, sem nuance, transformando o filme em um panfleto didático que subestima a inteligência da plateia.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que a mensagem feminista é repetida em todos os diálogos, sem nuance, transformando o filme em um panfleto didático que subestima a inteligência da plateia.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e mensagem contraditória",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam que o filme não sabe o que quer dizer, acumula ideias sem desenvolvê-las e termina se contradizendo, deixando a sensação de que nada foi realmente aprofundado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de comercial e tom publicitário",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O longa é descrito como uma vitrine de marcas e produtos, mais próximo de um longo comercial do que de uma obra com identidade própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente e piadas sem graça",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que as piadas não funcionam, o humor é forçado e os momentos cômicos soam infantis ou constrangedores, prejudicando a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e tédio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há relatos de espectadores que abandonaram a sessão ou se arrastaram até o fim, queixando-se de um ritmo lento e de trechos entediantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ryan Gosling como único ponto positivo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem que o filme só se sustenta pelas cenas de Ryan Gosling, considerado o elemento que salva uma obra que, de resto, decepciona.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews dizem que o filme só se sustenta pelas cenas de Ryan Gosling, considerado o elemento que salva uma obra que, de resto, decepciona.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra suas queixas na falta de sutileza do discurso feminista, no roteiro confuso e no tom excessivamente comercial do filme. As críticas também citam humor fraco, ritmo arrastado e a impressão de que a obra não cumpre o que promete.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e539e7fa106f9268253e76f3c394028c46cd1f4bb2cac81a22bfd7fbd426c8d3",
+   "texto": "{\"bucket\":\": negativas\",\"temas\":[{\"tema\":\"Feminismo panfletário e falta de sutileza\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que a mensagem feminista é repetida em todos os diálogos, sem nuance, transformando o filme em um panfleto didático que subestima a inteligência da plateia.\"},{\"tema\":\"Roteiro confuso e mensagem contraditória\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas apontam que o filme não sabe o que quer dizer, acumula ideias sem desenvolvê-las e termina se contradizendo, deixando a sensação de que nada foi realmente aprofundado.\"},{\"tema\":\"Excesso de comercial e tom publicitário\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é descrito como uma vitrine de marcas e produtos, mais próximo de um longo comercial do que de uma obra com identidade própria.\"},{\"tema\":\"Humor deficiente e piadas sem graça\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reviews afirmam que as piadas não funcionam, o humor é forçado e os momentos cômicos soam infantis ou constrangedores, prejudicando a experiência.\"},{\"tema\":\"Ritmo arrastado e tédio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há relatos de espectadores que abandonaram a sessão ou se arrastaram até o fim, queixando-se de um ritmo lento e de trechos entediantes.\"},{\"tema\":\"Ryan Gosling como único ponto positivo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews dizem que o filme só se sustenta pelas cenas de Ryan Gosling, considerado o elemento que salva uma obra que, de resto, decepciona.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra suas queixas na falta de sutileza do discurso feminista, no roteiro confuso e no tom excessivamente comercial do filme. As críticas também citam humor fraco, ritmo arrastado e a impressão de que a obra não cumpre o que promete.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6659,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:17:13+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

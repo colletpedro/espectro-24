@@ -1,0 +1,116 @@
+{
+ "id": "district-9__medianas__o",
+ "slug": "district-9",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "39b09df64946faab37cd22ab4143973f044a39b87fd4815e91dc73507d539ec8",
+ "entrada_sha256": "585f2dffbf01f2e50e726ef1a180c2cafa00d660e616c4706cb12ace830e980a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:49+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Alegoria ao apartheid e crítica social",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram a metáfora sobre segregação racial e exclusão o ponto mais interessante, embora avaliem que a mensagem é aplicada de forma desajeitada ou pouco aprofundada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram a metáfora sobre segregação racial e exclusão o ponto mais interessante, embora avaliem que a mensagem é aplicada de forma desajeitada ou pouco aprofundada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo de falso documentário",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso de mockumentary é elogiado por construir o mundo de forma realista, mas espectadores deste grupo criticam o abandono gradual desse formato ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O recurso de mockumentary é elogiado por construir o mundo de forma realista, mas parte deste grupo critica o abandono gradual desse formato ao longo do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Protagonista antipático e arco de redenção",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comportamento do protagonista divide opiniões: reviews medianas o acham irritante e egoísta, enquanto outras reconhecem que essa ambivalência torna o personagem mais interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comportamento do protagonista divide opiniões: algumas reviews medianas o acham irritante e egoísta, enquanto outras reconhecem que essa ambivalência torna o personagem mais interessante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura irregular",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo aponta que o filme começa bem, mas perde força e foco conforme avança, com uma sequência de ação que se estende além do necessário.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais e realismo técnico",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Os efeitos digitais e o cuidado com detalhes do mundo são vistos como sólidos e convincentes, mesmo para um filme de 2009, contribuindo para a sensação de autenticidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e personagens rasos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas sentem que o roteiro não sustenta a profundidade proposta, com personagens unidimensionais e diálogos pouco marcantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas sentem que o roteiro não sustenta a profundidade proposta, com personagens unidimensionais e diálogos pouco marcantes.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas veem o filme como uma ficção científica criativa, com bom trabalho técnico e uma alegoria social ambiciosa, mas apontam irregularidade no ritmo, na coerência da mensagem e no desenvolvimento dos personagens. Este grupo destaca potencial não totalmente realizado, especialmente na transição entre o formato documental e a ação convencional.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "39b09df64946faab37cd22ab4143973f044a39b87fd4815e91dc73507d539ec8",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Alegoria ao apartheid e crítica social\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram a metáfora sobre segregação racial e exclusão o ponto mais interessante, embora avaliem que a mensagem é aplicada de forma desajeitada ou pouco aprofundada.\"},{\"tema\":\"Estilo de falso documentário\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso de mockumentary é elogiado por construir o mundo de forma realista, mas parte deste grupo critica o abandono gradual desse formato ao longo do filme.\"},{\"tema\":\"Protagonista antipático e arco de redenção\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comportamento do protagonista divide opiniões: algumas reviews medianas o acham irritante e egoísta, enquanto outras reconhecem que essa ambivalência torna o personagem mais interessante.\"},{\"tema\":\"Ritmo e estrutura irregular\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aponta que o filme começa bem, mas perde força e foco conforme avança, com uma sequência de ação que se estende além do necessário.\"},{\"tema\":\"Efeitos visuais e realismo técnico\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Os efeitos digitais e o cuidado com detalhes do mundo são vistos como sólidos e convincentes, mesmo para um filme de 2009, contribuindo para a sensação de autenticidade.\"},{\"tema\":\"Roteiro e personagens rasos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas sentem que o roteiro não sustenta a profundidade proposta, com personagens unidimensionais e diálogos pouco marcantes.\"}],\"observacao_geral\":\"As reviews medianas veem o filme como uma ficção científica criativa, com bom trabalho técnico e uma alegoria social ambiciosa, mas apontam irregularidade no ritmo, na coerência da mensagem e no desenvolvimento dos personagens. Este grupo destaca potencial não totalmente realizado, especialmente na transição entre o formato documental e a ação convencional.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4806,
+    "completion_tokens": 593
+   },
+   "ts": "2027-01-01T09:18:54+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "cats-2019__positivas__s",
+ "slug": "cats-2019",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "02fa00aa819c9bfc31a38c1c018b32612d121192eef2f15b86da7599232967a2",
+ "entrada_sha256": "b057faf1eafbc6bb90e60292bf8daef94fcbcb1170b3c50620c3928392e5bc86",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:56+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Encanto cult e experiência coletiva",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam sessões em que a plateia canta, grita e interage com a tela, tratando o filme como um evento coletivo de diversão compartilhada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam sessões em que a plateia canta, grita e interage com a tela, tratando o filme como um evento coletivo de diversão compartilhada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Diversão pelo absurdo e pelo caos",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo descreve o filme como tão estranho e desconcertante que acaba sendo muito engraçado, e diz que se diverte justamente por não levar nada a sério.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e números musicais",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam a performance de Jennifer Hudson e o impacto emocional que ela provoca, além da energia de outros nomes do elenco nos números musicais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Coreografia, figurino e CGI bizarros",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo reconhecendo que o visual dos gatos é estranho e os trajes causam desconforto, este grupo trata esse exagero como parte do charme cômico do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Qualidade assumidamente ruim",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews admitem que o filme tem falhas graves, mas afirmam gostar dele assim mesmo, às vezes comparando-o a outros clássicos cultuados por sua estranheza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews admitem que o filme tem falhas graves, mas afirmam gostar dele assim mesmo, às vezes comparando-o a outros clássicos cultuados por sua estranheza.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e afeto pessoal",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas contam que cresceram com o musical ou têm lembranças afetivas ligadas ao filme, o que sustenta o carinho que sentem por ele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas contam que cresceram com o musical ou têm lembranças afetivas ligadas ao filme, o que sustenta o carinho que sentem por ele.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam o filme sobretudo como experiência coletiva e divertida, valorizando o absurdo, os números musicais e o elenco mesmo quando reconhecem falhas técnicas. Este grupo trata a estranheza da obra como parte do prazer de assisti-la, frequentemente em sessões em que a plateia participa e celebra o caos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "02fa00aa819c9bfc31a38c1c018b32612d121192eef2f15b86da7599232967a2",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Encanto cult e experiência coletiva\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam sessões em que a plateia canta, grita e interage com a tela, tratando o filme como um evento coletivo de diversão compartilhada.\"},{\"tema\":\"Diversão pelo absurdo e pelo caos\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo descreve o filme como tão estranho e desconcertante que acaba sendo muito engraçado, e diz que se diverte justamente por não levar nada a sério.\"},{\"tema\":\"Elenco e números musicais\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam a performance de Jennifer Hudson e o impacto emocional que ela provoca, além da energia de outros nomes do elenco nos números musicais.\"},{\"tema\":\"Coreografia, figurino e CGI bizarros\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo reconhecendo que o visual dos gatos é estranho e os trajes causam desconforto, este grupo trata esse exagero como parte do charme cômico do filme.\"},{\"tema\":\"Qualidade assumidamente ruim\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews admitem que o filme tem falhas graves, mas afirmam gostar dele assim mesmo, às vezes comparando-o a outros clássicos cultuados por sua estranheza.\"},{\"tema\":\"Nostalgia e afeto pessoal\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas contam que cresceram com o musical ou têm lembranças afetivas ligadas ao filme, o que sustenta o carinho que sentem por ele.\"}],\"observacao_geral\":\"As reviews positivas destacam o filme sobretudo como experiência coletiva e divertida, valorizando o absurdo, os números musicais e o elenco mesmo quando reconhecem falhas técnicas. Este grupo trata a estranheza da obra como parte do prazer de assisti-la, frequentemente em sessões em que a plateia participa e celebra o caos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6521,
+    "completion_tokens": 600
+   },
+   "ts": "2027-01-01T09:28:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

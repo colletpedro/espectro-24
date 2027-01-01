@@ -1,0 +1,131 @@
+{
+ "id": "the-brutalist__medianas__o",
+ "slug": "the-brutalist",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2313a028d932d79cf7bccb68643a1bbdea9514ec90655833aee0b88e8f0dfebe",
+ "entrada_sha256": "0cfed9f082637df3b9ebc7a842821ffa38b42c001eb2ee8ea19299b25fa26aae",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "o filme é percebido como longo demais para a história que conta, com trechos que poderiam ser encurtados sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e estética elogiadas",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a qualidade visual, a composição dos planos e a textura da imagem são destacadas como pontos fortes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações destacadas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "as interpretações, em especial a do protagonista, são vistas como um dos méritos do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro dispersivo e falta de concisão",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a narrativa é descrita como diluída em ideias demais, com subtramas que não se aprofundam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "desfecho pouco satisfatório",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "o encerramento é percebido como abrupto ou anticlimático em relação ao que o filme construiu.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mensagem política vista como problemática",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "a abordagem política do filme é questionada por apresentar uma leitura considerada simplista ou tendenciosa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme tecnicamente admirado, sobretudo na fotografia e nas atuações, mas visto como longo e dispersivo. Este grupo destaca que o esforço estético não se sustenta no ritmo e na concisão da narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2313a028d932d79cf7bccb68643a1bbdea9514ec90655833aee0b88e8f0dfebe",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais para o que a história pede, sentindo que boa parte da projeção poderia ser encurtada sem prejuízo.\"},{\"tema\":\"Fotografia e direção visual elogiadas\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca a força das imagens, dos enquadramentos e da composição estética como o ponto mais consistente da obra.\"},{\"tema\":\"Atuações elogiadas, sobretudo a do protagonista\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a qualidade das atuações e frequentemente citam o desempenho do ator principal como digno de nota.\"},{\"tema\":\"Roteiro disperso e falta de foco narrativo\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo sente que o roteiro tenta abarcar temas demais sem aprofundá-los, resultando em uma narrativa que se perde ao longo do caminho.\"},{\"tema\":\"Segunda metade inferior à primeira\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas apontam um início promissor que perde força adiante, com a parte final mais fraca ou menos envolvente que a inicial.\"},{\"tema\":\"Desfecho e resolução decepcionantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o encerramento parece abrupto ou anticlimático, deixando a sensação de que os temas não são devidamente amarrados.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam sobretudo a fotografia e as atuações, mas criticam de forma recorrente a duração prolongada e a sensação de que a narrativa se dispersa. Este grupo avalia o filme como tecnicamente admirável, porém pouco convincente no ritmo e na concisão.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5472,
+    "completion_tokens": 573
+   },
+   "ts": "2027-01-01T09:24:49+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "2313a028d932d79cf7bccb68643a1bbdea9514ec90655833aee0b88e8f0dfebe",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o filme é percebido como longo demais para a história que conta, com trechos que poderiam ser encurtados sem prejuízo.\"},{\"tema\":\"fotografia e estética elogiadas\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a qualidade visual, a composição dos planos e a textura da imagem são destacadas como pontos fortes.\"},{\"tema\":\"atuações destacadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"as interpretações, em especial a do protagonista, são vistas como um dos méritos do filme.\"},{\"tema\":\"roteiro dispersivo e falta de concisão\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a narrativa é descrita como diluída em ideias demais, com subtramas que não se aprofundam.\"},{\"tema\":\"desfecho pouco satisfatório\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"o encerramento é percebido como abrupto ou anticlimático em relação ao que o filme construiu.\"},{\"tema\":\"mensagem política vista como problemática\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"a abordagem política do filme é questionada por apresentar uma leitura considerada simplista ou tendenciosa.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente admirado, sobretudo na fotografia e nas atuações, mas visto como longo e dispersivo. Este grupo destaca que o esforço estético não se sustenta no ritmo e na concisão da narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5599,
+    "completion_tokens": 487
+   },
+   "ts": "2027-01-01T09:24:52+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

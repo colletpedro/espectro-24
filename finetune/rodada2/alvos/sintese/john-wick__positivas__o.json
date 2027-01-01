@@ -1,0 +1,131 @@
+{
+ "id": "john-wick__positivas__o",
+ "slug": "john-wick",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "97979c0295800a434548b285d37e1c0cb4d8b6ed9231756d560f377a8b936938",
+ "entrada_sha256": "9fb4e8200e9a7bd3d1c324ffdf383bfe550e2e98d2db0dcc40bc9a26157d3e64",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:23+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "coreografia e cenas de ação",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "As reviews elogiam as sequências de luta e os tiroteios como impecáveis e envolventes, com destaque para o cuidado na execução das cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação e presença de Keanu Reeves",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Reviews comentam que Keanu Reeves não é um ator versátil, mas sua aura e entrega ao papel tornam o personagem carismático e memorável.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews comentam que Keanu Reeves não é um ator versátil, mas sua aura e entrega ao papel tornam o personagem carismático e memorável.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro simples e eficaz",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "O grupo destaca que a trama é enxuta e direta, mas funciona muito bem por não se perder em complicações desnecessárias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "construção de universo e mitologia",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "As reviews apontam que o filme apresenta um mundo próprio de forma econômica, sem excesso de exposição, despertando curiosidade para o que viria depois.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo e edição",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "Comentários elogiam a fluidez do filme, com uma edição que mantém o espectador engajado do começo ao fim sem saturar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia, iluminação e trilha sonora",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 19,
+    "exemplo_parafraseado": "A qualidade visual, o uso de iluminação e filtros e a trilha eletrônica são citados como pontos que elevam a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca a ação bem executada, o carisma de Keanu Reeves mesmo diante de limitações dramáticas e a eficiência de um roteiro simples que sustenta o entretenimento. A construção de universo e os aspectos técnicos, como ritmo, fotografia e trilha, também aparecem como fatores que tornam o filme divertido e marcante para quem gostou.",
+  "n_validas": 19,
+  "n_analisadas": 19,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "97979c0295800a434548b285d37e1c0cb4d8b6ed9231756d560f377a8b936938",
+   "texto": "{\"bucket\":10,\"temas\":[{\"tema\":20,\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":{\"tema\":\"coreografia de ação\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As sequências de luta e os confrontos são elogiados pela precisão e pelo impacto, com destaque para o cuidado na execução.\"}},{\"tema\":\"atuação de Keanu Reeves\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Várias reviews comentam o carisma de Keanu Reeves no papel, mesmo quando consideram sua atuação limitada, destacando sua presença e entrega física.\"},{\"tema\":\"roteiro simples e eficaz\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O roteiro enxuto é visto como um ponto forte, por ser direto e funcional sem complicações desnecessárias.\"},{\"tema\":\"construção de universo\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O mundo dos assassinos e suas regras é apontado como um dos grandes atrativos, apresentado de forma envolvente.\"},{\"tema\":\"fotografia e trilha sonora\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A iluminação, a fotografia e as escolhas musicais são elogiadas por reforçarem a atmosfera e o ritmo do filme.\"},{\"tema\":\"ritmo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O ritmo é descrito como bem conduzido, mantendo o interesse do começo ao fim sem saturar.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca a ação bem coreografada, o carisma de Keanu Reeves e a eficiência de um roteiro simples, além do universo intrigante e da boa condução técnica. A recepção aqui é claramente favorável, com elogios à diversão proporcionada pelo filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3598,
+    "completion_tokens": 525
+   },
+   "ts": "2027-01-01T09:21:27+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "97979c0295800a434548b285d37e1c0cb4d8b6ed9231756d560f377a8b936938",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"coreografia e cenas de ação\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As reviews elogiam as sequências de luta e os tiroteios como impecáveis e envolventes, com destaque para o cuidado na execução das cenas.\"},{\"tema\":\"atuação e presença de Keanu Reeves\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Várias reviews comentam que Keanu Reeves não é um ator versátil, mas sua aura e entrega ao papel tornam o personagem carismático e memorável.\"},{\"tema\":\"roteiro simples e eficaz\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"O grupo destaca que a trama é enxuta e direta, mas funciona muito bem por não se perder em complicações desnecessárias.\"},{\"tema\":\"construção de universo e mitologia\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"As reviews apontam que o filme apresenta um mundo próprio de forma econômica, sem excesso de exposição, despertando curiosidade para o que viria depois.\"},{\"tema\":\"ritmo e edição\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"Comentários elogiam a fluidez do filme, com uma edição que mantém o espectador engajado do começo ao fim sem saturar.\"},{\"tema\":\"fotografia, iluminação e trilha sonora\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":19,\"exemplo_parafraseado\":\"A qualidade visual, o uso de iluminação e filtros e a trilha eletrônica são citados como pontos que elevam a experiência.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca a ação bem executada, o carisma de Keanu Reeves mesmo diante de limitações dramáticas e a eficiência de um roteiro simples que sustenta o entretenimento. A construção de universo e os aspectos técnicos, como ritmo, fotografia e trilha, também aparecem como fatores que tornam o filme divertido e marcante para quem gostou.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3598,
+    "completion_tokens": 569
+   },
+   "ts": "2027-01-01T09:21:32+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

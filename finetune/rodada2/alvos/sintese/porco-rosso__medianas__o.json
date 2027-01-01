@@ -1,0 +1,131 @@
+{
+ "id": "porco-rosso__medianas__o",
+ "slug": "porco-rosso",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "6aeec009daa4b64b463d98ed64a7920e3d8a37050b84697fe9928ab193d18cea",
+ "entrada_sha256": "7ee81febc2fb944f656b8ee0358296828b7e91ec3f736eae5e9f546b433439e0",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:14+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Animação e visual elogiados",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas destacam a beleza da animação do estúdio e a qualidade dos cenários e das cenas de voo, mesmo quando o roteiro não convence.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas destacam a beleza da animação do estúdio e a qualidade dos cenários e das cenas de voo, mesmo quando o roteiro não convence.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação desconfortável entre Porco e Fio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta incômodo com a dinâmica entre o protagonista adulto e a personagem de 17 anos, vista como inadequada ou mal conduzida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Objetificação e tratamento das personagens femininas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas criticam falas e situações que sexualizam ou diminuem as personagens femininas, avaliando isso como um problema que envelheceu mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro simples e pouco desenvolvido",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram a história rasa, com arcos e mistérios que ficam sem resolução e poucos acontecimentos ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera a história rasa, com arcos e mistérios que ficam sem resolução e poucos acontecimentos ao longo da projeção.",
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Final e desfecho insatisfatórios",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o desfecho não funciona ou soa incompleto, deixando a impressão de que faltou fechar melhor a narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas dizem que o desfecho não funciona ou soa incompleto, deixando a impressão de que faltou fechar melhor a narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo lento e falta de dinamismo",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que o filme é mais parado que outros do estúdio, com pouca energia e momentos arrastados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas equilibram elogios à animação e ao estilo visual com ressalvas ao roteiro, ao ritmo e ao desfecho. Este grupo também demonstra incômodo recorrente com a relação entre o protagonista e a personagem adolescente e com o tratamento dado às personagens femininas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "6aeec009daa4b64b463d98ed64a7920e3d8a37050b84697fe9928ab193d18cea",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Animação e visual elogiados\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas destacam a beleza da animação do estúdio e a qualidade dos cenários e das cenas de voo, mesmo quando o roteiro não convence.\"},{\"tema\":\"Relação desconfortável entre Porco e Fio\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta incômodo com a dinâmica entre o protagonista adulto e a personagem de 17 anos, vista como inadequada ou mal conduzida.\"},{\"tema\":\"Objetificação e tratamento das personagens femininas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas criticam falas e situações que sexualizam ou diminuem as personagens femininas, avaliando isso como um problema que envelheceu mal.\"},{\"tema\":\"Roteiro simples e pouco desenvolvido\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a história rasa, com arcos e mistérios que ficam sem resolução e poucos acontecimentos ao longo da projeção.\"},{\"tema\":\"Final e desfecho insatisfatórios\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que o desfecho não funciona ou soa incompleto, deixando a impressão de que faltou fechar melhor a narrativa.\"},{\"tema\":\"Ritmo lento e falta de dinamismo\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo menciona que o filme é mais parado que outros do estúdio, com pouca energia e momentos arrastados.\"}],\"observacao_geral\":\"As reviews medianas equilibram elogios à animação e ao estilo visual com ressalvas ao roteiro, ao ritmo e ao desfecho. Este grupo também demonstra incômodo recorrente com a relação entre o protagonista e a personagem adolescente e com o tratamento dado às personagens femininas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5153,
+    "completion_tokens": 561
+   },
+   "ts": "2027-01-01T09:23:18+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "6aeec009daa4b64b463d98ed64a7920e3d8a37050b84697fe9928ab193d18cea",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Dinâmica desconfortável entre Porco e Fio\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A relação entre o protagonista adulto e a jovem engenheira é percebida como estranha e inadequada, com ênfase na diferença de idade e em comentários dirigidos a ela.\"},{\"tema\":\"Objetificação e tratamento das personagens femininas\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A forma como as mulheres são retratadas é vista como sexualizada e condescendente, com piadas e olhares sobre a jovem que incomodam parte do público.\"},{\"tema\":\"Ritmo lento e trama pouco substancial\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como parado e com pouca dinâmica, soando simples até demais em comparação com outras obras do estúdio.\"},{\"tema\":\"Desfecho e conflito final aquém do esperado\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O encerramento é apontado como incompleto ou pouco satisfatório, e o confronto derradeiro é visto como arrastado e sem grande interesse.\"},{\"tema\":\"Beleza visual e animação do estúdio\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A animação e as cenas de voo são elogiadas pela qualidade e pelo charme característicos do estúdio.\"},{\"tema\":\"Tratamento superficial do tema político\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A mensagem antifascista é considerada mais decorativa do que aprofundada, resumindo-se a frases de efeito sem engajamento real.\"}],\"observacao_geral\":\"As reviews medianas apontam um apreço pela animação e por momentos isolados, mas destacam incômodo com a dinâmica entre os protagonistas e com o retrato das personagens femininas. Este grupo também considera a história simples e o desfecho pouco convincente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5280,
+    "completion_tokens": 561
+   },
+   "ts": "2027-01-01T09:23:23+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

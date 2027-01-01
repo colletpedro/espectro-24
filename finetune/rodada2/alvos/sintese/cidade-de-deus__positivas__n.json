@@ -1,0 +1,131 @@
+{
+ "id": "cidade-de-deus__positivas__n",
+ "slug": "cidade-de-deus",
+ "bucket": "positivas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "91fb772dba7eb4bf91e8d8d67410e1da48243d7261e0ef16cab99042d49b2f67",
+ "entrada_sha256": "544348de0a3720bdc55fd61a0fa18045d17273c05e9d80e37722f7e667c173ab",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "fotografia e edição marcantes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews positivas elogiam a fotografia e a montagem como pontos altos, descrevendo um trabalho de câmera ágil, imersivo e visualmente impressionante que dá energia ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews positivas elogiam a fotografia e a montagem como pontos altos, descrevendo um trabalho de câmera ágil, imersivo e visualmente impressionante que dá energia ao filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo acelerado e narrativa ágil",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca o ritmo veloz e a forma como a história flui sem desacelerar, com uma narrativa dinâmica que prende a atenção do começo ao fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "retrato cru da violência e da favela",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas enfatizam o retrato brutal e realista da vida nas favelas, da violência e da desigualdade, descrevendo uma experiência intensa e por vezes difícil de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "múltiplas tramas e personagens bem entrelaçados",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a habilidade de entrelaçar histórias e personagens em uma trama coesa, sem desperdício de cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews elogiam a habilidade de entrelaçar muitas histórias e personagens em uma trama coesa, sem desperdício de cenas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações de não-atores e autenticidade",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco majoritariamente formado por moradores locais e não profissionais é apontado como fator que confere autenticidade e força às atuações.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "comparação com o gênero de máfia e tom shakespeariano",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews aproximam o filme de clássicos de crime organizado e destacam sua dimensão trágica e atemporal, com ganância, poder e violência em ciclo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews aproximam o filme de clássicos de crime organizado e destacam sua dimensão trágica e atemporal, com ganância, poder e violência em ciclo.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas deste recorte destacam sobretudo a força visual, o ritmo e a autenticidade do retrato da favela, tratando o filme como uma obra intensa e marcante. Este grupo reforça o impacto emocional e a qualidade técnica, sem que isso represente a recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "91fb772dba7eb4bf91e8d8d67410e1da48243d7261e0ef16cab99042d49b2f67",
+   "texto": "{\"bucket\":13,\"observacao_geral\":\"Este grupo de reviews positivas trata o filme como uma obra-prima de energia e execução técnica, destacando a montagem, a fotografia e a condução de múltiplas tramas. Mesmo entre elogios, aparecem ressalvas pontuais sobre ritmo e sobre a dureza do conteúdo.\",\"temas\":[{\"tema\":13,\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":13},{\"tema\":13,\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":13},{\"tema\":12,\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":12},{\"tema\":12,\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":12},{\"tema\":12,\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":12},{\"tema\":12,\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":12}]}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5551,
+    "completion_tokens": 296
+   },
+   "ts": "2027-01-01T09:28:05+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "91fb772dba7eb4bf91e8d8d67410e1da48243d7261e0ef16cab99042d49b2f67",
+   "texto": "{\"bucket\":\">=3.5<5.0\",\"temas\":[{\"tema\":\"fotografia e edição marcantes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews positivas elogiam a fotografia e a montagem como pontos altos, descrevendo um trabalho de câmera ágil, imersivo e visualmente impressionante que dá energia ao filme.\"},{\"tema\":\"ritmo acelerado e narrativa ágil\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca o ritmo veloz e a forma como a história flui sem desacelerar, com uma narrativa dinâmica que prende a atenção do começo ao fim.\"},{\"tema\":\"retrato cru da violência e da favela\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas enfatizam o retrato brutal e realista da vida nas favelas, da violência e da desigualdade, descrevendo uma experiência intensa e por vezes difícil de assistir.\"},{\"tema\":\"múltiplas tramas e personagens bem entrelaçados\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews elogiam a habilidade de entrelaçar muitas histórias e personagens em uma trama coesa, sem desperdício de cenas.\"},{\"tema\":\"atuações de não-atores e autenticidade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco majoritariamente formado por moradores locais e não profissionais é apontado como fator que confere autenticidade e força às atuações.\"},{\"tema\":\"comparação com o gênero de máfia e tom shakespeariano\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews aproximam o filme de clássicos de crime organizado e destacam sua dimensão trágica e atemporal, com ganância, poder e violência em ciclo.\"}],\"observacao_geral\":\"As reviews positivas deste recorte destacam sobretudo a força visual, o ritmo e a autenticidade do retrato da favela, tratando o filme como uma obra intensa e marcante. Este grupo reforça o impacto emocional e a qualidade técnica, sem que isso represente a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5551,
+    "completion_tokens": 620
+   },
+   "ts": "2027-01-01T09:28:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

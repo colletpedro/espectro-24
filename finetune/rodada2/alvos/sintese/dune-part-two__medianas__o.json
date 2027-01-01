@@ -1,0 +1,131 @@
+{
+ "id": "dune-part-two__medianas__o",
+ "slug": "dune-part-two",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "43de9432d999e2f8e0cb1bc8e80d69658b9eef8e3ef52505379a4a5e052a106a",
+ "entrada_sha256": "9fc5b82989de91b22fdf6cbf2e0e6ffb8c8059fc881da7a1af48867b9aaab5c5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo demais, com trechos que poderiam ser encurtados e momentos em que a atenção se perde.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme longo demais, com trechos que poderiam ser encurtados e momentos em que a atenção se perde.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e adaptação sobrecarregada",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a trama é difícil de acompanhar e que elementos do livro foram comprimidos, deixando a narrativa confusa ou corrida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo aponta que a trama é difícil de acompanhar e que muitos elementos do livro foram comprimidos, deixando a narrativa confusa ou corrida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e fotografia elogiados",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem a beleza das imagens, o capricho da direção visual e o impacto estético das cenas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional e envolvimento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o filme é frio, não desperta envolvimento e que a experiência não prende apesar do espetáculo visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem que o filme é frio, não desperta envolvimento e que a experiência não prende apesar do espetáculo visual.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e química do elenco",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo divide opiniões sobre o elenco, elogiando certos nomes mas criticando a falta de química entre os protagonistas e atuações pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo divide opiniões sobre o elenco, elogiando alguns nomes mas criticando a falta de química entre os protagonistas e atuações pouco convincentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de obra superestimada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas não entendem o entusiasmo em torno do filme e acham que ele não corresponde à reputação que construiu.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas não entendem o entusiasmo em torno do filme e acham que ele não corresponde à reputação que construiu.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre admiração pelo espetáculo visual e frustração com ritmo, roteiro e envolvimento emocional. Este grupo destaca que o filme é bonito de se ver, mas não sustenta o interesse ao longo de toda a projeção.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "43de9432d999e2f8e0cb1bc8e80d69658b9eef8e3ef52505379a4a5e052a106a",
+   "texto": "{\"bucket\":\"\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6693,
+    "completion_tokens": 6
+   },
+   "ts": "2027-01-01T09:19:16+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "43de9432d999e2f8e0cb1bc8e80d69658b9eef8e3ef52505379a4a5e052a106a",
+   "texto": "{\"bucket\":\":\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais, com trechos que poderiam ser encurtados e momentos em que a atenção se perde.\"},{\"tema\":\"Roteiro confuso e adaptação sobrecarregada\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a trama é difícil de acompanhar e que muitos elementos do livro foram comprimidos, deixando a narrativa confusa ou corrida.\"},{\"tema\":\"Visual e fotografia elogiados\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a beleza das imagens, o capricho da direção visual e o impacto estético das cenas.\"},{\"tema\":\"Falta de conexão emocional e envolvimento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que o filme é frio, não desperta envolvimento e que a experiência não prende apesar do espetáculo visual.\"},{\"tema\":\"Atuações e química do elenco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo divide opiniões sobre o elenco, elogiando alguns nomes mas criticando a falta de química entre os protagonistas e atuações pouco convincentes.\"},{\"tema\":\"Sensação de obra superestimada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas não entendem o entusiasmo em torno do filme e acham que ele não corresponde à reputação que construiu.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre admiração pelo espetáculo visual e frustração com ritmo, roteiro e envolvimento emocional. Este grupo destaca que o filme é bonito de se ver, mas não sustenta o interesse ao longo de toda a projeção.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6693,
+    "completion_tokens": 550
+   },
+   "ts": "2027-01-01T09:19:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

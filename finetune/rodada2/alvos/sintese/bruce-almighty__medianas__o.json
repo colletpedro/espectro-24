@@ -1,0 +1,116 @@
+{
+ "id": "bruce-almighty__medianas__o",
+ "slug": "bruce-almighty",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "090bdf98bd638822faf89ce901ae361d7c8216a8bccde723ac3ef80087a12ec8",
+ "entrada_sha256": "11c7bf8f85b4ccf8fa57d0bdb958d562f005f6b95fdc017927cb9dd0d305e07d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:36+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuação de Jim Carrey",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews medianas elogiam a energia e o talento cômico do protagonista, mas consideram que ele está exageradamente frenético e caricato, com caretas e piadas que às vezes cansam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a energia e o talento cômico do protagonista, mas consideram que ele está exageradamente frenético e caricato, com caretas e piadas que às vezes cansam.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro e desenvolvimento da premissa",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews apontam que a ideia central é criativa, mas que o roteiro não a explora bem, com uma trama frouxa e uma mensagem pouco desenvolvida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a ideia central é criativa, mas que o roteiro não a explora bem, com uma trama frouxa e uma mensagem pouco desenvolvida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Terceiro ato e desfecho",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Este grupo critica a virada do filme na parte final, considerando que o tom fica excessivamente piegas e pregador, fazendo a história perder força.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom religioso e tom moralista",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews medianas acham o filme sermão demais, com mensagens religiosas forçadas que soam como propaganda ou moralismo barato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas acham o filme sermão demais, com mensagens religiosas forçadas que soam como propaganda ou moralismo barato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem principal antipático",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "Reviews consideram o protagonista desagradável e egoísta, o que dificulta torcer por ele, mesmo com o arco de redenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews consideram o protagonista desagradável e egoísta, o que dificulta torcer por ele, mesmo com o arco de redenção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Morgan Freeman como Deus",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 39,
+    "exemplo_parafraseado": "A escalação de Morgan Freeman para o papel de Deus é bastante elogiada, sendo vista como acertada e carismática, às vezes ofuscando o protagonista.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas veem o filme como uma comédia nostálgica e divertida em alguns momentos, mas criticam o roteiro previsível, o excesso de caretice do protagonista e o tom religioso e moralista do desfecho. Este grupo destaca a atuação de Jim Carrey e a presença de Morgan Freeman como pontos altos, embora considere o conjunto apenas mediano.",
+  "n_validas": 39,
+  "n_analisadas": 39,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "090bdf98bd638822faf89ce901ae361d7c8216a8bccde723ac3ef80087a12ec8",
+   "texto": "{\"bucket\":[\"medianas\"],\"temas\":[{\"tema\":\"Atuação de Jim Carrey\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Muitas reviews medianas elogiam a energia e o talento cômico do protagonista, mas consideram que ele está exageradamente frenético e caricato, com caretas e piadas que às vezes cansam.\"},{\"tema\":\"Roteiro e desenvolvimento da premissa\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Várias reviews apontam que a ideia central é criativa, mas que o roteiro não a explora bem, com uma trama frouxa e uma mensagem pouco desenvolvida.\"},{\"tema\":\"Terceiro ato e desfecho\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Este grupo critica a virada do filme na parte final, considerando que o tom fica excessivamente piegas e pregador, fazendo a história perder força.\"},{\"tema\":\"Tom religioso e tom moralista\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Algumas reviews medianas acham o filme sermão demais, com mensagens religiosas forçadas que soam como propaganda ou moralismo barato.\"},{\"tema\":\"Personagem principal antipático\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"Muitas reviews consideram o protagonista desagradável e egoísta, o que dificulta torcer por ele, mesmo com o arco de redenção.\"},{\"tema\":\"Morgan Freeman como Deus\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":39,\"exemplo_parafraseado\":\"A escalação de Morgan Freeman para o papel de Deus é bastante elogiada, sendo vista como acertada e carismática, às vezes ofuscando o protagonista.\"}],\"observacao_geral\":\"As reviews medianas veem o filme como uma comédia nostálgica e divertida em alguns momentos, mas criticam o roteiro previsível, o excesso de caretice do protagonista e o tom religioso e moralista do desfecho. Este grupo destaca a atuação de Jim Carrey e a presença de Morgan Freeman como pontos altos, embora considere o conjunto apenas mediano.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5396,
+    "completion_tokens": 586
+   },
+   "ts": "2027-01-01T09:17:41+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

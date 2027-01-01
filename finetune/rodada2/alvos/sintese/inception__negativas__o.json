@@ -1,0 +1,116 @@
+{
+ "id": "inception__negativas__o",
+ "slug": "inception",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "15ab28ba3878f077ae6278a4cd40649c963452b2722a44c72d7c7cae986d277e",
+ "entrada_sha256": "544bb684388bb8edc4ed5e6b29adbf96e807bf5b9ac1ae420d16231b78f8119d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:36+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem a experiência como arrastada e enfadonha, com duração excessiva e trechos que poderiam ser bem mais enxutos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews descrevem a experiência como arrastada e enfadonha, com duração excessiva e trechos que poderiam ser bem mais enxutos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e regras sobrecarregadas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas reclamam que o emaranhado de camadas e normas é difícil de acompanhar e que o filme explica demais sem esclarecer de fato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas reclamam que o emaranhado de camadas e normas é difícil de acompanhar e que o filme explica demais sem esclarecer de fato.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Exposição excessiva de diálogos",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é apontado como repleto de falas expositivas e artificiais, que reiteram a lógica interna em vez de construir a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens sem profundidade",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews afirmam que os personagens soam vazios e sem motivações claras, funcionando apenas como peças do enredo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Semelhança com Paprika e falta de crédito",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas acusam o filme de se apropriar de ideias e cenas de uma obra animada anterior sem reconhecer a fonte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas acusam o filme de se apropriar de ideias e cenas de uma obra animada anterior sem reconhecer a fonte.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Efeitos visuais impressionantes mas frios",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O visual é reconhecido como tecnicamente competente, porém visto como espetáculo vazio que não gera envolvimento emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas destaca sobretudo o tédio, a confusão do roteiro e a frieza dos personagens como principais problemas, além de acusações de semelhança não creditada com outra obra. As críticas reconhecem mérito técnico nos efeitos, mas consideram que ele não sustenta uma experiência envolvente.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "15ab28ba3878f077ae6278a4cd40649c963452b2722a44c72d7c7cae986d277e",
+   "texto": "{\"bucket\":\":','negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews descrevem a experiência como arrastada e enfadonha, com duração excessiva e trechos que poderiam ser bem mais enxutos.\"},{\"tema\":\"Roteiro confuso e regras sobrecarregadas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas reclamam que o emaranhado de camadas e normas é difícil de acompanhar e que o filme explica demais sem esclarecer de fato.\"},{\"tema\":\"Exposição excessiva de diálogos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é apontado como repleto de falas expositivas e artificiais, que reiteram a lógica interna em vez de construir a história.\"},{\"tema\":\"Personagens sem profundidade\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews afirmam que os personagens soam vazios e sem motivações claras, funcionando apenas como peças do enredo.\"},{\"tema\":\"Semelhança com Paprika e falta de crédito\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas acusam o filme de se apropriar de ideias e cenas de uma obra animada anterior sem reconhecer a fonte.\"},{\"tema\":\"Efeitos visuais impressionantes mas frios\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual é reconhecido como tecnicamente competente, porém visto como espetáculo vazio que não gera envolvimento emocional.\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo o tédio, a confusão do roteiro e a frieza dos personagens como principais problemas, além de acusações de semelhança não creditada com outra obra. As críticas reconhecem mérito técnico nos efeitos, mas consideram que ele não sustenta uma experiência envolvente.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6657,
+    "completion_tokens": 565
+   },
+   "ts": "2027-01-01T09:20:40+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

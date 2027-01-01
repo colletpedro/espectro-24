@@ -1,0 +1,116 @@
+{
+ "id": "happy-hour-2015-1__negativas__o",
+ "slug": "happy-hour-2015-1",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9ec71aabcfb6db565e500a36c7c54b01b8ab2968e24dd33c1f2237515f62646f",
+ "entrada_sha256": "96e4a6c40d39f6dd7a9e715bcf616835df174b71606a72f6529f7b6d3c86de57",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:11+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 35,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam as mais de cinco horas de projeção como um fardo arrastado, com passagens que poderiam ser encurtadas drasticamente sem perda para a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews criticam as mais de cinco horas de projeção como um fardo arrastado, com passagens que poderiam ser encurtadas drasticamente sem perda para a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro sem rumo e falta de substância",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O texto é descrito como sem direção narrativa, recheado de cenas longas e vazias que não levam a lugar algum e não justificam o tempo investido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens apáticas e difíceis de se importar",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As protagonistas são vistas como frias, pouco expressivas e pouco cativantes, o que impede qualquer vínculo emocional do espectador com suas trajetórias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas ou inexpressivas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram a interpretação apática ou amadora, com diálogos monótonos e uma sensação de desinteresse por parte do próprio elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera a interpretação apática ou amadora, com diálogos monótonos e uma sensação de desinteresse por parte do próprio elenco.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e direção sem inspiração",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A imagem é descrita como simples e sem tratamento visual, e a direção é acusada de não fazer escolhas de edição que dessem forma ao material.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato das relações e da comunicação mal desenvolvido",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam que o filme se propõe a discutir comunicação e vínculos, mas os conflitos soam repetitivos e artificiais, sem profundidade real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo convergem na percepção de um filme excessivamente longo e arrastado, cujas cenas e diálogos não sustentam a duração. Este grupo também destaca personagens pouco envolventes e uma abordagem que soa artificial ou sem propósito.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "9ec71aabcfb6db565e500a36c7c54b01b8ab2968e24dd33c1f2237515f62646f",
+   "texto": "{\"bucket\":101,\"temas\":[{\"tema\":\"Duração excessiva e ritmo lento\",\"mencoes_aproximadas\":35,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews criticam as mais de cinco horas de projeção como um fardo arrastado, com passagens que poderiam ser encurtadas drasticamente sem perda para a história.\"},{\"tema\":\"Roteiro sem rumo e falta de substância\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O texto é descrito como sem direção narrativa, recheado de cenas longas e vazias que não levam a lugar algum e não justificam o tempo investido.\"},{\"tema\":\"Personagens apáticas e difíceis de se importar\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As protagonistas são vistas como frias, pouco expressivas e pouco cativantes, o que impede qualquer vínculo emocional do espectador com suas trajetórias.\"},{\"tema\":\"Atuações fracas ou inexpressivas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a interpretação apática ou amadora, com diálogos monótonos e uma sensação de desinteresse por parte do próprio elenco.\"},{\"tema\":\"Fotografia e direção sem inspiração\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A imagem é descrita como simples e sem tratamento visual, e a direção é acusada de não fazer escolhas de edição que dessem forma ao material.\"},{\"tema\":\"Retrato das relações e da comunicação mal desenvolvido\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam que o filme se propõe a discutir comunicação e vínculos, mas os conflitos soam repetitivos e artificiais, sem profundidade real.\"}],\"observacao_geral\":\"As reviews negativas deste grupo convergem na percepção de um filme excessivamente longo e arrastado, cujas cenas e diálogos não sustentam a duração. Este grupo também destaca personagens pouco envolventes e uma abordagem que soa artificial ou sem propósito.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6426,
+    "completion_tokens": 572
+   },
+   "ts": "2027-01-01T09:20:15+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

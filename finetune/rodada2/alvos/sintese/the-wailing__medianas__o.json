@@ -1,0 +1,131 @@
+{
+ "id": "the-wailing__medianas__o",
+ "slug": "the-wailing",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "f28e41cb27636fb19d0d7c4f58a4d3de119ed3f5028872322b901813835a756f",
+ "entrada_sha256": "c18a6cf67188695577b0aa7f72ac467d30d4ecfdf85a75a4084b1dda26746dfe",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:28+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é considerado longo demais para a ideia que sustenta, com trechos que se estendem além do necessário e deixam a sensação de que a narrativa poderia ser mais enxuta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de explicação",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam dificuldade em acompanhar a história, com informações que não são bem explicadas e escolhas de roteiro que dão margem a múltiplas interpretações sem uma resolução clara.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de tons e gêneros",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca que o filme tenta abraçar humor, drama, terror e outros elementos ao mesmo tempo, soando desequilibrado e sem uma direção definida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação do elenco, com destaque para a intérprete infantil",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews elogiam o trabalho do elenco, sobretudo a atuação da menina, vista como o ponto mais forte e consistente do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho ambíguo e reviravoltas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desfecho divide as opiniões do grupo: há quem o considere surpreendente e eficaz, enquanto outros o acham confuso e cheio de perguntas sem resposta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Clima de suspense e atmosfera",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reconhece uma atmosfera tensa e envolvente, com boa fotografia e cenas perturbadoras, mesmo quando o conjunto não funciona para o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme ambicioso, com atuações elogiadas e boa atmosfera, mas que sofre com a duração excessiva, a confusão do roteiro e a mistura desequilibrada de tons. Este grupo descreve uma experiência dividida entre momentos eficazes e uma sensação de desordem narrativa.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "f28e41cb27636fb19d0d7c4f58a4d3de119ed3f5028872322b901813835a756f",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews deste grupo consideram o filme longo demais para a ideia que sustenta, com trechos que se estendem além do necessário e deixam a sensação de que a narrativa demora a avançar.\"},{\"tema\":\"Roteiro confuso e perguntas sem resposta\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas relatam dificuldade em acompanhar a história, apontando ambiguidade excessiva, lacunas na explicação e uma sensação de que o filme levanta mais dúvidas do que esclarece.\"},{\"tema\":\"Mistura de tons e gêneros mal resolvida\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como um amálgama de comédia, drama, terror e investigação que não encontra equilíbrio, alternando registros de forma que soa desorganizada.\"},{\"tema\":\"Atuação da garota como destaque\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam de forma recorrente a performance da atriz mirim, tratada como o ponto mais forte e consistente do elenco.\"},{\"tema\":\"Protagonista impulsivo e irritante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte do grupo critica o personagem principal por agir de maneira infantil e impulsiva, o que compromete o envolvimento com a trama e gera frustração.\"},{\"tema\":\"Fotografia e atmosfera elogiadas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar das ressalvas, várias reviews destacam a beleza das imagens, o clima de tensão e o trabalho visual como qualidades que seguram o interesse.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme ambicioso e visualmente forte, mas frequentemente prejudicado pela duração estendida, pela confusão narrativa e por escolhas de tom que soam desequilibradas. Este grupo tende a reconhecer bons momentos e atuações, sobretudo da atriz mirim, sem que isso baste para uma experiência plenamente satisfatória.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6935,
+    "completion_tokens": 620
+   },
+   "ts": "2027-01-01T09:26:33+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "f28e41cb27636fb19d0d7c4f58a4d3de119ed3f5028872322b901813835a756f",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é considerado longo demais para a ideia que sustenta, com trechos que se estendem além do necessário e deixam a sensação de que a narrativa poderia ser mais enxuta.\"},{\"tema\":\"Roteiro confuso e falta de explicação\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam dificuldade em acompanhar a história, com informações que não são bem explicadas e escolhas de roteiro que dão margem a múltiplas interpretações sem uma resolução clara.\"},{\"tema\":\"Mistura de tons e gêneros\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que o filme tenta abraçar humor, drama, terror e outros elementos ao mesmo tempo, soando desequilibrado e sem uma direção definida.\"},{\"tema\":\"Atuação do elenco, com destaque para a intérprete infantil\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam o trabalho do elenco, sobretudo a atuação da menina, vista como o ponto mais forte e consistente do filme.\"},{\"tema\":\"Desfecho ambíguo e reviravoltas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide as opiniões do grupo: há quem o considere surpreendente e eficaz, enquanto outros o acham confuso e cheio de perguntas sem resposta.\"},{\"tema\":\"Clima de suspense e atmosfera\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reconhece uma atmosfera tensa e envolvente, com boa fotografia e cenas perturbadoras, mesmo quando o conjunto não funciona para o espectador.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme ambicioso, com atuações elogiadas e boa atmosfera, mas que sofre com a duração excessiva, a confusão do roteiro e a mistura desequilibrada de tons. Este grupo descreve uma experiência dividida entre momentos eficazes e uma sensação de desordem narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7062,
+    "completion_tokens": 609
+   },
+   "ts": "2027-01-01T09:26:38+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

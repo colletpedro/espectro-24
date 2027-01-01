@@ -1,0 +1,116 @@
+{
+ "id": "princess-mononoke__medianas__o",
+ "slug": "princess-mononoke",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "dc80998f81c72d8971a718e9d0fcfa93ab5549eeb879a5520638ce30a759bbbd",
+ "entrada_sha256": "948a1c44d6358c249981054e75605f2357d2d508799cb5183e9228a89df4ca30",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que o filme demora a engatar, com trechos que se estendem demais e uma sensação de que a história poderia ser mais enxuta.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam que o filme demora a engatar, com trechos que se estendem demais e uma sensação de que a história poderia ser mais enxuta.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e visual elogiados",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem não se conectou, a beleza da animação, dos cenários e do design dos personagens é reconhecida como um ponto forte do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de conexão emocional com personagens",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona dificuldade em se importar com os personagens e seus arcos, sentindo certo distanciamento afetivo ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Exposição excessiva e roteiro confuso",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews apontam diálogos que explicam demais em vez de mostrar, além de uma trama que parece desconexa em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews apontam diálogos que explicam demais em vez de mostrar, além de uma trama que parece desconexa em alguns momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela alta reputação",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem ter criado expectativas altas por causa da fama do filme e se sentiram um pouco decepcionadas ao assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas pessoas dizem ter criado expectativas altas por causa da fama do filme e se sentiram um pouco decepcionadas ao assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora marcante",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é citada como um dos pontos que se destacam, com menções elogiosas à qualidade das composições.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento claro da qualidade técnica e visual do filme, mas destacam um ritmo lento e uma conexão emocional limitada com os personagens. Este grupo sugere que a obra não correspondeu totalmente à expectativa elevada, ainda que vários elementos formais sejam elogiados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "dc80998f81c72d8971a718e9d0fcfa93ab5549eeb879a5520638ce30a759bbbd",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam que o filme demora a engatar, com trechos que se estendem demais e uma sensação de que a história poderia ser mais enxuta.\"},{\"tema\":\"Animação e visual elogiados\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem não se conectou, a beleza da animação, dos cenários e do design dos personagens é reconhecida como um ponto forte do filme.\"},{\"tema\":\"Falta de conexão emocional com personagens\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo menciona dificuldade em se importar com os personagens e seus arcos, sentindo certo distanciamento afetivo ao longo da projeção.\"},{\"tema\":\"Exposição excessiva e roteiro confuso\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews apontam diálogos que explicam demais em vez de mostrar, além de uma trama que parece desconexa em alguns momentos.\"},{\"tema\":\"Expectativa frustrada pela alta reputação\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas pessoas dizem ter criado expectativas altas por causa da fama do filme e se sentiram um pouco decepcionadas ao assistir.\"},{\"tema\":\"Trilha sonora marcante\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é citada como um dos pontos que se destacam, com menções elogiosas à qualidade das composições.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento claro da qualidade técnica e visual do filme, mas destacam um ritmo lento e uma conexão emocional limitada com os personagens. Este grupo sugere que a obra não correspondeu totalmente à expectativa elevada, ainda que vários elementos formais sejam elogiados.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6123,
+    "completion_tokens": 547
+   },
+   "ts": "2027-01-01T09:23:31+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

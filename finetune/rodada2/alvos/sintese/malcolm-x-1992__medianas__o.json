@@ -1,0 +1,131 @@
+{
+ "id": "malcolm-x-1992__medianas__o",
+ "slug": "malcolm-x-1992",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2546b268cc9c12f34003cf45498f90c5643629218bc3fb63473f77855e12ff36",
+ "entrada_sha256": "73a5ee21e2df2169011b057970143b66dd30c9ae0b39cdf1ecf709e7fb5e0cfd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:59+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo lento",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e demora a engatar, com trechos arrastados que tornam a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo demais e demora a engatar, com trechos arrastados que tornam a experiência cansativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação de Denzel Washington",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo elogia bastante o desempenho do protagonista, considerado o grande sustentáculo do filme mesmo quando outras escolhas não funcionam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "retrato simplificado da vida e das ideias de Malcolm X",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas sentem que a abordagem deixa de lado aspectos importantes da trajetória e do pensamento do biografado, resultando em uma visão parcial.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas sentem que a abordagem deixa de lado aspectos importantes da trajetória e do pensamento do biografado, resultando em uma visão parcial.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "tratamento da religião e da Nação do Islã",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há incômodo com a forma como a religiosidade e a organização são apresentadas, vista por parte do grupo como simplista ou problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "direção e estilo de Spike Lee",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A realização de Spike Lee divide opiniões: espectadores apreciam o estilo visual marcante, outros apontam edição irregular e escolhas de direção questionáveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A realização de Spike Lee divide opiniões: alguns apreciam o estilo visual marcante, outros apontam edição irregular e escolhas de direção questionáveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estrutura convencional de cinebiografia",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o filme preso a fórmulas típicas do gênero, com pouco aprofundamento e momentos que soam genéricos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o filme preso a fórmulas típicas do gênero, com pouco aprofundamento e momentos que soam genéricos.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a atuação do protagonista e alguns momentos visuais, mas apontam de forma recorrente a duração excessiva, o ritmo lento e a abordagem simplificada da trajetória e das ideias do biografado. Este grupo específico vê o filme como competente em ofício, porém pouco envolvente e preso a convenções do gênero.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2546b268cc9c12f34003cf45498f90c5643629218bc3fb63473f77855e12ff36",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"duração excessiva e ritmo lento\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas reclamam que o filme é longo demais e demora a engatar, com trechos arrastados que tornam a experiência cansativa.\"},{\"tema\":\"atuação de Denzel Washington\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia bastante o desempenho do protagonista, considerado o grande sustentáculo do filme mesmo quando outras escolhas não funcionam.\"},{\"tema\":\"retrato simplificado da vida e das ideias de Malcolm X\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas sentem que a abordagem deixa de lado aspectos importantes da trajetória e do pensamento do biografado, resultando em uma visão parcial.\"},{\"tema\":\"tratamento da religião e da Nação do Islã\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há incômodo com a forma como a religiosidade e a organização são apresentadas, vista por parte do grupo como simplista ou problemática.\"},{\"tema\":\"direção e estilo de Spike Lee\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A realização de Spike Lee divide opiniões: alguns apreciam o estilo visual marcante, outros apontam edição irregular e escolhas de direção questionáveis.\"},{\"tema\":\"estrutura convencional de cinebiografia\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o filme preso a fórmulas típicas do gênero, com pouco aprofundamento e momentos que soam genéricos.\"}],\"observacao_geral\":\"As reviews medianas destacam a atuação do protagonista e alguns momentos visuais, mas apontam de forma recorrente a duração excessiva, o ritmo lento e a abordagem simplificada da trajetória e das ideias do biografado. Este grupo específico vê o filme como competente em ofício, porém pouco envolvente e preso a convenções do gênero.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7394,
+    "completion_tokens": 580
+   },
+   "ts": "2027-01-01T09:22:04+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "2546b268cc9c12f34003cf45498f90c5643629218bc3fb63473f77855e12ff36",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensão do filme é sentida como um peso, com trechos que se estendem sem necessidade e uma primeira hora que custa a engrenar, tornando a experiência cansativa apesar dos bons momentos.\"},{\"tema\":\"Atuação de Denzel Washington\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance do protagonista é vista como o grande sustentáculo da obra, com discursos marcantes e uma presença que segura o filme mesmo nos trechos mais lentos.\"},{\"tema\":\"Retrato simplificado ou distorcido da figura histórica\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera que a abordagem deixa de fora dimensões importantes do pensamento do biografado e apresenta uma versão reduzida de suas ideias e de seu contexto.\"},{\"tema\":\"Foco excessivo na religiosidade e na Nação do Islã\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A centralidade dada à questão religiosa ao longo da obra incomoda parte dos espectadores, que sentem que o tema domina boa parte da narrativa.\"},{\"tema\":\"Direção e estilo visual de Spike Lee\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A assinatura visual do diretor é elogiada por sua força e estilo, embora certas escolhas de montagem e trilha sejam apontadas como irregulares.\"},{\"tema\":\"Estrutura convencional de cinebiografia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem sinta que o filme segue a fórmula tradicional do gênero, acumulando etapas previsíveis e deixando de explorar melhor o potencial da história.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma obra tecnicamente sólida e ancorada na atuação do protagonista, mas que sofre com a extensão e o ritmo. Este grupo destaca também reservas quanto à profundidade do retrato histórico e ao peso dado ao tema religioso.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7521,
+    "completion_tokens": 579
+   },
+   "ts": "2027-01-01T09:22:08+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

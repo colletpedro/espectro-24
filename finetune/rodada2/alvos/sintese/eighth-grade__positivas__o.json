@@ -1,0 +1,116 @@
+{
+ "id": "eighth-grade__positivas__o",
+ "slug": "eighth-grade",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "45ba774c718311ab60409009a58e8d21453e414e10644cf35d45d3e35aaba530",
+ "entrada_sha256": "19c3ae834e81663dd7fd54bb59336b0d67c1fc150db7d8ed593b4b7b6677acd8",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:19:25+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Retrato realista e doloroso da adolescência",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam como o filme captura com precisão o desconforto, a vergonha alheia e a confusão de ser adolescente, descrevendo a experiência como dolorosamente verdadeira.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam como o filme captura com precisão o desconforto, a vergonha alheia e a confusão de ser adolescente, descrevendo a experiência como dolorosamente verdadeira.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Identificação pessoal com a protagonista",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam ter se reconhecido na personagem, lembrando da própria fase escolar, da timidez e da sensação de não pertencer ao grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas pessoas relatam ter se reconhecido na personagem, lembrando da própria fase escolar, da timidez e da sensação de não pertencer ao grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Elsie Fisher",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A performance da atriz principal é elogiada por sua autenticidade e sensibilidade, transmitindo com naturalidade as emoções da personagem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação entre pai e filha",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O vínculo afetuoso e às vezes tenso com o pai é apontado como um dos pontos mais tocantes, com pessoas dizendo que a figura paterna despertou emoção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O vínculo afetuoso e às vezes tenso com o pai é apontado como um dos pontos mais tocantes, com algumas pessoas dizendo que a figura paterna despertou emoção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ansiedade e vergonha alheia",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews mencionam o desconforto intenso provocado por certas cenas, descrevendo a experiência como difícil de assistir por causa da tensão social retratada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso de redes sociais na adolescência",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por abordar a pressão das redes sociais e a comparação constante com os outros, algo que ressoa com a experiência contemporânea.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews positivas destaca sobretudo o realismo incômodo do retrato da adolescência e a forte identificação pessoal com a protagonista, além de elogiar a atuação principal e a relação familiar. As menções ao desconforto e à vergonha alheia aparecem como elogio, associadas à autenticidade da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "45ba774c718311ab60409009a58e8d21453e414e10644cf35d45d3e35aaba530",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Retrato realista e doloroso da adolescência\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews destacam como o filme captura com precisão o desconforto, a vergonha alheia e a confusão de ser adolescente, descrevendo a experiência como dolorosamente verdadeira.\"},{\"tema\":\"Identificação pessoal com a protagonista\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas pessoas relatam ter se reconhecido na personagem, lembrando da própria fase escolar, da timidez e da sensação de não pertencer ao grupo.\"},{\"tema\":\"Atuação de Elsie Fisher\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A performance da atriz principal é elogiada por sua autenticidade e sensibilidade, transmitindo com naturalidade as emoções da personagem.\"},{\"tema\":\"Relação entre pai e filha\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O vínculo afetuoso e às vezes tenso com o pai é apontado como um dos pontos mais tocantes, com algumas pessoas dizendo que a figura paterna despertou emoção.\"},{\"tema\":\"Ansiedade e vergonha alheia\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews mencionam o desconforto intenso provocado por certas cenas, descrevendo a experiência como difícil de assistir por causa da tensão social retratada.\"},{\"tema\":\"Uso de redes sociais na adolescência\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é elogiado por abordar a pressão das redes sociais e a comparação constante com os outros, algo que ressoa com a experiência contemporânea.\"}],\"observacao_geral\":\"Este grupo de reviews positivas destaca sobretudo o realismo incômodo do retrato da adolescência e a forte identificação pessoal com a protagonista, além de elogiar a atuação principal e a relação familiar. As menções ao desconforto e à vergonha alheia aparecem como elogio, associadas à autenticidade da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5367,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:19:30+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "arrival-2016__positivas__s",
+ "slug": "arrival-2016",
+ "bucket": "positivas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "f709ab8332d5394de9b73d0b8215f78e268ab14b52b753131e70036c5dd02186",
+ "entrada_sha256": "4f66be2c0b91b2ab31e2eaf1783046fa8fc2c1bd9564938f8ddbbd02aa7586e7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:29+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Conceito e roteiro originais",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a premissa incomum, que foge do padrão de invasão alienígena e propõe uma ficção científica cerebral centrada em linguagem e tempo, com uma reviravolta bem construída.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a premissa incomum, que foge do padrão de invasão alienígena e propõe uma ficção científica cerebral centrada em linguagem e tempo, com uma reviravolta bem construída.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Emoção e reflexão sobre tempo e escolhas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo destaca o impacto emocional do filme ao propor uma reflexão sobre aceitar a vida inteira, com suas perdas, em vez de julgá-la apenas pelo seu desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Amy Adams",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews positivas elogiam a performance da protagonista, considerada nuances e digna de prêmios por sustentar o peso dramático da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia, som e trilha sonora",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Comentários exaltam a fotografia, o design de som e a trilha, com destaque para a música que acompanha os momentos de maior carga emocional.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Comentários recorrentes exaltam a fotografia, o design de som e a trilha, com destaque para a música que acompanha os momentos de maior carga emocional.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e atmosfera de Villeneuve",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A condução sóbria e elegante do diretor é celebrada, criando uma atmosfera densa e envolvente mesmo em uma narrativa de ritmo lento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Design dos alienígenas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A aparência dos seres extraterrestres e a concepção da linguagem visual deles são apontadas como originais e bem executadas, fugindo dos clichês do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a originalidade da premissa, a carga emocional e a reflexão sobre tempo e escolhas, além da atuação de Amy Adams e do cuidado técnico e atmosférico da direção. Este grupo também sinaliza críticas pontuais ao ritmo lento e a escolhas narrativas, mas de modo geral valoriza a ambição intelectual e o impacto afetivo do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "f709ab8332d5394de9b73d0b8215f78e268ab14b52b753131e70036c5dd02186",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Conceito e roteiro originais\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a premissa incomum, que foge do padrão de invasão alienígena e propõe uma ficção científica cerebral centrada em linguagem e tempo, com uma reviravolta bem construída.\"},{\"tema\":\"Emoção e reflexão sobre tempo e escolhas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca o impacto emocional do filme ao propor uma reflexão sobre aceitar a vida inteira, com suas perdas, em vez de julgá-la apenas pelo seu desfecho.\"},{\"tema\":\"Atuação de Amy Adams\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews positivas elogiam a performance da protagonista, considerada nuances e digna de prêmios por sustentar o peso dramático da história.\"},{\"tema\":\"Fotografia, som e trilha sonora\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários recorrentes exaltam a fotografia, o design de som e a trilha, com destaque para a música que acompanha os momentos de maior carga emocional.\"},{\"tema\":\"Direção e atmosfera de Villeneuve\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A condução sóbria e elegante do diretor é celebrada, criando uma atmosfera densa e envolvente mesmo em uma narrativa de ritmo lento.\"},{\"tema\":\"Design dos alienígenas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A aparência dos seres extraterrestres e a concepção da linguagem visual deles são apontadas como originais e bem executadas, fugindo dos clichês do gênero.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a originalidade da premissa, a carga emocional e a reflexão sobre tempo e escolhas, além da atuação de Amy Adams e do cuidado técnico e atmosférico da direção. Este grupo também sinaliza críticas pontuais ao ritmo lento e a escolhas narrativas, mas de modo geral valoriza a ambição intelectual e o impacto afetivo do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5663,
+    "completion_tokens": 608
+   },
+   "ts": "2027-01-01T09:27:34+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

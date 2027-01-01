@@ -1,0 +1,131 @@
+{
+ "id": "ratatouille__medianas__o",
+ "slug": "ratatouille",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c76bdd80dde6ccdd7a14dc6ab497f0f0462bccad752d9fb477081eb6210bebcd",
+ "entrada_sha256": "9a9fe449904ddf74d0ad2994fa1aea52275736261941319009dd349d2f418fd5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Premissa absurda dos ratos na cozinha",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Este grupo estranha a ideia de ratos circulando e manipulando comida em uma cozinha, e espectadores relatam incômodo ou nojo com a premissa, mesmo quando reconhecem o charme da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo morno e falta de envolvimento",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "As reviews medianas descrevem o filme como arrastado ou entediante em trechos, com espectadores admitindo que se distraíram ou que a história não os prendeu, apesar de momentos finais mais animados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relações e personagens pouco desenvolvidos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Este grupo aponta que o vínculo central entre os protagonistas soa raso e que certos personagens parecem agir de forma conveniente para a trama avançar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de superestimado",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews medianas comentam não entender o entusiasmo em torno do filme ou achar a nota alta demais, tratando-o como diversão infantil sem grande destaque.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Animação e técnica elogiadas",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Espectadores deste grupo reconhecem a qualidade visual e o marco técnico da animação 3D, com espectadores citando os créditos finais como a parte mais interessante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Espectadores deste grupo reconhecem a qualidade visual e o marco técnico da animação 3D, com alguns citando os créditos finais como a parte mais interessante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nostalgia e memes",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 26,
+    "exemplo_parafraseado": "Reviews medianas mencionam o apego de infância, as piadas e memes gerados pelo filme, e reassistir por afeto sem que isso eleve a nota.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como simpático e tecnicamente competente, mas apontam incômodo com a premissa dos ratos na cozinha, ritmo irregular e vínculos pouco desenvolvidos. Este grupo o considera divertido sem ser marcante, com nostalgia e memes pesando mais que a narrativa.",
+  "n_validas": 26,
+  "n_analisadas": 26,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "c76bdd80dde6ccdd7a14dc6ab497f0f0462bccad752d9fb477081eb6210bebcd",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Relação com ratos/repulsa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que não conseguem embarcar na premissa porque a ideia de um rato perto de comida ou circulando pela cozinha gera desconforto e repulsa, o que pesa na avaliação.\"},{\"tema\":\"Ritmo e interesse\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Este grupo relata tédio em boa parte da projeção, com alguns achando o filme arrastado e desconectando-se da história antes de se envolver.\"},{\"tema\":\"Personagens e desenvolvimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"As reviews medianas apontam personagens pouco cativantes ou mal desenvolvidos, com motivações que não convencem e comportamentos que soam forçados.\"},{\"tema\":\"Aspectos técnicos e visuais\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"O grupo elogia a animação como um marco da época e destaca momentos visuais criativos, embora considere o conjunto irregular.\"},{\"tema\":\"Percepção de superestimado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Parte das reviews medianas afirma não entender o prestígio e a nota alta do filme, considerando-o aceitável mas supervalorizado.\"},{\"tema\":\"Mensagem e moral da história\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Algumas reviews discutem a moral proposta, ora achando a ideia inspiradora, ora questionando incoerências no modo como o tema é conduzido.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma animação competente, mas apontam desconforto com a premissa, ritmo irregular e personagens pouco envolventes, o que impede uma avaliação mais alta; este grupo também questiona o prestígio da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5972,
+    "completion_tokens": 546
+   },
+   "ts": "2027-01-01T09:23:54+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "c76bdd80dde6ccdd7a14dc6ab497f0f0462bccad752d9fb477081eb6210bebcd",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Premissa absurda dos ratos na cozinha\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Este grupo estranha a ideia de ratos circulando e manipulando comida em uma cozinha, e espectadores relatam incômodo ou nojo com a premissa, mesmo quando reconhecem o charme da história.\"},{\"tema\":\"Ritmo morno e falta de envolvimento\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"As reviews medianas descrevem o filme como arrastado ou entediante em trechos, com espectadores admitindo que se distraíram ou que a história não os prendeu, apesar de momentos finais mais animados.\"},{\"tema\":\"Relações e personagens pouco desenvolvidos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Este grupo aponta que o vínculo central entre os protagonistas soa raso e que certos personagens parecem agir de forma conveniente para a trama avançar.\"},{\"tema\":\"Sensação de superestimado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Reviews medianas comentam não entender o entusiasmo em torno do filme ou achar a nota alta demais, tratando-o como diversão infantil sem grande destaque.\"},{\"tema\":\"Animação e técnica elogiadas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Espectadores deste grupo reconhecem a qualidade visual e o marco técnico da animação 3D, com alguns citando os créditos finais como a parte mais interessante.\"},{\"tema\":\"Nostalgia e memes\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":26,\"exemplo_parafraseado\":\"Reviews medianas mencionam o apego de infância, as piadas e memes gerados pelo filme, e reassistir por afeto sem que isso eleve a nota.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como simpático e tecnicamente competente, mas apontam incômodo com a premissa dos ratos na cozinha, ritmo irregular e vínculos pouco desenvolvidos. Este grupo o considera divertido sem ser marcante, com nostalgia e memes pesando mais que a narrativa.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6099,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:23:59+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

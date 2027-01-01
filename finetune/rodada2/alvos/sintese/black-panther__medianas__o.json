@@ -1,0 +1,116 @@
+{
+ "id": "black-panther__medianas__o",
+ "slug": "black-panther",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a34f789ae9d95b5457042e5323c953a484b939847d15bd60a285595e649541f7",
+ "entrada_sha256": "5fb8a199ebef1256151ce58e2e2ce9d825e1201edf0dcb97d8d4b4345a53e02b",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:15+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Efeitos visuais e CGI irregulares",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que os efeitos especiais oscilam bastante e que o uso de chroma key fica evidente em cenas, prejudicando o resultado visual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que os efeitos especiais oscilam bastante e que o uso de chroma key fica evidente em diversas cenas, prejudicando o resultado visual.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Killmonger e o vilão como destaque",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o antagonista mais interessante que o protagonista, elogiando suas motivações e a complexidade que ele traz ao conflito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Este grupo frequentemente considera o antagonista mais interessante que o protagonista, elogiando suas motivações e a complexidade que ele traz ao conflito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e identidade cultural de Wakanda",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A construção visual de Wakanda, os figurinos e, sobretudo, a trilha sonora são citados como pontos fortes que dão alma e identidade ao filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e duração excessiva",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reclamam que o filme se estende demais e que certos trechos, especialmente no início, soam lentos e entediantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "T'Challa apagado como protagonista",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o herói principal fica ofuscado pelo vilão e por outros coadjuvantes, com um arco pouco envolvente apesar do carisma do ator.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o herói principal fica ofuscado pelo vilão e por outros coadjuvantes, com um arco pouco envolvente apesar do carisma do ator.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro genérico e resoluções preguiçosas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas à estrutura que segue a fórmula habitual da Marvel, com soluções convenientes e diálogos que soam genéricos ou pouco inspirados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas enxergam o filme como competente em sua construção de mundo e trilha sonora, mas apontam irregularidades nos efeitos visuais, ritmo arrastado e um roteiro que segue a fórmula da franquia. Este grupo tende a considerar o vilão mais marcante que o protagonista, resultando em uma recepção morna mesmo quando reconhece acertos pontuais.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "a34f789ae9d95b5457042e5323c953a484b939847d15bd60a285595e649541f7",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Efeitos visuais e CGI irregulares\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que os efeitos especiais oscilam bastante e que o uso de chroma key fica evidente em diversas cenas, prejudicando o resultado visual.\"},{\"tema\":\"Killmonger e o vilão como destaque\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo frequentemente considera o antagonista mais interessante que o protagonista, elogiando suas motivações e a complexidade que ele traz ao conflito.\"},{\"tema\":\"Trilha sonora e identidade cultural de Wakanda\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A construção visual de Wakanda, os figurinos e, sobretudo, a trilha sonora são citados como pontos fortes que dão alma e identidade ao filme.\"},{\"tema\":\"Ritmo arrastado e duração excessiva\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reclamam que o filme se estende demais e que certos trechos, especialmente no início, soam lentos e entediantes.\"},{\"tema\":\"T'Challa apagado como protagonista\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o herói principal fica ofuscado pelo vilão e por outros coadjuvantes, com um arco pouco envolvente apesar do carisma do ator.\"},{\"tema\":\"Roteiro genérico e resoluções preguiçosas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas à estrutura que segue a fórmula habitual da Marvel, com soluções convenientes e diálogos que soam genéricos ou pouco inspirados.\"}],\"observacao_geral\":\"As reviews medianas enxergam o filme como competente em sua construção de mundo e trilha sonora, mas apontam irregularidades nos efeitos visuais, ritmo arrastado e um roteiro que segue a fórmula da franquia. Este grupo tende a considerar o vilão mais marcante que o protagonista, resultando em uma recepção morna mesmo quando reconhece acertos pontuais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6493,
+    "completion_tokens": 603
+   },
+   "ts": "2027-01-01T09:17:20+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

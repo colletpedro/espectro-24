@@ -1,0 +1,116 @@
+{
+ "id": "malcolm-x-1992__negativas__s",
+ "slug": "malcolm-x-1992",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "492692111906d5fae76b5ff0838c0b11c9060b602ebcec2a0adec36181c6f390",
+ "entrada_sha256": "7ffc688451be50c9f56dfdd352a384b829c7238c00d1578cfc408856a80d909f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:09+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 20,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende por mais de três horas sem que o material justifique essa extensão, tornando a experiência cansativa e com a sensação de que cada minuto é sentido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que o filme se estende por mais de três horas sem que o material justifique essa extensão, tornando a experiência cansativa e com a sensação de que cada minuto é sentido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro que não aprofunda as ideias e contradições do biografado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo critica que, apesar do tempo de tela, o longa não explica com clareza o pensamento político e religioso do protagonista nem sua evolução ideológica, deixando a figura distante e insuficientemente contextualizada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "abordagem hagiográfica e pouco crítica",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam que o filme idealiza o biografado, suaviza seus aspectos controversos e o transforma em símbolo heroico, perdendo a complexidade humana e o recuo crítico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "biopic hollywoodiano convencional e genérico",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas consideram a direção escolar e previsível, seguindo os códigos do biopic tradicional de Hollywood em vez da energia autoral que se esperava do diretor.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias críticas consideram a direção escolar e previsível, seguindo os códigos do biopic tradicional de Hollywood em vez da energia autoral que se esperava do diretor.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "narração fragmentada e montagem irregular",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo menciona uma narrativa que salta de um episódio a outro sem fio condutor, com montagem acelerada ou desorganizada que impede o desenvolvimento dos personagens e das nuances.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "repetição de discursos e cenas",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que a recriação constante de discursos semelhantes se torna monótona e não acrescenta nada ao relato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews reclamam que a recriação constante de discursos semelhantes se torna monótona e não acrescenta nada ao relato.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo arrastado e a falta de profundidade na abordagem política do biografado, além de uma visão considerada excessivamente idealizada. A atuação de Denzel Washington é frequentemente elogiada mesmo por quem rejeita o filme como um todo.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "492692111906d5fae76b5ff0838c0b11c9060b602ebcec2a0adec36181c6f390",
+   "texto": "{\"bucket\":\"> negativas\",\"temas\":[{\"tema\":\"duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":20,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme se estende por mais de três horas sem que o material justifique essa extensão, tornando a experiência cansativa e com a sensação de que cada minuto é sentido.\"},{\"tema\":\"roteiro que não aprofunda as ideias e contradições do biografado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo critica que, apesar do tempo de tela, o longa não explica com clareza o pensamento político e religioso do protagonista nem sua evolução ideológica, deixando a figura distante e insuficientemente contextualizada.\"},{\"tema\":\"abordagem hagiográfica e pouco crítica\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que o filme idealiza o biografado, suaviza seus aspectos controversos e o transforma em símbolo heroico, perdendo a complexidade humana e o recuo crítico.\"},{\"tema\":\"biopic hollywoodiano convencional e genérico\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias críticas consideram a direção escolar e previsível, seguindo os códigos do biopic tradicional de Hollywood em vez da energia autoral que se esperava do diretor.\"},{\"tema\":\"narração fragmentada e montagem irregular\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo menciona uma narrativa que salta de um episódio a outro sem fio condutor, com montagem acelerada ou desorganizada que impede o desenvolvimento dos personagens e das nuances.\"},{\"tema\":\"repetição de discursos e cenas\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews reclamam que a recriação constante de discursos semelhantes se torna monótona e não acrescenta nada ao relato.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo arrastado e a falta de profundidade na abordagem política do biografado, além de uma visão considerada excessivamente idealizada. A atuação de Denzel Washington é frequentemente elogiada mesmo por quem rejeita o filme como um todo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8859,
+    "completion_tokens": 628
+   },
+   "ts": "2027-01-01T09:29:14+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

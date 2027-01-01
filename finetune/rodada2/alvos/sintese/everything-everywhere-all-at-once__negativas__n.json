@@ -1,0 +1,131 @@
+{
+ "id": "everything-everywhere-all-at-once__negativas__n",
+ "slug": "everything-everywhere-all-at-once",
+ "bucket": "negativas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "bfcfeff0b7d89e2c1790f1d3207ddc98df8311a884e803acb322628891539751",
+ "entrada_sha256": "bd6a5b0202333f028eaf5d3206b1a9847b7c7b5f1fc7aee3137bc3298de5e61f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Excesso sensorial e ritmo acelerado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A montagem frenética e a enxurrada de estímulos visuais deixam a experiência cansativa, como um turbilhão de imagens e cortes rápidos que não permite que nada respire ou se fixe.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente e piadas repetidas",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As piadas são vistas como bobas, datadas e insistentes, repetidas até perderem a graça, com esquetes absurdas que soam mais constrangedoras do que engraçadas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e falta de coesão",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narrativa é descrita como um amontoado desorganizado de ideias e gêneros, com uma lógica interna que não se sustenta e que deixa o espectador perdido sem saber o que está acontecendo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem piegas e superficial",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reflexões sobre família, existência e niilismo soam óbvias e açucaradas, entregues de forma panfletária e sem a profundidade que o filme finge ter.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sensação de déjà-vu e falta de originalidade",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é percebido como uma colagem de referências recicladas e fórmulas já vistas, que se apresenta como inovador mas apenas repete ideias de outras obras.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Frieza emocional e personagens pouco cativantes",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A história não desperta envolvimento, com personagens vistos como irritantes e arcos emocionais que parecem vazios e sem construção convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo excessivamente acelerado, o humor considerado fraco e repetitivo, e um roteiro tido como confuso e superficial. A abordagem maximalista e a mensagem piegas são apontadas como os principais motivos para a experiência não funcionar com estes espectadores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "bfcfeff0b7d89e2c1790f1d3207ddc98df8311a884e803acb322628891539751",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Excesso sensorial e ritmo acelerado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem a experiência como sobrecarga sensorial, com cortes rápidos e estímulos constantes que impedem que qualquer momento ou ideia se assente, deixando a sensação de um videoclipe longo e cansativo.\"},{\"tema\":\"Humor deficiente e piadas repetitivas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o humor datado e repetitivo, com gags que se esgotam rápido e um estilo de comédia aleatória que soa ultrapassado e pouco engraçado.\"},{\"tema\":\"Mensagem superficial ou piegas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam que os temas familiares e existenciais são tratados de forma açucarada e óbvia, com lições de vida que parecem batidas e não justificam a complexidade estrutural.\"},{\"tema\":\"Personagens e relações pouco desenvolvidos\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Segundo este grupo, os conflitos emocionais entre os personagens não são construídos de forma convincente, e as mudanças surgem sem percurso dramático, tornando os momentos sentimentais vazios.\"},{\"tema\":\"Fórmula Marvel e influência de Rick and Morty\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A comparação recorrente é com a fórmula de filmes de super-herói e com episódios de animação adulta, sugerindo que a originalidade alegada é apenas uma repaginação de ideias já vistas.\"},{\"tema\":\"Expectativa frustrada e avaliação superestimada\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews expressam decepção diante da aclamação geral, considerando que o filme não corresponde ao hype e que a nota elevada no Letterboxd parece incompreensível para quem não se conectou.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam principalmente o excesso de estímulos e a montagem frenética, o humor considerado datado e repetitivo, e a percepção de que a mensagem emocional é superficial ou piegas. Para este recorte, a experiência foi cansativa e pouco envolvente, com críticas à falta de desenvolvimento dos personagens e à semelhança com fórmulas já conhecidas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7364,
+    "completion_tokens": 655
+   },
+   "ts": "2027-01-01T09:28:36+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "bfcfeff0b7d89e2c1790f1d3207ddc98df8311a884e803acb322628891539751",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Excesso sensorial e ritmo acelerado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem frenética e a enxurrada de estímulos visuais deixam a experiência cansativa, como um turbilhão de imagens e cortes rápidos que não permite que nada respire ou se fixe.\"},{\"tema\":\"Humor deficiente e piadas repetidas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As piadas são vistas como bobas, datadas e insistentes, repetidas até perderem a graça, com esquetes absurdas que soam mais constrangedoras do que engraçadas.\"},{\"tema\":\"Roteiro confuso e falta de coesão\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa é descrita como um amontoado desorganizado de ideias e gêneros, com uma lógica interna que não se sustenta e que deixa o espectador perdido sem saber o que está acontecendo.\"},{\"tema\":\"Mensagem piegas e superficial\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reflexões sobre família, existência e niilismo soam óbvias e açucaradas, entregues de forma panfletária e sem a profundidade que o filme finge ter.\"},{\"tema\":\"Sensação de déjà-vu e falta de originalidade\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é percebido como uma colagem de referências recicladas e fórmulas já vistas, que se apresenta como inovador mas apenas repete ideias de outras obras.\"},{\"tema\":\"Frieza emocional e personagens pouco cativantes\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A história não desperta envolvimento, com personagens vistos como irritantes e arcos emocionais que parecem vazios e sem construção convincente.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo excessivamente acelerado, o humor considerado fraco e repetitivo, e um roteiro tido como confuso e superficial. A abordagem maximalista e a mensagem piegas são apontadas como os principais motivos para a experiência não funcionar com estes espectadores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7491,
+    "completion_tokens": 616
+   },
+   "ts": "2027-01-01T09:28:41+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

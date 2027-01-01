@@ -1,0 +1,116 @@
+{
+ "id": "the-godfather__medianas__o",
+ "slug": "the-godfather",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "8530c803a79b303929a050410e6d43a394c0bd9d73dad4670b951d3a280a94f4",
+ "entrada_sha256": "20383bc10db6dcaecf86a2bf3af8a706ae8c218876fda2b4a9763ad29f9aa41a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração e ritmo lento",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas acham o filme longo demais e arrastado em certos trechos, chegando a dividir a sessão em mais de uma assistida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas acham o filme longo demais e arrastado em vários trechos, chegando a dividir a sessão em mais de uma assistida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pelo hype",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo sente que a fama de obra-prima criou expectativas altas demais, e a experiência não correspondeu ao que esperavam.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A atuação de Al Pacino é elogiada por espectadores, enquanto Marlon Brando divide opiniões entre o carisma e o exagero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A atuação de Al Pacino é elogiada por muitos, enquanto Marlon Brando divide opiniões entre o carisma e o exagero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e trilha sonora",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual e a música são reconhecidas como pontos fortes mesmo por quem não gostou do todo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento das personagens femininas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A forma como as mulheres são retratadas ou deixadas de lado é criticada como datada e problemática.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro previsível e confuso",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores consideram a trama óbvia em certos pontos e com nomes e personagens que dificultam o acompanhamento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem considere a trama óbvia em certos pontos e com muitos nomes e personagens que dificultam o acompanhamento.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem a importância histórica e os méritos técnicos do filme, mas destacam ritmo lento, duração excessiva e o peso da fama como principais frustrações. Este grupo também critica o retrato das personagens femininas e a dificuldade de acompanhar a trama.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "8530c803a79b303929a050410e6d43a394c0bd9d73dad4670b951d3a280a94f4",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Duração e ritmo lento\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas acham o filme longo demais e arrastado em vários trechos, chegando a dividir a sessão em mais de uma assistida.\"},{\"tema\":\"Expectativa frustrada pelo hype\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo sente que a fama de obra-prima criou expectativas altas demais, e a experiência não correspondeu ao que esperavam.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação de Al Pacino é elogiada por muitos, enquanto Marlon Brando divide opiniões entre o carisma e o exagero.\"},{\"tema\":\"Fotografia e trilha sonora\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual e a música são reconhecidas como pontos fortes mesmo por quem não gostou do todo.\"},{\"tema\":\"Tratamento das personagens femininas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A forma como as mulheres são retratadas ou deixadas de lado é criticada como datada e problemática.\"},{\"tema\":\"Roteiro previsível e confuso\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem considere a trama óbvia em certos pontos e com muitos nomes e personagens que dificultam o acompanhamento.\"}],\"observacao_geral\":\"As reviews medianas reconhecem a importância histórica e os méritos técnicos do filme, mas destacam ritmo lento, duração excessiva e o peso da fama como principais frustrações. Este grupo também critica o retrato das personagens femininas e a dificuldade de acompanhar a trama.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4802,
+    "completion_tokens": 514
+   },
+   "ts": "2027-01-01T09:16:10+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

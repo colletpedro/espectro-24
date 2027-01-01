@@ -1,0 +1,131 @@
+{
+ "id": "a-dogs-will__medianas__s",
+ "slug": "a-dogs-will",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "e7ecdaea29df64c88acf34675f748840da61ca2068390d3f7e485ff5c74e27f9",
+ "entrada_sha256": "3bba04fa9d8c66225a581ef1a02ac95d647db6b290810d71d2177be74aad204d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:27:19+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor que não funciona",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo consideram as piadas forçadas e repetitivas, com raros momentos que realmente provocam riso diante de um ritmo acelerado de situações absurdas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo acelerado e cansativo",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve o filme como uma sequência frenética de confusões que não dá espaço para respirar, tornando a experiência exaustiva em vez de envolvente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Produção de baixo orçamento e efeitos datados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam uma qualidade técnica de televisão, com efeitos que envelheceram mal e um visual que compromete a apreciação da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro teatralizado e excesso de diálogo",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo nota que a adaptação mantém um forte caráter de peça filmada, com muita conversa e pouca movimentação de trama, perdendo contextualização em relação à obra original.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social e religiosa pouco aprofundada",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews deste grupo sentem que o filme toca em temas como hipocrisia religiosa e desigualdade, mas de forma superficial, sem desenvolver o potencial satírico da premissa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Barreira cultural e de tradução",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores de fora do Brasil relatam dificuldade em captar o humor e as referências culturais, o que limita o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma obra que reconhecem como culturalmente marcante, mas que não as conquistou: o humor forçado, o ritmo acelerado e a produção modesta pesam mais do que os acertos. Este grupo destaca ainda que o apelo parece depender de uma familiaridade cultural que nem todos compartilham.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "e7ecdaea29df64c88acf34675f748840da61ca2068390d3f7e485ff5c74e27f9",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Humor e timing cômico\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram as piadas forçadas ou repetitivas, com alguns momentos que arrancam risada, mas numa proporção considerada baixa para a duração.\"},{\"tema\":\"Ritmo e montagem\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta um ritmo acelerado e fragmentado, que alterna entre dinamismo e cansaço, com transições e cortes que soam abruptos a parte das reviews.\"},{\"tema\":\"Sátira social e religiosa\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a intenção de satirizar desigualdade, corrupção e hipocrisia religiosa, mas várias acham que a crítica fica mais decorativa do que afiada.\"},{\"tema\":\"Qualidade de produção e envelhecimento\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Comentários sobre o acabamento técnico, os efeitos e a estética televisiva sugerem que, para este grupo, o filme carrega um aspecto datado ou de baixo orçamento.\"},{\"tema\":\"Atuações e caracterização\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews elogia o carisma dos protagonistas e a presença de nomes conhecidos, enquanto outras criticam a interpretação exagerada e o sotaque caricato.\"},{\"tema\":\"Barreira cultural e de tradução\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas, de espectadores estrangeiros, mencionam dificuldade em absorver o humor e as referências regionais, o que reduziu o envolvimento com a obra.\"}],\"observacao_geral\":\"As reviews medianas destacam pontos como humor irregular, ritmo acelerado e acabamento técnico datado, alternando elogios ao carisma e à intenção satírica com ressalvas sobre execução e identificação cultural. Este grupo demonstra respeito pela importância da obra, mas relata pouco envolvimento emocional ou cômico.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6775,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:27:23+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "e7ecdaea29df64c88acf34675f748840da61ca2068390d3f7e485ff5c74e27f9",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Humor que não funciona\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo consideram as piadas forçadas e repetitivas, com raros momentos que realmente provocam riso diante de um ritmo acelerado de situações absurdas.\"},{\"tema\":\"Ritmo acelerado e cansativo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve o filme como uma sequência frenética de confusões que não dá espaço para respirar, tornando a experiência exaustiva em vez de envolvente.\"},{\"tema\":\"Produção de baixo orçamento e efeitos datados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam uma qualidade técnica de televisão, com efeitos que envelheceram mal e um visual que compromete a apreciação da obra.\"},{\"tema\":\"Roteiro teatralizado e excesso de diálogo\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo nota que a adaptação mantém um forte caráter de peça filmada, com muita conversa e pouca movimentação de trama, perdendo contextualização em relação à obra original.\"},{\"tema\":\"Crítica social e religiosa pouco aprofundada\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews deste grupo sentem que o filme toca em temas como hipocrisia religiosa e desigualdade, mas de forma superficial, sem desenvolver o potencial satírico da premissa.\"},{\"tema\":\"Barreira cultural e de tradução\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Espectadores de fora do Brasil relatam dificuldade em captar o humor e as referências culturais, o que limita o envolvimento com a história.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma obra que reconhecem como culturalmente marcante, mas que não as conquistou: o humor forçado, o ritmo acelerado e a produção modesta pesam mais do que os acertos. Este grupo destaca ainda que o apelo parece depender de uma familiaridade cultural que nem todos compartilham.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6902,
+    "completion_tokens": 588
+   },
+   "ts": "2027-01-01T09:27:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

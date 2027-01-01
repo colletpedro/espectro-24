@@ -1,0 +1,116 @@
+{
+ "id": "district-9__negativas__s",
+ "slug": "district-9",
+ "bucket": "negativas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "d4c5fb76ad5f76ec4302d4f69ecfa8b0e268066ecb98aa62d2f720c5edf1f2bc",
+ "entrada_sha256": "a56229b6d4d795a68579ee9c347bdf859636dc17d5a37d3c3b3f57b6035742dd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:16+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "alegoria racial problemática",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam a metáfora sobre o apartheid, argumentando que comparar pessoas racializadas a alienígenas retratados como selvagens reproduz o preconceito que tenta denunciar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews criticam a metáfora sobre o apartheid, argumentando que comparar pessoas racializadas a alienígenas retratados como selvagens reproduz o preconceito que tenta denunciar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista antipático",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews consideram o protagonista desagradável e de difícil torcida, apontando que sua empatia surge apenas quando ele próprio sofre, num arco de salvador branco pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews consideram o protagonista desagradável e de difícil torcida, apontando que sua empatia surge apenas quando ele próprio sofre, num arco de salvador branco pouco convincente.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "perda da crítica social na segunda metade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reclama-se que o filme abandona a sátira social e o formato de falso documentário para virar uma produção de ação genérica e barulhenta no decorrer da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e entediante",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam tédio, dizendo que a obra se alonga e que tiveram dificuldade de manter o interesse até o fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews relatam tédio, dizendo que a obra se alonga e que tiveram dificuldade de manter o interesse até o fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro incoerente e cheio de furos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam inconsistências na lógica interna da história e decisões de roteiro que dão a sensação de buracos na narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews apontam inconsistências na lógica interna da história e decisões de roteiro que dão a sensação de buracos na narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estilo de documentário cansativo",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O recurso de falso documentário é descrito como eficaz só no início, depois se torna repetitivo, com câmera tremida incômoda e abandono sem explicação do formato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra suas objeções na alegoria racial considerada problemática, na antipatia pelo protagonista e no abandono da crítica social em favor de ação genérica. A maioria reconhece mérito nos efeitos especiais, mas considera a execução e o roteiro abaixo do esperado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "d4c5fb76ad5f76ec4302d4f69ecfa8b0e268066ecb98aa62d2f720c5edf1f2bc",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"alegoria racial problemática\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews criticam a metáfora sobre o apartheid, argumentando que comparar pessoas racializadas a alienígenas retratados como selvagens reproduz o preconceito que tenta denunciar.\"},{\"tema\":\"protagonista antipático\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews consideram o protagonista desagradável e de difícil torcida, apontando que sua empatia surge apenas quando ele próprio sofre, num arco de salvador branco pouco convincente.\"},{\"tema\":\"perda da crítica social na segunda metade\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Reclama-se que o filme abandona a sátira social e o formato de falso documentário para virar uma produção de ação genérica e barulhenta no decorrer da projeção.\"},{\"tema\":\"ritmo arrastado e entediante\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews relatam tédio, dizendo que a obra se alonga e que tiveram dificuldade de manter o interesse até o fim.\"},{\"tema\":\"roteiro incoerente e cheio de furos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews apontam inconsistências na lógica interna da história e decisões de roteiro que dão a sensação de buracos na narrativa.\"},{\"tema\":\"estilo de documentário cansativo\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O recurso de falso documentário é descrito como eficaz só no início, depois se torna repetitivo, com câmera tremida incômoda e abandono sem explicação do formato.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra suas objeções na alegoria racial considerada problemática, na antipatia pelo protagonista e no abandono da crítica social em favor de ação genérica. A maioria reconhece mérito nos efeitos especiais, mas considera a execução e o roteiro abaixo do esperado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8031,
+    "completion_tokens": 585
+   },
+   "ts": "2027-01-01T09:28:21+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

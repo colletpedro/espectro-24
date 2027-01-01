@@ -1,0 +1,116 @@
+{
+ "id": "the-hateful-eight__negativas__o",
+ "slug": "the-hateful-eight",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "94aa16f04e29f8c5863390c5582c81d78856b562293cdb633cb04f6ecd711025",
+ "entrada_sha256": "0f4acd556e43d0ab536edc7a0362fe524b817c9b96d4557de9b08d51f0b187cd",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:24+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende por três horas sem justificar a duração, com longos trechos em que nada parece avançar e a atenção do espectador se dispersa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que o filme se estende por três horas sem justificar a duração, com longos trechos em que nada parece avançar e a atenção do espectador se dispersa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "violência excessiva e gratuita",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a brutalidade explícita como recurso de choque, considerando que o gore e as cenas sanguinolentas soam gratuitos e afastam o espectador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "uso excessivo de insultos raciais",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam o emprego insistente de termos racistas ao longo de toda a obra, avaliando que soa mais como provocação do que como recurso narrativo com propósito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam o emprego insistente de termos racistas ao longo de toda a obra, avaliando que soa mais como provocação do que como recurso narrativo com propósito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "diálogos intermináveis e vazios",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas descrevem conversas longas e repetitivas que não acrescentam informação nem tensão, tornando as cenas cansativas em vez de envolventes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "misoginia e tratamento cruel das personagens femininas",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo condena a forma como a violência e a humilhação recaem sobre as personagens mulheres, lendo isso como um traço misógino da obra em vez de escolha narrativa justificada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "autocomplacência e maneirismo do diretor",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews falam de um exercício vaidoso de estilo, com narração intrusiva e escolhas formais que parecem exibicionismo em vez de serviço à história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews falam de um exercício vaidoso de estilo, com narração intrusiva e escolhas formais que parecem exibicionismo em vez de serviço à história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo descrevem um filme excessivamente longo e arrastado, sustentado por diálogos que consideram vazios e por uma violência que julgam gratuita. Este recorte também critica de forma recorrente o uso insistente de insultos raciais, o tratamento cruel das personagens femininas e o que veem como autocomplacência do diretor, ainda que parte do grupo reconheça qualidades na fotografia, no elenco e na trilha sonora.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "94aa16f04e29f8c5863390c5582c81d78856b562293cdb633cb04f6ecd711025",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme se estende por três horas sem justificar a duração, com longos trechos em que nada parece avançar e a atenção do espectador se dispersa.\"},{\"tema\":\"violência excessiva e gratuita\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a brutalidade explícita como recurso de choque, considerando que o gore e as cenas sanguinolentas soam gratuitos e afastam o espectador.\"},{\"tema\":\"uso excessivo de insultos raciais\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam o emprego insistente de termos racistas ao longo de toda a obra, avaliando que soa mais como provocação do que como recurso narrativo com propósito.\"},{\"tema\":\"diálogos intermináveis e vazios\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas descrevem conversas longas e repetitivas que não acrescentam informação nem tensão, tornando as cenas cansativas em vez de envolventes.\"},{\"tema\":\"misoginia e tratamento cruel das personagens femininas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo condena a forma como a violência e a humilhação recaem sobre as personagens mulheres, lendo isso como um traço misógino da obra em vez de escolha narrativa justificada.\"},{\"tema\":\"autocomplacência e maneirismo do diretor\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews falam de um exercício vaidoso de estilo, com narração intrusiva e escolhas formais que parecem exibicionismo em vez de serviço à história.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem um filme excessivamente longo e arrastado, sustentado por diálogos que consideram vazios e por uma violência que julgam gratuita. Este recorte também critica de forma recorrente o uso insistente de insultos raciais, o tratamento cruel das personagens femininas e o que veem como autocomplacência do diretor, ainda que parte do grupo reconheça qualidades na fotografia, no elenco e na trilha sonora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8509,
+    "completion_tokens": 644
+   },
+   "ts": "2027-01-01T09:25:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

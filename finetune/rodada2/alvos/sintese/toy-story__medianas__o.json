@@ -1,0 +1,131 @@
+{
+ "id": "toy-story__medianas__o",
+ "slug": "toy-story",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "a33904d30e61bf16c081af6370dc251c7179dcc95b5dc4cea05cf59f29476678",
+ "entrada_sha256": "f1cb2b360d4b4d0f75ec795147a31f6ff59c65f93e80ed9e0c6303c914ae4959",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:50+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Envelhecimento da animação",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Reviews medianas consideram que a computação gráfica de 1995 não envelheceu bem e que certos personagens humanos e brinquedos têm um aspecto assustador ou esquisito visto hoje.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que a computação gráfica de 1995 não envelheceu bem e que certos personagens humanos e brinquedos têm um aspecto assustador ou esquisito visto hoje.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Peso da nostalgia",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Este grupo sugere que boa parte do entusiasmo pelo filme vem da memória afetiva de quem cresceu com ele, e que quem assiste sem esse filtro sente menos impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Marco histórico da animação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "As reviews medianas reconhecem o valor do filme como primeiro longa inteiramente em 3D e sua importância para a história do cinema, mesmo quando não gostam dele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e desenvolvimento da trama",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Espectadores do grupo acham a história simples, previsível ou repetitiva, e sente que acontece pouca coisa ao longo do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo acha a história simples, previsível ou repetitiva, e sente que acontece pouca coisa ao longo do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom infantil e humor",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Reviews medianas classificam o filme como infantil demais ou com piadas que não funcionam tão bem, embora outras o considerem divertido e engraçado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews medianas classificam o filme como infantil demais ou com piadas que não funcionam tão bem, embora outras o considerem divertido e engraçado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dinâmica entre os protagonistas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "O grupo destaca o ciúme e a insegurança de um protagonista e a crise de identidade do outro como pontos interessantes, ainda que nem sempre convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um reconhecimento do marco técnico e da importância histórica do filme, mas frequentemente atribuem seu prestígio à nostalgia. Este grupo destaca animação datada, história simples e tom infantil como os principais motivos para não o colocarem entre os favoritos.",
+  "n_validas": 35,
+  "n_analisadas": 35,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "a33904d30e61bf16c081af6370dc251c7179dcc95b5dc4cea05cf59f29476678",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Envelhecimento da animação\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que a computação gráfica de 1995 não envelheceu bem e que certos personagens humanos e brinquedos têm um aspecto assustador ou esquisito visto hoje.\"},{\"tema\":\"Peso da nostalgia\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Este grupo sugere que boa parte do entusiasmo pelo filme vem da memória afetiva de quem cresceu com ele, e que quem assiste sem esse filtro sente menos impacto.\"},{\"tema\":\"Marco histórico da animação\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"As reviews medianas reconhecem o valor do filme como primeiro longa inteiramente em 3D e sua importância para a história do cinema, mesmo quando não gostam dele.\"},{\"tema\":\"Ritmo e desenvolvimento da trama\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Parte do grupo acha a história simples, previsível ou repetitiva, e sente que acontece pouca coisa ao longo do filme.\"},{\"tema\":\"Tom infantil e humor\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Algumas reviews medianas classificam o filme como infantil demais ou com piadas que não funcionam tão bem, embora outras o considerem divertido e engraçado.\"},{\"tema\":\"Dinâmica entre os protagonistas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"O grupo destaca o ciúme e a insegurança de um protagonista e a crise de identidade do outro como pontos interessantes, ainda que nem sempre convincentes.\"}],\"observacao_geral\":\"As reviews medianas apontam um reconhecimento do marco técnico e da importância histórica do filme, mas frequentemente atribuem seu prestígio à nostalgia. Este grupo destaca animação datada, história simples e tom infantil como os principais motivos para não o colocarem entre os favoritos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6765,
+    "completion_tokens": 558
+   },
+   "ts": "2027-01-01T09:26:55+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "a33904d30e61bf16c081af6370dc251c7179dcc95b5dc4cea05cf59f29476678",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"Animação datada e visual assustador\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"O visual tridimensional é visto como envelhecido, com personagens humanos e brinquedos que causam estranheza ou até parecem assustadores para quem assiste hoje, embora se reconheça o caráter pioneiro da técnica na época.\"},{\"tema\":\"Nostalgia como principal sustentáculo\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"As reviews sugerem que boa parte do apreço pelo filme vem da lembrança afetiva de quem cresceu com ele, e que sem esse filtro nostálgico a experiência perde força.\"},{\"tema\":\"Roteiro simples e previsível\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"A história é descrita como direta, com poucos acontecimentos e um desenrolar fácil de antecipar, o que a torna menos envolvente para quem já conhece a trama.\"},{\"tema\":\"Personagens e dinâmica central bem construídos\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"A relação de rivalidade e posterior parceria entre os protagonistas é elogiada, com destaque para o ciúme e a insegurança do personagem principal e para a comicidade do recém-chegado que não se enxerga como brinquedo.\"},{\"tema\":\"Tom infantil e humor que envelheceu\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Parte do grupo considera o filme excessivamente infantil ou com piadas que hoje soam fracas, ainda que reconheça momentos divertidos e boas sacadas.\"},{\"tema\":\"Marco histórico da animação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Mesmo sem grande entusiasmo, as reviews reiteram a importância do filme como primeira produção inteiramente digital e seu impacto duradouro no cinema de animação.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como um marco técnico inegável, mas apontam um visual envelhecido, roteiro previsível e forte dependência da nostalgia para funcionar. Este grupo demonstra respeito pela importância histórica e simpatia pela dupla central, sem que isso se converta em entusiasmo.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6892,
+    "completion_tokens": 623
+   },
+   "ts": "2027-01-01T09:27:00+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

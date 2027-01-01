@@ -1,0 +1,131 @@
+{
+ "id": "psycho__negativas__o",
+ "slug": "psycho",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3926929bf28530a6024f0b886bd72ccae679dafb7451fb071f1256e5511c0e58",
+ "entrada_sha256": "6a1a3af456855d3f6e3b70ddc5830af5cf8c91d15d16c6fe6c9d26ae9f8b5616",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:37+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e tédio",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam que o filme se arrasta em longos trechos e não consegue prender a atenção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e hype incompreendido",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas estranham a fama do filme e dizem não entender por que ele é tão celebrado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Envelheceu mal / datado",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas afirmam que o filme envelheceu mal e que os sustos já não funcionam para um público atual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas criticam a atuação do elenco como teatral e pouco convincente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e explicação excessiva",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas dizem que a história é superficial e que o desfecho entrega tudo explicado, sem sutileza.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Twist previsível",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas consideram a reviravolta óbvia e sem impacto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas descrevem o filme como lento e entediante, questionam sua reputação de clássico e apontam atuações e roteiro fracos. Este grupo reconhece a importância histórica, mas diz que ela não se traduz em uma experiência envolvente hoje.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3926929bf28530a6024f0b886bd72ccae679dafb7451fb071f1256e5511c0e58",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews negativas relatam que o filme arrasta, com longos trechos em que nada acontece, e que foi difícil manter o interesse até o fim.\"},{\"tema\":\"Superestimado / hype injustificado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem não entender a fama do filme e consideram que sua reputação de clássico é maior do que a qualidade que enxergam nele.\"},{\"tema\":\"Envelheceu mal / datado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo afirma que o filme soa ultrapassado para um espectador atual, com sustos e efeitos que hoje parecem ingênuos ou pouco convincentes.\"},{\"tema\":\"Roteiro fraco e final explicativo\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam buracos na história e incômodo com a explicação final detalhada por um personagem, que soaria didática e sem espaço para interpretação.\"},{\"tema\":\"Atuações ruins\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera a atuação exagerada ou teatral, ainda que alguns poucos salvem a performance do intérprete de Norman.\"},{\"tema\":\"Reviravolta previsível\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o grande segredo do filme é fácil de adivinhar, o que retira o impacto da revelação.\"}],\"observacao_geral\":\"As reviews negativas deste grupo descrevem o filme como entediante, datado e superestimado, destacando ritmo arrastado, roteiro frágil e um desfecho explicativo demais. Ainda assim, várias delas reconhecem a importância histórica e a boa fotografia, mesmo sem gostar da experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6362,
+    "completion_tokens": 556
+   },
+   "ts": "2027-01-01T09:23:42+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "3926929bf28530a6024f0b886bd72ccae679dafb7451fb071f1256e5511c0e58",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Ritmo lento e tédio\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam que o filme se arrasta em longos trechos e não consegue prender a atenção.\"},{\"tema\":\"Superestimado e hype incompreendido\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas estranham a fama do filme e dizem não entender por que ele é tão celebrado.\"},{\"tema\":\"Envelheceu mal / datado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas afirmam que o filme envelheceu mal e que os sustos já não funcionam para um público atual.\"},{\"tema\":\"Atuações fracas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas criticam a atuação do elenco como teatral e pouco convincente.\"},{\"tema\":\"Roteiro raso e explicação excessiva\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas dizem que a história é superficial e que o desfecho entrega tudo explicado, sem sutileza.\"},{\"tema\":\"Twist previsível\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas consideram a reviravolta óbvia e sem impacto.\"}],\"observacao_geral\":\"As reviews negativas descrevem o filme como lento e entediante, questionam sua reputação de clássico e apontam atuações e roteiro fracos. Este grupo reconhece a importância histórica, mas diz que ela não se traduz em uma experiência envolvente hoje.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6489,
+    "completion_tokens": 483
+   },
+   "ts": "2027-01-01T09:23:46+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

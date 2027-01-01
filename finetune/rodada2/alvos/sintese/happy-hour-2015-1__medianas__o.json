@@ -1,0 +1,131 @@
+{
+ "id": "happy-hour-2015-1__medianas__o",
+ "slug": "happy-hour-2015-1",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3c15f8f59e8a287c8a8614986d31dbbb94ddeb66d19e26ae97f21db9eaf993d3",
+ "entrada_sha256": "ea5e5dc1eee07dd05721ced35b271ca68bf2345ef0c780a39a1f06ce083c8950",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:12+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A extensão de mais de cinco horas é vista como um peso que o roteiro não justifica, com trechos que poderiam ser encurtados sem prejuízo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comunicação e relacionamentos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é elogiado por usar diálogos para explorar como os vínculos conjugais e de amizade se desgastam pela falta de comunicação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e atuações",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A presença de atores não profissionais divide opiniões: a naturalidade é destacada, mas a falta de expressividade em certas cenas incomoda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura fragmentada e falta de foco",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A narrativa ramificada em núcleos é apontada como dispersa, com subtramas que não se conectam de forma satisfatória.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A narrativa ramificada em vários núcleos é apontada como dispersa, com subtramas que não se conectam de forma satisfatória.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação com outras obras do diretor",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O longa é avaliado em relação a outros trabalhos do cineasta, vistos como mais concisos e emocionalmente eficazes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relações humanas e o cotidiano no Japão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A obra retrata com delicadeza a vida de mulheres japonesas e as pressões sociais sobre seus casamentos e amizades.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam uma experiência dividida: este grupo reconhece a riqueza dos diálogos e a delicadeza do retrato humano, mas considera que a duração de mais de cinco horas dilui o impacto e torna o conjunto arrastado. A falta de um centro dramático claro e a extensão excessiva são as objeções mais constantes entre estes espectadores.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "3c15f8f59e8a287c8a8614986d31dbbb94ddeb66d19e26ae97f21db9eaf993d3",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":28,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que as mais de cinco horas pesam, com trechos que poderiam ser encurtados sem prejuízo, e que o ritmo lento cansa a atenção em vários momentos.\"},{\"tema\":\"Roteiro disperso e falta de foco dramático\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo destaca que a narrativa se ramifica demais e perde um centro claro, deixando a sensação de fragmentação entre as várias linhas acompanhadas.\"},{\"tema\":\"Personagens e relações pouco empáticas\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas comentam que custou criar vínculo com as protagonistas, considerando suas escolhas e atitudes pouco compreensíveis ou até irritantes.\"},{\"tema\":\"Comunicação como tema central\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo valoriza o modo como o filme investiga falhas de comunicação nos casamentos e amizades, tratando o diálogo como eixo das tensões.\"},{\"tema\":\"Comparação desfavorável com outras obras de Hamaguchi\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem preferir trabalhos posteriores do diretor, vistos como mais concisos e emocionalmente eficazes do que este projeto extenso.\"},{\"tema\":\"Elenco naturalista e boa atuação\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo elogia a naturalidade do elenco, incluindo atores não profissionais, que contribui para a sensação documental e para a autenticidade das cenas.\"}],\"observacao_geral\":\"As reviews medianas reconhecem ambição temática e qualidades de atuação e encenação, mas criticam de forma recorrente a duração excessiva, o ritmo arrastado e a dispersão narrativa. Este grupo parece dividido entre admirar o retrato humano proposto e sentir que o filme não sustenta suas mais de cinco horas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9709,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:20:16+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "3c15f8f59e8a287c8a8614986d31dbbb94ddeb66d19e26ae97f21db9eaf993d3",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A extensão de mais de cinco horas é vista como um peso que o roteiro não justifica, com trechos que poderiam ser encurtados sem prejuízo.\"},{\"tema\":\"Comunicação e relacionamentos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é elogiado por usar diálogos para explorar como os vínculos conjugais e de amizade se desgastam pela falta de comunicação.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A presença de atores não profissionais divide opiniões: a naturalidade é destacada, mas a falta de expressividade em certas cenas incomoda.\"},{\"tema\":\"Estrutura fragmentada e falta de foco\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A narrativa ramificada em vários núcleos é apontada como dispersa, com subtramas que não se conectam de forma satisfatória.\"},{\"tema\":\"Comparação com outras obras do diretor\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O longa é avaliado em relação a outros trabalhos do cineasta, vistos como mais concisos e emocionalmente eficazes.\"},{\"tema\":\"Relações humanas e o cotidiano no Japão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra retrata com delicadeza a vida de mulheres japonesas e as pressões sociais sobre seus casamentos e amizades.\"}],\"observacao_geral\":\"As reviews medianas apontam uma experiência dividida: este grupo reconhece a riqueza dos diálogos e a delicadeza do retrato humano, mas considera que a duração de mais de cinco horas dilui o impacto e torna o conjunto arrastado. A falta de um centro dramático claro e a extensão excessiva são as objeções mais constantes entre estes espectadores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9836,
+    "completion_tokens": 558
+   },
+   "ts": "2027-01-01T09:20:21+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

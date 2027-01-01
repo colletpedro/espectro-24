@@ -1,0 +1,116 @@
+{
+ "id": "the-brutalist__medianas__s",
+ "slug": "the-brutalist",
+ "bucket": "medianas",
+ "tipo": "reamostra_sobreposta",
+ "conjunto": "treino",
+ "user_sha256": "eb2b5233e8d128a7909e4b0be17dce50b312a68f9f5c8ca95486c50a5686f3ac",
+ "entrada_sha256": "1f78d0c9a9235ccc48456f7be5444983a2fde19b896831a8ad9674c0edc8873a",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:40+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reclamam que o filme é longo demais e que poderia ser encurtado sem prejuízo, com a segunda metade se tornando cansativa ou entediante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reclamam que o filme é longo demais e que poderia ser encurtado sem prejuízo, com a segunda metade se tornando cansativa ou entediante.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio à fotografia e à estética visual",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre quem deu nota mediana, há reconhecimento de que a fotografia, os enquadramentos geométricos e o trabalho de luz são bonitos e bem realizados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Adrien Brody",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O desempenho do protagonista é elogiado como forte e expressivo, ainda que o filme como um todo não convença.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O desempenho do protagonista é frequentemente elogiado como forte e expressivo, ainda que o filme como um todo não convença.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao viés político e à temática israelense",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores deste grupo consideram problemático o modo como o filme retrata Israel e a questão do deslocamento, sentindo falta de distanciamento crítico.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte deste grupo considera problemático o modo como o filme retrata Israel e a questão do deslocamento, sentindo falta de distanciamento crítico.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e falta de profundidade",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há queixas de que a narrativa acumula ideias sem desenvolvê-las, com resoluções apressadas e pouco aprofundamento nos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho e resolução decepcionantes",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas apontam que o final soa abrupto, anticlimático ou excessivamente enigmático, deixando a sensação de que faltou um fechamento mais satisfatório.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas apontam que o final soa abrupto, anticlimático ou excessivamente enigmático, deixando a sensação de que faltou um fechamento mais satisfatório.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam para uma experiência dividida: reconhecem valor técnico na fotografia e na atuação de Adrien Brody, mas criticam a duração excessiva, o ritmo arrastado e a falta de profundidade do roteiro. Este grupo também demonstra desconforto com o viés político da obra e com um desfecho considerado pouco satisfatório.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "eb2b5233e8d128a7909e4b0be17dce50b312a68f9f5c8ca95486c50a5686f3ac",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas reclamam que o filme é longo demais e que poderia ser encurtado sem prejuízo, com a segunda metade se tornando cansativa ou entediante.\"},{\"tema\":\"Elogio à fotografia e à estética visual\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem deu nota mediana, há reconhecimento de que a fotografia, os enquadramentos geométricos e o trabalho de luz são bonitos e bem realizados.\"},{\"tema\":\"Atuação de Adrien Brody\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desempenho do protagonista é frequentemente elogiado como forte e expressivo, ainda que o filme como um todo não convença.\"},{\"tema\":\"Crítica ao viés político e à temática israelense\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte deste grupo considera problemático o modo como o filme retrata Israel e a questão do deslocamento, sentindo falta de distanciamento crítico.\"},{\"tema\":\"Roteiro raso e falta de profundidade\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há queixas de que a narrativa acumula ideias sem desenvolvê-las, com resoluções apressadas e pouco aprofundamento nos personagens.\"},{\"tema\":\"Desfecho e resolução decepcionantes\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas apontam que o final soa abrupto, anticlimático ou excessivamente enigmático, deixando a sensação de que faltou um fechamento mais satisfatório.\"}],\"observacao_geral\":\"As reviews medianas apontam para uma experiência dividida: reconhecem valor técnico na fotografia e na atuação de Adrien Brody, mas criticam a duração excessiva, o ritmo arrastado e a falta de profundidade do roteiro. Este grupo também demonstra desconforto com o viés político da obra e com um desfecho considerado pouco satisfatório.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6324,
+    "completion_tokens": 596
+   },
+   "ts": "2027-01-01T09:29:45+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

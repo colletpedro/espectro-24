@@ -1,0 +1,116 @@
+{
+ "id": "neighboring-sounds__medianas__n",
+ "slug": "neighboring-sounds",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "9bb566454580c933ec04a7f2f94b59f8f9be2a00f12fccd0629bb9ea49e061c5",
+ "entrada_sha256": "c5f09a37d15df3aec5cff45e2120423989f00bfba8ae2db61b9273df249f0b79",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:29:24+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme cansativo e arrastado, com uma duração que parece maior do que é, chegando a provocar sono e a sensação de que a história não sai do lugar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews medianas consideram o filme cansativo e arrastado, com uma duração que parece maior do que é, chegando a provocar sono e a sensação de que a história não sai do lugar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e tramas sem aprofundamento",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que há personagens demais e nenhum é aprofundado, deixando o espectador perdido e com a impressão de que o enredo é raso e as subtramas ficam soltas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica social pouco desenvolvida",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas reconhecem a intenção de discutir desigualdade e luta de classes, mas avaliam que o filme sugere temas importantes sem se aprofundar neles, ficando mais na denúncia do que na reflexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estrutura fragmentada e falta de rumo narrativo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem uma montagem de cenas mal conectadas e uma narrativa que tenta coisas ao mesmo tempo sem definir o que quer ser, dificultando a conexão com a obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem uma montagem de cenas mal conectadas e uma narrativa que tenta muitas coisas ao mesmo tempo sem definir o que quer ser, dificultando a conexão com a obra.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Som e fotografia como pontos fortes",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre as críticas, este grupo elogia a fotografia, a atmosfera sonora e a forma como o som sustenta a tensão e o cotidiano retratado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Comparação desfavorável com outras obras do diretor",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram este um trabalho inicial aquém de outros filmes do diretor, vistos como mais maduros e eficazes no que se propõem.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte das reviews medianas considera este um trabalho inicial aquém de outros filmes do diretor, vistos como mais maduros e eficazes no que se propõem.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas destacam a ambição temática e a força da fotografia e do som, mas apontam de forma recorrente um ritmo arrastado, personagens rasos e uma crítica social que não se aprofunda. Este grupo específico vê o filme como uma obra de potencial não concretizado.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "9bb566454580c933ec04a7f2f94b59f8f9be2a00f12fccd0629bb9ea49e061c5",
+   "texto": "{\"bucket\":\": medianas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas consideram o filme cansativo e arrastado, com uma duração que parece maior do que é, chegando a provocar sono e a sensação de que a história não sai do lugar.\"},{\"tema\":\"Personagens e tramas sem aprofundamento\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que há personagens demais e nenhum é aprofundado, deixando o espectador perdido e com a impressão de que o enredo é raso e as subtramas ficam soltas.\"},{\"tema\":\"Crítica social pouco desenvolvida\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas reconhecem a intenção de discutir desigualdade e luta de classes, mas avaliam que o filme sugere temas importantes sem se aprofundar neles, ficando mais na denúncia do que na reflexão.\"},{\"tema\":\"Estrutura fragmentada e falta de rumo narrativo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem uma montagem de cenas mal conectadas e uma narrativa que tenta muitas coisas ao mesmo tempo sem definir o que quer ser, dificultando a conexão com a obra.\"},{\"tema\":\"Som e fotografia como pontos fortes\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre as críticas, este grupo elogia a fotografia, a atmosfera sonora e a forma como o som sustenta a tensão e o cotidiano retratado.\"},{\"tema\":\"Comparação desfavorável com outras obras do diretor\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte das reviews medianas considera este um trabalho inicial aquém de outros filmes do diretor, vistos como mais maduros e eficazes no que se propõem.\"}],\"observacao_geral\":\"As reviews medianas destacam a ambição temática e a força da fotografia e do som, mas apontam de forma recorrente um ritmo arrastado, personagens rasos e uma crítica social que não se aprofunda. Este grupo específico vê o filme como uma obra de potencial não concretizado.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7838,
+    "completion_tokens": 616
+   },
+   "ts": "2027-01-01T09:29:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

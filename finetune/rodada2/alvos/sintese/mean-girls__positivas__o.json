@@ -1,0 +1,116 @@
+{
+ "id": "mean-girls__positivas__o",
+ "slug": "mean-girls",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "c1f341fc35fc436481c2eb0aa0a504c06b80b1b9052b3d72fb75d38b6c4dcec2",
+ "entrada_sha256": "dab4dbb4d7873f7f07a8dd30d0adb38fb22f0e4dede2b9df254a4bd60c566168",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro e diálogos afiados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews elogiam a qualidade da escrita e a esperteza dos diálogos, com falas consideradas memoráveis e que se sobressaem a roteiros inteiros.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a qualidade da escrita e a esperteza dos diálogos, com falas consideradas memoráveis e que se sobressaem a muitos roteiros inteiros.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "humor e diversão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "O grupo destaca que o filme é engraçado e divertido, proporcionando boas risadas e entretenimento leve.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "sátira das hierarquias sociais",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "As reviews valorizam o modo como o filme satiriza a formação de panelinhas e hierarquias sociais no ambiente escolar, abordando status, aparência e popularidade de forma crítica.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens icônicos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews apontam personagens marcantes e complexos, com destaque para a figura da antagonista carismática e para o elenco feminino em geral.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam personagens marcantes e complexos, com destaque para a figura da antagonista carismática e para o elenco feminino em geral.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuações do elenco",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "O grupo elogia as performances do elenco, citando a química entre os protagonistas e a atuação de nomes específicos do casting.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atemporalidade e nostalgia",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 16,
+    "exemplo_parafraseado": "Reviews mencionam que o filme permanece relevante e divertido com o passar do tempo, embora reconheçam que certos elementos envelheceram mal.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o filme permanece relevante e divertido com o passar do tempo, embora reconheçam que certos elementos envelheceram mal.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente o humor, a esperteza dos diálogos e a crítica social embutida na comédia adolescente, além de enaltecer personagens e atuações marcantes. Este grupo também sinaliza ressalvas pontuais, como piadas datadas, mas concentra os elogios na diversão e no caráter atemporal da obra.",
+  "n_validas": 16,
+  "n_analisadas": 16,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "c1f341fc35fc436481c2eb0aa0a504c06b80b1b9052b3d72fb75d38b6c4dcec2",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"roteiro e diálogos afiados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Diversas reviews elogiam a qualidade da escrita e a esperteza dos diálogos, com falas consideradas memoráveis e que se sobressaem a muitos roteiros inteiros.\"},{\"tema\":\"humor e diversão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"O grupo destaca que o filme é engraçado e divertido, proporcionando boas risadas e entretenimento leve.\"},{\"tema\":\"sátira das hierarquias sociais\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"As reviews valorizam o modo como o filme satiriza a formação de panelinhas e hierarquias sociais no ambiente escolar, abordando status, aparência e popularidade de forma crítica.\"},{\"tema\":\"personagens icônicos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Várias reviews apontam personagens marcantes e complexos, com destaque para a figura da antagonista carismática e para o elenco feminino em geral.\"},{\"tema\":\"atuações do elenco\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"O grupo elogia as performances do elenco, citando a química entre os protagonistas e a atuação de nomes específicos do casting.\"},{\"tema\":\"atemporalidade e nostalgia\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":16,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o filme permanece relevante e divertido com o passar do tempo, embora reconheçam que certos elementos envelheceram mal.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente o humor, a esperteza dos diálogos e a crítica social embutida na comédia adolescente, além de enaltecer personagens e atuações marcantes. Este grupo também sinaliza ressalvas pontuais, como piadas datadas, mas concentra os elogios na diversão e no caráter atemporal da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 2795,
+    "completion_tokens": 559
+   },
+   "ts": "2027-01-01T09:22:17+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

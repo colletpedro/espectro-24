@@ -1,0 +1,116 @@
+{
+ "id": "arrival-2016__positivas__o",
+ "slug": "arrival-2016",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "05e711fc841222604e27f12a6338f7f2c95d614701c8c5ab9098931539212e69",
+ "entrada_sha256": "222e8452f2dc4eb714ea189e57ec7aec02eeb06bed59d6d31f987201e3b7abde",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:59+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Reflexão sobre tempo, escolhas e amor",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews destacam como o filme usa a ficção científica para perguntar se vale a pena viver uma vida inteira sabendo das dores que virão, e elogiam a forma delicada como a obra trata o amor e a perda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews destacam como o filme usa a ficção científica para perguntar se vale a pena viver uma vida inteira sabendo das dores que virão, e elogiam a forma delicada como a obra trata o amor e a perda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Amy Adams",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A protagonista é elogiada por uma performance contida e cheia de camadas, com uma presença que sustenta o peso emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A protagonista é frequentemente elogiada por uma performance contida e cheia de camadas, com uma presença que sustenta o peso emocional do filme.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e som",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música e o desenho de som são citados como elementos que criam uma atmosfera hipnótica e melancólica, com destaque para a composição que embala momentos-chave.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e atmosfera",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia, com paletas escuras e cenários amplos e silenciosos, é elogiada por construir uma sensação de mistério e contemplação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Abordagem da linguagem e da comunicação",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews valorizam o foco na linguística e na comunicação como tema central, achando fascinante a ideia de que a língua molda a percepção da realidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews valorizam o foco na linguística e na comunicação como tema central, achando fascinante a ideia de que a língua molda a percepção da realidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ficção científica humana e não convencional",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como uma ficção científica mais interessada em humanidade e emoção do que em ação ou destruição, sendo visto como uma proposta original dentro do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a profundidade emocional, a atuação de Amy Adams e a forma como o filme usa a ficção científica para refletir sobre tempo, comunicação e escolhas. Este grupo também elogia a atmosfera, a trilha sonora e a abordagem não convencional do gênero.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "05e711fc841222604e27f12a6338f7f2c95d614701c8c5ab9098931539212e69",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Reflexão sobre tempo, escolhas e amor\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews destacam como o filme usa a ficção científica para perguntar se vale a pena viver uma vida inteira sabendo das dores que virão, e elogiam a forma delicada como a obra trata o amor e a perda.\"},{\"tema\":\"Atuação de Amy Adams\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A protagonista é frequentemente elogiada por uma performance contida e cheia de camadas, com uma presença que sustenta o peso emocional do filme.\"},{\"tema\":\"Trilha sonora e som\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música e o desenho de som são citados como elementos que criam uma atmosfera hipnótica e melancólica, com destaque para a composição que embala momentos-chave.\"},{\"tema\":\"Fotografia e atmosfera\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia, com paletas escuras e cenários amplos e silenciosos, é elogiada por construir uma sensação de mistério e contemplação.\"},{\"tema\":\"Abordagem da linguagem e da comunicação\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews valorizam o foco na linguística e na comunicação como tema central, achando fascinante a ideia de que a língua molda a percepção da realidade.\"},{\"tema\":\"Ficção científica humana e não convencional\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como uma ficção científica mais interessada em humanidade e emoção do que em ação ou destruição, sendo visto como uma proposta original dentro do gênero.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a profundidade emocional, a atuação de Amy Adams e a forma como o filme usa a ficção científica para refletir sobre tempo, comunicação e escolhas. Este grupo também elogia a atmosfera, a trilha sonora e a abordagem não convencional do gênero.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8085,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:17:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "aliens__negativas__o",
+ "slug": "aliens",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "125f85c4863e4971c6d3e0a7349d71f5fc01e3d5e8d1bc50e316424ee617319b",
+ "entrada_sha256": "09aec0fca86f7381f9e0ac8840102211bc433efd44dced97e4074c2e233d1f0e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:33+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mudança de horror para ação genérica",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme abandona a tensão e o clima de terror do original em troca de tiroteios e explosões que soam genéricos e entediantes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme abandona a tensão e o clima de terror do original em troca de tiroteios e explosões que soam genéricos e entediantes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens rasos e caricaturais",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a escrita dos personagens, considerados unidimensionais e estereotipados, com diálogos pobres e atuações pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme é longo demais e tem um ritmo lento, chegando a causar sono em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que o filme é longo demais e tem um ritmo lento, chegando a causar sono em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Perda da atmosfera do original",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo lamenta que o clima claustrofóbico e sombrio do primeiro filme tenha sido substituído por um visual mais limpo e corporativo, sem a mesma carga de tensão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de armas e militarismo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam da presença constante de armas e de uma abordagem militarista que transforma os aliens em alvos fáceis, esvaziando o perigo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro fraco e previsível",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas apontam um roteiro sem profundidade, com reviravoltas previsíveis e situações que parecem forçadas ou desnecessárias.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a mudança de tom em relação ao original, a qualidade da escrita dos personagens e o ritmo do filme. Este recorte representa apenas as opiniões de quem deu notas baixas e não deve ser lido como um retrato da recepção geral da obra.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "125f85c4863e4971c6d3e0a7349d71f5fc01e3d5e8d1bc50e316424ee617319b",
+   "texto": "{\"bucket\":[\"negativas\"],\"temas\":[{\"tema\":\"Mudança de horror para ação genérica\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme abandona a tensão e o clima de terror do original em troca de tiroteios e explosões que soam genéricos e entediantes.\"},{\"tema\":\"Personagens rasos e caricaturais\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a escrita dos personagens, considerados unidimensionais e estereotipados, com diálogos pobres e atuações pouco convincentes.\"},{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam que o filme é longo demais e tem um ritmo lento, chegando a causar sono em vários momentos.\"},{\"tema\":\"Perda da atmosfera do original\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo lamenta que o clima claustrofóbico e sombrio do primeiro filme tenha sido substituído por um visual mais limpo e corporativo, sem a mesma carga de tensão.\"},{\"tema\":\"Excesso de armas e militarismo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam da presença constante de armas e de uma abordagem militarista que transforma os aliens em alvos fáceis, esvaziando o perigo.\"},{\"tema\":\"Roteiro fraco e previsível\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas apontam um roteiro sem profundidade, com reviravoltas previsíveis e situações que parecem forçadas ou desnecessárias.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a mudança de tom em relação ao original, a qualidade da escrita dos personagens e o ritmo do filme. Este recorte representa apenas as opiniões de quem deu notas baixas e não deve ser lido como um retrato da recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6737,
+    "completion_tokens": 575
+   },
+   "ts": "2027-01-01T09:16:38+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,146 @@
+{
+ "id": "prisoners__positivas__o",
+ "slug": "prisoners",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e78a250a3787c102620c6f91ccc6c203c09cc6b17c8bebebba57858f0e25e2b2",
+ "entrada_sha256": "5b1cfd17f4c0f6d92a101f8163c2c4784fadbdb3fa0e666805c23c04cbe78dc8",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:23:35+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Atuações do elenco",
+    "mencoes_aproximadas": 24,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Elogiosà intensidade de Hugh Jackman ao retratar o desespero e a fúria do pai, à composição contida de Jake Gyllenhaal como detetive e à presença perturbadora de Paul Dano; a química entre os dois protagonistas é vista como um dos pontos mais fortes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Reviravoltas e mistério do roteiro",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama é descrita como engenhosa por manter o espectador em dúvida sobre em quem confiar e por apresentar reviravoltas que, mesmo com pistas espalhadas, surpreendem na revelação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tensão e atmosfera opressiva",
+    "mencoes_aproximadas": 17,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme é descrito como sufocante e desconfortável do começo ao fim, com uma tensão crescente que prende a atenção e causa arrepios em cenas específicas sem apelar para sustos fáceis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção de Denis Villeneuve",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção é elogiada pelo controle do ritmo e da tensão, sendo comparada favoravelmente ao trabalho do cineasta em outros filmes de atmosfera densa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual sombrio",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A fotografia de Roger Deakins é destacada pelas cores frias, pela chuva constante e pelo contraste entre tons quentes e frios que reforçam o clima melancólico da história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Dilemas morais e a jornada do pai",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A transformação do pai diante da perda é apontada como o núcleo emocional do filme, levantando questões sobre até onde alguém iria por um ente querido e como o desespero pode levar a decisões extremas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam a força das atuações, a atmosfera opressiva construída pela direção e pela fotografia, e o roteiro de mistério com reviravoltas eficazes. Este grupo também valoriza o peso emocional do dilema moral do protagonista, embora algumas reviews apontem ressalvas pontuais quanto ao ritmo e ao desfecho.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e78a250a3787c102620c6f91ccc6c203c09cc6b17c8bebebba57858f0e25e2b2",
+   "texto": "{\"bucket\":\".\",\"temas\":[{\"tema\":\"Atuação de Hugh Jackman\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews elogiam de forma recorrente a entrega intensa e emocionalmente devastada do protagonista, com muitos considerando um dos melhores trabalhos de sua carreira.\"},{\"tema\":\"Atuação de Jake Gyllenhaal\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O detetive interpretado por Jake é bastante destacado, com elogios à suas expressões e ao modo peculiar de piscar, além da vontade de alguns por uma indicação ao Oscar.\"},{\"tema\":\"Reviravoltas e mistério do roteiro\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza bastante as reviravoltas do enredo, mencionando que as pistas se encaixam e que a revelação surpreende mesmo quando se tenta adivinhar.\"},{\"tema\":\"Atmosfera sombria e tensa\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews descrevem a obra como angustiante e sufocante, ressaltando a tensão constante e o desconforto que o filme provoca.\"},{\"tema\":\"Direção e fotografia\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção de Villeneuve e a fotografia recebem muitos elogios, com destaque para as cores, a chuva e a cena de condução no final.\"},{\"tema\":\"Dilema moral e a busca de um pai\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews discutem o que um pai é capaz de fazer diante do desespero, refletindo sobre a linha entre justiça e excesso em nome de quem ama.\"}],\"observacao_geral\":\"As reviews positivas destacam as atuações do elenco principal, a tensão constante e as reviravoltas do roteiro como os grandes atrativos do filme. Este grupo também valoriza a direção e a fotografia, embora alguns apontem um ritmo arrastado no meio e um desfecho considerado rápido demais.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6111,
+    "completion_tokens": 584
+   },
+   "ts": "2027-01-01T09:23:40+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "e78a250a3787c102620c6f91ccc6c203c09cc6b17c8bebebba57858f0e25e2b2",
+   "texto": "{\"bucket\":150,\"temas\":[{\"tema\":150,\"mencoes_aproximadas\":150,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":150},{\"tema\":150,\"mencoes_aproximadas\":150,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":150},{\"tema\":150,\"mencoes_aproximadas\":150,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":150},{\"tema\":150,\"mencoes_aproximadas\":150,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":150},{\"tema\":150,\"mencoes_aproximadas\":150,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":150},{\"tema\":150,\"mencoes_aproximadas\":150,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":150}],\"observacao_geral\":150}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6238,
+    "completion_tokens": 229
+   },
+   "ts": "2027-01-01T09:23:43+00:00",
+   "recusada": "campo de tema que não é texto"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "d40283e7715099f644346f16f332e2830f192ccd19f1ac7bbc3deb047026a20d",
+   "user_sha256": "e78a250a3787c102620c6f91ccc6c203c09cc6b17c8bebebba57858f0e25e2b2",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Atuações do elenco\",\"mencoes_aproximadas\":24,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Elogiosà intensidade de Hugh Jackman ao retratar o desespero e a fúria do pai, à composição contida de Jake Gyllenhaal como detetive e à presença perturbadora de Paul Dano; a química entre os dois protagonistas é vista como um dos pontos mais fortes.\"},{\"tema\":\"Reviravoltas e mistério do roteiro\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama é descrita como engenhosa por manter o espectador em dúvida sobre em quem confiar e por apresentar reviravoltas que, mesmo com pistas espalhadas, surpreendem na revelação.\"},{\"tema\":\"Tensão e atmosfera opressiva\",\"mencoes_aproximadas\":17,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme é descrito como sufocante e desconfortável do começo ao fim, com uma tensão crescente que prende a atenção e causa arrepios em cenas específicas sem apelar para sustos fáceis.\"},{\"tema\":\"Direção de Denis Villeneuve\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção é elogiada pelo controle do ritmo e da tensão, sendo comparada favoravelmente ao trabalho do cineasta em outros filmes de atmosfera densa.\"},{\"tema\":\"Fotografia e visual sombrio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A fotografia de Roger Deakins é destacada pelas cores frias, pela chuva constante e pelo contraste entre tons quentes e frios que reforçam o clima melancólico da história.\"},{\"tema\":\"Dilemas morais e a jornada do pai\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A transformação do pai diante da perda é apontada como o núcleo emocional do filme, levantando questões sobre até onde alguém iria por um ente querido e como o desespero pode levar a decisões extremas.\"}],\"observacao_geral\":\"As reviews positivas destacam a força das atuações, a atmosfera opressiva construída pela direção e pela fotografia, e o roteiro de mistério com reviravoltas eficazes. Este grupo também valoriza o peso emocional do dilema moral do protagonista, embora algumas reviews apontem ressalvas pontuais quanto ao ritmo e ao desfecho.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6238,
+    "completion_tokens": 664
+   },
+   "ts": "2027-01-01T09:23:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 3
+}

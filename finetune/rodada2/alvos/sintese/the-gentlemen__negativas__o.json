@@ -1,0 +1,116 @@
+{
+ "id": "the-gentlemen__negativas__o",
+ "slug": "the-gentlemen",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "b1fe6579c2cb6f9fcd1f023b927f85789479707eba9d070c9e7532b5b6b620a3",
+ "entrada_sha256": "acae7fe037ef74e91e994587075c87abf8ef105bf51e156aa6287167d55e0f89",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:59+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e diálogos excessivos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme é longo demais e se perde em conversas intermináveis que tentam parecer espertas, mas acabam cansando.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme é longo demais e se perde em conversas intermináveis que tentam parecer espertas, mas acabam cansando.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estilo autocomplacente de Guy Ritchie",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O diretor é acusado de se repetir e de fazer um cinema vaidoso, mais preocupado em exibir maneirismos do que em contar uma boa história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Racismo e humor ofensivo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam piadas racistas e comentários de mau gosto embutidos no roteiro, o que deixa o filme desconfortável de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam piadas racistas e comentários de mau gosto embutidos no roteiro, o que deixa o filme desconfortável de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e reviravoltas fracas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O enredo é descrito como enrolado, com subtramas demais e viradas previsíveis ou mal amarradas que não sustentam o interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem feminina mal aproveitada",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A única figura feminina relevante é criticada por ser tratada como objeto ou recurso narrativo, sem desenvolvimento próprio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco desperdiçado",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Apesar do time de atores famosos, reviews sentem que as atuações não salvam o material e que o talento é mal empregado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Apesar do time de atores famosos, várias reviews sentem que as atuações não salvam o material e que o talento é mal empregado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas destaca sobretudo o estilo excessivamente vaidoso do diretor, os diálogos longos e forçados e o humor visto como racista e ofensivo. Também se critica a confusão do roteiro e o pouco aproveitamento do elenco e da personagem feminina.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b1fe6579c2cb6f9fcd1f023b927f85789479707eba9d070c9e7532b5b6b620a3",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e diálogos excessivos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme é longo demais e se perde em conversas intermináveis que tentam parecer espertas, mas acabam cansando.\"},{\"tema\":\"Estilo autocomplacente de Guy Ritchie\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O diretor é acusado de se repetir e de fazer um cinema vaidoso, mais preocupado em exibir maneirismos do que em contar uma boa história.\"},{\"tema\":\"Racismo e humor ofensivo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam piadas racistas e comentários de mau gosto embutidos no roteiro, o que deixa o filme desconfortável de assistir.\"},{\"tema\":\"Roteiro confuso e reviravoltas fracas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O enredo é descrito como enrolado, com subtramas demais e viradas previsíveis ou mal amarradas que não sustentam o interesse.\"},{\"tema\":\"Personagem feminina mal aproveitada\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A única figura feminina relevante é criticada por ser tratada como objeto ou recurso narrativo, sem desenvolvimento próprio.\"},{\"tema\":\"Elenco desperdiçado\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Apesar do time de atores famosos, várias reviews sentem que as atuações não salvam o material e que o talento é mal empregado.\"}],\"observacao_geral\":\"Este grupo de reviews negativas destaca sobretudo o estilo excessivamente vaidoso do diretor, os diálogos longos e forçados e o humor visto como racista e ofensivo. Também se critica a confusão do roteiro e o pouco aproveitamento do elenco e da personagem feminina.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6334,
+    "completion_tokens": 557
+   },
+   "ts": "2027-01-01T09:16:04+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "the-wailing__negativas__o",
+ "slug": "the-wailing",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "3601db1444ae2cbeab7e215d5cc30ea233943d97a3c4664a71c7a9c941cca742",
+ "entrada_sha256": "167a9724ca224c5652cbafb9571410b40f1d9b48b49656a5f63a3f11a7f4398e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:27+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 22,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende por mais de duas horas e meia sem que a história justifique esse tempo, com cenas que se prolongam e um ritmo que faz o espectador sentir tédio antes mesmo da metade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se estende por mais de duas horas e meia sem que a história justifique esse tempo, com cenas que se prolongam e um ritmo que faz o espectador sentir tédio antes mesmo da metade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e resolução insatisfatória",
+    "mencoes_aproximadas": 19,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo critica a narrativa por dar voltas sem chegar a lugar algum, acumulando reviravoltas contraditórias e deixando pontas soltas que não se resolvem de forma coerente, o que torna o desfecho frustrante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e decisões inverossímeis",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que os personagens agem de modo irracional ou inconsistente, funcionando mais como peças de roteiro do que como pessoas críveis, o que prejudica o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews apontam que os personagens agem de modo irracional ou inconsistente, funcionando mais como peças de roteiro do que como pessoas críveis, o que prejudica o envolvimento com a história.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ambiguidade usada como muleta narrativa",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A ambiguidade é vista como artificial por parte do grupo, que a considera uma forma de esconder lacunas do roteiro em vez de um recurso que enriquece a experiência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Falta de tensão e de sustos eficazes",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme não consegue construir tensão nem medo, mesmo com a atmosfera caprichada, e que a repetição de gritos e cenas chocantes acaba cansando em vez de assustar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews afirmam que o filme não consegue construir tensão nem medo, mesmo com a atmosfera caprichada, e que a repetição de gritos e cenas chocantes acaba cansando em vez de assustar.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de elementos e subtramas",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas destacam que a obra mistura tantos ingredientes — mistério, possessão, zumbis, rituais — que o resultado se dispersa e perde o foco temático.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo arrastado e um roteiro que consideram confuso e mal resolvido, com personagens de decisões inverossímeis. A atmosfera e a fotografia recebem elogios pontuais, mas, para este recorte, não bastam para compensar a frustração com a condução da história.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "3601db1444ae2cbeab7e215d5cc30ea233943d97a3c4664a71c7a9c941cca742",
+   "texto": "{\"bucket\":\":negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":22,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se estende por mais de duas horas e meia sem que a história justifique esse tempo, com cenas que se prolongam e um ritmo que faz o espectador sentir tédio antes mesmo da metade.\"},{\"tema\":\"Roteiro confuso e resolução insatisfatória\",\"mencoes_aproximadas\":19,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo critica a narrativa por dar voltas sem chegar a lugar algum, acumulando reviravoltas contraditórias e deixando pontas soltas que não se resolvem de forma coerente, o que torna o desfecho frustrante.\"},{\"tema\":\"Personagens e decisões inverossímeis\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews apontam que os personagens agem de modo irracional ou inconsistente, funcionando mais como peças de roteiro do que como pessoas críveis, o que prejudica o envolvimento com a história.\"},{\"tema\":\"Ambiguidade usada como muleta narrativa\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A ambiguidade é vista como artificial por parte do grupo, que a considera uma forma de esconder lacunas do roteiro em vez de um recurso que enriquece a experiência.\"},{\"tema\":\"Falta de tensão e de sustos eficazes\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews afirmam que o filme não consegue construir tensão nem medo, mesmo com a atmosfera caprichada, e que a repetição de gritos e cenas chocantes acaba cansando em vez de assustar.\"},{\"tema\":\"Excesso de elementos e subtramas\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas destacam que a obra mistura tantos ingredientes — mistério, possessão, zumbis, rituais — que o resultado se dispersa e perde o foco temático.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a duração excessiva, o ritmo arrastado e um roteiro que consideram confuso e mal resolvido, com personagens de decisões inverossímeis. A atmosfera e a fotografia recebem elogios pontuais, mas, para este recorte, não bastam para compensar a frustração com a condução da história.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6296,
+    "completion_tokens": 672
+   },
+   "ts": "2027-01-01T09:26:31+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "3601db1444ae2cbeab7e215d5cc30ea233943d97a3c4664a71c7a9c941cca742",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O espectador relata que o filme se estende muito além do necessário, com trechos que se arrastam e uma sensação de que boa parte da projeção poderia ser encurtada sem prejuízo.\"},{\"tema\":\"Roteiro confuso e reviravoltas constantes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama é descrita como um vaivém de explicações contraditórias que não se resolvem, deixando a impressão de que a história anda em círculos em vez de avançar.\"},{\"tema\":\"Final ambíguo e pouco satisfatório\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho é visto como vago por escolha e sem recompensa emocional, com perguntas que permanecem sem resposta de um modo que não parece intencional.\"},{\"tema\":\"Personagens que agem de forma ilógica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As decisões dos personagens soam forçadas ou ingênuas, como se existissem apenas para empurrar a trama adiante.\"},{\"tema\":\"Falta de tensão e de sustos\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A obra é percebida como pouco assustadora, com cenas barulhentas que não geram medo nem envolvimento.\"},{\"tema\":\"Produção e atuações elogiadas apesar das falhas\",\"mencoes_aproximadas\":3,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo nas críticas duras, há reconhecimento da fotografia caprichada, da paisagem e do trabalho do elenco.\"}],\"observacao_geral\":\"As reviews negativas deste grupo apontam para um filme percebido como longo demais, confuso na condução da trama e pouco recompensador no desfecho, ainda que reconheçam qualidades técnicas e de elenco. Este recorte não representa a recepção geral da obra.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6423,
+    "completion_tokens": 574
+   },
+   "ts": "2027-01-01T09:26:36+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

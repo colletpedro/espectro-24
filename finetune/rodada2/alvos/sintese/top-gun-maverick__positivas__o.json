@@ -1,0 +1,116 @@
+{
+ "id": "top-gun-maverick__positivas__o",
+ "slug": "top-gun-maverick",
+ "bucket": "positivas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "e706b6e332998153d31d3af84b560a97adbf0fba1d7728f341ca513df2c81f3b",
+ "entrada_sha256": "b1502bf9a09b09dcd9b90e90f9f2760876de0833b31533ba63acb2bace21f679",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:26:45+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Tom Cruise e o elenco",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews elogiam a atuação de Tom Cruise e como ele encarna o personagem com a mesma energia de décadas atrás, além de destacarem o carisma do elenco jovem que se junta a ele.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews elogiam a atuação de Tom Cruise e como ele encarna o personagem com a mesma energia de décadas atrás, além de destacarem o carisma do elenco jovem que se junta a ele.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cenas de ação e experiência cinematográfica",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo valoriza muito as sequências de voo reais e intensas, descrevendo a experiência como adrenalina pura e recomendando assistir em telas grandes e com som imersivo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e nostalgia",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A música é citada como um dos pontos altos, provocando arrepios e evocando memórias do original, com elogios também à canção de Lady Gaga.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Continuação à altura do original",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que esta sequência consegue respeitar o primeiro filme e até superá-lo, sendo vista como um exemplo raro de continuação tardia bem-sucedida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que esta sequência consegue respeitar o primeiro filme e até superá-lo, sendo vista como um exemplo raro de continuação tardia bem-sucedida.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Carga emocional e arco dos personagens",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews destacam momentos emocionantes e o peso dramático das relações entre os personagens, com cenas que arrancam lágrimas ou causam forte envolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Fotografia e visual",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A qualidade visual é elogiada, com imagens impressionantes e um trabalho de câmera que transmite a sensação de estar dentro da cabine dos aviões.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A qualidade visual é frequentemente elogiada, com imagens impressionantes e um trabalho de câmera que transmite a sensação de estar dentro da cabine dos aviões.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews positivas destacam principalmente a força das cenas de ação práticas, o carisma de Tom Cruise e o cuidado em homenagear o original sem soar forçado. Este grupo também valoriza a música e o impacto emocional, embora alguns apontem previsibilidade e repetição de fórmulas como pequenas ressalvas.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "6906b85b88827c1ee7453d18d5224792befa76874b8cd5e94c1e151a453f9157",
+   "user_sha256": "e706b6e332998153d31d3af84b560a97adbf0fba1d7728f341ca513df2c81f3b",
+   "texto": "{\"bucket\":\"positivas\",\"temas\":[{\"tema\":\"Tom Cruise e o elenco\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews elogiam a atuação de Tom Cruise e como ele encarna o personagem com a mesma energia de décadas atrás, além de destacarem o carisma do elenco jovem que se junta a ele.\"},{\"tema\":\"Cenas de ação e experiência cinematográfica\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo valoriza muito as sequências de voo reais e intensas, descrevendo a experiência como adrenalina pura e recomendando assistir em telas grandes e com som imersivo.\"},{\"tema\":\"Trilha sonora e nostalgia\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A música é citada como um dos pontos altos, provocando arrepios e evocando memórias do original, com elogios também à canção de Lady Gaga.\"},{\"tema\":\"Continuação à altura do original\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que esta sequência consegue respeitar o primeiro filme e até superá-lo, sendo vista como um exemplo raro de continuação tardia bem-sucedida.\"},{\"tema\":\"Carga emocional e arco dos personagens\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews destacam momentos emocionantes e o peso dramático das relações entre os personagens, com cenas que arrancam lágrimas ou causam forte envolvimento.\"},{\"tema\":\"Fotografia e visual\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A qualidade visual é frequentemente elogiada, com imagens impressionantes e um trabalho de câmera que transmite a sensação de estar dentro da cabine dos aviões.\"}],\"observacao_geral\":\"As reviews positivas destacam principalmente a força das cenas de ação práticas, o carisma de Tom Cruise e o cuidado em homenagear o original sem soar forçado. Este grupo também valoriza a música e o impacto emocional, embora alguns apontem previsibilidade e repetição de fórmulas como pequenas ressalvas.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5137,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:26:50+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

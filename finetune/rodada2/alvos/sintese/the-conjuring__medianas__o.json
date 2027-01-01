@@ -1,0 +1,116 @@
+{
+ "id": "the-conjuring__medianas__o",
+ "slug": "the-conjuring",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0c27abf03dc2bc37d46a28bc6c7e4ffd097301f41d9dee5773241f63e7872119",
+ "entrada_sha256": "62bb80f8d5df607524c05f55697b9ff72e5a3cd4e38feda16b63510ebd42c242",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:24:57+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "falta de sustos eficazes",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Reviews medianas consideram que o filme não assusta, com sustos previsíveis ou atenuados demais, e que o hype em torno dele não se confirma na experiência de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram que o filme não assusta, com sustos previsíveis ou atenuados demais, e que o hype em torno dele não se confirma na experiência de assistir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atmosfera e tensão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Espectadores do grupo reconhecem uma atmosfera densa e um clima creepier bem construído, ainda que isso não se converta necessariamente em medo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo reconhece uma atmosfera densa e um clima creepier bem construído, ainda que isso não se converta necessariamente em medo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e desenvolvimento da trama",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Há críticas a um enredo linear ou confuso, com personagens secundários pouco marcantes e uma história que não diz muito apesar de bem executada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e câmera",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Reviews elogiam o trabalho de câmera e a iluminação, destacando que a escuridão torna o filme mais inquietante, embora haja queixas de cenas confusas por falta de visibilidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews elogiam o trabalho de câmera e a iluminação, destacando que a escuridão torna o filme mais inquietante, embora haja queixas de cenas confusas por falta de visibilidade.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "casais e personagens principais",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "Este grupo se divide entre achar os protagonistas cativantes e fofos, por um lado, e considerá-los entediantes ou pouco convincentes em seu papel de investigadores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "franquia e comparações entre filmes",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 28,
+    "exemplo_parafraseado": "As reviews medianas comparam este filme a outras produções da franquia, avaliando se ele é mais sólido que os capítulos seguintes ou repetitivo em relação a eles.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas tratam o filme como uma produção tecnicamente competente, mas que falha em assustar e em desenvolver uma história envolvente. Este grupo oscila entre elogios à atmosfera e à câmera e críticas ao roteiro, aos protagonistas e ao excesso de expectativa em torno do título.",
+  "n_validas": 28,
+  "n_analisadas": 28,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "0c27abf03dc2bc37d46a28bc6c7e4ffd097301f41d9dee5773241f63e7872119",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"falta de sustos eficazes\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Várias reviews medianas consideram que o filme não assusta, com sustos previsíveis ou atenuados demais, e que o hype em torno dele não se confirma na experiência de assistir.\"},{\"tema\":\"atmosfera e tensão\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Parte do grupo reconhece uma atmosfera densa e um clima creepier bem construído, ainda que isso não se converta necessariamente em medo.\"},{\"tema\":\"roteiro e desenvolvimento da trama\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Há críticas a um enredo linear ou confuso, com personagens secundários pouco marcantes e uma história que não diz muito apesar de bem executada.\"},{\"tema\":\"fotografia e câmera\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Algumas reviews elogiam o trabalho de câmera e a iluminação, destacando que a escuridão torna o filme mais inquietante, embora haja queixas de cenas confusas por falta de visibilidade.\"},{\"tema\":\"casais e personagens principais\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"Este grupo se divide entre achar os protagonistas cativantes e fofos, por um lado, e considerá-los entediantes ou pouco convincentes em seu papel de investigadores.\"},{\"tema\":\"franquia e comparações entre filmes\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":28,\"exemplo_parafraseado\":\"As reviews medianas comparam este filme a outras produções da franquia, avaliando se ele é mais sólido que os capítulos seguintes ou repetitivo em relação a eles.\"}],\"observacao_geral\":\"As reviews medianas tratam o filme como uma produção tecnicamente competente, mas que falha em assustar e em desenvolver uma história envolvente. Este grupo oscila entre elogios à atmosfera e à câmera e críticas ao roteiro, aos protagonistas e ao excesso de expectativa em torno do título.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3926,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:25:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,116 @@
+{
+ "id": "about-time__medianas__o",
+ "slug": "about-time",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "2c8721e1d8a67788515d0d92e761a0da7e1f8b319a2fcab94488607dd5854c3f",
+ "entrada_sha256": "d0c19eeb3922836930b2067ca938514f9f57f3c1a2b2c620a605f2f848fb85c5",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:31+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Mensagem sobre aproveitar a vida e o cotidiano",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas reconhecem que a lição de valorizar os pequenos momentos e viver cada dia com gratidão é bonita e até tocante, embora reviews a considerem um tanto óbvia ou piegas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas reconhecem que a lição de valorizar os pequenos momentos e viver cada dia com gratidão é bonita e até tocante, embora algumas a considerem um tanto óbvia ou piegas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e desenvolvimento do casal romântico",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo questiona a construção do romance, achando a relação pouco autêntica e a personagem feminina subdesenvolvida, resumida ao papel de interesse amoroso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Uso do poder de viajar no tempo e furos de roteiro",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas apontam inconsistências na lógica das viagens no tempo e buracos no roteiro, pedindo que o espectador seja generoso para aceitar as regras estabelecidas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desconforto com as atitudes do protagonista",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram problemático e até constrangedor o modo como o protagonista manipula situações para conquistar a moça, sentindo que o filme não justifica bem essas escolhas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera problemático e até constrangedor o modo como o protagonista manipula situações para conquistar a moça, sentindo que o filme não justifica bem essas escolhas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Relação entre pai e filho",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Para este grupo, o vínculo entre pai e filho é o ponto mais forte e comovente, sendo o que realmente sustenta o interesse emocional do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores sentem que o filme se arrasta em certos trechos, alterna altos e baixos e corre demais em partes que mereciam mais desenvolvimento.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há quem sinta que o filme se arrasta em certos trechos, alterna altos e baixos e corre demais em partes que mereciam mais desenvolvimento.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas deste grupo destacam a mensagem afetiva sobre aproveitar a vida e a força da relação pai e filho, mas criticam a autenticidade do romance, o comportamento do protagonista e as inconsistências da lógica de viagem no tempo. De modo geral, é um recorte que reconhece qualidades emocionais do filme sem deixar de apontar incômodos com roteiro e caracterização.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2c8721e1d8a67788515d0d92e761a0da7e1f8b319a2fcab94488607dd5854c3f",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Mensagem sobre aproveitar a vida e o cotidiano\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas reconhecem que a lição de valorizar os pequenos momentos e viver cada dia com gratidão é bonita e até tocante, embora algumas a considerem um tanto óbvia ou piegas.\"},{\"tema\":\"Química e desenvolvimento do casal romântico\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo questiona a construção do romance, achando a relação pouco autêntica e a personagem feminina subdesenvolvida, resumida ao papel de interesse amoroso.\"},{\"tema\":\"Uso do poder de viajar no tempo e furos de roteiro\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas apontam inconsistências na lógica das viagens no tempo e buracos no roteiro, pedindo que o espectador seja generoso para aceitar as regras estabelecidas.\"},{\"tema\":\"Desconforto com as atitudes do protagonista\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera problemático e até constrangedor o modo como o protagonista manipula situações para conquistar a moça, sentindo que o filme não justifica bem essas escolhas.\"},{\"tema\":\"Relação entre pai e filho\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Para este grupo, o vínculo entre pai e filho é o ponto mais forte e comovente, sendo o que realmente sustenta o interesse emocional do filme.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há quem sinta que o filme se arrasta em certos trechos, alterna altos e baixos e corre demais em partes que mereciam mais desenvolvimento.\"}],\"observacao_geral\":\"As reviews medianas deste grupo destacam a mensagem afetiva sobre aproveitar a vida e a força da relação pai e filho, mas criticam a autenticidade do romance, o comportamento do protagonista e as inconsistências da lógica de viagem no tempo. De modo geral, é um recorte que reconhece qualidades emocionais do filme sem deixar de apontar incômodos com roteiro e caracterização.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6800,
+    "completion_tokens": 634
+   },
+   "ts": "2027-01-01T09:16:35+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

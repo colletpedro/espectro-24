@@ -1,0 +1,116 @@
+{
+ "id": "interstellar__negativas__o",
+ "slug": "interstellar",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0103b4ac55870ffba6f3875e09039a87462f26bbbb0f45eec285077f2a0b231b",
+ "entrada_sha256": "8604ff913f4644ca4965cd0d580bb626230c617ed2a233b75110cbd02a8a38cc",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:58+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro e diálogos fracos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews criticam os diálogos como pretensiosos e tentativas forçadas de soar profundos, além de apontar furos e decisões ilógicas na narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews criticam os diálogos como pretensiosos e tentativas forçadas de soar profundos, além de apontar furos e decisões ilógicas na narrativa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "superestimado / expectativa frustrada",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas relatam que criaram expectativas altas por causa da fama de obra-prima e saíram decepcionadas, considerando o filme supervalorizado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas relatam que criaram expectativas altas por causa da fama de obra-prima e saíram decepcionadas, considerando o filme supervalorizado.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo lento e tédio",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo descreve a experiência como entediante e arrastada, com sensação de que a longa duração pesa e o interesse se dissipa ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "frieza emocional e falta de conexão com personagens",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews dizem não terem se sentido tocadas emocionalmente nem criado vínculo com os personagens, achando os momentos emotivos pouco convincentes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews dizem não terem se sentido tocadas emocionalmente nem criado vínculo com os personagens, achando os momentos emotivos pouco convincentes.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "crítica ao terceiro ato e ao desfecho",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A reta final é apontada como confusa e sem coerência, com avaliações de que a resolução soa arbitrária e enfraquece o conjunto.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "elogio às imagens e à trilha, apesar das ressalvas",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre as críticas duras, pessoas reconhecem a fotografia bonita e a trilha marcante como os pontos mais fortes do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre as críticas duras, várias pessoas reconhecem a fotografia bonita e a trilha marcante como os pontos mais fortes do filme.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o roteiro e os diálogos considerados fracos, o ritmo arrastado e a desconexão emocional com os personagens, além da sensação de obra superestimada. Ainda assim, parte delas reconhece qualidades técnicas como a fotografia e a trilha sonora.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0103b4ac55870ffba6f3875e09039a87462f26bbbb0f45eec285077f2a0b231b",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"roteiro e diálogos fracos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews criticam os diálogos como pretensiosos e tentativas forçadas de soar profundos, além de apontar furos e decisões ilógicas na narrativa.\"},{\"tema\":\"superestimado / expectativa frustrada\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas relatam que criaram expectativas altas por causa da fama de obra-prima e saíram decepcionadas, considerando o filme supervalorizado.\"},{\"tema\":\"ritmo lento e tédio\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo descreve a experiência como entediante e arrastada, com sensação de que a longa duração pesa e o interesse se dissipa ao longo da projeção.\"},{\"tema\":\"frieza emocional e falta de conexão com personagens\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews dizem não terem se sentido tocadas emocionalmente nem criado vínculo com os personagens, achando os momentos emotivos pouco convincentes.\"},{\"tema\":\"crítica ao terceiro ato e ao desfecho\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A reta final é apontada como confusa e sem coerência, com avaliações de que a resolução soa arbitrária e enfraquece o conjunto.\"},{\"tema\":\"elogio às imagens e à trilha, apesar das ressalvas\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre as críticas duras, várias pessoas reconhecem a fotografia bonita e a trilha marcante como os pontos mais fortes do filme.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o roteiro e os diálogos considerados fracos, o ritmo arrastado e a desconexão emocional com os personagens, além da sensação de obra superestimada. Ainda assim, parte delas reconhece qualidades técnicas como a fotografia e a trilha sonora.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6367,
+    "completion_tokens": 589
+   },
+   "ts": "2027-01-01T09:21:02+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

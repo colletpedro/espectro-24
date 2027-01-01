@@ -1,0 +1,116 @@
+{
+ "id": "hereditary__negativas__o",
+ "slug": "hereditary",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "b024a742500db249421afe72981a67708b04f0388538f3d547fdd239d22e0024",
+ "entrada_sha256": "3508c70060ad9de73e01cb4be0176c9ee419d8cf75e817234534027ff98b834f",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:20:21+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo lento e arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende demais sem que a narrativa avance, deixando a sensação de tédio e sono ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews reclamam que o filme se estende demais sem que a narrativa avance, deixando a sensação de tédio e sono ao longo da projeção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pelo hype",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem ter chegado com expectativas altíssimas por causa da divulgação e das opiniões que viram, e saíram decepcionadas por não encontrar o que foi prometido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem ter chegado com expectativas altíssimas por causa da divulgação e das opiniões que viram, e saíram decepcionadas por não encontrar o que foi prometido.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de medo e de tensão",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews afirmam que o filme não provocou sustos nem apreensão, contrariando a fama de ser assustador.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews afirmam que o filme não provocou sustos nem apreensão, contrariando a fama de ser assustador.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e sem coerência",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há críticas de que a história não se explica bem e acumula acontecimentos sem justificativa, tornando o conjunto incoerente.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Desfecho e virada final decepcionantes",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Textos consideram que a parte final compromete o que o filme tinha construído, com um desfecho artificial e previsível.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Vários textos consideram que a parte final compromete o que o filme tinha construído, com um desfecho artificial e previsível.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elogio isolado à atuação e à fotografia",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo entre as críticas duras, reviews reconhecem a força da atuação principal e a qualidade visual, ainda que isso não baste para salvar o resultado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Mesmo entre as críticas duras, algumas reviews reconhecem a força da atuação principal e a qualidade visual, ainda que isso não baste para salvar o resultado.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "Este grupo de reviews negativas concentra-se na lentidão, na incoerência do roteiro e na frustração com a expectativa criada em torno do filme. As críticas ainda reconhecem méritos técnicos e de atuação, mas consideram que eles não compensam o tédio e a falta de tensão apontados.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "b024a742500db249421afe72981a67708b04f0388538f3d547fdd239d22e0024",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo lento e arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews reclamam que o filme se estende demais sem que a narrativa avance, deixando a sensação de tédio e sono ao longo da projeção.\"},{\"tema\":\"Expectativa frustrada pelo hype\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem ter chegado com expectativas altíssimas por causa da divulgação e das opiniões que viram, e saíram decepcionadas por não encontrar o que foi prometido.\"},{\"tema\":\"Falta de medo e de tensão\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews afirmam que o filme não provocou sustos nem apreensão, contrariando a fama de ser assustador.\"},{\"tema\":\"Roteiro confuso e sem coerência\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há críticas de que a história não se explica bem e acumula acontecimentos sem justificativa, tornando o conjunto incoerente.\"},{\"tema\":\"Desfecho e virada final decepcionantes\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Vários textos consideram que a parte final compromete o que o filme tinha construído, com um desfecho artificial e previsível.\"},{\"tema\":\"Elogio isolado à atuação e à fotografia\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre as críticas duras, algumas reviews reconhecem a força da atuação principal e a qualidade visual, ainda que isso não baste para salvar o resultado.\"}],\"observacao_geral\":\"Este grupo de reviews negativas concentra-se na lentidão, na incoerência do roteiro e na frustração com a expectativa criada em torno do filme. As críticas ainda reconhecem méritos técnicos e de atuação, mas consideram que eles não compensam o tédio e a falta de tensão apontados.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6940,
+    "completion_tokens": 572
+   },
+   "ts": "2027-01-01T09:20:27+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

@@ -1,0 +1,131 @@
+{
+ "id": "the-devil-wears-prada__negativas__o",
+ "slug": "the-devil-wears-prada",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "4702bb747c958a30cef99efc4f7a2023912be4fb6a985ceaf139c31306f43ffd",
+ "entrada_sha256": "9d5db2e224ace91276b95942f501fa84915f7ac6978a3d8e530e91033a4922fc",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:06+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Personagens desagradáveis e relacionamentos tóxicos",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "As reviews negativas reclamam que quase todo o elenco é composto por pessoas mesquinhas, sarcásticas ou cruéis, e que a protagonista também se torna difícil de torcer, sobretudo por trair o namorado e não arcar com as consequências.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro raso e previsível",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Este grupo considera a história sem tensão e óbvia demais, com personagens unidimensionais e uma mensagem confusa ou contraditória sobre trabalho e valores.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo entediante e experiência arrastada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "As reviews negativas descrevem a sessão como monótona, afirmando que esperaram o filme terminar e que nada no enredo ou na atmosfera lhes pareceu estimulante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Retrato da moda e do ambiente de trabalho",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Este grupo critica a forma como o filme retrata o mundo da moda e a exploração no trabalho, dizendo que a obra glamuriza humilhações e abusos em vez de condená-los de fato.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Cultura da beleza e da aparência",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "As reviews negativas apontam como incômodo o discurso de que a protagonista seria feia ou desleixada antes da transformação, além da ideia de que mudar o visual resolve tudo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Superestimado e sem substância",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 35,
+    "exemplo_parafraseado": "Este grupo questiona o status de clássico cult do filme, afirmando não entender o entusiasmo em torno dele e considerando-o vazio e supervalorizado.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam personagens percebidos como cruéis ou rasos, um roteiro previsível e um ritmo arrastado, além de criticarem a romantização do ambiente de trabalho e dos padrões de aparência. Este recorte também contesta o status cult da obra, considerando-a superestimada e sem substância.",
+  "n_validas": 35,
+  "n_analisadas": 35,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "4702bb747c958a30cef99efc4f7a2023912be4fb6a985ceaf139c31306f43ffd",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens desagradáveis e relacionamentos tóxicos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Várias reviews reclamam que quase todos os personagens são cruéis, esnobes ou arrogantes, e que a protagonista também se torna difícil de torcer, com o grupo de amigos e o namorado retratados de forma irritante ou imatura.\"},{\"tema\":\"Roteiro raso, previsível e sem propósito\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"O texto é descrito como raso, clichê e sem foco, com uma história que não parece dizer nada e personagens unidimensionais que servem apenas como símbolos.\"},{\"tema\":\"Crítica à glamourização do abuso e da exploração no trabalho\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"O filme é acusado de embrulhar humilhação, sobrecarga e abuso psicológico num drama leve, tratando essas dinâmicas como algo inspirador em vez de condená-las, e ainda premia quem se comporta de forma cruel.\"},{\"tema\":\"Incoerência moral e final questionável\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Muitas críticas apontam que a protagonista se comporta de forma egoísta e traiçoeira sem sofrer consequências reais, e que o desfecho tenta vender uma reconciliação ou redenção que soa falsa e moralmente vazia.\"},{\"tema\":\"Tédio e ritmo arrastado\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"O filme é classificado como entediante e sem estímulo, com um ritmo que faz o espectador esperar o fim e sair sem nada de proveitoso da experiência.\"},{\"tema\":\"Superestimado e superficial no retrato da moda\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"O longa seria supervalorizado por um público que confunde apreciação rasa de moda com profundidade, sem oferecer reflexão real sobre o meio nem dignidade aos personagens.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o elenco de personagens desagradáveis, o roteiro raso e previsível e a incoerência moral da protagonista, além de acusarem o filme de glamourizar abusos no ambiente de trabalho. Este recorte também critica o ritmo entediante e a percepção de que a obra é superestimada.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6910,
+    "completion_tokens": 679
+   },
+   "ts": "2027-01-01T09:25:11+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "56aedb439900876b3465347503ff1c63324c27e1bf21dff44092205f0930877f",
+   "user_sha256": "4702bb747c958a30cef99efc4f7a2023912be4fb6a985ceaf139c31306f43ffd",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Personagens desagradáveis e relacionamentos tóxicos\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"As reviews negativas reclamam que quase todo o elenco é composto por pessoas mesquinhas, sarcásticas ou cruéis, e que a protagonista também se torna difícil de torcer, sobretudo por trair o namorado e não arcar com as consequências.\"},{\"tema\":\"Roteiro raso e previsível\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Este grupo considera a história sem tensão e óbvia demais, com personagens unidimensionais e uma mensagem confusa ou contraditória sobre trabalho e valores.\"},{\"tema\":\"Ritmo entediante e experiência arrastada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"As reviews negativas descrevem a sessão como monótona, afirmando que esperaram o filme terminar e que nada no enredo ou na atmosfera lhes pareceu estimulante.\"},{\"tema\":\"Retrato da moda e do ambiente de trabalho\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Este grupo critica a forma como o filme retrata o mundo da moda e a exploração no trabalho, dizendo que a obra glamuriza humilhações e abusos em vez de condená-los de fato.\"},{\"tema\":\"Cultura da beleza e da aparência\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"As reviews negativas apontam como incômodo o discurso de que a protagonista seria feia ou desleixada antes da transformação, além da ideia de que mudar o visual resolve tudo.\"},{\"tema\":\"Superestimado e sem substância\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":35,\"exemplo_parafraseado\":\"Este grupo questiona o status de clássico cult do filme, afirmando não entender o entusiasmo em torno dele e considerando-o vazio e supervalorizado.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam personagens percebidos como cruéis ou rasos, um roteiro previsível e um ritmo arrastado, além de criticarem a romantização do ambiente de trabalho e dos padrões de aparência. Este recorte também contesta o status cult da obra, considerando-a superestimada e sem substância.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7037,
+    "completion_tokens": 632
+   },
+   "ts": "2027-01-01T09:25:17+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

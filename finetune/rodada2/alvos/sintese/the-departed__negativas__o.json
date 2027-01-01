@@ -1,0 +1,116 @@
+{
+ "id": "the-departed__negativas__o",
+ "slug": "the-departed",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0c79e51be93b069106b57239f5959d111469f1a2c17abed356ea9829b9441d7c",
+ "entrada_sha256": "4758b5c7858399a1930fa8023bfbf3a913a1cd15b548dec423a261f9e44407a6",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:01+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Desfecho decepcionante",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o desfecho compromete tudo o que o filme construiu, soando ilógico ou anticlimático para este grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o desfecho compromete tudo o que o filme construiu, soando ilógico ou anticlimático para este grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração e ritmo arrastado",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o filme se estende demais e que o ritmo torna a experiência entediante, com sensação de que a história não avança.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de violência e masculinidade tóxica",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas destacam uma abordagem centrada em homens agressivos e brigas constantes, o que torna a experiência desagradável para espectadores deste grupo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews negativas destacam uma abordagem centrada em homens agressivos e brigas constantes, o que torna a experiência desagradável para parte deste grupo.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Linguagem ofensiva e piadas datadas",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas mencionam o uso repetido de palavrões e comentários preconceituosos, vistos como gratuitos e desconfortáveis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas mencionam o uso repetido de palavrões e comentários preconceituosos, vistos como gratuitos e desconfortáveis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagens e roteiro superficiais",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera que as decisões dos personagens soam absurdas e que a trama carece de profundidade e coerência.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada e falta de conexão",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas dizem não entender o prestígio do filme e relatam tédio ou dificuldade de se envolver com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas dizem não entender o prestígio do filme e relatam tédio ou dificuldade de se envolver com a história.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo concentram-se em decepção com o desfecho, ritmo arrastado e excesso de violência e linguagem ofensiva; várias também questionam a falta de profundidade dos personagens. Este recorte reflete apenas a faixa de notas mais baixas e não representa a recepção geral do filme.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0c79e51be93b069106b57239f5959d111469f1a2c17abed356ea9829b9441d7c",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Desfecho decepcionante\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o desfecho compromete tudo o que o filme construiu, soando ilógico ou anticlimático para este grupo.\"},{\"tema\":\"Duração e ritmo arrastado\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o filme se estende demais e que o ritmo torna a experiência entediante, com sensação de que a história não avança.\"},{\"tema\":\"Excesso de violência e masculinidade tóxica\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas destacam uma abordagem centrada em homens agressivos e brigas constantes, o que torna a experiência desagradável para parte deste grupo.\"},{\"tema\":\"Linguagem ofensiva e piadas datadas\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas mencionam o uso repetido de palavrões e comentários preconceituosos, vistos como gratuitos e desconfortáveis.\"},{\"tema\":\"Personagens e roteiro superficiais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera que as decisões dos personagens soam absurdas e que a trama carece de profundidade e coerência.\"},{\"tema\":\"Expectativa frustrada e falta de conexão\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas dizem não entender o prestígio do filme e relatam tédio ou dificuldade de se envolver com a história.\"}],\"observacao_geral\":\"As reviews negativas deste grupo concentram-se em decepção com o desfecho, ritmo arrastado e excesso de violência e linguagem ofensiva; várias também questionam a falta de profundidade dos personagens. Este recorte reflete apenas a faixa de notas mais baixas e não representa a recepção geral do filme.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6340,
+    "completion_tokens": 548
+   },
+   "ts": "2027-01-01T09:25:06+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

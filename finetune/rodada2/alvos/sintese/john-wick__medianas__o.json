@@ -1,0 +1,116 @@
+{
+ "id": "john-wick__medianas__o",
+ "slug": "john-wick",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "220c143ddab8c0fff0780fc164cff40bfc3f925a7b88e1e4127e72fa51e6994f",
+ "entrada_sha256": "ccf0ce45f913edf9608405a67c07ba84ce94c9707b61edc6f15ef9f0a16f16ca",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:21:22+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "roteiro raso e premissa simples",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Reviews apontam que a história é básica demais para sustentar o filme, funcionando só como desculpa para encadear cenas de ação, sem profundidade suficiente para diferenciá-lo do gênero.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que a história é básica demais para sustentar o filme, funcionando só como desculpa para encadear cenas de ação, sem profundidade suficiente para diferenciá-lo do gênero.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "atuação fraca e falta de carisma",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "O elenco é criticado por entregas artificiais, e o protagonista é descrito como sem expressão ou pouco crível no seu papel, embora haja quem reconheça carisma em Keanu Reeves.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O elenco é frequentemente criticado por entregas artificiais, e o protagonista é descrito como sem expressão ou pouco crível no seu papel, embora haja quem reconheça carisma em Keanu Reeves.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "coreografia de ação elogiada",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "Mesmo quando o restante desagrada, este grupo reconhece que as sequências de luta são bem executadas, com destaque para o planejamento dos movimentos e o cuidado com o manejo de armas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e estética artificiais",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "A aparência do filme divide opiniões: espectadores elogiam o visual estilizado, enquanto outros o consideram plástico, com iluminação ruim e uma paleta que lembra produções genéricas de super-heróis.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A aparência do filme divide opiniões: alguns elogiam o visual estilizado, enquanto outros o consideram plástico, com iluminação ruim e uma paleta que lembra produções genéricas de super-heróis.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora e som criticados",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "A escolha das músicas e a mixagem são alvo de reclamações, com trechos descritos como genéricos demais e diálogos que ficam abafados em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens subdesenvolvidos",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 38,
+    "exemplo_parafraseado": "A falta de desenvolvimento dos coadjuvantes é apontada como um problema, deixando o elenco de apoio sem função além de empurrar a trama adiante.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um equilíbrio entre diversão e frustração: este grupo reconhece a competência das cenas de ação, mas cobra um roteiro mais sólido, atuações melhores e maior profundidade emocional. A impressão geral é de que o filme funciona como entretenimento, porém fica aquém do hype que o cerca.",
+  "n_validas": 38,
+  "n_analisadas": 38,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "220c143ddab8c0fff0780fc164cff40bfc3f925a7b88e1e4127e72fa51e6994f",
+   "texto": "{\"bucket\":\".medianas\",\"temas\":[{\"tema\":\"roteiro raso e premissa simples\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Várias reviews apontam que a história é básica demais para sustentar o filme, funcionando só como desculpa para encadear cenas de ação, sem profundidade suficiente para diferenciá-lo do gênero.\"},{\"tema\":\"atuação fraca e falta de carisma\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"O elenco é frequentemente criticado por entregas artificiais, e o protagonista é descrito como sem expressão ou pouco crível no seu papel, embora haja quem reconheça carisma em Keanu Reeves.\"},{\"tema\":\"coreografia de ação elogiada\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"Mesmo quando o restante desagrada, este grupo reconhece que as sequências de luta são bem executadas, com destaque para o planejamento dos movimentos e o cuidado com o manejo de armas.\"},{\"tema\":\"fotografia e estética artificiais\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"A aparência do filme divide opiniões: alguns elogiam o visual estilizado, enquanto outros o consideram plástico, com iluminação ruim e uma paleta que lembra produções genéricas de super-heróis.\"},{\"tema\":\"trilha sonora e som criticados\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"A escolha das músicas e a mixagem são alvo de reclamações, com trechos descritos como genéricos demais e diálogos que ficam abafados em certos momentos.\"},{\"tema\":\"personagens subdesenvolvidos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":38,\"exemplo_parafraseado\":\"A falta de desenvolvimento dos coadjuvantes é apontada como um problema, deixando o elenco de apoio sem função além de empurrar a trama adiante.\"}],\"observacao_geral\":\"As reviews medianas apontam um equilíbrio entre diversão e frustração: este grupo reconhece a competência das cenas de ação, mas cobra um roteiro mais sólido, atuações melhores e maior profundidade emocional. A impressão geral é de que o filme funciona como entretenimento, porém fica aquém do hype que o cerca.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6021,
+    "completion_tokens": 634
+   },
+   "ts": "2027-01-01T09:21:26+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

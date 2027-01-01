@@ -1,0 +1,116 @@
+{
+ "id": "sinners-2025__medianas__o",
+ "slug": "sinners-2025",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "validacao",
+ "user_sha256": "2a938baf046d271ee032629b626aeda957f22e9e525528aa826404dfc6c1db62",
+ "entrada_sha256": "5de772e02c2b26ece31d9a7bdad9358a7e9aac9417ceb4ce865237e963abb76d",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:15:56+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e estrutura irregular",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o primeiro ato se arrasta e que a segunda metade parece corrida ou muda de tom, com a sensação de que o filme se apressa no desfecho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o primeiro ato se arrasta e que a segunda metade parece corrida ou muda de tom, com a sensação de que o filme se apressa no desfecho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela superexposição",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo menciona que o filme não correspondeu ao barulho em torno dele e que a aclamação parece exagerada diante do que foi entregue.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Trilha sonora e fotografia como destaques",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam a música e a fotografia como os pontos mais fortes, descrevendo as sequências musicais como o momento em que o filme realmente brilha.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro simplista e metáfora superficial",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo consideram o roteiro previsível e a crítica social pouco sutil, soando didática em vez de profunda.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo considera o roteiro previsível e a crítica social pouco sutil, soando didática em vez de profunda.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Michael B. Jordan e debate sobre o Oscar",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há divergência sobre o desempenho no papel duplo: espectadores elogiam o esforço, outros acham apenas razoável e questionam se merecia a premiação.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Há divergência sobre o desempenho no papel duplo: alguns elogiam o esforço, outros acham apenas razoável e questionam se merecia a premiação.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mistura de gêneros e elementos de terror",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo comenta que a combinação de drama de época, música e terror soa desequilibrada, com os vampiros parecendo deslocados ou genéricos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme com começo envolvente e forte apelo musical e visual, mas que, para este grupo, perde fôlego quando a trama se volta para o horror, resultando em ritmo irregular e roteiro aquém das expectativas criadas pela repercussão.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "2a938baf046d271ee032629b626aeda957f22e9e525528aa826404dfc6c1db62",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Ritmo e estrutura irregular\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o primeiro ato se arrasta e que a segunda metade parece corrida ou muda de tom, com a sensação de que o filme se apressa no desfecho.\"},{\"tema\":\"Expectativa frustrada pela superexposição\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo menciona que o filme não correspondeu ao barulho em torno dele e que a aclamação parece exagerada diante do que foi entregue.\"},{\"tema\":\"Trilha sonora e fotografia como destaques\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam a música e a fotografia como os pontos mais fortes, descrevendo as sequências musicais como o momento em que o filme realmente brilha.\"},{\"tema\":\"Roteiro simplista e metáfora superficial\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo considera o roteiro previsível e a crítica social pouco sutil, soando didática em vez de profunda.\"},{\"tema\":\"Atuação de Michael B. Jordan e debate sobre o Oscar\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há divergência sobre o desempenho no papel duplo: alguns elogiam o esforço, outros acham apenas razoável e questionam se merecia a premiação.\"},{\"tema\":\"Mistura de gêneros e elementos de terror\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo comenta que a combinação de drama de época, música e terror soa desequilibrada, com os vampiros parecendo deslocados ou genéricos.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme com começo envolvente e forte apelo musical e visual, mas que, para este grupo, perde fôlego quando a trama se volta para o horror, resultando em ritmo irregular e roteiro aquém das expectativas criadas pela repercussão.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6537,
+    "completion_tokens": 583
+   },
+   "ts": "2027-01-01T09:16:01+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

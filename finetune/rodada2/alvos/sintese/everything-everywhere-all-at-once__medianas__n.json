@@ -1,0 +1,131 @@
+{
+ "id": "everything-everywhere-all-at-once__medianas__n",
+ "slug": "everything-everywhere-all-at-once",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "9a08f2cd6e56fcee0a5ef37a24090e762fc72e56d9f91108f1e5a9909235f8e0",
+ "entrada_sha256": "10f85510c59d453160a4a02b11f3bef9f412ea292bb2638548dab5d6680e2f70",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:33+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A impressão é de que uma boa ideia de filme curto foi esticada sem necessidade, com cenas que se repetem e um terço final que se alonga até cansar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor exagerado e piadas sem graça",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O tom debochado e cartunesco soa forçado para espectadores, e as tentativas de comédia caem no pastelão e no constrangimento alheio.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O tom debochado e cartunesco soa forçado para parte do público, e as tentativas de comédia caem no pastelão e no constrangimento alheio.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações elogiadas",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O elenco é apontado como o ponto mais forte, com destaque para a protagonista e para os coadjuvantes, que sustentam o filme mesmo quando a história se perde.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sobrecarga sensorial e estética",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A montagem frenética e a profusão de efeitos visuais são vistas como impressionantes, mas também cansativas e difíceis de acompanhar.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Mensagem diluída em meio ao caos",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reflexões sobre família e escolhas são consideradas válidas, mas ficam sufocadas pelo visual sobrecarregado e pela quantidade de subtramas, soando superficiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Excesso de exposição sobre o multiverso",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme explica demais as regras do multiverso, repetindo informações óbvias em vez de confiar na compreensão de quem assiste.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem uma experiência dividida: este grupo reconhece a criatividade visual e as atuações, mas critica o ritmo arrastado, o humor excessivo e a exposição didática do multiverso. Para esta faixa de notas, o filme mistura ambição e cansaço, deixando a sensação de que seria mais eficaz com menor duração.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "9a08f2cd6e56fcee0a5ef37a24090e762fc72e56d9f91108f1e5a9909235f8e0",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme começa bem, mas se alonga demais e se torna repetitivo, com um terço final que se estende além do necessário e cansa o espectador.\"},{\"tema\":\"Humor exagerado e piadas sem graça\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tom cômico divide opiniões: parte do grupo considera as piadas forçadas e cansativas, achando o humor bobo e repetitivo em vez de engraçado.\"},{\"tema\":\"Excesso de exposição e trama confusa\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas mencionam que o filme explica demais as regras do multiverso, deixando a história confusa e sobrecarregada de informações.\"},{\"tema\":\"Atuações elogiadas\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo entre quem não gostou, as atuações são bastante valorizadas, especialmente as do elenco principal, descritas como convincentes e carismáticas.\"},{\"tema\":\"Efeitos visuais e estilo marcante\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O visual chamativo e os efeitos são destacados como pontos fortes, com elogios à fotografia e ao design de produção, ainda que alguns achem o estilo excessivo.\"},{\"tema\":\"Mensagem emocional e temas familiares\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A carga emocional em torno das relações familiares é reconhecida, mas parte do grupo a considera superficial ou piegas, diluída em meio ao caos da trama.\"}],\"observacao_geral\":\"As reviews medianas destacam uma experiência dividida: admiram as atuações e o visual inventivo, mas criticam a duração prolongada, o humor excessivo e a exposição confusa. Este grupo específico parece ter saído do filme cansado e com a sensação de que a proposta ambiciosa não se sustenta até o fim.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8410,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:28:38+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "9a08f2cd6e56fcee0a5ef37a24090e762fc72e56d9f91108f1e5a9909235f8e0",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A impressão é de que uma boa ideia de filme curto foi esticada sem necessidade, com cenas que se repetem e um terço final que se alonga até cansar.\"},{\"tema\":\"Humor exagerado e piadas sem graça\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O tom debochado e cartunesco soa forçado para parte do público, e as tentativas de comédia caem no pastelão e no constrangimento alheio.\"},{\"tema\":\"Excesso de exposição sobre o multiverso\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme explica demais as regras do multiverso, repetindo informações óbvias em vez de confiar na compreensão de quem assiste.\"},{\"tema\":\"Atuações elogiadas\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco é apontado como o ponto mais forte, com destaque para a protagonista e para os coadjuvantes, que sustentam o filme mesmo quando a história se perde.\"},{\"tema\":\"Mensagem diluída em meio ao caos\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reflexões sobre família e escolhas são consideradas válidas, mas ficam sufocadas pelo visual sobrecarregado e pela quantidade de subtramas, soando superficiais.\"},{\"tema\":\"Sobrecarga sensorial e estética\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem frenética e a profusão de efeitos visuais são vistas como impressionantes, mas também cansativas e difíceis de acompanhar.\"}],\"observacao_geral\":\"As reviews medianas descrevem uma experiência dividida: este grupo reconhece a criatividade visual e as atuações, mas critica o ritmo arrastado, o humor excessivo e a exposição didática do multiverso. Para esta faixa de notas, o filme mistura ambição e cansaço, deixando a sensação de que seria mais eficaz com menor duração.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8537,
+    "completion_tokens": 597
+   },
+   "ts": "2027-01-01T09:28:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

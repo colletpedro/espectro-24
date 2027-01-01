@@ -1,0 +1,116 @@
+{
+ "id": "minority-report__negativas__o",
+ "slug": "minority-report",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "1fec79e7814a40470ff6aec0a9d18938b0548b7f36dab9f70a03bf1d346df291",
+ "entrada_sha256": "6e142a2817b366cd4f37a5439204922392d9323cf28c12948909f752cb0861ac",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:24+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo arrastado e longa duração",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam tédio, sono durante a exibição e sensação de que o filme se estende muito além do necessário, chegando a abandonar a sessão antes do fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam tédio, sono durante a exibição e sensação de que o filme se estende muito além do necessário, chegando a abandonar a sessão antes do fim.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Direção e estilo de Spielberg",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Pessoas criticam a escolha de Spielberg para um material distópico, dizendo que o resultado soa espalhafatoso, caro sem profundidade e aquém da fonte original de Philip K. Dick.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias pessoas criticam a escolha de Spielberg para um material distópico, dizendo que o resultado soa espalhafatoso, caro sem profundidade e aquém da fonte original de Philip K. Dick.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Execução do roteiro e furos de lógica",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo aponta que a premissa interessante se perde numa trama cheia de incoerências internas, decisões forçadas dos personagens e pontas soltas que não levam a lugar nenhum.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Estética e fotografia desagradáveis",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem a aparência do filme como feia, com iluminação estourada, enquadramentos incômodos, câmera tremida e um visual futurista incoerente e sem coesão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom Cruise e elenco",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas à atuação de Tom Cruise e à impressão de que o restante do elenco entrega pouco, com elogios isolados a Colin Farrell como exceção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Críticas recorrentes à atuação de Tom Cruise e à impressão de que o restante do elenco entrega pouco, com elogios isolados a Colin Farrell como exceção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom goofy e excessivamente cafona",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o tom do filme bobo e caricato, com gadgets e figurinos que soam risíveis em vez de futuristas, quebrando qualquer seriedade pretendida.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo a execução decepcionante de uma premissa que lhes parecia promissora, somando ritmo arrastado, roteiro com furos e um visual considerado feio. A direção de Spielberg e a atuação de Tom Cruise aparecem como alvos frequentes, e o tom cafona do filme é apontado como algo que impede a imersão.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "1fec79e7814a40470ff6aec0a9d18938b0548b7f36dab9f70a03bf1d346df291",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Ritmo arrastado e longa duração\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam tédio, sono durante a exibição e sensação de que o filme se estende muito além do necessário, chegando a abandonar a sessão antes do fim.\"},{\"tema\":\"Direção e estilo de Spielberg\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias pessoas criticam a escolha de Spielberg para um material distópico, dizendo que o resultado soa espalhafatoso, caro sem profundidade e aquém da fonte original de Philip K. Dick.\"},{\"tema\":\"Execução do roteiro e furos de lógica\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo aponta que a premissa interessante se perde numa trama cheia de incoerências internas, decisões forçadas dos personagens e pontas soltas que não levam a lugar nenhum.\"},{\"tema\":\"Estética e fotografia desagradáveis\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem a aparência do filme como feia, com iluminação estourada, enquadramentos incômodos, câmera tremida e um visual futurista incoerente e sem coesão.\"},{\"tema\":\"Tom Cruise e elenco\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Críticas recorrentes à atuação de Tom Cruise e à impressão de que o restante do elenco entrega pouco, com elogios isolados a Colin Farrell como exceção.\"},{\"tema\":\"Tom goofy e excessivamente cafona\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o tom do filme bobo e caricato, com gadgets e figurinos que soam risíveis em vez de futuristas, quebrando qualquer seriedade pretendida.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo a execução decepcionante de uma premissa que lhes parecia promissora, somando ritmo arrastado, roteiro com furos e um visual considerado feio. A direção de Spielberg e a atuação de Tom Cruise aparecem como alvos frequentes, e o tom cafona do filme é apontado como algo que impede a imersão.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5165,
+    "completion_tokens": 643
+   },
+   "ts": "2027-01-01T09:22:29+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

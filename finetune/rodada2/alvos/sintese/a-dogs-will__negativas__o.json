@@ -1,0 +1,116 @@
+{
+ "id": "a-dogs-will__negativas__o",
+ "slug": "a-dogs-will",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "0780b729cd52c6b5543d0f69a7daf2a8921795678ef71b65854d0cdcb5b3be30",
+ "entrada_sha256": "aacfb39e5361c1282900a89ac31e95d88baaab3226b6471483ad9ec93c1666ad",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:16:23+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor deficiente ou sem graça",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews relatam que as piadas não provocam riso, soam infantis ou forçadas, e que o esforço constante para ser engraçado acaba cansando em vez de divertir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam que as piadas não provocam riso, soam infantis ou forçadas, e que o esforço constante para ser engraçado acaba cansando em vez de divertir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e montagem fragmentados",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas apontam uma edição picotada que emenda cenas sem conexão, ritmo acelerado e barulhento que não deixa o espectador respirar e faz o filme parecer arrastado ao mesmo tempo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Nota elevada considerada inflada ou artificial",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews estranham a nota altíssima na plataforma e suspeitam de mobilização coordenada ou supervalorização nacional para justificar um filme que não consideram bom.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews estranham a nota altíssima na plataforma e suspeitam de mobilização coordenada ou supervalorização nacional para justificar um filme que não consideram bom.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações exageradas",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo descreve interpretações histriônicas, gritadas e de novela, vistas como cansativas e pouco críveis, com o volume alto sendo mencionado como incômodo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Origem televisiva e adaptação episódica",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas dizem que o filme deriva de uma minissérie e sofre com essa origem, parecendo um produto televisivo remontado sem coesão narrativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Representação regional estereotipada",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas questionam a visão do Nordeste como caricatura homogênea, interpretada por atores de outra região forçando sotaque.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas críticas questionam a visão do Nordeste como caricatura homogênea, interpretada por atores de outra região forçando sotaque.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas destacam principalmente o humor que não funciona, a montagem fragmentada e as atuações exageradas, além de estranharem a nota elevada da obra. Este grupo também questiona a representação regional e a origem televisiva do material.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "0780b729cd52c6b5543d0f69a7daf2a8921795678ef71b65854d0cdcb5b3be30",
+   "texto": "{\"bucket\":\"> negativas\",\"temas\":[{\"tema\":\"Humor deficiente ou sem graça\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews relatam que as piadas não provocam riso, soam infantis ou forçadas, e que o esforço constante para ser engraçado acaba cansando em vez de divertir.\"},{\"tema\":\"Ritmo e montagem fragmentados\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas apontam uma edição picotada que emenda cenas sem conexão, ritmo acelerado e barulhento que não deixa o espectador respirar e faz o filme parecer arrastado ao mesmo tempo.\"},{\"tema\":\"Nota elevada considerada inflada ou artificial\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews estranham a nota altíssima na plataforma e suspeitam de mobilização coordenada ou supervalorização nacional para justificar um filme que não consideram bom.\"},{\"tema\":\"Atuações exageradas\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo descreve interpretações histriônicas, gritadas e de novela, vistas como cansativas e pouco críveis, com o volume alto sendo mencionado como incômodo.\"},{\"tema\":\"Origem televisiva e adaptação episódica\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas dizem que o filme deriva de uma minissérie e sofre com essa origem, parecendo um produto televisivo remontado sem coesão narrativa.\"},{\"tema\":\"Representação regional estereotipada\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas críticas questionam a visão do Nordeste como caricatura homogênea, interpretada por atores de outra região forçando sotaque.\"}],\"observacao_geral\":\"As reviews negativas destacam principalmente o humor que não funciona, a montagem fragmentada e as atuações exageradas, além de estranharem a nota elevada da obra. Este grupo também questiona a representação regional e a origem televisiva do material.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8223,
+    "completion_tokens": 587
+   },
+   "ts": "2027-01-01T09:16:27+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

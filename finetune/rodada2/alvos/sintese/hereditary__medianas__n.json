@@ -1,0 +1,131 @@
+{
+ "id": "hereditary__medianas__n",
+ "slug": "hereditary",
+ "bucket": "medianas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "c46c4df10e337b64bab062981d59a9aac6d3bbcf3a93f6751ebad5a3c8ae3e8f",
+ "entrada_sha256": "72e291c426e83178b7f6f46bb92dba94aa0ba1ad1a6e660c57d4b09983632b3e",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:53+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Hype e expectativas frustradas",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o filme foi vendido como um marco do terror e acabou não correspondendo ao tamanho da expectativa, deixando uma sensação de decepção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas dizem que o filme foi vendido como um marco do terror e acabou não correspondendo ao tamanho da expectativa, deixando uma sensação de decepção.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Terceiro ato e desfecho",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a reta final divide opiniões: para uns soa apressada ou pouco crível, para outros é a parte mais intensa e assustadora do filme.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuação de Toni Collette",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas elogiam de forma quase unânime a performance da protagonista, descrita como intensa e o principal destaque do elenco.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Ritmo e desenvolvimento lento",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O comentário é que a primeira metade se arrasta como um drama lento, o que enfraquece o impacto da virada para o terror.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O comentário recorrente é que a primeira metade se arrasta como um drama lento, o que enfraquece o impacto da virada para o terror.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elementos sobrenaturais e de culto",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Boa parte deste grupo considera que a entrada do sobrenatural e da trama de seita afasta o filme do que ele tinha de mais interessante, tornando-o genérico ou confuso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": true
+   },
+   {
+    "tema": "Falta de sustos e tensão",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas dizem que o filme não assusta tanto quanto prometido, com poucos momentos de tensão real ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas dizem que o filme não assusta tanto quanto prometido, com poucos momentos de tensão real ao longo da projeção.",
+    "quantidade_pendente": true
+   }
+  ],
+  "observacao_geral": "As reviews medianas reconhecem qualidade técnica e atuações fortes, sobretudo a de Toni Collette, mas apontam com frequência expectativas frustradas, ritmo arrastado e uma reta final que não convence. Este grupo destaca ainda que o filme assusta menos do que o hype sugeria.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "recusado_sem_ganho",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "c46c4df10e337b64bab062981d59a9aac6d3bbcf3a93f6751ebad5a3c8ae3e8f",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Hype e expectativas frustradas\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas dizem que o filme foi vendido como um marco do terror e acabou não correspondendo ao tamanho da expectativa, deixando uma sensação de decepção.\"},{\"tema\":\"Terceiro ato e desfecho\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a reta final divide opiniões: para uns soa apressada ou pouco crível, para outros é a parte mais intensa e assustadora do filme.\"},{\"tema\":\"Atuação de Toni Collette\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas elogiam de forma quase unânime a performance da protagonista, descrita como intensa e o principal destaque do elenco.\"},{\"tema\":\"Ritmo e desenvolvimento lento\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O comentário recorrente é que a primeira metade se arrasta como um drama lento, o que enfraquece o impacto da virada para o terror.\"},{\"tema\":\"Elementos sobrenaturais e de culto\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Boa parte deste grupo considera que a entrada do sobrenatural e da trama de seita afasta o filme do que ele tinha de mais interessante, tornando-o genérico ou confuso.\"},{\"tema\":\"Falta de sustos e tensão\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas dizem que o filme não assusta tanto quanto prometido, com poucos momentos de tensão real ao longo da projeção.\"}],\"observacao_geral\":\"As reviews medianas reconhecem qualidade técnica e atuações fortes, sobretudo a de Toni Collette, mas apontam com frequência expectativas frustradas, ritmo arrastado e uma reta final que não convence. Este grupo destaca ainda que o filme assusta menos do que o hype sugeria.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6378,
+    "completion_tokens": 568
+   },
+   "ts": "2027-01-01T09:28:58+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "c46c4df10e337b64bab062981d59a9aac6d3bbcf3a93f6751ebad5a3c8ae3e8f",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Final e terceiro ato\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O desfecho divide opiniões: parte do grupo o considera forçado, confuso ou inferior aos atos anteriores, enquanto outra parte o avalia como bom e perturbador.\"},{\"tema\":\"Atuação de Toni Collette\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A atuação da protagonista é elogiada como o grande destaque, descrita como intensa, versátil e capaz de causar desconforto por si só.\"},{\"tema\":\"Ritmo e estrutura em duas metades\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo descreve o filme como uma obra dividida entre uma primeira parte mais lenta e dramática e uma segunda metade mais voltada ao horror, com quedas de qualidade percebidas nessa transição.\"},{\"tema\":\"Hype e expectativa frustrada\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A expectativa criada em torno do filme é apontada como um fator que prejudicou a experiência, já que a obra não correspondeu ao que prometia o burburinho.\"},{\"tema\":\"Sustos e tensão aquém do esperado\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas relatam que o filme assusta pouco e que a tensão não se sustenta, com poucos momentos realmente eficazes de medo.\"},{\"tema\":\"Fotografia e realização técnica\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A realização é elogiada pela fotografia, pelo desenho de som e pela encenação, ainda que parte do grupo critique o visual digital e a falta de uma textura mais orgânica.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme tecnicamente competente e sustentado pela atuação da protagonista, mas que decepciona na expectativa criada e na virada para o horror. Este grupo destaca a divisão entre uma primeira metade mais dramática e um desfecho que gera estranhamento.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6505,
+    "completion_tokens": 581
+   },
+   "ts": "2027-01-01T09:29:03+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

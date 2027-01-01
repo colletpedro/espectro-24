@@ -1,0 +1,116 @@
+{
+ "id": "hard-to-be-a-god__negativas__n",
+ "slug": "hard-to-be-a-god",
+ "bucket": "negativas",
+ "tipo": "reamostra_nova",
+ "conjunto": "treino",
+ "user_sha256": "e8aabc9fe028fd3c39aa46d48d3eab375d47715336339b005cff4c9a2595affe",
+ "entrada_sha256": "b546d76fc21acaac51bd25543dfa1d84a6df2f8987c50025de91964645e28b17",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:28:44+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews reclamam que o filme se estende por três horas sem justificar o tempo, tornando a experiência exaustiva e repetitiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews reclamam que o filme se estende por três horas sem justificar o tempo, tornando a experiência exaustiva e repetitiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ausência de enredo e narrativa incompreensível",
+    "mencoes_aproximadas": 16,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta que a história quase não existe e que acompanhar o que acontece é praticamente impossível sem consultar uma sinopse externa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estética imunda e repulsiva",
+    "mencoes_aproximadas": 15,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas descrevem a todo momento sujeira, fluidos corporais e ambientes fétidos, dizendo que a experiência chega a causar náusea.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e design de produção impressionantes, mas vazios",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Mesmo reconhecendo o esforço visual e a imersão do mundo construído, as reviews dizem que esse aparato não sustenta o filme por si só.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "adaptação frustrante da obra original",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Leitores do livro reclamam que o filme abandona o monólogo interno e as questões morais do protagonista, perdendo a substância da fonte.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "personagens e diálogos desconexos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As críticas mencionam falas soltas e personagens contraditórios que não se conectam, dificultando qualquer envolvimento com o que está em cena.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a falta de narrativa compreensível e o excesso de imagens repulsivas, reconhecendo o esforço visual mas considerando-o insuficiente para sustentar a experiência.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "e8aabc9fe028fd3c39aa46d48d3eab375d47715336339b005cff4c9a2595affe",
+   "texto": "{\"bucket\":\". negativas\",\"temas\":[{\"tema\":\"duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews reclamam que o filme se estende por três horas sem justificar o tempo, tornando a experiência exaustiva e repetitiva.\"},{\"tema\":\"ausência de enredo e narrativa incompreensível\",\"mencoes_aproximadas\":16,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que a história quase não existe e que acompanhar o que acontece é praticamente impossível sem consultar uma sinopse externa.\"},{\"tema\":\"estética imunda e repulsiva\",\"mencoes_aproximadas\":15,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas descrevem a todo momento sujeira, fluidos corporais e ambientes fétidos, dizendo que a experiência chega a causar náusea.\"},{\"tema\":\"fotografia e design de produção impressionantes, mas vazios\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Mesmo reconhecendo o esforço visual e a imersão do mundo construído, as reviews dizem que esse aparato não sustenta o filme por si só.\"},{\"tema\":\"adaptação frustrante da obra original\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Leitores do livro reclamam que o filme abandona o monólogo interno e as questões morais do protagonista, perdendo a substância da fonte.\"},{\"tema\":\"personagens e diálogos desconexos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As críticas mencionam falas soltas e personagens contraditórios que não se conectam, dificultando qualquer envolvimento com o que está em cena.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o ritmo arrastado, a falta de narrativa compreensível e o excesso de imagens repulsivas, reconhecendo o esforço visual mas considerando-o insuficiente para sustentar a experiência.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 9410,
+    "completion_tokens": 553
+   },
+   "ts": "2027-01-01T09:28:48+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

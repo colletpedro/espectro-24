@@ -1,0 +1,116 @@
+{
+ "id": "black-panther__negativas__o",
+ "slug": "black-panther",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "27e37a030170d5ad8845fe77b982ceccf260232f61f93f33a0b7790762f7ab63",
+ "entrada_sha256": "05a311227affc42745f5a0db753898a547f9bfe09c4b9dc0413f0de9a09068db",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:13+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "CGI e efeitos visuais de baixa qualidade",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Reviews criticam os efeitos computadorizados do filme, considerando-os entre os piores do estúdio e comparando os fundos a telas verdes mal integradas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews criticam os efeitos computadorizados do filme, considerando-os entre os piores do estúdio e comparando os fundos a telas verdes mal integradas.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro pobre e ritmo arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Este grupo aponta que a história se alonga demais e não sustenta o interesse, com uma trama que parece se perder e cenas que se estendem sem necessidade.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Crítica ao tratamento dado à África e questões raciais",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Reviews acusam o filme de reforçar estereótipos sobre o continente africano e de servir como propaganda política, sem aprofundar uma crítica real a esses clichês.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews acusam o filme de reforçar estereótipos sobre o continente africano e de servir como propaganda política, sem aprofundar uma crítica real a esses clichês.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações fracas e personagens sem carisma",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "As reviews negativas reclamam de atuações pouco inspiradas, incluindo as de figurantes, e de personagens sem profundidade ou propósito claro na história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Antagonista e conflito mal construídos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Reviews mencionam que o conflito surge do nada e que o vilão, embora tenha bons momentos, é mal aproveitado dentro de uma trama fragmentada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews mencionam que o conflito surge do nada e que o vilão, embora tenha bons momentos, é mal aproveitado dentro de uma trama fragmentada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Aborrecimento e falta de emoção",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 31,
+    "exemplo_parafraseado": "Pessoas relatam tédio ao longo da exibição e ausência de conexão emocional com a história e os personagens, chegando a interromper a sessão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas pessoas relatam tédio ao longo da exibição e ausência de conexão emocional com a história e os personagens, chegando a interromper a sessão.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews desta faixa negativa apontam principalmente problemas técnicos, como efeitos visuais precários, e um roteiro arrastado que gera tédio. Este grupo também critica o modo como o filme aborda temas africanos e raciais, além das atuações e da construção do antagonista.",
+  "n_validas": 31,
+  "n_analisadas": 31,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "27e37a030170d5ad8845fe77b982ceccf260232f61f93f33a0b7790762f7ab63",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"CGI e efeitos visuais de baixa qualidade\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Diversas reviews criticam os efeitos computadorizados do filme, considerando-os entre os piores do estúdio e comparando os fundos a telas verdes mal integradas.\"},{\"tema\":\"Roteiro pobre e ritmo arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Este grupo aponta que a história se alonga demais e não sustenta o interesse, com uma trama que parece se perder e cenas que se estendem sem necessidade.\"},{\"tema\":\"Crítica ao tratamento dado à África e questões raciais\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Várias reviews acusam o filme de reforçar estereótipos sobre o continente africano e de servir como propaganda política, sem aprofundar uma crítica real a esses clichês.\"},{\"tema\":\"Atuações fracas e personagens sem carisma\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"As reviews negativas reclamam de atuações pouco inspiradas, incluindo as de figurantes, e de personagens sem profundidade ou propósito claro na história.\"},{\"tema\":\"Antagonista e conflito mal construídos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Algumas reviews mencionam que o conflito surge do nada e que o vilão, embora tenha bons momentos, é mal aproveitado dentro de uma trama fragmentada.\"},{\"tema\":\"Aborrecimento e falta de emoção\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":31,\"exemplo_parafraseado\":\"Diversas pessoas relatam tédio ao longo da exibição e ausência de conexão emocional com a história e os personagens, chegando a interromper a sessão.\"}],\"observacao_geral\":\"As reviews desta faixa negativa apontam principalmente problemas técnicos, como efeitos visuais precários, e um roteiro arrastado que gera tédio. Este grupo também critica o modo como o filme aborda temas africanos e raciais, além das atuações e da construção do antagonista.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 5895,
+    "completion_tokens": 590
+   },
+   "ts": "2027-01-01T09:17:18+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

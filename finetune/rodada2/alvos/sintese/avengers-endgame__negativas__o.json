@@ -1,0 +1,116 @@
+{
+ "id": "avengers-endgame__negativas__o",
+ "slug": "avengers-endgame",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "fc19b462e32349e80286590064f166b599e7b0b3af459f759bc06dfad6767881",
+ "entrada_sha256": "8f13788d1a5b810df1e340ecd1da15cbbfab2e3e4a2bb28f4ee19d2ba4588bd1",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:17:03+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Fanservice e nostalgia excessivos",
+    "mencoes_aproximadas": 12,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews descrevem o filme como um amontoado de referências a momentos anteriores da franquia, funcionando mais como uma colagem de sucessos passados do que como uma história própria.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews descrevem o filme como um amontoado de referências a momentos anteriores da franquia, funcionando mais como uma colagem de sucessos passados do que como uma história própria.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Duração excessiva e ritmo arrastado",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo reclama que o longa se estende por três horas sem justificar o tempo, com trechos lentos e uma sensação de arrastamento que torna a experiência cansativa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro incoerente e conveniências",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas apontam furos e soluções fáceis na trama, com viagens no tempo que não se sustentam e resoluções que parecem artificiais.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Humor deficiente e quebra de tom",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas mencionam piadas sem graça que interrompem momentos sérios, prejudicando o clima emocional que o filme tenta construir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas mencionam piadas sem graça que interrompem momentos sérios, prejudicando o clima emocional que o filme tenta construir.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tratamento de personagens e arcos desperdiçados",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O grupo lamenta que trajetórias construídas ao longo da franquia sejam descartadas ou reduzidas a piadas, com decisões que soam incoerentes com o que fora estabelecido antes.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e fotografia feios",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews descrevem o filme como visualmente feio, com CGI apressado e uma batalha final de coloração estranha e difícil de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo o excesso de fanservice, a duração arrastada e um roteiro cheio de conveniências, tratando o filme como um produto que prioriza nostalgia em detrimento de uma história própria. Este recorte também critica o humor fora de tom, o visual pouco atraente e o modo como personagens e arcos são conduzidos.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "fc19b462e32349e80286590064f166b599e7b0b3af459f759bc06dfad6767881",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"Fanservice e nostalgia excessivos\",\"mencoes_aproximadas\":12,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews descrevem o filme como um amontoado de referências a momentos anteriores da franquia, funcionando mais como uma colagem de sucessos passados do que como uma história própria.\"},{\"tema\":\"Duração excessiva e ritmo arrastado\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo reclama que o longa se estende por três horas sem justificar o tempo, com trechos lentos e uma sensação de arrastamento que torna a experiência cansativa.\"},{\"tema\":\"Roteiro incoerente e conveniências\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas apontam furos e soluções fáceis na trama, com viagens no tempo que não se sustentam e resoluções que parecem artificiais.\"},{\"tema\":\"Humor deficiente e quebra de tom\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas mencionam piadas sem graça que interrompem momentos sérios, prejudicando o clima emocional que o filme tenta construir.\"},{\"tema\":\"Tratamento de personagens e arcos desperdiçados\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O grupo lamenta que trajetórias construídas ao longo da franquia sejam descartadas ou reduzidas a piadas, com decisões que soam incoerentes com o que fora estabelecido antes.\"},{\"tema\":\"Visual e fotografia feios\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews descrevem o filme como visualmente feio, com CGI apressado e uma batalha final de coloração estranha e difícil de assistir.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo o excesso de fanservice, a duração arrastada e um roteiro cheio de conveniências, tratando o filme como um produto que prioriza nostalgia em detrimento de uma história própria. Este recorte também critica o humor fora de tom, o visual pouco atraente e o modo como personagens e arcos são conduzidos.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7756,
+    "completion_tokens": 607
+   },
+   "ts": "2027-01-01T09:17:09+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

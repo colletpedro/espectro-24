@@ -1,0 +1,116 @@
+{
+ "id": "cidade-de-deus__negativas__o",
+ "slug": "cidade-de-deus",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "55ccd0a0c6f9f979a8e4c7fec09a1a9c34d5c292c57e7923f5c4103e5a727543",
+ "entrada_sha256": "6519fbd6940b6fc2c93d2bedf408fcf371eac84b91ea4bd5e6cff4a150971c40",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:18:02+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "violência excessiva e exploração da miséria",
+    "mencoes_aproximadas": 18,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews apontam que o filme acumula brutalidade e sofrimento sem elaborar, transformando a pobreza em espetáculo e apostando em choque fácil em vez de reflexão.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews apontam que o filme acumula brutalidade e sofrimento sem elaborar, transformando a pobreza em espetáculo e apostando em choque fácil em vez de reflexão.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "superestimado / não corresponde à fama",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Críticas dizem que a obra é supervalorizada e não entrega o que a reputação de clássico sugere, deixando a sensação de expectativa frustrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas críticas dizem que a obra é supervalorizada e não entrega o que a reputação de clássico sugere, deixando a sensação de expectativa frustrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro raso e personagens sem profundidade",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo considera o roteiro simplista e os personagens vazios, com pouco desenvolvimento emocional, o que dificulta criar vínculo com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "ritmo arrastado e cansativo",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews negativas reclamam da duração e do ritmo, descrevendo a experiência como entediante e difícil de acompanhar até o fim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "estilo publicitário e estética exagerada",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A montagem acelerada, a fotografia saturada e o excesso de estímulos visuais são vistos como artificiais e cansativos, mais próximos de publicidade do que de cinema.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "olhar exótico e exploratório sobre a favela",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo criticam uma perspectiva distanciada e estrangeira, que venderia o sofrimento da comunidade sem dar dignidade ou contexto aos retratados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo critica uma perspectiva distanciada e estrangeira, que venderia o sofrimento da comunidade sem dar dignidade ou contexto aos retratados.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste bucket concentram-se na percepção de violência gratuita, personagens rasos e uma estética exagerada que, para este grupo, transforma a miséria em espetáculo. Também aparece com força a ideia de que o filme é superestimado e de que seu olhar sobre a favela soa exploratório.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "user_sha256": "55ccd0a0c6f9f979a8e4c7fec09a1a9c34d5c292c57e7923f5c4103e5a727543",
+   "texto": "{\"bucket\":\".negativas\",\"temas\":[{\"tema\":\"violência excessiva e exploração da miséria\",\"mencoes_aproximadas\":18,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews apontam que o filme acumula brutalidade e sofrimento sem elaborar, transformando a pobreza em espetáculo e apostando em choque fácil em vez de reflexão.\"},{\"tema\":\"superestimado / não corresponde à fama\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas críticas dizem que a obra é supervalorizada e não entrega o que a reputação de clássico sugere, deixando a sensação de expectativa frustrada.\"},{\"tema\":\"roteiro raso e personagens sem profundidade\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo considera o roteiro simplista e os personagens vazios, com pouco desenvolvimento emocional, o que dificulta criar vínculo com a história.\"},{\"tema\":\"ritmo arrastado e cansativo\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews negativas reclamam da duração e do ritmo, descrevendo a experiência como entediante e difícil de acompanhar até o fim.\"},{\"tema\":\"estilo publicitário e estética exagerada\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A montagem acelerada, a fotografia saturada e o excesso de estímulos visuais são vistos como artificiais e cansativos, mais próximos de publicidade do que de cinema.\"},{\"tema\":\"olhar exótico e exploratório sobre a favela\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo critica uma perspectiva distanciada e estrangeira, que venderia o sofrimento da comunidade sem dar dignidade ou contexto aos retratados.\"}],\"observacao_geral\":\"As reviews negativas deste bucket concentram-se na percepção de violência gratuita, personagens rasos e uma estética exagerada que, para este grupo, transforma a miséria em espetáculo. Também aparece com força a ideia de que o filme é superestimado e de que seu olhar sobre a favela soa exploratório.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 8431,
+    "completion_tokens": 591
+   },
+   "ts": "2027-01-01T09:18:07+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

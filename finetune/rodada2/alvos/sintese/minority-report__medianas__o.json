@@ -1,0 +1,131 @@
+{
+ "id": "minority-report__medianas__o",
+ "slug": "minority-report",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "141cc71a6a10a5308bdb4c4449e5d16c56f8b8e4bc6423c30fc3370c2d563678",
+ "entrada_sha256": "3bf5d6d1a2fb15f98c6d3879504e7b6442d07b5a6b6c27ed0e9b9f276c6de7a7",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:26+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Ritmo e duração arrastados",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas consideram o filme longo demais para o que tem a dizer, com a parte final mais lenta e um ritmo que perde força no meio do caminho.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Várias reviews medianas consideram o filme longo demais para o que tem a dizer, com a parte final mais lenta e um ritmo que perde força no meio do caminho.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Roteiro confuso e cheio de conveniências",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Este grupo aponta furos e facilitações na trama, além de reviravoltas que soam forçadas ou pouco críveis, o que prejudica o envolvimento com a história.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Visual e fotografia datados ou exagerados",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As reviews medianas criticam o excesso de luzes estouradas, a paleta de cores e efeitos que envelheceram mal, embora reviews reconheçam uma estética marcante e inventiva.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas criticam o excesso de luzes estouradas, a paleta de cores e efeitos que envelheceram mal, embora algumas reconheçam uma estética marcante e inventiva.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Tom que oscila entre sério e caricato",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Espectadores do grupo sentem que o filme não decide se quer ser solene ou leve, com momentos de humor bobo convivendo com cenas sisudas de forma desequilibrada.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Parte do grupo sente que o filme não decide se quer ser solene ou leve, com momentos de humor bobo convivendo com cenas sisudas de forma desequilibrada.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Premissa interessante, execução aquém",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Reviews medianas elogiam a ideia central e o worldbuilding, mas avaliam que a execução não aproveita todo o potencial da premissa.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Muitas reviews medianas elogiam a ideia central e o worldbuilding, mas avaliam que a execução não aproveita todo o potencial da premissa.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Atuações e elenco",
+    "mencoes_aproximadas": 6,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "Há elogios ao elenco e a Tom Cruise, mas também críticas a uma atuação vista como rígida e a personagens pouco aprofundados.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas alternam entre elogios à premissa e ao worldbuilding e ressalvas sobre ritmo arrastado, roteiro com conveniências e um visual datado. Este grupo destaca ainda um tom que oscila entre o sério e o caricato, resultando em uma experiência vista como sólida, mas irregular.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "141cc71a6a10a5308bdb4c4449e5d16c56f8b8e4bc6423c30fc3370c2d563678",
+   "texto": "{\"bucket\":\": \"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7951,
+    "completion_tokens": 7
+   },
+   "ts": "2027-01-01T09:22:28+00:00",
+   "recusada": "menos de 6 temas"
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "141cc71a6a10a5308bdb4c4449e5d16c56f8b8e4bc6423c30fc3370c2d563678",
+   "texto": "{\"bucket\":\":medianas\",\"temas\":[{\"tema\":\"Ritmo e duração arrastados\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Várias reviews medianas consideram o filme longo demais para o que tem a dizer, com a parte final mais lenta e um ritmo que perde força no meio do caminho.\"},{\"tema\":\"Roteiro confuso e cheio de conveniências\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta furos e facilitações na trama, além de reviravoltas que soam forçadas ou pouco críveis, o que prejudica o envolvimento com a história.\"},{\"tema\":\"Visual e fotografia datados ou exagerados\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas criticam o excesso de luzes estouradas, a paleta de cores e efeitos que envelheceram mal, embora algumas reconheçam uma estética marcante e inventiva.\"},{\"tema\":\"Tom que oscila entre sério e caricato\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Parte do grupo sente que o filme não decide se quer ser solene ou leve, com momentos de humor bobo convivendo com cenas sisudas de forma desequilibrada.\"},{\"tema\":\"Premissa interessante, execução aquém\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Muitas reviews medianas elogiam a ideia central e o worldbuilding, mas avaliam que a execução não aproveita todo o potencial da premissa.\"},{\"tema\":\"Atuações e elenco\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Há elogios ao elenco e a Tom Cruise, mas também críticas a uma atuação vista como rígida e a personagens pouco aprofundados.\"}],\"observacao_geral\":\"As reviews medianas alternam entre elogios à premissa e ao worldbuilding e ressalvas sobre ritmo arrastado, roteiro com conveniências e um visual datado. Este grupo destaca ainda um tom que oscila entre o sério e o caricato, resultando em uma experiência vista como sólida, mas irregular.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 7951,
+    "completion_tokens": 594
+   },
+   "ts": "2027-01-01T09:22:33+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

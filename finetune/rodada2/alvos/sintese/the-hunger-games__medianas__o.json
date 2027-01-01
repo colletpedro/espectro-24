@@ -1,0 +1,131 @@
+{
+ "id": "the-hunger-games__medianas__o",
+ "slug": "the-hunger-games",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "466e57aad07fdbf243dd26103e0b354ae795afefcfa9fddd509a4fab59592f55",
+ "entrada_sha256": "ed8da053506442a54f4c0985ec8ebd0f787fc34e4a56906ca825957d8d318674",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:25:32+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Montagem e câmera (shaky cam, cortes)",
+    "mencoes_aproximadas": 14,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A direção e a montagem são criticadas pela câmera tremida e pelos cortes frenéticos, que deixam as cenas de ação confusas e dificultam enxergar o que está acontecendo.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo apressado e adaptação do livro",
+    "mencoes_aproximadas": 13,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "O filme parece correr demais com a história, comprimindo o material do livro e deixando de fora explicações e aprofundamento do mundo e dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Química e relação entre os protagonistas",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A relação central soa forçada ou superficial para espectadores do grupo, que às vezes não consegue distinguir o que é encenação dentro da história e o que é sentimento real.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A relação central soa forçada ou superficial para parte do grupo, que às vezes não consegue distinguir o que é encenação dentro da história e o que é sentimento real.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Elenco e atuações",
+    "mencoes_aproximadas": 10,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "As atuações dividem opiniões: a protagonista é elogiada, enquanto certos coadjuvantes e antagonistas são vistos como pouco convincentes ou sem carisma.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As atuações dividem opiniões: a protagonista é elogiada, enquanto alguns coadjuvantes e antagonistas são vistos como pouco convincentes ou sem carisma.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Construção do mundo distópico e crítica social",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A premissa distópica e o contraste entre os distritos e a capital são reconhecidos como interessantes, embora o desenvolvimento do universo pareça raso em certos momentos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "A premissa distópica e o contraste entre os distritos e a capital são reconhecidos como interessantes, embora o desenvolvimento do universo pareça raso em vários momentos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Falta de originalidade e comparações com outras obras",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 40,
+    "exemplo_parafraseado": "A trama é vista como previsível e semelhante a outras histórias de sobrevivência, o que reduz o impacto do conceito para esta faixa de notas.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas apontam um filme com premissa atraente e bom elenco, mas prejudicado por montagem e câmera confusas, ritmo apressado e adaptação que deixa lacunas. Este grupo também destaca problemas de química entre os protagonistas e falta de originalidade, resultando em uma experiência morna.",
+  "n_validas": 40,
+  "n_analisadas": 40,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "466e57aad07fdbf243dd26103e0b354ae795afefcfa9fddd509a4fab59592f55",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Montagem e câmera (cortes e shaky cam)\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Diversas reviews medianas reclamam do uso excessivo de cortes rápidos e da câmera tremida nas cenas de ação, o que torna a experiência confusa e por vezes enjoativa.\"},{\"tema\":\"Ritmo apressado e adaptação incompleta do livro\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Este grupo aponta que o filme corre demais pelos acontecimentos e deixa de fora muitas informações do livro, fazendo com que relações e o próprio mundo pareçam superficiais.\"},{\"tema\":\"Química e construção do romance central\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"Algumas reviews medianas acham o romance entre os protagonistas forçado e sem química, com dificuldade em distinguir o que é encenação dentro da história e o que é sentimento real.\"},{\"tema\":\"Atuação do elenco (destaques e críticas)\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O elenco divide opiniões: enquanto alguns elogiam a protagonista e os coadjuvantes, outros consideram certas atuações fracas ou sem carisma.\"},{\"tema\":\"Fotografia e direção estilizada\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção é vista como pouco inspirada por parte do grupo, que critica o estilo visual e a estética do filme como desleixados ou datados.\"},{\"tema\":\"Construção do mundo distópico e sua superficialidade\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As reviews medianas sentem falta de um aprofundamento maior sobre os distritos e a capital, considerando o universo apresentado raso ou mal explorado.\"}],\"observacao_geral\":\"As reviews medianas destacam problemas técnicos como montagem confusa e câmera tremida, além de um ritmo apressado que deixa a adaptação e o mundo distópico superficiais. Ainda assim, parte deste grupo reconhece o elenco e a premissa como pontos que despertam algum interesse pela saga.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6857,
+    "completion_tokens": 605
+   },
+   "ts": "2027-01-01T09:25:37+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "466e57aad07fdbf243dd26103e0b354ae795afefcfa9fddd509a4fab59592f55",
+   "texto": "{\"bucket\":\">medianas\",\"temas\":[{\"tema\":\"Montagem e câmera (shaky cam, cortes)\",\"mencoes_aproximadas\":14,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A direção e a montagem são criticadas pela câmera tremida e pelos cortes frenéticos, que deixam as cenas de ação confusas e dificultam enxergar o que está acontecendo.\"},{\"tema\":\"Ritmo apressado e adaptação do livro\",\"mencoes_aproximadas\":13,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"O filme parece correr demais com a história, comprimindo o material do livro e deixando de fora explicações e aprofundamento do mundo e dos personagens.\"},{\"tema\":\"Química e relação entre os protagonistas\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A relação central soa forçada ou superficial para parte do grupo, que às vezes não consegue distinguir o que é encenação dentro da história e o que é sentimento real.\"},{\"tema\":\"Elenco e atuações\",\"mencoes_aproximadas\":10,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"As atuações dividem opiniões: a protagonista é elogiada, enquanto alguns coadjuvantes e antagonistas são vistos como pouco convincentes ou sem carisma.\"},{\"tema\":\"Construção do mundo distópico e crítica social\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A premissa distópica e o contraste entre os distritos e a capital são reconhecidos como interessantes, embora o desenvolvimento do universo pareça raso em vários momentos.\"},{\"tema\":\"Falta de originalidade e comparações com outras obras\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":40,\"exemplo_parafraseado\":\"A trama é vista como previsível e semelhante a outras histórias de sobrevivência, o que reduz o impacto do conceito para esta faixa de notas.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme com premissa atraente e bom elenco, mas prejudicado por montagem e câmera confusas, ritmo apressado e adaptação que deixa lacunas. Este grupo também destaca problemas de química entre os protagonistas e falta de originalidade, resultando em uma experiência morna.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 6984,
+    "completion_tokens": 604
+   },
+   "ts": "2027-01-01T09:25:43+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}

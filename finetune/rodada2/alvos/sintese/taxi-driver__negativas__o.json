@@ -1,0 +1,116 @@
+{
+ "id": "taxi-driver__negativas__o",
+ "slug": "taxi-driver",
+ "bucket": "negativas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "9b0d87cc472178b11696f1b36195cbd30686a5baffd9b810c45ef8d62f55586f",
+ "entrada_sha256": "f5aab43de516eece2da56ecc6bfa515e0321d919ef5988590e828303791b433c",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "piloto",
+ "origem_arquivo": "finetune/rodada2/piloto/sintese/api/taxi-driver__negativas.json",
+ "origem_sha256": "aec8e3555055e789a5f2a3c4b4a15299b30005d948c034ccf799b1e037e4ea0d",
+ "ts": "2027-01-01T09:15:03+00:00",
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "ritmo lento e tédio",
+    "mencoes_aproximadas": 9,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews relatam tédio extremo, com espectadores acelerando a reprodução ou quase cochilando, e consideram a narrativa arrastada e sem atrativos.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Diversas reviews relatam tédio extremo, com espectadores acelerando a reprodução ou quase cochilando, e consideram a narrativa arrastada e sem atrativos.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "protagonista detestável e moralmente problemático",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "O personagem central é descrito como nojento, doente e desconectado da realidade, e pessoas estranham que alguém o tenha como favorito.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "O personagem central é descrito como nojento, doente e desconectado da realidade, e várias pessoas estranham que alguém o tenha como favorito.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "roteiro e história fracos",
+    "mencoes_aproximadas": 5,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Críticas apontam que o conceito é melhor que o filme em si, com diálogos monótonos e uma história que não desperta interesse.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "mensagem reacionária e racismo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "Reviews condenam o filme por reforçar estereótipos racistas e por justificar uma visão política de extrema-direita.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Algumas reviews condenam o filme por reforçar estereótipos racistas e por justificar uma visão política de extrema-direita.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "trilha sonora repetitiva",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A música jazzy é vista como boa no início, mas repetida até o desgaste, tornando-se cansativa ao longo da projeção.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "fotografia e visual como único ponto positivo",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 23,
+    "exemplo_parafraseado": "A cinematografia e a estética são elogiadas, mas destacadas como o único aspecto que se salva em meio a uma experiência considerada ruim.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews negativas deste grupo destacam sobretudo tédio, aversão ao protagonista e críticas à mensagem do filme, com a fotografia e a trilha aparecendo como únicos pontos positivos para parte dos espectadores.",
+  "n_validas": 23,
+  "n_analisadas": 23,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": null,
+ "estado": "ok",
+ "tentativas": [
+  {
+   "estagio": "piloto_sintese_api",
+   "user_sha256": "9b0d87cc472178b11696f1b36195cbd30686a5baffd9b810c45ef8d62f55586f",
+   "system_sha256": "94e02265337d41015f4351da851cacbde4f23a12f7f7691a87eb4337f1b73c23",
+   "texto": "{\"bucket\":\"negativas\",\"temas\":[{\"tema\":\"ritmo lento e tédio\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Diversas reviews relatam tédio extremo, com espectadores acelerando a reprodução ou quase cochilando, e consideram a narrativa arrastada e sem atrativos.\"},{\"tema\":\"protagonista detestável e moralmente problemático\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"O personagem central é descrito como nojento, doente e desconectado da realidade, e várias pessoas estranham que alguém o tenha como favorito.\"},{\"tema\":\"roteiro e história fracos\",\"mencoes_aproximadas\":5,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Críticas apontam que o conceito é melhor que o filme em si, com diálogos monótonos e uma história que não desperta interesse.\"},{\"tema\":\"mensagem reacionária e racismo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"Algumas reviews condenam o filme por reforçar estereótipos racistas e por justificar uma visão política de extrema-direita.\"},{\"tema\":\"trilha sonora repetitiva\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A música jazzy é vista como boa no início, mas repetida até o desgaste, tornando-se cansativa ao longo da projeção.\"},{\"tema\":\"fotografia e visual como único ponto positivo\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":23,\"exemplo_parafraseado\":\"A cinematografia e a estética são elogiadas, mas destacadas como o único aspecto que se salva em meio a uma experiência considerada ruim.\"}],\"observacao_geral\":\"As reviews negativas deste grupo destacam sobretudo tédio, aversão ao protagonista e críticas à mensagem do filme, com a fotografia e a trilha aparecendo como únicos pontos positivos para parte dos espectadores.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 4374,
+    "completion_tokens": 530
+   },
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 1
+}

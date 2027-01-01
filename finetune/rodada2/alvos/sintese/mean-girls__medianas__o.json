@@ -1,0 +1,131 @@
+{
+ "id": "mean-girls__medianas__o",
+ "slug": "mean-girls",
+ "bucket": "medianas",
+ "tipo": "original",
+ "conjunto": "treino",
+ "user_sha256": "dadbb7a9068af9aee10b465493d91367180c8705b460dbf8604009a5cf8a17ae",
+ "entrada_sha256": "5fd7b23644f83e7c96062c41c79acc007e6d2ad85c5a7943cd7793c448b7f708",
+ "modelo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "origem": "featherless",
+ "ts": "2027-01-01T09:22:12+00:00",
+ "estado": "ok",
+ "erros_anteriores": [],
+ "ok": true,
+ "json_parseia": true,
+ "bucket_final": {
+  "temas": [
+   {
+    "tema": "Humor e entretenimento",
+    "mencoes_aproximadas": 11,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews medianas reconhecem que o filme diverte e arranca risadas em certos momentos, sendo uma opção leve para assistir sem compromisso.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "As reviews medianas reconhecem que o filme diverte e arranca risadas em vários momentos, sendo uma opção leve para assistir sem compromisso.",
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Expectativa frustrada pela fama do filme",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Este grupo sente que a obra é superestimada em relação ao que ouviu, considerando que o hype em torno dela não se sustenta na experiência de assistir.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Personagem Regina George",
+    "mencoes_aproximadas": 8,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "A figura de Regina George divide as reviews medianas: parte a considera icônica e bem interpretada, enquanto outra parte critica a forma como o comportamento dela é enaltecido.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Sátira dos estereótipos do ensino médio",
+    "mencoes_aproximadas": 7,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "As reviews medianas destacam a caricatura exagerada da hierarquia social adolescente e dos clichês escolares como um dos pontos centrais da obra.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Ritmo e estrutura narrativa",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Este grupo aponta problemas de ritmo, sugerindo que a condução da história poderia ser mais lenta para permitir maior conhecimento dos personagens.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": false,
+    "exemplo_antes_da_guarda": null,
+    "quantidade_pendente": false
+   },
+   {
+    "tema": "Envelhecimento e questões culturais",
+    "mencoes_aproximadas": 4,
+    "n_reviews_analisadas": 24,
+    "exemplo_parafraseado": "Reviews medianas observam que o filme não envelheceu bem e que certos elementos culturais e piadas soam problemáticos para o público atual.",
+    "mencoes_clampadas": false,
+    "mencoes_valor_original": null,
+    "aspas_removidas": false,
+    "quantidade_reescrita": true,
+    "exemplo_antes_da_guarda": "Certas reviews medianas observam que o filme não envelheceu bem e que alguns elementos culturais e piadas soam problemáticos para o público atual.",
+    "quantidade_pendente": false
+   }
+  ],
+  "observacao_geral": "As reviews medianas descrevem a obra como uma comédia divertida e marcada por momentos icônicos, mas avaliam que a fama em torno dela supera a experiência concreta de assistir. Este grupo também sinaliza ressalvas quanto ao ritmo, à evolução dos personagens e a aspectos culturais que envelheceram.",
+  "n_validas": 24,
+  "n_analisadas": 24,
+  "idioma_invalido": false,
+  "escopo_suspeito": false
+ },
+ "quantidade_fallback": "aceito",
+ "tentativas": [
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "ff907c82a18c9f4d49609a8ede3f0f091d21157e474f82f4d8cba7cac19b20fe",
+   "user_sha256": "dadbb7a9068af9aee10b465493d91367180c8705b460dbf8604009a5cf8a17ae",
+   "texto": "{\"bucket\":\"medianas\",\"temas\":[{\"tema\":\"Humor e entretenimento\",\"mencoes_aproximadas\":9,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Várias reviews medianas reconhecem que o filme diverte e tem momentos engraçados, sendo uma opção leve para assistir quando se está entediado ou doente.\"},{\"tema\":\"Exagero frente ao hype\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Este grupo considera o filme superestimado em relação ao que se costuma dizer dele, achando que não corresponde à fama de experiência marcante que muitos atribuem.\"},{\"tema\":\"Personagens e atuações\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews medianas comentam os personagens, elogiando a atuação da antagonista e a construção de algumas figuras, enquanto outras meninas do elenco irritam parte do grupo.\"},{\"tema\":\"Retrato da adolescência e estereótipos\",\"mencoes_aproximadas\":6,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"O grupo destaca como o filme retrata a hierarquia social do ensino médio e os estereótipos das garotas populares dos anos 2000, ora com humor, ora com incômodo.\"},{\"tema\":\"Ritmo e estrutura\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Algumas reviews apontam problemas de ritmo, sugerindo que a cadência poderia ser mais lenta para aprofundar melhor os personagens.\"},{\"tema\":\"Envelhecimento e questões problemáticas\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Parte deste grupo sente que o filme envelheceu mal, citando piadas e termos que hoje soam desconfortáveis e criticando a naturalização do bullying.\"}],\"observacao_geral\":\"As reviews medianas apontam um filme divertido e icônico, mas que não corresponde ao hype para este grupo, que o considera superestimado. Este recorte também destaca incômodos com estereótipos, ritmo e elementos que envelheceram mal.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3095,
+    "completion_tokens": 559
+   },
+   "ts": "2027-01-01T09:22:15+00:00",
+   "recusada": null
+  },
+  {
+   "estagio": "alvos_sintese",
+   "system_sha256": "a46a52cc83fd360353c3a09461cf75758422b47b9be0bf544a76324a67e21038",
+   "user_sha256": "dadbb7a9068af9aee10b465493d91367180c8705b460dbf8604009a5cf8a17ae",
+   "texto": "{\"bucket\":null,\"temas\":[{\"tema\":\"Humor e entretenimento\",\"mencoes_aproximadas\":11,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews medianas reconhecem que o filme diverte e arranca risadas em vários momentos, sendo uma opção leve para assistir sem compromisso.\"},{\"tema\":\"Expectativa frustrada pela fama do filme\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Este grupo sente que a obra é superestimada em relação ao que ouviu, considerando que o hype em torno dela não se sustenta na experiência de assistir.\"},{\"tema\":\"Personagem Regina George\",\"mencoes_aproximadas\":8,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"A figura de Regina George divide as reviews medianas: parte a considera icônica e bem interpretada, enquanto outra parte critica a forma como o comportamento dela é enaltecido.\"},{\"tema\":\"Sátira dos estereótipos do ensino médio\",\"mencoes_aproximadas\":7,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"As reviews medianas destacam a caricatura exagerada da hierarquia social adolescente e dos clichês escolares como um dos pontos centrais da obra.\"},{\"tema\":\"Ritmo e estrutura narrativa\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Este grupo aponta problemas de ritmo, sugerindo que a condução da história poderia ser mais lenta para permitir maior conhecimento dos personagens.\"},{\"tema\":\"Envelhecimento e questões culturais\",\"mencoes_aproximadas\":4,\"n_reviews_analisadas\":24,\"exemplo_parafraseado\":\"Certas reviews medianas observam que o filme não envelheceu bem e que alguns elementos culturais e piadas soam problemáticos para o público atual.\"}],\"observacao_geral\":\"As reviews medianas descrevem a obra como uma comédia divertida e marcada por momentos icônicos, mas avaliam que a fama em torno dela supera a experiência concreta de assistir. Este grupo também sinaliza ressalvas quanto ao ritmo, à evolução dos personagens e a aspectos culturais que envelheceram.\"}",
+   "modelo_pedido": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "modelo_efetivo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "finish_reason": "stop",
+   "uso": {
+    "prompt_tokens": 3222,
+    "completion_tokens": 555
+   },
+   "ts": "2027-01-01T09:22:19+00:00",
+   "recusada": null
+  }
+ ],
+ "n_chamadas": 2
+}
