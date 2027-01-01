@@ -1,4 +1,4 @@
-"""Rodada 2 — teste de um acréscimo ao prompt de síntese (24 buckets do piloto, lado API, teto de US$ 0,10).
+"""Rodada 2 — teste de um acréscimo ao prompt de síntese (24 buckets do piloto, lado API, teto de US$ 0,15).
 
 O acréscimo vale SÓ para a rodada 2 (alvos, treino e inferência do modelo local). `src/` não muda: a produção segue
 com `synthesize.build_system_prompt`. Definições e critério: `finetune/rodada2/prompt/CRITERIO_PROMPT.md`, commitado
@@ -15,7 +15,9 @@ import collections
 import json
 import re
 import sys
+import threading
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -25,7 +27,8 @@ from rodada2_testes import agora, gravar, ler  # noqa: E402
 
 PASTA = P.FINETUNE / "rodada2" / "prompt"
 ARQ_BASE = PASTA / "linha_de_base.json"
-TETO_TESTE_USD = 0.10
+TETO_TESTE_USD = 0.15                    # aprovado pelo dono em 2026-12-31, com a versão 2 (era 0,10)
+PARALELAS = 3
 ESTAGIO = "teste_prompt"
 ANCORA = "\nFormato de saída (JSON puro):"
 
@@ -35,6 +38,14 @@ VERSOES = {"v1": """\
 grupo, espectadores, pessoas, público ou críticas. Varie a construção das frases de um tema para outro.
    - A opinião continua sendo DESTE grupo: deixe isso claro dentro da frase, depois do aspecto, e nunca apresente a \
 opinião como fato sobre o filme.
+   - Cada tema trata de um assunto diferente. Não repita um tema nem divida o mesmo assunto em dois.
+   - Não use palavra em inglês, nem forma adaptada do inglês, quando existir equivalente comum em português.
+""",
+            "v2": """\
+8. Escrita dos temas (vale para `tema` e `exemplo_parafraseado`; a `observacao_geral` não muda):
+   - Comece cada exemplo pelo aspecto do filme de que o tema trata, não por quem opina. É PROIBIDO abrir com reviews, grupo, espectadores, pessoas, público ou críticas. Varie a construção das frases de um tema para outro.
+   - A opinião continua sendo DESTE grupo: deixe isso claro dentro da frase, depois do aspecto, variando a forma de dizer, e nunca apresente a opinião como fato sobre o filme.
+   - Diga o que o grupo pensa, não quantos pensam nem com que frequência. É PROIBIDO escrever parte do grupo, parte das reviews, há quem, boa parte, alguns, muitos ou recorrente. Se as opiniões se dividem, descreva os dois lados sem dizer quantos estão em cada um.
    - Cada tema trata de um assunto diferente. Não repita um tema nem divida o mesmo assunto em dois.
    - Não use palavra em inglês, nem forma adaptada do inglês, quando existir equivalente comum em português.
 """}
@@ -167,10 +178,38 @@ def gasto_do_teste(por_estagio: dict) -> float:
     return sum(v["custo_usd"] for k, v in por_estagio.items() if k.startswith(ESTAGIO))
 
 
-def cabe_no_teto(gasto: float, texto: str, preco: dict, max_tokens: int) -> bool:
-    """Pior caso da próxima chamada: 1 token a cada 2 caracteres de entrada e a saída inteira."""
-    pior = len(texto) / 2 * float(preco["prompt"]) + max_tokens * float(preco["completion"])
-    return gasto + pior <= TETO_TESTE_USD
+def pior_caso(texto: str, preco: dict, max_tokens: int) -> float:
+    """1 token a cada 2 caracteres de entrada e a saída inteira."""
+    return len(texto) / 2 * float(preco["prompt"]) + max_tokens * float(preco["completion"])
+
+
+class Caixa:
+    """Teto do teste com chamadas em paralelo: cada uma reserva o pior caso antes de sair. Chamada que falha fica
+    contada pelo pior caso."""
+
+    def __init__(self, gasto: float, preco: dict, max_tokens: int):
+        self.gasto, self.preco, self.max_tokens = gasto, preco, max_tokens
+        self.reservado, self.cond = 0.0, threading.Condition()
+
+    def chamar(self, texto: str, fazer) -> dict:
+        pior = pior_caso(texto, self.preco, self.max_tokens)
+        with self.cond:
+            while self.gasto + self.reservado + pior > TETO_TESTE_USD:
+                if self.reservado <= 1e-12:
+                    raise SystemExit(f"PARE: a próxima chamada pode passar do teto de US$ {TETO_TESTE_USD:.2f}")
+                self.cond.wait()
+            self.reservado += pior
+        custo = pior
+        try:
+            r = fazer()
+            custo = (r["uso"]["prompt_tokens"] * float(self.preco["prompt"])
+                     + r["uso"]["completion_tokens"] * float(self.preco["completion"]))
+            return r
+        finally:
+            with self.cond:
+                self.reservado -= pior
+                self.gasto += custo
+                self.cond.notify_all()
 
 
 def cmd_gerar(a) -> None:
@@ -191,17 +230,17 @@ def cmd_gerar(a) -> None:
     producao = S.build_system_prompt
     S.build_system_prompt = lambda b: system_rodada2(producao(b), a.versao)       # só neste processo
     estagio = f"{ESTAGIO}_{a.versao}"
-    for n, (p, b) in enumerate(entradas, 1):
+    caixa = Caixa(gasto_do_teste(A.custo_por_estagio()), FEATHERLESS_PRECOS[A.MODELO], LLM_MAX_TOKENS)
+
+    def um(p, b) -> str:
         arq = PASTA / "sintese" / a.versao / f"{p['slug']}__{p['bucket']}.json"
         if arq.exists() and ler(arq).get("ok") is True:
-            continue
+            return f"{p['slug']}/{p['bucket']}: já feito"
         tent: list = []
 
-        def call(system, user, _m, p=p, tent=tent):
-            if not cabe_no_teto(gasto_do_teste(A.custo_por_estagio()), system + user, FEATHERLESS_PRECOS[A.MODELO],
-                                LLM_MAX_TOKENS):
-                raise SystemExit(f"PARE: a próxima chamada pode passar do teto de US$ {TETO_TESTE_USD:.2f}")
-            r = A.chamar(system, user, estagio=estagio, slug=p["slug"], bucket=p["bucket"])
+        def call(system, user, _m):
+            r = caixa.chamar(system + user, lambda: A.chamar(system, user, estagio=estagio, slug=p["slug"],
+                                                             bucket=p["bucket"]))
             tent.append({"system_sha256": K.sha256_texto(system), **r})
             return r["texto"]
         reg = {"lado": "api", "versao": a.versao, "modelo": A.MODELO, "slug": p["slug"], "bucket": p["bucket"],
@@ -211,7 +250,16 @@ def cmd_gerar(a) -> None:
         finally:
             reg["tentativas"], reg["n_chamadas"] = tent, len(tent)
             gravar(arq, reg)
-        print(f"[{n}/{len(entradas)}] {p['slug']}/{p['bucket']}: {len(tent)} chamada(s)", flush=True)
+        return f"{p['slug']}/{p['bucket']}: {len(tent)} chamada(s)"
+
+    with ThreadPoolExecutor(PARALELAS) as ex:
+        futuros = [ex.submit(um, p, b) for p, b in entradas]
+        try:
+            for n, f in enumerate(as_completed(futuros), 1):
+                print(f"[{n}/{len(futuros)}] {f.result()}", flush=True)
+        except BaseException:
+            ex.shutdown(wait=True, cancel_futures=True)
+            raise
     gravar(PASTA / f"custo_{a.versao}.json", {"ts": agora(), "por_estagio": A.custo_por_estagio()})
 
 

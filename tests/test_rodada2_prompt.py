@@ -12,9 +12,10 @@ import rodada2_prompt as R  # noqa: E402
 BASE = "abc\n7. Reforço de idioma.\n" + R.ANCORA + "\n{}"
 
 
-def test_acrescimo_so_insere_a_instrucao_8_antes_do_formato():
-    n = R.system_rodada2(BASE, "v1")
-    assert n.replace(R.VERSOES["v1"], "") == BASE
+@pytest.mark.parametrize("v", ["v1", "v2"])
+def test_acrescimo_so_insere_a_instrucao_8_antes_do_formato(v):
+    n = R.system_rodada2(BASE, v)
+    assert n.replace(R.VERSOES[v], "") == BASE
     assert n.index("7. Reforço") < n.index("8. Escrita dos temas") < n.index("Formato de saída")
     assert len(R.VERSOES) <= R.MAX_VERSOES
     with pytest.raises(SystemExit):
@@ -64,8 +65,14 @@ def test_gerar_exige_aval_e_o_teto_segura_a_proxima_chamada():
     with pytest.raises(SystemExit, match="aval"):
         R.cmd_gerar(A())
     preco = {"prompt": "0.000000225", "completion": "0.0000009"}
-    assert R.cabe_no_teto(0.05, "x" * 24000, preco, 3000)
-    assert not R.cabe_no_teto(0.096, "x" * 24000, preco, 3000)
+    resp = {"uso": {"prompt_tokens": 7000, "completion_tokens": 1200}}
+    c = R.Caixa(0.05, preco, 3000)
+    assert c.chamar("x" * 24000, lambda: resp) is resp
+    assert c.gasto == pytest.approx(0.05 + 7000 * 0.225e-6 + 1200 * 0.9e-6) and c.reservado == pytest.approx(0)
+    saiu = []
+    with pytest.raises(SystemExit, match="teto"):
+        R.Caixa(R.TETO_TESTE_USD - 0.004, preco, 3000).chamar("x" * 24000, lambda: saiu.append(1))
+    assert not saiu and R.TETO_TESTE_USD == 0.15
     assert R.gasto_do_teste({"teste_prompt_v1": {"custo_usd": 0.03, "sem_custo": 0},
                              "piloto_sintese_api": {"custo_usd": 9, "sem_custo": 3}}) == 0.03
     with pytest.raises(SystemExit, match="PARE"):
@@ -77,3 +84,28 @@ def test_leitura_tem_um_bucket_por_filme_do_piloto():
     l = R.buckets_da_leitura(filmes)
     assert [x["filme"] for x in l] == filmes and l == R.buckets_da_leitura(filmes)
     assert {x["A"] for x in l} == {"antigo", "novo"}
+
+
+def test_em_paralelo_o_teto_nunca_e_passado_e_falha_conta_o_pior_caso():
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+    preco = {"prompt": "0.000000225", "completion": "0.0000009"}
+    pior = R.pior_caso("x" * 24000, preco, 3000)
+    c, feitas, trava = R.Caixa(R.TETO_TESTE_USD - 2.5 * pior, preco, 3000), [], threading.Lock()
+
+    def fazer():
+        with trava:
+            assert c.gasto + c.reservado <= R.TETO_TESTE_USD + 1e-9
+            feitas.append(1)
+        raise RuntimeError("rede")
+
+    def um(_):
+        try:
+            c.chamar("x" * 24000, fazer)
+        except RuntimeError:
+            return "falhou"
+        except SystemExit:
+            return "barrada"
+    with ThreadPoolExecutor(4) as ex:
+        out = sorted(ex.map(um, range(4)))
+    assert out == ["barrada", "barrada", "falhou", "falhou"] and len(feitas) == 2

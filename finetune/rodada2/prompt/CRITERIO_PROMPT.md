@@ -55,3 +55,10 @@ Entra depois da instrução 7 e antes de "Formato de saída". O resto do prompt 
 - **Orçamento:** cada versão custa ~US$ 0,055 (ESTIMADO). Duas não cabem em US$ 0,10.
 - Se passar: leitura cega de 8 buckets, um por filme, prompt antigo × novo, com bucket e lado já sorteados
   (`buckets_da_leitura`). O dono diz qual é melhor, se cada um é publicável e se cada um mantém a atribuição ao grupo.
+
+## Emenda antes de gerar a versão 2 (2026-12-31)
+
+- O dono aprovou o texto da versão 2 (`RESULTADO_PROMPT.md`) e o teto do teste em **US$ 0,15** no total das duas versões.
+- **O critério e as definições acima não mudam.** É a última versão permitida.
+- Muda só a execução: 3 chamadas em paralelo, com reserva do pior caso por chamada.
+- Descritivo a mais, sem peso: quantos exemplos contêm "por este grupo" (versão 1: 41 de 144).
