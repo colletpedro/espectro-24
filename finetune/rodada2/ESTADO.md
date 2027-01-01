@@ -57,7 +57,8 @@ Dados da rodada 1 (10 + 4 exemplos), `preparar_fumaca_r2.py`, kernels `espectro2
 - Parada por prazo no passo 1 e continuação em outro kernel: terminou `completo`, com a mesma ordem dos 30 exemplos. A perda de
   validação difere em no máximo 0,0002 (síntese) e 0,0007 (condições) da execução sem parada.
 - Única biblioteca diferente da rodada 1 entre as registradas: `bitsandbytes` 0.51.0 (era 0.50.2), da imagem do Kaggle.
-- Exportação Q4 + Q6 com esse adaptador: em execução (`espectro24-fumaca-r2-quant`), resultado ainda não conferido.
+- Exportação Q4 + Q6 com esse adaptador: terminou em 32 min com `par_completo` verdadeiro e o llama.cpp
+  fixado (`espectro24-fumaca-r2-quant`). Os GGUF são descartáveis e não foram baixados.
 
 ## Como continuar
 
