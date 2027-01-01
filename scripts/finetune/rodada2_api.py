@@ -114,6 +114,47 @@ def chamar(system: str, user: str, *, estagio: str, slug: str, bucket: str | Non
             "uso": {"prompt_tokens": r.usage.prompt_tokens, "completion_tokens": r.usage.completion_tokens}}
 
 
+N_TEMAS = 6
+
+
+def motivo_quebrada(dados) -> str | None:
+    """Regra aprovada pelo dono (2026-12-31): menos de 6 temas, ou campo de texto que não é texto (ausente e vazio
+    contam). Mais de 6 temas passa: a produção já corta."""
+    if not isinstance(dados, dict):
+        return "não é um objeto"
+    temas = dados.get("temas")
+    if not isinstance(temas, list) or len(temas) < N_TEMAS:
+        return f"menos de {N_TEMAS} temas"
+    if not all(isinstance(t, dict) for t in temas):
+        return "tema que não é objeto"
+
+    def texto(v) -> bool:
+        return isinstance(v, str) and bool(v.strip())
+    if not all(texto(t.get(k)) for t in temas for k in ("tema", "exemplo_parafraseado")):
+        return "campo de tema que não é texto"
+    return None if texto(dados.get("observacao_geral")) else "observacao_geral que não é texto"
+
+
+def cliente_conferido(fazer, registro: list):
+    """`client_call` para `synthesize_bucket`. Resposta quebrada é refeita UMA vez; se repetir, levanta `LLMError`:
+    na chamada principal o bucket fica sem saída (nunca vira alvo), na chamada extra da guarda vale o texto anterior.
+    JSON que não parseia segue para a retentativa da produção. Tudo fica em `registro`, com o motivo da recusa."""
+    from espectro24 import synthesize as S
+
+    def call(system, user, _modelo):
+        for _ in range(2):
+            r = fazer(system, user)
+            try:
+                motivo = motivo_quebrada(S._parse_llm_json(r["texto"]))
+            except ValueError:
+                motivo = None
+            registro.append({**r, "recusada": motivo})
+            if motivo is None:
+                return r["texto"]
+        raise S.LLMError(f"resposta quebrada duas vezes: {motivo}")
+    return call
+
+
 def custo_por_estagio(uso_jsonl: Path | None = None) -> dict:
     out: dict = collections.defaultdict(lambda: {"chamadas": 0, "custo_usd": 0.0, "sem_custo": 0})
     arq = uso_jsonl or SESSAO / "uso.jsonl"

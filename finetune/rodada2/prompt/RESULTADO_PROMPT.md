@@ -93,3 +93,8 @@ Resposta com campo de texto ausente ou que não é texto, ou com menos de 6 tema
 - **O validador não barra:** `_estrutura_de_temas_valida` aceita lista vazia e não confere o tipo dos campos, e
   `_construir_temas` transforma `331` e `false` em texto.
 - **Consequência para os alvos de treino:** sem uma conferência de tipo e de número de temas, um alvo assim entraria no SFT.
+
+**Regra aprovada pelo dono depois deste teste (2026-12-31):** resposta com menos de 6 temas, ou com campo que não é texto, é
+recusada e refeita uma vez; se repetir, o bucket fica sem alvo (`rodada2_api.cliente_conferido`). Aplicada às 96 respostas
+guardadas, pega as 8 quebradas e nenhuma outra (MEDIDO). Limite: 2 dos 678 buckets publicados têm 5 temas legítimos, e um caso
+assim também seria recusado. A produção não muda.

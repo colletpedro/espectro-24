@@ -278,7 +278,7 @@ cego; tratamento de empate; critérios de sucesso; plano de análise. Uma execu�
 | nome do plano do Featherless | **fechado (2026-12-31):** "Request Pricing" (Pay-As-You-Go) |
 | se o braço DPO existe e o mínimo de pares | **adiado pelo dono (2026-12-31)** para depois do SFT-r2; ver `piloto/RESULTADO_PILOTO.md` |
 | ajustar ou não o prompt contra fórmulas repetidas, tópicos duplicados e anglicismos | **fechado (2026-12-31): fica o prompt atual.** As duas versões testadas não passaram (`prompt/RESULTADO_PROMPT.md`) |
-| conferir tipo dos campos e número de temas nas respostas da API (PROPOSTO) | antes de gerar os alvos de SFT |
+| conferir tipo dos campos e número de temas nas respostas da API | **fechado (2026-12-31):** aprovado pelo dono. Menos de 6 temas ou campo que não é texto: recusa e refaz uma vez; se repetir, o bucket fica sem alvo. `rodada2_api.cliente_conferido`, só na rodada 2 |
 | critério de sucesso de final × API | antes de abrir os reservados |
 
 As outras decisões da proposta estão fechadas na tabela do início.
