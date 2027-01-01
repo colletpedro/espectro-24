@@ -5,7 +5,8 @@ Atualizado a cada etapa. Outra sessão deve conseguir continuar só por aqui. Au
 
 ## Agora
 
-**Etapa 3 de 10: limpeza com o juiz.** A entrada está sendo preparada no Mac; o julgamento é no Windows e depende do dono.
+**Etapa 3 de 10: limpeza com o juiz.** A entrada está pronta e no git (`alvos/limpeza/entrada.jsonl`): 421 itens,
+2.526 bullets, 12.630 pares, 58 deles estimados como longos demais para o juiz. Falta o julgamento, no Windows, que depende do dono.
 
 ## Sequência
 
@@ -56,6 +57,7 @@ Dados da rodada 1 (10 + 4 exemplos), `preparar_fumaca_r2.py`, kernels `espectro2
 - Parada por prazo no passo 1 e continuação em outro kernel: terminou `completo`, com a mesma ordem dos 30 exemplos. A perda de
   validação difere em no máximo 0,0002 (síntese) e 0,0007 (condições) da execução sem parada.
 - Única biblioteca diferente da rodada 1 entre as registradas: `bitsandbytes` 0.51.0 (era 0.50.2), da imagem do Kaggle.
+- Exportação Q4 + Q6 com esse adaptador: em execução (`espectro24-fumaca-r2-quant`), resultado ainda não conferido.
 
 ## Como continuar
 
@@ -69,7 +71,7 @@ Dados da rodada 1 (10 + 4 exemplos), `preparar_fumaca_r2.py`, kernels `espectro2
   de base em 01/01, antes de qualquer mudança desta sessão: **4 falhas antigas**, 2.681 passando. Três são de catálogo do site
   (`test_aplicar_lei_margem`, `test_condicoes`, `test_hero_faixa_frontend`), porque esta branch tem dados mais velhos que a `main`. A
   quarta (`test_registro_filme_amostra`) passa sozinha e só falha depois que outro teste carrega a trava de rede `_guarda`.
-  Não foram mexidas.
+  Não foram mexidas. Suíte refeita em 01/01 depois da etapa 2: 2.804 passando e as mesmas 4 falhas, nenhuma nova.
 
 ## Pendências do dono
 
