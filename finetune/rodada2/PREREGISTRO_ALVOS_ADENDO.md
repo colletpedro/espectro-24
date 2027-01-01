@@ -14,3 +14,5 @@ Data: 2027-01-01, **antes** de gerar qualquer alvo. O pré-registro não foi edi
 4. **Limite de saída das condições:** 3.000 tokens (o de `rodada2_api.py`), contra 16.000 na produção, com raciocínio desligado.
    Resposta cortada conta como inválida, e a quantidade delas é registrada.
 5. **Contagem confirmada no plano:** 27 reamostras novas (14 filmes) e 47 sobrepostas, iguais às da Fase 1.
+6. **Par que o juiz nunca consegue julgar** (3 falhas, com o servidor no ar, e de novo numa segunda noite): o bullet conta como
+   indeterminado, e o bucket sai. Escrito antes de gerar e de julgar.
