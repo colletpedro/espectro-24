@@ -53,6 +53,8 @@ N_FILMES, N_FILMES_API = 40, 20
 RAZAO_MIN_PCT = 85
 ESTAGIO = "final_api"
 QUEBRADA = "resposta quebrada duas vezes"                    # `rodada2_api.cliente_conferido`
+MAX_ERROS_PERMANENTES = 3
+HTTP_QUE_NAO_CONTA = {401, 402, 403, 404, 408, 409, 425, 429}             # conta, catálogo, fila ou tempo
 
 ANALISE = {
     "unidade": "bucket; intervalo por bootstrap de FILME inteiro, percentis 2,5 e 97,5",
@@ -71,7 +73,12 @@ ANALISE = {
     "sem_analise": "bucket abaixo do piso de reviews: a produção não chama o modelo; fora dos dois lados e da conta",
     "interrupcao": "documento 2: só filmes lidos por inteiro, até o último filme lido na ordem do documento",
     "falha_de_execucao": "local: 2 quedas por memória ou 3 chamadas que falham com o servidor de pé = sem saída válida; "
-                         "a chamada extra da guarda que falha conta como chamada que falha; API: resposta quebrada refeita 1 vez e, se repetir, sem saída válida; falha de rede é retomada",
+                         "a chamada extra da guarda que falha conta como chamada que falha; API: resposta quebrada "
+                         "refeita 1 vez e, se repetir, sem saída válida",
+    "falha_da_api": "erro permanente do bucket = o servidor recusa o pedido (4xx) ou responde 200 com erro no lugar do "
+                    "texto. Em 3 execuções separadas do mesmo bucket, também na chamada extra da guarda, ele fica sem saída "
+                    "da API. Rede, tempo esgotado, fila e 5xx nunca contam: só são retomados. Nem o que é da conta, e não do "
+                    "bucket: 401, 402, 403, 404, 408, 409, 425 e 429",
 }
 
 
@@ -288,6 +295,15 @@ def cmd_noite(a) -> None:
 
 # =========================================================================== api (Mac, PAGO)
 
+def erro_permanente(e: Exception) -> bool:
+    """O servidor recusou ESTE pedido. Na dúvida, não: o bucket só é retomado e nada conta contra a API."""
+    from espectro24 import synthesize as S
+    http = getattr(e, "status_code", None)
+    if http is not None:
+        return 400 <= http < 500 and http not in HTTP_QUE_NAO_CONTA
+    return isinstance(e, S.LLMRespostaComErro) and "modelo efetivo" not in str(e)
+
+
 def cmd_api(a) -> None:
     import comum as K
     T.preferir_src_main()
@@ -308,7 +324,8 @@ def cmd_api(a) -> None:
             continue
         antes, tent, erros = (ler(arq) if arq.exists() else {}), [], []
         reg = {"lado": "api", "modelo": A.MODELO, "slug": p["slug"], "bucket": p["bucket"],
-               "user_sha256": p["user_sha256"], "ts": agora(), "ok": False}
+               "user_sha256": p["user_sha256"], "ts": agora(), "ok": False,
+               "erros_permanentes": antes.get("erros_permanentes", 0)}
 
         def fazer(system, user, p=p):
             r = A.chamar(system, user, estagio=ESTAGIO, slug=p["slug"], bucket=p["bucket"])
@@ -316,12 +333,15 @@ def cmd_api(a) -> None:
         try:
             reg.update(P.produzir(b, A.MODELO, A.cliente_conferido(D.vigiar(fazer, erros), tent)))
             if erros:                                                     # engolida na chamada extra da guarda
-                reg.update(ok=False, erro=str(erros[0])[:500])
+                reg["ok"] = False
                 raise erros[0]
-        except S.LLMError as e:
-            reg["erro"] = str(e)[:500]
-            if not str(e).startswith(QUEBRADA):
-                raise                                                     # rede ou servidor: rode de novo (retoma)
+        except Exception as e:
+            http = getattr(e, "status_code", None)                        # o corpo HTTP não é gravado: pode ecoar a chave
+            reg["erro"] = f"{type(e).__name__}: " + (f"HTTP {http}" if http else str(e)[:500])
+            if not (isinstance(e, S.LLMError) and str(e).startswith(QUEBRADA)):
+                reg["erros_permanentes"] += erro_permanente(e)
+                if reg["erros_permanentes"] < MAX_ERROS_PERMANENTES:
+                    raise                                                 # rode de novo: retoma deste bucket
             reg["falha_definitiva"] = True
         finally:                                                          # resposta paga nunca se perde
             reg.update(tentativas=tent, n_chamadas=len(tent),

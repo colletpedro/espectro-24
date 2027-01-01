@@ -331,6 +331,50 @@ def test_falha_de_rede_na_chamada_extra_da_guarda_nao_vira_resultado(pago, monke
     assert segundo["ok"] is True and segundo["quantidade_fallback"] == "recusado_erro_chamada"
 
 
+def _http(codigo):
+    return type("APIStatusError", (Exception,), {"status_code": codigo})("corpo que ecoa a chave")
+
+
+def test_erro_permanente_da_api_conta_em_3_execucoes_e_o_de_rede_nunca(pago, monkeypatch):
+    from espectro24 import synthesize as S
+    alvo = [p for p in pago["pares"] if p["slug"] in pago["ordem"]["2"]]
+    arq, a = F.arq_saida("api", alvo[0]), SimpleNamespace(env="x")
+    sem_texto = S.LLMRespostaComErro("deepseek devolveu resposta sem `choices`: recusado")
+    que_nao_contam = [S.LLMTransportError("caiu"), S.LLMPrazoExcedido("tempo"), S.LLMSobrecarga("fila"), TimeoutError("x"),
+                      S.LLMRespostaComErro("modelo efetivo sem preço: reserva retida"),
+                      *(_http(c) for c in (500, 503, 401, 402, 403, 404, 408, 409, 425, 429))]
+    fila = [*que_nao_contam, _http(400), que_nao_contam[0], sem_texto, que_nao_contam[5], _http(422)]
+    conta = [0] * len(que_nao_contam) + [1, 1, 2, 2, 3]
+    vezes = []
+
+    def produzir(p, _modelo, call):
+        if (p["slug"], p["bucket"]) == (alvo[0]["slug"], alvo[0]["bucket"]):
+            vezes.append(1)
+            raise fila[len(vezes) - 1]
+        return {"ok": True, "json_parseia": True, "bucket_final": {}}
+    monkeypatch.setattr(P, "produzir", produzir)
+    for e, n in zip(fila[:-1], conta):
+        with pytest.raises(type(e)):
+            F.cmd_api(a)
+        reg = T.ler(arq)
+        assert reg["erros_permanentes"] == n and reg["ok"] is False and not D.terminou(arq)
+    F.cmd_api(a)                                                          # a terceira não para: segue para os outros
+    reg = T.ler(arq)
+    assert reg["erros_permanentes"] == F.MAX_ERROS_PERMANENTES == 3 and reg["falha_definitiva"] is True
+    assert reg["erro"] == "APIStatusError: HTTP 422" and not D.saida_valida(reg)
+    assert all(D.terminou(F.arq_saida("api", p)) for p in alvo)
+    F.cmd_api(a)
+    assert len(vezes) == len(fila) and "3 execuções separadas" in pago["analise"]["falha_da_api"]
+
+
+def test_erro_de_programa_no_lado_api_para_sempre(pago, monkeypatch):
+    monkeypatch.setattr(P, "produzir", lambda *a: {}["bug"])
+    for _ in range(4):
+        with pytest.raises(KeyError):
+            F.cmd_api(SimpleNamespace(env="x"))
+    assert T.ler(next((F.DIR_SINTESE / "api").glob("*.json")))["erros_permanentes"] == 0
+
+
 def test_mensagem_de_resposta_quebrada_e_a_da_porta_paga():
     from espectro24 import synthesize as S
     with pytest.raises(S.LLMError, match="^" + F.QUEBRADA):
