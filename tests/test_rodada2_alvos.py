@@ -253,7 +253,7 @@ def test_noite_desiste_no_limite_e_para_no_prazo(windows, capsys):
     RL.cmd_noite(windows.a)
     assert windows.ev.count("subir") == RL.MAX_RETOMADAS + 1 and "limite de retomadas" in capsys.readouterr().out
     windows.falhas.clear()
-    windows.a.horas = 1e-9
+    windows.a.horas = -1        # já vencido: o relógio do Windows anda de ~15 ms, e um prazo de microssegundos não vence na hora
     RL.cmd_noite(windows.a)
     assert "prazo esgotado" in capsys.readouterr().out and not L._registros(RL.ARQ_SAIDA)
 

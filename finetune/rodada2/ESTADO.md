@@ -35,6 +35,7 @@ DPO: adiado. Não iniciar.
 
 | 01/01 | as regras das condições ficam como estão, mesmo com só 19 filmes aprovados | pré-registradas; não se afrouxa depois de ver o resultado, e o critério final só usa síntese |
 | 01/01 | teste de fumaça do kernel de treino com dados da rodada 1 | o kernel r2 nunca rodou; a cota da semana venceria sem uso |
+| 01/01 | o teste do prazo da `noite` usa prazo já vencido, no lugar de 3,6 µs | falhou no Windows, cujo relógio anda de ~15 ms; reproduzido no Mac com relógio grosso. A asserção e o código da limpeza não mudaram. A 1ª tentativa do bloco §0 parou nesse teste, sem julgar nada |
 
 ## Resultados da etapa 2 (MEDIDO)
 
