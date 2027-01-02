@@ -1,0 +1,5172 @@
+{
+ "gerado_por": "scripts/finetune/rodada2_alvos.py resumir",
+ "ts": "2027-01-02T09:51:36+00:00",
+ "entrada_sha256": "d72aa029b73501933c6055a61ca4a1d3228ce5d16b693388cab2b49283090464",
+ "itens_sha256": "ab928d43eddc3f961470b4292fc1ab9d52de3a5c4df6497cc3d4231df979a12d",
+ "juiz_config_sha256": "44606cf17c88338692139cf3dc9c6d46fbbbb90e07da80f26350b68c40ce6669",
+ "regra_remocao": [
+  "indeterminado",
+  "sem_apoio"
+ ],
+ "completo": true,
+ "pares_julgados": 3869,
+ "pares_na_entrada": 12630,
+ "estados_bullets": {
+  "com_apoio": 2460,
+  "sem_apoio": 65,
+  "indeterminado": 1
+ },
+ "por_conjunto_e_tipo": {
+  "treino|original": {
+   "fica": 273,
+   "sai": 50
+  },
+  "treino|reamostra_nova": {
+   "fica": 24,
+   "sai": 3
+  },
+  "treino|reamostra_sobreposta": {
+   "fica": 41,
+   "sai": 6
+  },
+  "validacao|original": {
+   "fica": 23,
+   "sai": 1
+  }
+ },
+ "filmes_com_3_originais_limpos": [
+  "12-angry-men",
+  "aliens",
+  "barbie",
+  "black-panther",
+  "bruce-almighty",
+  "cars",
+  "catch-me-if-you-can-2002",
+  "cats-2019",
+  "chinatown",
+  "cidade-de-deus",
+  "cinema-paradiso",
+  "cujo",
+  "cure",
+  "district-9",
+  "do-the-right-thing",
+  "dune-part-two",
+  "eighth-grade",
+  "elite-squad-the-enemy-within",
+  "everything-everywhere-all-at-once",
+  "get-out-2017",
+  "gone-girl",
+  "goodfellas",
+  "hard-to-be-a-god",
+  "hereditary",
+  "im-still-here-2024",
+  "inception",
+  "inside-out-2-2024",
+  "inside-out-2015",
+  "interstellar",
+  "iron-man-2008",
+  "jaws",
+  "joker-folie-a-deux",
+  "la-haine",
+  "longlegs",
+  "mad-max-fury-road",
+  "malcolm-x-1992",
+  "mean-girls",
+  "memories-of-murder",
+  "monsters-inc",
+  "my-neighbor-totoro",
+  "neighboring-sounds",
+  "oppenheimer-2023",
+  "pearl-2022",
+  "perfect-days-2023",
+  "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+  "pride-prejudice",
+  "princess-mononoke",
+  "prisoners",
+  "psycho",
+  "satantango",
+  "sinners-2025",
+  "soul-2020",
+  "speak-no-evil-2022",
+  "spider-man-no-way-home",
+  "talk-to-me-2022",
+  "tenet",
+  "the-conjuring",
+  "the-devil-wears-prada",
+  "the-gentlemen",
+  "the-godfather-part-ii",
+  "the-hateful-eight",
+  "the-mask-1994",
+  "the-truman-show",
+  "the-wolf-of-wall-street",
+  "uncut-gems",
+  "whiplash-2014",
+  "wonka",
+  "zama",
+  "zootopia"
+ ],
+ "pendentes": [],
+ "limpos": [
+  "12-angry-men__medianas__o",
+  "12-angry-men__negativas__o",
+  "12-angry-men__positivas__o",
+  "a-dogs-will__medianas__s",
+  "a-dogs-will__negativas__o",
+  "a-dogs-will__positivas__o",
+  "about-time__medianas__s",
+  "about-time__negativas__o",
+  "aliens__medianas__o",
+  "aliens__medianas__s",
+  "aliens__negativas__o",
+  "aliens__positivas__o",
+  "all-quiet-on-the-western-front-2022__medianas__s",
+  "all-quiet-on-the-western-front-2022__negativas__o",
+  "all-quiet-on-the-western-front-2022__positivas__o",
+  "amelie__medianas__o",
+  "amelie__negativas__o",
+  "arrival-2016__negativas__o",
+  "arrival-2016__positivas__o",
+  "arrival-2016__positivas__s",
+  "avengers-endgame__medianas__n",
+  "avengers-endgame__negativas__o",
+  "avengers-endgame__negativas__s",
+  "avengers-endgame__positivas__n",
+  "barbie__medianas__o",
+  "barbie__medianas__s",
+  "barbie__negativas__o",
+  "barbie__negativas__s",
+  "barbie__positivas__o",
+  "barbie__positivas__s",
+  "black-panther__medianas__o",
+  "black-panther__negativas__o",
+  "black-panther__positivas__o",
+  "black-swan__medianas__o",
+  "black-swan__negativas__o",
+  "bones-and-all__negativas__o",
+  "bones-and-all__negativas__s",
+  "bones-and-all__positivas__o",
+  "bruce-almighty__medianas__o",
+  "bruce-almighty__negativas__o",
+  "bruce-almighty__positivas__o",
+  "cars__medianas__o",
+  "cars__negativas__o",
+  "cars__positivas__o",
+  "casablanca__negativas__o",
+  "casablanca__positivas__o",
+  "catch-me-if-you-can-2002__medianas__o",
+  "catch-me-if-you-can-2002__negativas__o",
+  "catch-me-if-you-can-2002__positivas__o",
+  "cats-2019__medianas__n",
+  "cats-2019__medianas__o",
+  "cats-2019__negativas__o",
+  "cats-2019__positivas__o",
+  "cats-2019__positivas__s",
+  "chinatown__medianas__o",
+  "chinatown__negativas__o",
+  "chinatown__positivas__o",
+  "cidade-de-deus__medianas__n",
+  "cidade-de-deus__medianas__o",
+  "cidade-de-deus__negativas__n",
+  "cidade-de-deus__negativas__o",
+  "cidade-de-deus__positivas__n",
+  "cidade-de-deus__positivas__o",
+  "cinema-paradiso__medianas__o",
+  "cinema-paradiso__negativas__o",
+  "cinema-paradiso__positivas__o",
+  "coco-2017__positivas__o",
+  "cujo__medianas__o",
+  "cujo__medianas__s",
+  "cujo__negativas__o",
+  "cujo__positivas__o",
+  "cujo__positivas__s",
+  "cure__medianas__o",
+  "cure__medianas__s",
+  "cure__negativas__o",
+  "cure__negativas__s",
+  "cure__positivas__o",
+  "cure__positivas__s",
+  "dead-poets-society__medianas__o",
+  "dead-poets-society__negativas__o",
+  "despicable-me__negativas__o",
+  "despicable-me__positivas__o",
+  "district-9__medianas__o",
+  "district-9__negativas__o",
+  "district-9__negativas__s",
+  "district-9__positivas__o",
+  "do-the-right-thing__medianas__o",
+  "do-the-right-thing__negativas__o",
+  "do-the-right-thing__positivas__o",
+  "do-the-right-thing__positivas__s",
+  "drive-my-car__medianas__o",
+  "drive-my-car__medianas__s",
+  "drive-my-car__negativas__o",
+  "drive-my-car__negativas__s",
+  "drive-my-car__positivas__s",
+  "dune-part-two__medianas__o",
+  "dune-part-two__negativas__o",
+  "dune-part-two__positivas__o",
+  "eighth-grade__medianas__o",
+  "eighth-grade__negativas__o",
+  "eighth-grade__positivas__o",
+  "eighth-grade__positivas__s",
+  "elite-squad-the-enemy-within__medianas__o",
+  "elite-squad-the-enemy-within__negativas__o",
+  "elite-squad-the-enemy-within__positivas__o",
+  "everything-everywhere-all-at-once__medianas__n",
+  "everything-everywhere-all-at-once__medianas__o",
+  "everything-everywhere-all-at-once__negativas__n",
+  "everything-everywhere-all-at-once__negativas__o",
+  "everything-everywhere-all-at-once__positivas__n",
+  "everything-everywhere-all-at-once__positivas__o",
+  "fight-club__medianas__o",
+  "fight-club__negativas__o",
+  "finding-nemo__medianas__o",
+  "finding-nemo__positivas__o",
+  "frozen-2013__medianas__o",
+  "frozen-2013__negativas__o",
+  "get-out-2017__medianas__o",
+  "get-out-2017__negativas__o",
+  "get-out-2017__positivas__o",
+  "gone-girl__medianas__o",
+  "gone-girl__negativas__o",
+  "gone-girl__positivas__o",
+  "good-will-hunting__positivas__o",
+  "goodfellas__medianas__o",
+  "goodfellas__negativas__o",
+  "goodfellas__positivas__o",
+  "gravity-2013__medianas__o",
+  "gravity-2013__medianas__s",
+  "gravity-2013__positivas__o",
+  "happy-hour-2015-1__medianas__n",
+  "happy-hour-2015-1__medianas__o",
+  "happy-hour-2015-1__positivas__n",
+  "happy-hour-2015-1__positivas__o",
+  "hard-to-be-a-god__medianas__n",
+  "hard-to-be-a-god__medianas__o",
+  "hard-to-be-a-god__negativas__o",
+  "hard-to-be-a-god__positivas__n",
+  "hard-to-be-a-god__positivas__o",
+  "hereditary__medianas__n",
+  "hereditary__medianas__o",
+  "hereditary__negativas__o",
+  "hereditary__negativas__s",
+  "hereditary__positivas__n",
+  "hereditary__positivas__o",
+  "im-still-here-2024__medianas__o",
+  "im-still-here-2024__medianas__s",
+  "im-still-here-2024__negativas__o",
+  "im-still-here-2024__positivas__n",
+  "im-still-here-2024__positivas__o",
+  "inception__medianas__o",
+  "inception__negativas__o",
+  "inception__positivas__o",
+  "inglourious-basterds__negativas__o",
+  "inglourious-basterds__positivas__o",
+  "inside-out-2-2024__medianas__o",
+  "inside-out-2-2024__negativas__o",
+  "inside-out-2-2024__positivas__o",
+  "inside-out-2015__medianas__o",
+  "inside-out-2015__negativas__o",
+  "inside-out-2015__positivas__o",
+  "interstellar__medianas__o",
+  "interstellar__negativas__o",
+  "interstellar__positivas__o",
+  "iron-man-2008__medianas__o",
+  "iron-man-2008__negativas__o",
+  "iron-man-2008__positivas__o",
+  "it-2017__negativas__o",
+  "it-2017__positivas__o",
+  "jaws__medianas__o",
+  "jaws__negativas__o",
+  "jaws__positivas__o",
+  "john-wick__medianas__o",
+  "john-wick__negativas__o",
+  "joker-folie-a-deux__medianas__o",
+  "joker-folie-a-deux__medianas__s",
+  "joker-folie-a-deux__negativas__o",
+  "joker-folie-a-deux__positivas__n",
+  "joker-folie-a-deux__positivas__o",
+  "kung-fu-panda__medianas__o",
+  "kung-fu-panda__positivas__o",
+  "la-haine__medianas__o",
+  "la-haine__negativas__o",
+  "la-haine__positivas__o",
+  "longlegs__medianas__o",
+  "longlegs__negativas__o",
+  "longlegs__positivas__o",
+  "mad-max-fury-road__medianas__o",
+  "mad-max-fury-road__negativas__o",
+  "mad-max-fury-road__positivas__o",
+  "malcolm-x-1992__medianas__o",
+  "malcolm-x-1992__negativas__o",
+  "malcolm-x-1992__negativas__s",
+  "malcolm-x-1992__positivas__o",
+  "malcolm-x-1992__positivas__s",
+  "marty-supreme__medianas__o",
+  "marty-supreme__negativas__o",
+  "mean-girls__medianas__o",
+  "mean-girls__negativas__o",
+  "mean-girls__positivas__o",
+  "memories-of-murder__medianas__o",
+  "memories-of-murder__negativas__o",
+  "memories-of-murder__positivas__o",
+  "minority-report__medianas__s",
+  "minority-report__negativas__o",
+  "minority-report__positivas__o",
+  "monsters-inc__medianas__o",
+  "monsters-inc__negativas__o",
+  "monsters-inc__positivas__o",
+  "my-neighbor-totoro__medianas__o",
+  "my-neighbor-totoro__negativas__o",
+  "my-neighbor-totoro__positivas__o",
+  "neighboring-sounds__medianas__n",
+  "neighboring-sounds__medianas__o",
+  "neighboring-sounds__negativas__o",
+  "neighboring-sounds__negativas__s",
+  "neighboring-sounds__positivas__n",
+  "neighboring-sounds__positivas__o",
+  "oppenheimer-2023__medianas__o",
+  "oppenheimer-2023__negativas__o",
+  "oppenheimer-2023__positivas__o",
+  "parasite-2019__medianas__o",
+  "parasite-2019__positivas__o",
+  "parasite-2019__positivas__s",
+  "pearl-2022__medianas__o",
+  "pearl-2022__negativas__o",
+  "pearl-2022__positivas__o",
+  "perfect-days-2023__medianas__o",
+  "perfect-days-2023__negativas__o",
+  "perfect-days-2023__positivas__o",
+  "pinocchio-2022__medianas__s",
+  "pinocchio-2022__negativas__o",
+  "pirates-of-the-caribbean-the-curse-of-the-black-pearl__medianas__o",
+  "pirates-of-the-caribbean-the-curse-of-the-black-pearl__negativas__o",
+  "pirates-of-the-caribbean-the-curse-of-the-black-pearl__positivas__o",
+  "porco-rosso__medianas__o",
+  "porco-rosso__positivas__o",
+  "pride-prejudice__medianas__o",
+  "pride-prejudice__negativas__o",
+  "pride-prejudice__positivas__o",
+  "princess-mononoke__medianas__o",
+  "princess-mononoke__negativas__o",
+  "princess-mononoke__positivas__o",
+  "prisoners__medianas__o",
+  "prisoners__negativas__o",
+  "prisoners__positivas__o",
+  "psycho__medianas__o",
+  "psycho__negativas__o",
+  "psycho__positivas__o",
+  "ratatouille__medianas__o",
+  "ratatouille__positivas__o",
+  "satantango__medianas__n",
+  "satantango__medianas__o",
+  "satantango__negativas__n",
+  "satantango__negativas__o",
+  "satantango__positivas__n",
+  "satantango__positivas__o",
+  "se7en__negativas__o",
+  "se7en__positivas__o",
+  "sinners-2025__medianas__o",
+  "sinners-2025__negativas__o",
+  "sinners-2025__positivas__o",
+  "soul-2020__medianas__o",
+  "soul-2020__negativas__o",
+  "soul-2020__positivas__o",
+  "speak-no-evil-2022__medianas__o",
+  "speak-no-evil-2022__negativas__o",
+  "speak-no-evil-2022__positivas__o",
+  "spider-man-2__medianas__o",
+  "spider-man-no-way-home__medianas__o",
+  "spider-man-no-way-home__negativas__o",
+  "spider-man-no-way-home__positivas__o",
+  "talk-to-me-2022__medianas__o",
+  "talk-to-me-2022__negativas__o",
+  "talk-to-me-2022__positivas__o",
+  "taxi-driver__medianas__o",
+  "taxi-driver__positivas__o",
+  "tenet__medianas__o",
+  "tenet__negativas__o",
+  "tenet__positivas__o",
+  "the-avengers-2012__negativas__o",
+  "the-avengers-2012__positivas__o",
+  "the-brutalist__medianas__o",
+  "the-brutalist__medianas__s",
+  "the-brutalist__positivas__o",
+  "the-brutalist__positivas__s",
+  "the-cloud-capped-star__medianas__o",
+  "the-cloud-capped-star__negativas__o",
+  "the-cloud-capped-star__positivas__n",
+  "the-conjuring__medianas__o",
+  "the-conjuring__negativas__o",
+  "the-conjuring__positivas__o",
+  "the-departed__medianas__o",
+  "the-departed__negativas__o",
+  "the-devil-wears-prada__medianas__o",
+  "the-devil-wears-prada__negativas__o",
+  "the-devil-wears-prada__positivas__o",
+  "the-gentlemen__medianas__o",
+  "the-gentlemen__negativas__o",
+  "the-gentlemen__positivas__o",
+  "the-godfather-part-ii__medianas__o",
+  "the-godfather-part-ii__negativas__o",
+  "the-godfather-part-ii__positivas__o",
+  "the-godfather__negativas__o",
+  "the-godfather__positivas__o",
+  "the-hangover__medianas__o",
+  "the-hangover__negativas__o",
+  "the-hateful-eight__medianas__o",
+  "the-hateful-eight__medianas__s",
+  "the-hateful-eight__negativas__o",
+  "the-hateful-eight__negativas__s",
+  "the-hateful-eight__positivas__o",
+  "the-hateful-eight__positivas__s",
+  "the-hunger-games__negativas__o",
+  "the-hunger-games__positivas__o",
+  "the-mask-1994__medianas__o",
+  "the-mask-1994__negativas__o",
+  "the-mask-1994__positivas__o",
+  "the-northman__negativas__o",
+  "the-northman__positivas__o",
+  "the-northman__positivas__s",
+  "the-shawshank-redemption__negativas__o",
+  "the-shawshank-redemption__positivas__o",
+  "the-social-network__medianas__o",
+  "the-spongebob-movie-search-for-squarepants__negativas__o",
+  "the-spongebob-movie-search-for-squarepants__positivas__o",
+  "the-swimming-pool__negativas__o",
+  "the-swimming-pool__positivas__o",
+  "the-truman-show__medianas__o",
+  "the-truman-show__negativas__o",
+  "the-truman-show__positivas__o",
+  "the-turin-horse__medianas__o",
+  "the-turin-horse__medianas__s",
+  "the-turin-horse__negativas__n",
+  "the-turin-horse__positivas__o",
+  "the-wailing__medianas__o",
+  "the-wailing__negativas__o",
+  "the-wailing__negativas__s",
+  "the-wailing__positivas__s",
+  "the-wolf-of-wall-street__medianas__o",
+  "the-wolf-of-wall-street__negativas__o",
+  "the-wolf-of-wall-street__positivas__o",
+  "top-gun-maverick__medianas__o",
+  "top-gun-maverick__positivas__o",
+  "toy-story__medianas__o",
+  "toy-story__positivas__o",
+  "uncut-gems__medianas__o",
+  "uncut-gems__negativas__o",
+  "uncut-gems__positivas__o",
+  "whiplash-2014__medianas__o",
+  "whiplash-2014__negativas__o",
+  "whiplash-2014__positivas__o",
+  "wonka__medianas__o",
+  "wonka__negativas__o",
+  "wonka__positivas__o",
+  "zama__medianas__o",
+  "zama__negativas__o",
+  "zama__positivas__o",
+  "zootopia__medianas__o",
+  "zootopia__negativas__o",
+  "zootopia__positivas__o"
+ ],
+ "limpos_sha256": "74f854575e789b6fc855acd1bbb07a0c5560bc040785b42782d26765618d74ac",
+ "itens": [
+  {
+   "id": "chinatown__negativas__o",
+   "slug": "chinatown",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "chinatown__medianas__o",
+   "slug": "chinatown",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "chinatown__positivas__o",
+   "slug": "chinatown",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "goodfellas__negativas__o",
+   "slug": "goodfellas",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "goodfellas__medianas__o",
+   "slug": "goodfellas",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "goodfellas__positivas__o",
+   "slug": "goodfellas",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "longlegs__negativas__o",
+   "slug": "longlegs",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "longlegs__medianas__o",
+   "slug": "longlegs",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "longlegs__positivas__o",
+   "slug": "longlegs",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "perfect-days-2023__negativas__o",
+   "slug": "perfect-days-2023",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "perfect-days-2023__medianas__o",
+   "slug": "perfect-days-2023",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "perfect-days-2023__positivas__o",
+   "slug": "perfect-days-2023",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "sinners-2025__negativas__o",
+   "slug": "sinners-2025",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "sinners-2025__medianas__o",
+   "slug": "sinners-2025",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "sinners-2025__positivas__o",
+   "slug": "sinners-2025",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-gentlemen__negativas__o",
+   "slug": "the-gentlemen",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-gentlemen__medianas__o",
+   "slug": "the-gentlemen",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-gentlemen__positivas__o",
+   "slug": "the-gentlemen",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-godfather__negativas__o",
+   "slug": "the-godfather",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-godfather__medianas__o",
+   "slug": "the-godfather",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 4,
+    "sem_apoio": 2
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-godfather__positivas__o",
+   "slug": "the-godfather",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "zama__negativas__o",
+   "slug": "zama",
+   "bucket": "negativas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "zama__medianas__o",
+   "slug": "zama",
+   "bucket": "medianas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "zama__positivas__o",
+   "slug": "zama",
+   "bucket": "positivas",
+   "conjunto": "validacao",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "12-angry-men__negativas__o",
+   "slug": "12-angry-men",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "12-angry-men__medianas__o",
+   "slug": "12-angry-men",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "12-angry-men__positivas__o",
+   "slug": "12-angry-men",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "a-dogs-will__negativas__o",
+   "slug": "a-dogs-will",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "a-dogs-will__medianas__o",
+   "slug": "a-dogs-will",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "a-dogs-will__positivas__o",
+   "slug": "a-dogs-will",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "about-time__negativas__o",
+   "slug": "about-time",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "about-time__medianas__o",
+   "slug": "about-time",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "about-time__positivas__o",
+   "slug": "about-time",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "aliens__negativas__o",
+   "slug": "aliens",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "aliens__medianas__o",
+   "slug": "aliens",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "aliens__positivas__o",
+   "slug": "aliens",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__negativas__o",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__medianas__o",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__positivas__o",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "amelie__negativas__o",
+   "slug": "amelie",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "amelie__medianas__o",
+   "slug": "amelie",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "amelie__positivas__o",
+   "slug": "amelie",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "arrival-2016__negativas__o",
+   "slug": "arrival-2016",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "arrival-2016__medianas__o",
+   "slug": "arrival-2016",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "arrival-2016__positivas__o",
+   "slug": "arrival-2016",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "avengers-endgame__negativas__o",
+   "slug": "avengers-endgame",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "avengers-endgame__medianas__o",
+   "slug": "avengers-endgame",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "avengers-endgame__positivas__o",
+   "slug": "avengers-endgame",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "barbie__negativas__o",
+   "slug": "barbie",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "barbie__medianas__o",
+   "slug": "barbie",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "barbie__positivas__o",
+   "slug": "barbie",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "black-panther__negativas__o",
+   "slug": "black-panther",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "black-panther__medianas__o",
+   "slug": "black-panther",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "black-panther__positivas__o",
+   "slug": "black-panther",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "black-swan__negativas__o",
+   "slug": "black-swan",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "black-swan__medianas__o",
+   "slug": "black-swan",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "black-swan__positivas__o",
+   "slug": "black-swan",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "bones-and-all__negativas__o",
+   "slug": "bones-and-all",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "bones-and-all__medianas__o",
+   "slug": "bones-and-all",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "bones-and-all__positivas__o",
+   "slug": "bones-and-all",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "bruce-almighty__negativas__o",
+   "slug": "bruce-almighty",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "bruce-almighty__medianas__o",
+   "slug": "bruce-almighty",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "bruce-almighty__positivas__o",
+   "slug": "bruce-almighty",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cars__negativas__o",
+   "slug": "cars",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cars__medianas__o",
+   "slug": "cars",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cars__positivas__o",
+   "slug": "cars",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "casablanca__negativas__o",
+   "slug": "casablanca",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "casablanca__medianas__o",
+   "slug": "casablanca",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "casablanca__positivas__o",
+   "slug": "casablanca",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "catch-me-if-you-can-2002__negativas__o",
+   "slug": "catch-me-if-you-can-2002",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "catch-me-if-you-can-2002__medianas__o",
+   "slug": "catch-me-if-you-can-2002",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "catch-me-if-you-can-2002__positivas__o",
+   "slug": "catch-me-if-you-can-2002",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cats-2019__negativas__o",
+   "slug": "cats-2019",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cats-2019__medianas__o",
+   "slug": "cats-2019",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cats-2019__positivas__o",
+   "slug": "cats-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cidade-de-deus__negativas__o",
+   "slug": "cidade-de-deus",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cidade-de-deus__medianas__o",
+   "slug": "cidade-de-deus",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cidade-de-deus__positivas__o",
+   "slug": "cidade-de-deus",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cinema-paradiso__negativas__o",
+   "slug": "cinema-paradiso",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cinema-paradiso__medianas__o",
+   "slug": "cinema-paradiso",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cinema-paradiso__positivas__o",
+   "slug": "cinema-paradiso",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "coco-2017__negativas__o",
+   "slug": "coco-2017",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "coco-2017__medianas__o",
+   "slug": "coco-2017",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "coco-2017__positivas__o",
+   "slug": "coco-2017",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cujo__negativas__o",
+   "slug": "cujo",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cujo__medianas__o",
+   "slug": "cujo",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cujo__positivas__o",
+   "slug": "cujo",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cure__negativas__o",
+   "slug": "cure",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cure__medianas__o",
+   "slug": "cure",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cure__positivas__o",
+   "slug": "cure",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "dead-poets-society__negativas__o",
+   "slug": "dead-poets-society",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "dead-poets-society__medianas__o",
+   "slug": "dead-poets-society",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "dead-poets-society__positivas__o",
+   "slug": "dead-poets-society",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "despicable-me__negativas__o",
+   "slug": "despicable-me",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "despicable-me__medianas__o",
+   "slug": "despicable-me",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "despicable-me__positivas__o",
+   "slug": "despicable-me",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "district-9__negativas__o",
+   "slug": "district-9",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "district-9__medianas__o",
+   "slug": "district-9",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "district-9__positivas__o",
+   "slug": "district-9",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "do-the-right-thing__negativas__o",
+   "slug": "do-the-right-thing",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "do-the-right-thing__medianas__o",
+   "slug": "do-the-right-thing",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "do-the-right-thing__positivas__o",
+   "slug": "do-the-right-thing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "drive-my-car__negativas__o",
+   "slug": "drive-my-car",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "drive-my-car__medianas__o",
+   "slug": "drive-my-car",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "drive-my-car__positivas__o",
+   "slug": "drive-my-car",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "dune-part-two__negativas__o",
+   "slug": "dune-part-two",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "dune-part-two__medianas__o",
+   "slug": "dune-part-two",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "dune-part-two__positivas__o",
+   "slug": "dune-part-two",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "eighth-grade__negativas__o",
+   "slug": "eighth-grade",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "eighth-grade__medianas__o",
+   "slug": "eighth-grade",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "eighth-grade__positivas__o",
+   "slug": "eighth-grade",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "elite-squad-the-enemy-within__negativas__o",
+   "slug": "elite-squad-the-enemy-within",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "elite-squad-the-enemy-within__medianas__o",
+   "slug": "elite-squad-the-enemy-within",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "elite-squad-the-enemy-within__positivas__o",
+   "slug": "elite-squad-the-enemy-within",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__negativas__o",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__medianas__o",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__positivas__o",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "fight-club__negativas__o",
+   "slug": "fight-club",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "fight-club__medianas__o",
+   "slug": "fight-club",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "finding-nemo__negativas__o",
+   "slug": "finding-nemo",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "finding-nemo__medianas__o",
+   "slug": "finding-nemo",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "finding-nemo__positivas__o",
+   "slug": "finding-nemo",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "frozen-2013__negativas__o",
+   "slug": "frozen-2013",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "frozen-2013__medianas__o",
+   "slug": "frozen-2013",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "get-out-2017__negativas__o",
+   "slug": "get-out-2017",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "get-out-2017__medianas__o",
+   "slug": "get-out-2017",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "get-out-2017__positivas__o",
+   "slug": "get-out-2017",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "gone-girl__negativas__o",
+   "slug": "gone-girl",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "gone-girl__medianas__o",
+   "slug": "gone-girl",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "gone-girl__positivas__o",
+   "slug": "gone-girl",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "good-will-hunting__negativas__o",
+   "slug": "good-will-hunting",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "good-will-hunting__medianas__o",
+   "slug": "good-will-hunting",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "good-will-hunting__positivas__o",
+   "slug": "good-will-hunting",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "gravity-2013__negativas__o",
+   "slug": "gravity-2013",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "gravity-2013__medianas__o",
+   "slug": "gravity-2013",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "gravity-2013__positivas__o",
+   "slug": "gravity-2013",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "happy-hour-2015-1__negativas__o",
+   "slug": "happy-hour-2015-1",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "happy-hour-2015-1__medianas__o",
+   "slug": "happy-hour-2015-1",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "happy-hour-2015-1__positivas__o",
+   "slug": "happy-hour-2015-1",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hard-to-be-a-god__negativas__o",
+   "slug": "hard-to-be-a-god",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hard-to-be-a-god__medianas__o",
+   "slug": "hard-to-be-a-god",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hard-to-be-a-god__positivas__o",
+   "slug": "hard-to-be-a-god",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hereditary__negativas__o",
+   "slug": "hereditary",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hereditary__medianas__o",
+   "slug": "hereditary",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hereditary__positivas__o",
+   "slug": "hereditary",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "im-still-here-2024__negativas__o",
+   "slug": "im-still-here-2024",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "im-still-here-2024__medianas__o",
+   "slug": "im-still-here-2024",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "im-still-here-2024__positivas__o",
+   "slug": "im-still-here-2024",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inception__negativas__o",
+   "slug": "inception",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inception__medianas__o",
+   "slug": "inception",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inception__positivas__o",
+   "slug": "inception",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inglourious-basterds__negativas__o",
+   "slug": "inglourious-basterds",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inglourious-basterds__medianas__o",
+   "slug": "inglourious-basterds",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 4,
+    "indeterminado": 1,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "inglourious-basterds__positivas__o",
+   "slug": "inglourious-basterds",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inside-out-2-2024__negativas__o",
+   "slug": "inside-out-2-2024",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inside-out-2-2024__medianas__o",
+   "slug": "inside-out-2-2024",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inside-out-2-2024__positivas__o",
+   "slug": "inside-out-2-2024",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inside-out-2015__negativas__o",
+   "slug": "inside-out-2015",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inside-out-2015__medianas__o",
+   "slug": "inside-out-2015",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "inside-out-2015__positivas__o",
+   "slug": "inside-out-2015",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "interstellar__negativas__o",
+   "slug": "interstellar",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "interstellar__medianas__o",
+   "slug": "interstellar",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "interstellar__positivas__o",
+   "slug": "interstellar",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "iron-man-2008__negativas__o",
+   "slug": "iron-man-2008",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "iron-man-2008__medianas__o",
+   "slug": "iron-man-2008",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "iron-man-2008__positivas__o",
+   "slug": "iron-man-2008",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "it-2017__negativas__o",
+   "slug": "it-2017",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "it-2017__medianas__o",
+   "slug": "it-2017",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "it-2017__positivas__o",
+   "slug": "it-2017",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "jaws__negativas__o",
+   "slug": "jaws",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "jaws__medianas__o",
+   "slug": "jaws",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "jaws__positivas__o",
+   "slug": "jaws",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "john-wick__negativas__o",
+   "slug": "john-wick",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "john-wick__medianas__o",
+   "slug": "john-wick",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "john-wick__positivas__o",
+   "slug": "john-wick",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "joker-folie-a-deux__negativas__o",
+   "slug": "joker-folie-a-deux",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "joker-folie-a-deux__medianas__o",
+   "slug": "joker-folie-a-deux",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "joker-folie-a-deux__positivas__o",
+   "slug": "joker-folie-a-deux",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "kung-fu-panda__negativas__o",
+   "slug": "kung-fu-panda",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "kung-fu-panda__medianas__o",
+   "slug": "kung-fu-panda",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "kung-fu-panda__positivas__o",
+   "slug": "kung-fu-panda",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "la-haine__negativas__o",
+   "slug": "la-haine",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "la-haine__medianas__o",
+   "slug": "la-haine",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "la-haine__positivas__o",
+   "slug": "la-haine",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "mad-max-fury-road__negativas__o",
+   "slug": "mad-max-fury-road",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "mad-max-fury-road__medianas__o",
+   "slug": "mad-max-fury-road",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "mad-max-fury-road__positivas__o",
+   "slug": "mad-max-fury-road",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "malcolm-x-1992__negativas__o",
+   "slug": "malcolm-x-1992",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "malcolm-x-1992__medianas__o",
+   "slug": "malcolm-x-1992",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "malcolm-x-1992__positivas__o",
+   "slug": "malcolm-x-1992",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "marty-supreme__negativas__o",
+   "slug": "marty-supreme",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "marty-supreme__medianas__o",
+   "slug": "marty-supreme",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "marty-supreme__positivas__o",
+   "slug": "marty-supreme",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "mean-girls__negativas__o",
+   "slug": "mean-girls",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "mean-girls__medianas__o",
+   "slug": "mean-girls",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "mean-girls__positivas__o",
+   "slug": "mean-girls",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "memories-of-murder__negativas__o",
+   "slug": "memories-of-murder",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "memories-of-murder__medianas__o",
+   "slug": "memories-of-murder",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "memories-of-murder__positivas__o",
+   "slug": "memories-of-murder",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "minority-report__negativas__o",
+   "slug": "minority-report",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "minority-report__medianas__o",
+   "slug": "minority-report",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "minority-report__positivas__o",
+   "slug": "minority-report",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "monsters-inc__negativas__o",
+   "slug": "monsters-inc",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "monsters-inc__medianas__o",
+   "slug": "monsters-inc",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "monsters-inc__positivas__o",
+   "slug": "monsters-inc",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "my-neighbor-totoro__negativas__o",
+   "slug": "my-neighbor-totoro",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "my-neighbor-totoro__medianas__o",
+   "slug": "my-neighbor-totoro",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "my-neighbor-totoro__positivas__o",
+   "slug": "my-neighbor-totoro",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "neighboring-sounds__negativas__o",
+   "slug": "neighboring-sounds",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "neighboring-sounds__medianas__o",
+   "slug": "neighboring-sounds",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "neighboring-sounds__positivas__o",
+   "slug": "neighboring-sounds",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "oppenheimer-2023__negativas__o",
+   "slug": "oppenheimer-2023",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "oppenheimer-2023__medianas__o",
+   "slug": "oppenheimer-2023",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "oppenheimer-2023__positivas__o",
+   "slug": "oppenheimer-2023",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "parasite-2019__medianas__o",
+   "slug": "parasite-2019",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "parasite-2019__positivas__o",
+   "slug": "parasite-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pearl-2022__negativas__o",
+   "slug": "pearl-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pearl-2022__medianas__o",
+   "slug": "pearl-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pearl-2022__positivas__o",
+   "slug": "pearl-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pinocchio-2022__negativas__o",
+   "slug": "pinocchio-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pinocchio-2022__medianas__o",
+   "slug": "pinocchio-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "pinocchio-2022__positivas__o",
+   "slug": "pinocchio-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "sem_apoio": 1,
+    "com_apoio": 5
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__negativas__o",
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__medianas__o",
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl__positivas__o",
+   "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "porco-rosso__negativas__o",
+   "slug": "porco-rosso",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "porco-rosso__medianas__o",
+   "slug": "porco-rosso",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "porco-rosso__positivas__o",
+   "slug": "porco-rosso",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pride-prejudice__negativas__o",
+   "slug": "pride-prejudice",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pride-prejudice__medianas__o",
+   "slug": "pride-prejudice",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pride-prejudice__positivas__o",
+   "slug": "pride-prejudice",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "princess-mononoke__negativas__o",
+   "slug": "princess-mononoke",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "princess-mononoke__medianas__o",
+   "slug": "princess-mononoke",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "princess-mononoke__positivas__o",
+   "slug": "princess-mononoke",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "prisoners__negativas__o",
+   "slug": "prisoners",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "prisoners__medianas__o",
+   "slug": "prisoners",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "prisoners__positivas__o",
+   "slug": "prisoners",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "psycho__negativas__o",
+   "slug": "psycho",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "psycho__medianas__o",
+   "slug": "psycho",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "psycho__positivas__o",
+   "slug": "psycho",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "ratatouille__negativas__o",
+   "slug": "ratatouille",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "ratatouille__medianas__o",
+   "slug": "ratatouille",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "ratatouille__positivas__o",
+   "slug": "ratatouille",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "satantango__negativas__o",
+   "slug": "satantango",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "satantango__medianas__o",
+   "slug": "satantango",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "satantango__positivas__o",
+   "slug": "satantango",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "se7en__negativas__o",
+   "slug": "se7en",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "se7en__medianas__o",
+   "slug": "se7en",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "se7en__positivas__o",
+   "slug": "se7en",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "soul-2020__negativas__o",
+   "slug": "soul-2020",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "soul-2020__medianas__o",
+   "slug": "soul-2020",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "soul-2020__positivas__o",
+   "slug": "soul-2020",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "speak-no-evil-2022__negativas__o",
+   "slug": "speak-no-evil-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "speak-no-evil-2022__medianas__o",
+   "slug": "speak-no-evil-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "speak-no-evil-2022__positivas__o",
+   "slug": "speak-no-evil-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "spider-man-2__negativas__o",
+   "slug": "spider-man-2",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "sem_apoio": 2,
+    "com_apoio": 4
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "spider-man-2__medianas__o",
+   "slug": "spider-man-2",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "spider-man-2__positivas__o",
+   "slug": "spider-man-2",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "spider-man-no-way-home__negativas__o",
+   "slug": "spider-man-no-way-home",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "spider-man-no-way-home__medianas__o",
+   "slug": "spider-man-no-way-home",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "spider-man-no-way-home__positivas__o",
+   "slug": "spider-man-no-way-home",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "talk-to-me-2022__negativas__o",
+   "slug": "talk-to-me-2022",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "talk-to-me-2022__medianas__o",
+   "slug": "talk-to-me-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "talk-to-me-2022__positivas__o",
+   "slug": "talk-to-me-2022",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "taxi-driver__negativas__o",
+   "slug": "taxi-driver",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "taxi-driver__medianas__o",
+   "slug": "taxi-driver",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "taxi-driver__positivas__o",
+   "slug": "taxi-driver",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "tenet__negativas__o",
+   "slug": "tenet",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "tenet__medianas__o",
+   "slug": "tenet",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "tenet__positivas__o",
+   "slug": "tenet",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-avengers-2012__negativas__o",
+   "slug": "the-avengers-2012",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-avengers-2012__medianas__o",
+   "slug": "the-avengers-2012",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-avengers-2012__positivas__o",
+   "slug": "the-avengers-2012",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-brutalist__negativas__o",
+   "slug": "the-brutalist",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-brutalist__medianas__o",
+   "slug": "the-brutalist",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-brutalist__positivas__o",
+   "slug": "the-brutalist",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-cloud-capped-star__negativas__o",
+   "slug": "the-cloud-capped-star",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-cloud-capped-star__medianas__o",
+   "slug": "the-cloud-capped-star",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-cloud-capped-star__positivas__o",
+   "slug": "the-cloud-capped-star",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-conjuring__negativas__o",
+   "slug": "the-conjuring",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-conjuring__medianas__o",
+   "slug": "the-conjuring",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-conjuring__positivas__o",
+   "slug": "the-conjuring",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-departed__negativas__o",
+   "slug": "the-departed",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-departed__medianas__o",
+   "slug": "the-departed",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-departed__positivas__o",
+   "slug": "the-departed",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-devil-wears-prada__negativas__o",
+   "slug": "the-devil-wears-prada",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-devil-wears-prada__medianas__o",
+   "slug": "the-devil-wears-prada",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-devil-wears-prada__positivas__o",
+   "slug": "the-devil-wears-prada",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-godfather-part-ii__negativas__o",
+   "slug": "the-godfather-part-ii",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-godfather-part-ii__medianas__o",
+   "slug": "the-godfather-part-ii",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-godfather-part-ii__positivas__o",
+   "slug": "the-godfather-part-ii",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hangover__negativas__o",
+   "slug": "the-hangover",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hangover__medianas__o",
+   "slug": "the-hangover",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hateful-eight__negativas__o",
+   "slug": "the-hateful-eight",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hateful-eight__medianas__o",
+   "slug": "the-hateful-eight",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hateful-eight__positivas__o",
+   "slug": "the-hateful-eight",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hunger-games__negativas__o",
+   "slug": "the-hunger-games",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hunger-games__medianas__o",
+   "slug": "the-hunger-games",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-hunger-games__positivas__o",
+   "slug": "the-hunger-games",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-mask-1994__negativas__o",
+   "slug": "the-mask-1994",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-mask-1994__medianas__o",
+   "slug": "the-mask-1994",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-mask-1994__positivas__o",
+   "slug": "the-mask-1994",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-northman__negativas__o",
+   "slug": "the-northman",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-northman__medianas__o",
+   "slug": "the-northman",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-northman__positivas__o",
+   "slug": "the-northman",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-shawshank-redemption__negativas__o",
+   "slug": "the-shawshank-redemption",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-shawshank-redemption__medianas__o",
+   "slug": "the-shawshank-redemption",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-shawshank-redemption__positivas__o",
+   "slug": "the-shawshank-redemption",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-social-network__negativas__o",
+   "slug": "the-social-network",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 4,
+    "sem_apoio": 2
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-social-network__medianas__o",
+   "slug": "the-social-network",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-social-network__positivas__o",
+   "slug": "the-social-network",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "sem_apoio": 2,
+    "com_apoio": 4
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-spongebob-movie-search-for-squarepants__negativas__o",
+   "slug": "the-spongebob-movie-search-for-squarepants",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-spongebob-movie-search-for-squarepants__medianas__o",
+   "slug": "the-spongebob-movie-search-for-squarepants",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-spongebob-movie-search-for-squarepants__positivas__o",
+   "slug": "the-spongebob-movie-search-for-squarepants",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-swimming-pool__negativas__o",
+   "slug": "the-swimming-pool",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-swimming-pool__medianas__o",
+   "slug": "the-swimming-pool",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-swimming-pool__positivas__o",
+   "slug": "the-swimming-pool",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-truman-show__negativas__o",
+   "slug": "the-truman-show",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-truman-show__medianas__o",
+   "slug": "the-truman-show",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-truman-show__positivas__o",
+   "slug": "the-truman-show",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-turin-horse__negativas__o",
+   "slug": "the-turin-horse",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-turin-horse__medianas__o",
+   "slug": "the-turin-horse",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-turin-horse__positivas__o",
+   "slug": "the-turin-horse",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-wailing__negativas__o",
+   "slug": "the-wailing",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-wailing__medianas__o",
+   "slug": "the-wailing",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-wailing__positivas__o",
+   "slug": "the-wailing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-wolf-of-wall-street__negativas__o",
+   "slug": "the-wolf-of-wall-street",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-wolf-of-wall-street__medianas__o",
+   "slug": "the-wolf-of-wall-street",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-wolf-of-wall-street__positivas__o",
+   "slug": "the-wolf-of-wall-street",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "top-gun-maverick__negativas__o",
+   "slug": "top-gun-maverick",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "top-gun-maverick__medianas__o",
+   "slug": "top-gun-maverick",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "top-gun-maverick__positivas__o",
+   "slug": "top-gun-maverick",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "toy-story__negativas__o",
+   "slug": "toy-story",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "toy-story__medianas__o",
+   "slug": "toy-story",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "toy-story__positivas__o",
+   "slug": "toy-story",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "uncut-gems__negativas__o",
+   "slug": "uncut-gems",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "uncut-gems__medianas__o",
+   "slug": "uncut-gems",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "uncut-gems__positivas__o",
+   "slug": "uncut-gems",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "whiplash-2014__negativas__o",
+   "slug": "whiplash-2014",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "whiplash-2014__medianas__o",
+   "slug": "whiplash-2014",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "whiplash-2014__positivas__o",
+   "slug": "whiplash-2014",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "wonka__negativas__o",
+   "slug": "wonka",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "wonka__medianas__o",
+   "slug": "wonka",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "wonka__positivas__o",
+   "slug": "wonka",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "zootopia__negativas__o",
+   "slug": "zootopia",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "zootopia__medianas__o",
+   "slug": "zootopia",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "zootopia__positivas__o",
+   "slug": "zootopia",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "original",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "a-dogs-will__medianas__s",
+   "slug": "a-dogs-will",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "about-time__medianas__s",
+   "slug": "about-time",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "aliens__medianas__s",
+   "slug": "aliens",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "all-quiet-on-the-western-front-2022__medianas__s",
+   "slug": "all-quiet-on-the-western-front-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "arrival-2016__positivas__s",
+   "slug": "arrival-2016",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "avengers-endgame__negativas__s",
+   "slug": "avengers-endgame",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "avengers-endgame__medianas__n",
+   "slug": "avengers-endgame",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "avengers-endgame__positivas__n",
+   "slug": "avengers-endgame",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "barbie__negativas__s",
+   "slug": "barbie",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "barbie__medianas__s",
+   "slug": "barbie",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "barbie__positivas__s",
+   "slug": "barbie",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "bones-and-all__negativas__s",
+   "slug": "bones-and-all",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "bones-and-all__medianas__s",
+   "slug": "bones-and-all",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 4,
+    "sem_apoio": 2
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "bones-and-all__positivas__s",
+   "slug": "bones-and-all",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "cats-2019__medianas__n",
+   "slug": "cats-2019",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cats-2019__positivas__s",
+   "slug": "cats-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cidade-de-deus__negativas__n",
+   "slug": "cidade-de-deus",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cidade-de-deus__medianas__n",
+   "slug": "cidade-de-deus",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cidade-de-deus__positivas__n",
+   "slug": "cidade-de-deus",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cujo__medianas__s",
+   "slug": "cujo",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cujo__positivas__s",
+   "slug": "cujo",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cure__negativas__s",
+   "slug": "cure",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cure__medianas__s",
+   "slug": "cure",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "cure__positivas__s",
+   "slug": "cure",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "district-9__negativas__s",
+   "slug": "district-9",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "do-the-right-thing__medianas__s",
+   "slug": "do-the-right-thing",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "do-the-right-thing__positivas__s",
+   "slug": "do-the-right-thing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "drive-my-car__negativas__s",
+   "slug": "drive-my-car",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "drive-my-car__medianas__s",
+   "slug": "drive-my-car",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "drive-my-car__positivas__s",
+   "slug": "drive-my-car",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "eighth-grade__positivas__s",
+   "slug": "eighth-grade",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__negativas__n",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__medianas__n",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "everything-everywhere-all-at-once__positivas__n",
+   "slug": "everything-everywhere-all-at-once",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "gravity-2013__medianas__s",
+   "slug": "gravity-2013",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "happy-hour-2015-1__medianas__n",
+   "slug": "happy-hour-2015-1",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "happy-hour-2015-1__positivas__n",
+   "slug": "happy-hour-2015-1",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hard-to-be-a-god__negativas__n",
+   "slug": "hard-to-be-a-god",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "hard-to-be-a-god__medianas__n",
+   "slug": "hard-to-be-a-god",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hard-to-be-a-god__positivas__n",
+   "slug": "hard-to-be-a-god",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hereditary__negativas__s",
+   "slug": "hereditary",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hereditary__medianas__n",
+   "slug": "hereditary",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "hereditary__positivas__n",
+   "slug": "hereditary",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "im-still-here-2024__medianas__s",
+   "slug": "im-still-here-2024",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "im-still-here-2024__positivas__n",
+   "slug": "im-still-here-2024",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "joker-folie-a-deux__negativas__s",
+   "slug": "joker-folie-a-deux",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "joker-folie-a-deux__medianas__s",
+   "slug": "joker-folie-a-deux",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "joker-folie-a-deux__positivas__n",
+   "slug": "joker-folie-a-deux",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "malcolm-x-1992__negativas__s",
+   "slug": "malcolm-x-1992",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "malcolm-x-1992__medianas__n",
+   "slug": "malcolm-x-1992",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "malcolm-x-1992__positivas__s",
+   "slug": "malcolm-x-1992",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "minority-report__medianas__s",
+   "slug": "minority-report",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "neighboring-sounds__negativas__s",
+   "slug": "neighboring-sounds",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "neighboring-sounds__medianas__n",
+   "slug": "neighboring-sounds",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "neighboring-sounds__positivas__n",
+   "slug": "neighboring-sounds",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "oppenheimer-2023__positivas__s",
+   "slug": "oppenheimer-2023",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "parasite-2019__positivas__s",
+   "slug": "parasite-2019",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "pinocchio-2022__medianas__s",
+   "slug": "pinocchio-2022",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "satantango__negativas__n",
+   "slug": "satantango",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "satantango__medianas__n",
+   "slug": "satantango",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "satantango__positivas__n",
+   "slug": "satantango",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "spider-man-no-way-home__medianas__s",
+   "slug": "spider-man-no-way-home",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-brutalist__medianas__s",
+   "slug": "the-brutalist",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-brutalist__positivas__s",
+   "slug": "the-brutalist",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-cloud-capped-star__positivas__n",
+   "slug": "the-cloud-capped-star",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hateful-eight__negativas__s",
+   "slug": "the-hateful-eight",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hateful-eight__medianas__s",
+   "slug": "the-hateful-eight",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-hateful-eight__positivas__s",
+   "slug": "the-hateful-eight",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-northman__positivas__s",
+   "slug": "the-northman",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-turin-horse__negativas__n",
+   "slug": "the-turin-horse",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-turin-horse__medianas__s",
+   "slug": "the-turin-horse",
+   "bucket": "medianas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-turin-horse__positivas__n",
+   "slug": "the-turin-horse",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_nova",
+   "estados": {
+    "com_apoio": 5,
+    "sem_apoio": 1
+   },
+   "destino": "sai"
+  },
+  {
+   "id": "the-wailing__negativas__s",
+   "slug": "the-wailing",
+   "bucket": "negativas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  },
+  {
+   "id": "the-wailing__positivas__s",
+   "slug": "the-wailing",
+   "bucket": "positivas",
+   "conjunto": "treino",
+   "tipo": "reamostra_sobreposta",
+   "estados": {
+    "com_apoio": 6
+   },
+   "destino": "fica"
+  }
+ ],
+ "pares_que_so_falharam": {},
+ "condicoes_de_filme_com_3_limpos": {
+  "treino": 11,
+  "validacao": 1
+ }
+}

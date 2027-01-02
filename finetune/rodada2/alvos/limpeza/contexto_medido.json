@@ -1,0 +1,63 @@
+{
+ "config_sha256": "44606cf17c88338692139cf3dc9c6d46fbbbb90e07da80f26350b68c40ce6669",
+ "entrada_sha256": "d72aa029b73501933c6055a61ca4a1d3228ce5d16b693388cab2b49283090464",
+ "medidos": [
+  {
+   "id_par": "alvo|drive-my-car__positivas__s|2|viewing:1486712069",
+   "chars_prompt": 8730,
+   "prompt_eval_count": 2144
+  },
+  {
+   "id_par": "alvo|the-avengers-2012__negativas__o|2|/cton95/film/the-avengers-2012/",
+   "chars_prompt": 8730,
+   "prompt_eval_count": 2116
+  },
+  {
+   "id_par": "alvo|the-hateful-eight__negativas__o|4|viewing:1319946254",
+   "chars_prompt": 8723,
+   "prompt_eval_count": 2019
+  },
+  {
+   "id_par": "alvo|neighboring-sounds__positivas__n|2|viewing:1475782438",
+   "chars_prompt": 8696,
+   "prompt_eval_count": 2030
+  },
+  {
+   "id_par": "alvo|talk-to-me-2022__positivas__o|5|viewing:1437238381",
+   "chars_prompt": 8690,
+   "prompt_eval_count": 2051
+  },
+  {
+   "id_par": "alvo|bones-and-all__medianas__s|4|viewing:295536658",
+   "chars_prompt": 8600,
+   "prompt_eval_count": 2099
+  },
+  {
+   "id_par": "alvo|the-godfather-part-ii__positivas__o|1|viewing:1577045306",
+   "chars_prompt": 8456,
+   "prompt_eval_count": 1891
+  },
+  {
+   "id_par": "alvo|the-avengers-2012__negativas__o|5|/robin22/film/the-avengers-2012/1/",
+   "chars_prompt": 8454,
+   "prompt_eval_count": 2049
+  },
+  {
+   "id_par": "alvo|bones-and-all__medianas__s|4|viewing:302217584",
+   "chars_prompt": 8436,
+   "prompt_eval_count": 2034
+  },
+  {
+   "id_par": "alvo|uncut-gems__negativas__o|4|viewing:1496558974",
+   "chars_prompt": 8376,
+   "prompt_eval_count": 2177
+  }
+ ],
+ "max_prompt_tokens": 2177,
+ "num_predict": 1024,
+ "precisa": 3201,
+ "num_ctx": 4096,
+ "folga": 895,
+ "cabe": true,
+ "menor_multiplo_512": 3584
+}
